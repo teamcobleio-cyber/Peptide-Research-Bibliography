@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "choline_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 305, Choline",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/305",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "choline_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6209, Choline chloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6209",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "choline_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6900, Choline bitartrate",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6900",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "choline_R04",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:15354, choline",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15354",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "choline_R05",
+    "type": "dataset",
+    "title": "Chemical component CHT, CHOLINE ION",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/CHT",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "choline_R06",
+    "type": "dataset",
+    "title": "PDB entry 9BFJ: Cryo-EM structure of human CHT1 in the choline bound state",
+    "author": [
+      {
+        "family": "Xue",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/9BFJ",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "choline_R07",
+    "type": "article-journal",
+    "title": "Structural mechanisms of human sodium-coupled high-affinity choline transporter CHT1.",
+    "author": [
+      {
+        "family": "Xue",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Cell Discovery",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "116",
+    "DOI": "10.1038/s41421-024-00731-7",
+    "PMID": "39587078",
+    "PMCID": "PMC11589582",
+    "URL": "https://doi.org/10.1038/s41421-024-00731-7",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "choline",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "choline_R08",
+    "type": "article-journal",
+    "title": "Transport mechanism of presynaptic high-affinity choline uptake by CHT1.",
+    "author": [
+      {
+        "family": "Qiu",
+        "given": "Y."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "B."
+      },
+      {
+        "family": "Bai",
+        "given": "Q."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Nature Structural & Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "701-709",
+    "DOI": "10.1038/s41594-024-01259-w",
+    "PMID": "38589607",
+    "URL": "https://doi.org/10.1038/s41594-024-01259-w",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "choline_R09",
+    "type": "article-journal",
+    "title": "Ion coupling and inhibitory mechanisms of the human presynaptic high-affinity choline transporter CHT1.",
+    "author": [
+      {
+        "family": "Qiu",
+        "given": "Y."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Bai",
+        "given": "Q."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "321-329.e5",
+    "DOI": "10.1016/j.str.2024.11.009",
+    "PMID": "39657660",
+    "URL": "https://doi.org/10.1016/j.str.2024.11.009",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "choline_R10",
+    "type": "article-journal",
+    "title": "Structural and molecular basis of choline uptake into the brain by FLVCR2.",
+    "author": [
+      {
+        "family": "Cater",
+        "given": "R. J."
+      },
+      {
+        "family": "Mukherjee",
+        "given": "D."
+      },
+      {
+        "family": "Gil-Iturbe",
+        "given": "E."
+      },
+      {
+        "family": "Erramilli",
+        "given": "S. K."
+      },
+      {
+        "family": "Chen",
+        "given": "T."
+      },
+      {
+        "family": "Koo",
+        "given": "K."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "629",
+    "page": "704-709",
+    "DOI": "10.1038/s41586-024-07326-y",
+    "PMID": "38693257",
+    "PMCID": "PMC11168207",
+    "URL": "https://doi.org/10.1038/s41586-024-07326-y",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "choline_R11",
+    "type": "article-journal",
+    "title": "Structural basis of lipid head group entry to the Kennedy pathway by FLVCR1.",
+    "author": [
+      {
+        "family": "Son",
+        "given": "Y."
+      },
+      {
+        "family": "Kenny",
+        "given": "T. C."
+      },
+      {
+        "family": "Khan",
+        "given": "A."
+      },
+      {
+        "family": "Birsoy",
+        "given": "K."
+      },
+      {
+        "family": "Hite",
+        "given": "R. K."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "629",
+    "page": "710-716",
+    "DOI": "10.1038/s41586-024-07374-4",
+    "PMID": "38693265",
+    "PMCID": "PMC11188936",
+    "URL": "https://doi.org/10.1038/s41586-024-07374-4",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "choline_R12",
+    "type": "article-journal",
+    "title": "Molecular mechanism of choline and ethanolamine transport in humans.",
+    "author": [
+      {
+        "family": "Ri",
+        "given": "K."
+      },
+      {
+        "family": "Weng",
+        "given": "T. H."
+      },
+      {
+        "family": "Claveras Cabezudo",
+        "given": "A."
+      },
+      {
+        "family": "Jösting",
+        "given": "W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Bazzone",
+        "given": "A."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "630",
+    "page": "501-508",
+    "DOI": "10.1038/s41586-024-07444-7",
+    "PMID": "38778100",
+    "PMCID": "PMC11168923",
+    "URL": "https://doi.org/10.1038/s41586-024-07444-7",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "choline",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "choline_R13",
+    "type": "article-journal",
+    "title": "Structure and mechanism of the osmoregulated choline transporter BetT.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "T."
+      },
+      {
+        "family": "Nian",
+        "given": "Y."
+      },
+      {
+        "family": "Lin",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Lin",
+        "given": "X."
+      },
+      {
+        "family": "Li",
+        "given": "T."
+      }
+    ],
+    "container-title": "Science Advances",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "eado6229",
+    "DOI": "10.1126/sciadv.ado6229",
+    "PMID": "39141726",
+    "PMCID": "PMC11323884",
+    "URL": "https://doi.org/10.1126/sciadv.ado6229",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "choline_R14",
+    "type": "article-journal",
+    "title": "Crystal structures of the choline/acetylcholine substrate-binding protein ChoX from Sinorhizobium meliloti in the liganded and unliganded-closed states.",
+    "author": [
+      {
+        "family": "Oswald",
+        "given": "C."
+      },
+      {
+        "family": "Smits",
+        "given": "S. H."
+      },
+      {
+        "family": "Höing",
+        "given": "M."
+      },
+      {
+        "family": "Sohn-Bösser",
+        "given": "L."
+      },
+      {
+        "family": "Dupont",
+        "given": "L."
+      },
+      {
+        "family": "Le Rudulier",
+        "given": "D."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "283",
+    "page": "32848-59",
+    "DOI": "10.1074/jbc.M806021200",
+    "PMID": "18779321",
+    "URL": "https://doi.org/10.1074/jbc.M806021200",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "choline_R15",
+    "type": "article-journal",
+    "title": "The crystal structure of the substrate-binding protein OpuBC from Bacillus subtilis in complex with choline.",
+    "author": [
+      {
+        "family": "Pittelkow",
+        "given": "M."
+      },
+      {
+        "family": "Tschapek",
+        "given": "B."
+      },
+      {
+        "family": "Smits",
+        "given": "S. H."
+      },
+      {
+        "family": "Schmitt",
+        "given": "L."
+      },
+      {
+        "family": "Bremer",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "411",
+    "page": "53-67",
+    "DOI": "10.1016/j.jmb.2011.05.037",
+    "PMID": "21658392",
+    "URL": "https://doi.org/10.1016/j.jmb.2011.05.037",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "choline_R16",
+    "type": "article-journal",
+    "title": "Elucidation of human choline kinase crystal structures in complex with the products ADP or phosphocholine.",
+    "author": [
+      {
+        "family": "Malito",
+        "given": "E."
+      },
+      {
+        "family": "Sekulic",
+        "given": "N."
+      },
+      {
+        "family": "Too",
+        "given": "W. C."
+      },
+      {
+        "family": "Konrad",
+        "given": "M."
+      },
+      {
+        "family": "Lavie",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "364",
+    "page": "136-51",
+    "DOI": "10.1016/j.jmb.2006.08.084",
+    "PMID": "17007874",
+    "PMCID": "PMC1885479",
+    "URL": "https://doi.org/10.1016/j.jmb.2006.08.084",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "choline_R17",
+    "type": "article-journal",
+    "title": "Crystal structures of human choline kinase isoforms in complex with hemicholinium-3: single amino acid near the active site influences inhibitor sensitivity.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "B. S."
+      },
+      {
+        "family": "Allali-Hassani",
+        "given": "A."
+      },
+      {
+        "family": "Tempel",
+        "given": "W."
+      },
+      {
+        "family": "Finerty PJ",
+        "given": "J. r."
+      },
+      {
+        "family": "Mackenzie",
+        "given": "F."
+      },
+      {
+        "family": "Dimov",
+        "given": "S."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "16330-40",
+    "DOI": "10.1074/jbc.M109.039024",
+    "PMID": "20299452",
+    "PMCID": "PMC2871500",
+    "URL": "https://doi.org/10.1074/jbc.M109.039024",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "choline_R18",
+    "type": "article-journal",
+    "title": "Microbial conversion of choline to trimethylamine requires a glycyl radical enzyme.",
+    "author": [
+      {
+        "family": "Craciun",
+        "given": "S."
+      },
+      {
+        "family": "Balskus",
+        "given": "E. P."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "21307-12",
+    "DOI": "10.1073/pnas.1215689109",
+    "PMID": "23151509",
+    "PMCID": "PMC3535645",
+    "URL": "https://doi.org/10.1073/pnas.1215689109",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "choline_R20",
+    "type": "article-journal",
+    "title": "Molecular Basis of C-N Bond Cleavage by the Glycyl Radical Enzyme Choline Trimethylamine-Lyase.",
+    "author": [
+      {
+        "family": "Bodea",
+        "given": "S."
+      },
+      {
+        "family": "Funk",
+        "given": "M. A."
+      },
+      {
+        "family": "Balskus",
+        "given": "E. P."
+      },
+      {
+        "family": "Drennan",
+        "given": "C. L."
+      }
+    ],
+    "container-title": "Cell Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "1206-1216",
+    "DOI": "10.1016/j.chembiol.2016.07.020",
+    "PMID": "27642068",
+    "PMCID": "PMC5493019",
+    "URL": "https://doi.org/10.1016/j.chembiol.2016.07.020",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "choline_R21",
+    "type": "article-journal",
+    "title": "Choline, an essential nutrient for humans.",
+    "author": [
+      {
+        "family": "Zeisel",
+        "given": "S. H."
+      },
+      {
+        "family": "Da Costa",
+        "given": "K. A."
+      },
+      {
+        "family": "Franklin",
+        "given": "P. D."
+      },
+      {
+        "family": "Alexander",
+        "given": "E. A."
+      },
+      {
+        "family": "Lamont",
+        "given": "J. T."
+      },
+      {
+        "family": "Sheard",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "2093-8",
+    "PMID": "2010061",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2010061/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "choline_R22",
+    "type": "article-journal",
+    "title": "Disruption of the murine gene encoding phosphatidylethanolamine N-methyltransferase.",
+    "author": [
+      {
+        "family": "Walkey",
+        "given": "C. J."
+      },
+      {
+        "family": "Donohue",
+        "given": "L. R."
+      },
+      {
+        "family": "Bronson",
+        "given": "R."
+      },
+      {
+        "family": "Agellon",
+        "given": "L. B."
+      },
+      {
+        "family": "Vance",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "94",
+    "page": "12880-5",
+    "DOI": "10.1073/pnas.94.24.12880",
+    "PMID": "9371769",
+    "PMCID": "PMC24232",
+    "URL": "https://doi.org/10.1073/pnas.94.24.12880",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "choline_R23",
+    "type": "article-journal",
+    "title": "Identification and characterization of the high-affinity choline transporter.",
+    "author": [
+      {
+        "family": "Okuda",
+        "given": "T."
+      },
+      {
+        "family": "Haga",
+        "given": "T."
+      },
+      {
+        "family": "Kanai",
+        "given": "Y."
+      },
+      {
+        "family": "Endou",
+        "given": "H."
+      },
+      {
+        "family": "Ishihara",
+        "given": "T."
+      },
+      {
+        "family": "Katsura",
+        "given": "I."
+      }
+    ],
+    "container-title": "Nature Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "120-5",
+    "DOI": "10.1038/72059",
+    "PMID": "10649566",
+    "URL": "https://doi.org/10.1038/72059",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "choline_R24",
+    "type": "article-journal",
+    "title": "Functional characterization of the human high-affinity choline transporter.",
+    "author": [
+      {
+        "family": "Okuda",
+        "given": "T."
+      },
+      {
+        "family": "Haga",
+        "given": "T."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "484",
+    "page": "92-7",
+    "DOI": "10.1016/s0014-5793(00)02134-7",
+    "PMID": "11068039",
+    "URL": "https://doi.org/10.1016/s0014-5793(00)02134-7",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "choline_R25",
+    "type": "article-journal",
+    "title": "Choline is a selective agonist of alpha7 nicotinic acetylcholine receptors in the rat brain neurons.",
+    "author": [
+      {
+        "family": "Alkondon",
+        "given": "M."
+      },
+      {
+        "family": "Pereira",
+        "given": "E. F."
+      },
+      {
+        "family": "Cortes",
+        "given": "W. S."
+      },
+      {
+        "family": "Maelicke",
+        "given": "A."
+      },
+      {
+        "family": "Albuquerque",
+        "given": "E. X."
+      }
+    ],
+    "container-title": "European Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "2734-42",
+    "DOI": "10.1111/j.1460-9568.1997.tb01702.x",
+    "PMID": "9517478",
+    "URL": "https://doi.org/10.1111/j.1460-9568.1997.tb01702.x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "choline_R26",
+    "type": "article-journal",
+    "title": "Structure of choline oxidase in complex with the reaction product glycine betaine.",
+    "author": [
+      {
+        "family": "Salvi",
+        "given": "F."
+      },
+      {
+        "family": "Wang",
+        "given": "Y. F."
+      },
+      {
+        "family": "Weber",
+        "given": "I. T."
+      },
+      {
+        "family": "Gadda",
+        "given": "G."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section D: Biological Crystallography",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "405-13",
+    "DOI": "10.1107/S1399004713029283",
+    "PMID": "24531474",
+    "URL": "https://doi.org/10.1107/S1399004713029283",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "choline_R27",
+    "type": "article-journal",
+    "title": "Choline acetyltransferase structure reveals distribution of mutations that cause motor disorders.",
+    "author": [
+      {
+        "family": "Cai",
+        "given": "Y."
+      },
+      {
+        "family": "Cronin",
+        "given": "C. N."
+      },
+      {
+        "family": "Engel",
+        "given": "A. G."
+      },
+      {
+        "family": "Ohno",
+        "given": "K."
+      },
+      {
+        "family": "Hersh",
+        "given": "L. B."
+      },
+      {
+        "family": "Rodgers",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "2047-58",
+    "DOI": "10.1038/sj.emboj.7600221",
+    "PMID": "15131697",
+    "PMCID": "PMC424412",
+    "URL": "https://doi.org/10.1038/sj.emboj.7600221",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "choline_R28",
+    "type": "article-journal",
+    "title": "A novel solenoid fold in the cell wall anchoring domain of the pneumococcal virulence factor LytA.",
+    "author": [
+      {
+        "family": "Fernández-Tornero",
+        "given": "C."
+      },
+      {
+        "family": "López",
+        "given": "R."
+      },
+      {
+        "family": "García",
+        "given": "E."
+      },
+      {
+        "family": "Giménez-Gallego",
+        "given": "G."
+      },
+      {
+        "family": "Romero",
+        "given": "A."
+      }
+    ],
+    "container-title": "Nature Structural Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "1020-4",
+    "DOI": "10.1038/nsb724",
+    "PMID": "11694890",
+    "URL": "https://doi.org/10.1038/nsb724",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "choline_R29",
+    "type": "article-journal",
+    "title": "Novel solvent properties of choline chloride/urea mixtures.",
+    "author": [
+      {
+        "family": "Abbott",
+        "given": "A. P."
+      },
+      {
+        "family": "Capper",
+        "given": "G."
+      },
+      {
+        "family": "Davies",
+        "given": "D. L."
+      },
+      {
+        "family": "Rasheed",
+        "given": "R. K."
+      },
+      {
+        "family": "Tambyrajah",
+        "given": "V."
+      }
+    ],
+    "container-title": "Chemical Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "page": "70-1",
+    "DOI": "10.1039/b210714g",
+    "PMID": "12610970",
+    "URL": "https://doi.org/10.1039/b210714g",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "choline_R30",
+    "type": "report",
+    "title": "21 CFR Part 182 Subpart I, Nutrients: 182.8250 Choline bitartrate and 182.8252 Choline chloride",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-182/subpart-I",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "choline",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "choline_R31",
+    "type": "report",
+    "title": "Natural Health Products Ingredients Database: Choline",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=553&lang=eng",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "choline_R32",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "choline_R33",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "choline_R34",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "choline_R35",
+    "type": "report",
+    "title": "Drugs@FDA application overview, NDA 203155: Choline C-11",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203155",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "choline_R36",
+    "type": "report",
+    "title": "Choline C 11 Injection prescribing information (NDA 203155)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/203155s000lbl.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "choline",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "choline_R37",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "choline",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "choline_R38",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C00114: Choline",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "URL": "https://www.kegg.jp/entry/C00114",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "choline",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "choline_R39",
+    "type": "article-journal",
+    "title": "Choline: an essential nutrient for public health.",
+    "author": [
+      {
+        "family": "Zeisel",
+        "given": "S. H."
+      },
+      {
+        "family": "da Costa",
+        "given": "K. A."
+      }
+    ],
+    "container-title": "Nutrition Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "67",
+    "page": "615-23",
+    "DOI": "10.1111/j.1753-4887.2009.00246.x",
+    "PMID": "19906248",
+    "PMCID": "PMC2782876",
+    "URL": "https://doi.org/10.1111/j.1753-4887.2009.00246.x",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "choline",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "choline_R40",
+    "type": "article-journal",
+    "title": "A brief history of choline.",
+    "author": [
+      {
+        "family": "Zeisel",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Annals of Nutrition and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "254-8",
+    "DOI": "10.1159/000343120",
+    "PMID": "23183298",
+    "PMCID": "PMC4422379",
+    "URL": "https://doi.org/10.1159/000343120",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "choline",
+      "referenceId": "R40"
+    }
+  }
+]

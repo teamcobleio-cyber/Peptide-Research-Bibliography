@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "niacinamide_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 936, Nicotinamide",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "niacinamide_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:17154, nicotinamide",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17154",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "niacinamide_R03",
+    "type": "dataset",
+    "title": "Chemical component NCA (nicotinamide)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/NCA",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "niacinamide_R04",
+    "type": "dataset",
+    "title": "Sir2-p53 peptide-nicotinamide (PDB 1YC5)",
+    "author": [
+      {
+        "family": "Avalos",
+        "given": "J. L."
+      },
+      {
+        "family": "Bever",
+        "given": "K. M."
+      },
+      {
+        "family": "Wolberger",
+        "given": "C."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1YC5/pdb",
+    "URL": "https://www.rcsb.org/structure/1YC5",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "niacinamide_R05",
+    "type": "article-journal",
+    "title": "Mechanism of sirtuin inhibition by nicotinamide: altering the NAD(+) cosubstrate specificity of a Sir2 enzyme.",
+    "author": [
+      {
+        "family": "Avalos",
+        "given": "J. L."
+      },
+      {
+        "family": "Bever",
+        "given": "K. M."
+      },
+      {
+        "family": "Wolberger",
+        "given": "C."
+      }
+    ],
+    "container-title": "Mol Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "855-68",
+    "DOI": "10.1016/j.molcel.2005.02.022",
+    "PMID": "15780941",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15780941/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "niacinamide_R06",
+    "type": "article-journal",
+    "title": "Inhibition of silencing and accelerated aging by nicotinamide, a putative negative regulator of yeast sir2 and human SIRT1.",
+    "author": [
+      {
+        "family": "Bitterman",
+        "given": "K. J."
+      },
+      {
+        "family": "Anderson",
+        "given": "R. M."
+      },
+      {
+        "family": "Cohen",
+        "given": "H. Y."
+      },
+      {
+        "family": "Latorre-Esteves",
+        "given": "M."
+      },
+      {
+        "family": "Sinclair",
+        "given": "D. A."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "45099-107",
+    "DOI": "10.1074/jbc.M205670200",
+    "PMID": "12297502",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12297502/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "niacinamide_R07",
+    "type": "article-journal",
+    "title": "Mechanism of nicotinamide inhibition and transglycosidation by Sir2 histone/protein deacetylases.",
+    "author": [
+      {
+        "family": "Jackson",
+        "given": "M. D."
+      },
+      {
+        "family": "Schmidt",
+        "given": "M. T."
+      },
+      {
+        "family": "Oppenheimer",
+        "given": "N. J."
+      },
+      {
+        "family": "Denu",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "50985-98",
+    "DOI": "10.1074/jbc.M306552200",
+    "PMID": "14522996",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14522996/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "niacinamide_R08",
+    "type": "article-journal",
+    "title": "Sir2 regulation by nicotinamide results from switching between base exchange and deacetylation chemistry.",
+    "author": [
+      {
+        "family": "Sauve",
+        "given": "A. A."
+      },
+      {
+        "family": "Schramm",
+        "given": "V. L."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "9249-56",
+    "DOI": "10.1021/bi034959l",
+    "PMID": "12899610",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12899610/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "niacinamide_R09",
+    "type": "article-journal",
+    "title": "Structural insights into intermediate steps in the Sir2 deacetylation reaction.",
+    "author": [
+      {
+        "family": "Hawse",
+        "given": "W. F."
+      },
+      {
+        "family": "Hoff",
+        "given": "K. G."
+      },
+      {
+        "family": "Fatkins",
+        "given": "D. G."
+      },
+      {
+        "family": "Daines",
+        "given": "A."
+      },
+      {
+        "family": "Zubkova",
+        "given": "O. V."
+      },
+      {
+        "family": "Schramm",
+        "given": "V. L."
+      },
+      {
+        "family": "Zheng",
+        "given": "W."
+      },
+      {
+        "family": "Wolberger",
+        "given": "C."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1368-77",
+    "DOI": "10.1016/j.str.2008.05.015",
+    "PMID": "18786399",
+    "PMCID": "PMC2590790",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2590790/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "niacinamide_R10",
+    "type": "article-journal",
+    "title": "Nicotinamide clearance by Pnc1 directly regulates Sir2-mediated silencing and longevity.",
+    "author": [
+      {
+        "family": "Gallo",
+        "given": "C. M."
+      },
+      {
+        "family": "Smith DL",
+        "given": "J. r."
+      },
+      {
+        "family": "Smith",
+        "given": "J. S."
+      }
+    ],
+    "container-title": "Mol Cell Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "1301-12",
+    "DOI": "10.1128/MCB.24.3.1301-1312.2004",
+    "PMID": "14729974",
+    "PMCID": "PMC321434",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC321434/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "niacinamide_R12",
+    "type": "article-journal",
+    "title": "Human liver nicotinamide N-methyltransferase. cDNA cloning, expression, and biochemical characterization.",
+    "author": [
+      {
+        "family": "Aksoy",
+        "given": "S."
+      },
+      {
+        "family": "Szumlanski",
+        "given": "C. L."
+      },
+      {
+        "family": "Weinshilboum",
+        "given": "R. M."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "269",
+    "page": "14835-40",
+    "PMID": "8182091",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8182091/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "niacinamide_R13",
+    "type": "article-journal",
+    "title": "Structural basis of substrate recognition in human nicotinamide N-methyltransferase.",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Y."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      },
+      {
+        "family": "Pozzi",
+        "given": "V."
+      },
+      {
+        "family": "Wilk",
+        "given": "D."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Yee",
+        "given": "V. C."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "50",
+    "page": "7800-8",
+    "DOI": "10.1021/bi2007614",
+    "PMID": "21823666",
+    "PMCID": "PMC3989893",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3989893/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "niacinamide_R14",
+    "type": "article-journal",
+    "title": "Pre-B-cell colony-enhancing factor, whose expression is up-regulated in activated lymphocytes, is a nicotinamide phosphoribosyltransferase, a cytosolic enzyme involved in NAD biosynthesis.",
+    "author": [
+      {
+        "family": "Rongvaux",
+        "given": "A."
+      },
+      {
+        "family": "Shea",
+        "given": "R. J."
+      },
+      {
+        "family": "Mulks",
+        "given": "M. H."
+      },
+      {
+        "family": "Gigot",
+        "given": "D."
+      },
+      {
+        "family": "Urbain",
+        "given": "J."
+      },
+      {
+        "family": "Leo",
+        "given": "O."
+      },
+      {
+        "family": "Andris",
+        "given": "F."
+      }
+    ],
+    "container-title": "Eur J Immunol",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "3225-34",
+    "DOI": "10.1002/1521-4141(200211)32:11<3225::AID-IMMU3225>3.0.CO;2-L",
+    "PMID": "12555668",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12555668/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "niacinamide_R15",
+    "type": "article-journal",
+    "title": "The NAD biosynthesis pathway mediated by nicotinamide phosphoribosyltransferase regulates Sir2 activity in mammalian cells.",
+    "author": [
+      {
+        "family": "Revollo",
+        "given": "J. R."
+      },
+      {
+        "family": "Grimm",
+        "given": "A. A."
+      },
+      {
+        "family": "Imai",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "50754-63",
+    "DOI": "10.1074/jbc.M408388200",
+    "PMID": "15381699",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15381699/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "niacinamide_R16",
+    "type": "article-journal",
+    "title": "Molecular basis for the inhibition of human NMPRTase, a novel target for anticancer agents.",
+    "author": [
+      {
+        "family": "Khan",
+        "given": "J. A."
+      },
+      {
+        "family": "Tao",
+        "given": "X."
+      },
+      {
+        "family": "Tong",
+        "given": "L."
+      }
+    ],
+    "container-title": "Nat Struct Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "582-8",
+    "DOI": "10.1038/nsmb1105",
+    "PMID": "16783377",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16783377/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "niacinamide_R17",
+    "type": "article-journal",
+    "title": "Structure of Nampt/PBEF/visfatin, a mammalian NAD+ biosynthetic enzyme.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "T."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Bheda",
+        "given": "P."
+      },
+      {
+        "family": "Revollo",
+        "given": "J. R."
+      },
+      {
+        "family": "Imai",
+        "given": "S."
+      },
+      {
+        "family": "Wolberger",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nat Struct Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "661-2",
+    "DOI": "10.1038/nsmb1114",
+    "PMID": "16783373",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16783373/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "niacinamide_R18",
+    "type": "article-journal",
+    "title": "Weak coupling of ATP hydrolysis to the chemical equilibrium of human nicotinamide phosphoribosyltransferase.",
+    "author": [
+      {
+        "family": "Burgos",
+        "given": "E. S."
+      },
+      {
+        "family": "Schramm",
+        "given": "V. L."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "11086-96",
+    "DOI": "10.1021/bi801198m",
+    "PMID": "18823127",
+    "PMCID": "PMC2657875",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2657875/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "niacinamide_R19",
+    "type": "article-journal",
+    "title": "Recycling nicotinamide. The transition-state structure of human nicotinamide phosphoribosyltransferase.",
+    "author": [
+      {
+        "family": "Burgos",
+        "given": "E. S."
+      },
+      {
+        "family": "Vetticatt",
+        "given": "M. J."
+      },
+      {
+        "family": "Schramm",
+        "given": "V. L."
+      }
+    ],
+    "container-title": "J Am Chem Soc",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "135",
+    "page": "3485-93",
+    "DOI": "10.1021/ja310180c",
+    "PMID": "23373462",
+    "PMCID": "PMC3627370",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627370/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "niacinamide_R20",
+    "type": "article-journal",
+    "title": "Elevation of cellular NAD levels by nicotinic acid and involvement of nicotinic acid phosphoribosyltransferase in human cells.",
+    "author": [
+      {
+        "family": "Hara",
+        "given": "N."
+      },
+      {
+        "family": "Yamada",
+        "given": "K."
+      },
+      {
+        "family": "Shibata",
+        "given": "T."
+      },
+      {
+        "family": "Osago",
+        "given": "H."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "T."
+      },
+      {
+        "family": "Tsuchiya",
+        "given": "M."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "282",
+    "page": "24574-82",
+    "DOI": "10.1074/jbc.M610357200",
+    "PMID": "17604275",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17604275/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "niacinamide_R21",
+    "type": "article-journal",
+    "title": "PUMA-G and HM74 are receptors for nicotinic acid and mediate its anti-lipolytic effect.",
+    "author": [
+      {
+        "family": "Tunaru",
+        "given": "S."
+      },
+      {
+        "family": "Kero",
+        "given": "J."
+      },
+      {
+        "family": "Schaub",
+        "given": "A."
+      },
+      {
+        "family": "Wufka",
+        "given": "C."
+      },
+      {
+        "family": "Blaukat",
+        "given": "A."
+      },
+      {
+        "family": "Pfeffer",
+        "given": "K."
+      },
+      {
+        "family": "Offermanns",
+        "given": "S."
+      }
+    ],
+    "container-title": "Nat Med",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "352-5",
+    "DOI": "10.1038/nm824",
+    "PMID": "12563315",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12563315/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "niacinamide_R22",
+    "type": "article-journal",
+    "title": "Molecular identification of high and low affinity receptors for nicotinic acid.",
+    "author": [
+      {
+        "family": "Wise",
+        "given": "A."
+      },
+      {
+        "family": "Foord",
+        "given": "S. M."
+      },
+      {
+        "family": "Fraser",
+        "given": "N. J."
+      },
+      {
+        "family": "Barnes",
+        "given": "A. A."
+      },
+      {
+        "family": "Elshourbagy",
+        "given": "N."
+      },
+      {
+        "family": "Eilert",
+        "given": "M."
+      },
+      {
+        "family": "Ignar",
+        "given": "D. M."
+      },
+      {
+        "family": "Murdock",
+        "given": "P. R."
+      },
+      {
+        "family": "Steplewski",
+        "given": "K."
+      },
+      {
+        "family": "Green",
+        "given": "A."
+      },
+      {
+        "family": "Brown",
+        "given": "A. J."
+      },
+      {
+        "family": "Dowell",
+        "given": "S. J."
+      },
+      {
+        "family": "Szekeres",
+        "given": "P. G."
+      },
+      {
+        "family": "Hassall",
+        "given": "D. G."
+      },
+      {
+        "family": "Marshall",
+        "given": "F. H."
+      },
+      {
+        "family": "Wilson",
+        "given": "S."
+      },
+      {
+        "family": "Pike",
+        "given": "N. B."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "9869-74",
+    "DOI": "10.1074/jbc.M210695200",
+    "PMID": "12522134",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12522134/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "niacinamide_R23",
+    "type": "article-journal",
+    "title": "Nicotinamide is an endogenous agonist for a C. elegans TRPV OSM-9 and OCR-4 channel.",
+    "author": [
+      {
+        "family": "Upadhyay",
+        "given": "A."
+      },
+      {
+        "family": "Pisupati",
+        "given": "A."
+      },
+      {
+        "family": "Jegla",
+        "given": "T."
+      },
+      {
+        "family": "Crook",
+        "given": "M."
+      },
+      {
+        "family": "Mickolajczyk",
+        "given": "K. J."
+      },
+      {
+        "family": "Shorey",
+        "given": "M."
+      },
+      {
+        "family": "Rohan",
+        "given": "L. E."
+      },
+      {
+        "family": "Billings",
+        "given": "K. A."
+      },
+      {
+        "family": "Rolls",
+        "given": "M. M."
+      },
+      {
+        "family": "Hancock",
+        "given": "W. O."
+      },
+      {
+        "family": "Hanna-Rose",
+        "given": "W."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "13135",
+    "DOI": "10.1038/ncomms13135",
+    "PMID": "27731314",
+    "PMCID": "PMC5064019",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5064019/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "niacinamide_R24",
+    "type": "article-journal",
+    "title": "Rich polymorphism in nicotinamide revealed by melt crystallization and crystal structure prediction.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Ou",
+        "given": "X."
+      },
+      {
+        "family": "Wang",
+        "given": "B."
+      },
+      {
+        "family": "Rong",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "B."
+      },
+      {
+        "family": "Chang",
+        "given": "C."
+      },
+      {
+        "family": "Shi",
+        "given": "B."
+      },
+      {
+        "family": "Yu",
+        "given": "L."
+      },
+      {
+        "family": "Lu",
+        "given": "M."
+      }
+    ],
+    "container-title": "Commun Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "152",
+    "DOI": "10.1038/s42004-020-00401-1",
+    "PMID": "36703331",
+    "PMCID": "PMC9814109",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9814109/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "niacinamide_R25",
+    "type": "report",
+    "title": "21 CFR 184.1535, Niacinamide (direct food substances affirmed as generally recognized as safe)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184/subpart-B/section-184.1535",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "niacinamide_R26",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for niacinamide (16 applications, all multiple-vitamin products)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22NIACINAMIDE%22&limit=50",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "niacinamide_R27",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for nicotinamide",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nicotinamide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "niacinamide_R28",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "niacinamide_R29",
+    "type": "dataset",
+    "title": "Global Substance Registration System: NIACINAMIDE, UNII 25X51I8RD4 (substance record with CAS, PubChem, ChEBI and DrugBank codes)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/api/v1/substances(25X51I8RD4)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "niacinamide_R30",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 936, Nicotinamide: Experimental Properties, UV Spectra and GHS Classification sections",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/936/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "niacinamide_R31",
+    "type": "report",
+    "title": "The Japanese Pharmacopoeia, Eighteenth Edition: Official Monographs, Nicotinamide (pp. 1417-1418)",
+    "author": [
+      {
+        "literal": "Ministry of Health, Labour and Welfare, Japan"
+      }
+    ],
+    "container-title": "Japanese Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18th edition",
+    "page": "1417-1418",
+    "URL": "https://jpdb.nihs.go.jp/kyokuhou/files/000904449.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "niacinamide_R32",
+    "type": "dataset",
+    "title": "ATC/DDD Index 2026: group A11HA, other plain vitamin preparations",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=A11HA&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacinamide",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "niacinamide_R33",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "niacinamide_R34",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, with the withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacinamide",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "niacinamide_R35",
+    "type": "article-journal",
+    "title": "Nitrile Hydratase-Catalyzed Production of Nicotinamide from 3-Cyanopyridine in Rhodococcus rhodochrous J1.",
+    "author": [
+      {
+        "family": "Nagasawa",
+        "given": "T."
+      },
+      {
+        "family": "Mathew",
+        "given": "C. D."
+      },
+      {
+        "family": "Mauger",
+        "given": "J."
+      },
+      {
+        "family": "Yamada",
+        "given": "H."
+      }
+    ],
+    "container-title": "Appl Environ Microbiol",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "1766-9",
+    "DOI": "10.1128/aem.54.7.1766-1769.1988",
+    "PMID": "16347686",
+    "PMCID": "PMC202743",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16347686/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "niacinamide_R36",
+    "type": "article-journal",
+    "title": "Quantitative studies of inhibitors of ADP-ribosylation in vitro and in vivo.",
+    "author": [
+      {
+        "family": "Rankin",
+        "given": "P. W."
+      },
+      {
+        "family": "Jacobson",
+        "given": "E. L."
+      },
+      {
+        "family": "Benjamin",
+        "given": "R. C."
+      },
+      {
+        "family": "Moss",
+        "given": "J."
+      },
+      {
+        "family": "Jacobson",
+        "given": "M. K."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "264",
+    "page": "4312-7",
+    "PMID": "2538435",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2538435/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "niacinamide_R37",
+    "type": "article-journal",
+    "title": "Specific inhibitors of poly(ADP-ribose) synthetase and mono(ADP-ribosyl)transferase.",
+    "author": [
+      {
+        "family": "Banasik",
+        "given": "M."
+      },
+      {
+        "family": "Komura",
+        "given": "H."
+      },
+      {
+        "family": "Shimoyama",
+        "given": "M."
+      },
+      {
+        "family": "Ueda",
+        "given": "K."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "267",
+    "page": "1569-75",
+    "PMID": "1530940",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1530940/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacinamide",
+      "referenceId": "R37"
+    }
+  }
+]

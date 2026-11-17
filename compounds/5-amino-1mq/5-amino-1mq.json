@@ -1,0 +1,1700 @@
+[
+  {
+    "id": "5-amino-1mq_R01",
+    "type": "article-journal",
+    "title": "Structure-Activity Relationship for Small Molecule Inhibitors of Nicotinamide N-Methyltransferase.",
+    "author": [
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "H. Y."
+      },
+      {
+        "family": "Vance",
+        "given": "V."
+      },
+      {
+        "family": "Hommel",
+        "given": "J. D."
+      },
+      {
+        "family": "McHardy",
+        "given": "S. F."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Journal of medicinal chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "5015-5028",
+    "DOI": "10.1021/acs.jmedchem.7b00389",
+    "PMID": "28548833",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28548833/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R02",
+    "type": "article-journal",
+    "title": "Noncoupled Fluorescent Assay for Direct Real-Time Monitoring of Nicotinamide N-Methyltransferase Activity.",
+    "author": [
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Vance",
+        "given": "V."
+      },
+      {
+        "family": "Wang",
+        "given": "H. L."
+      },
+      {
+        "family": "McHardy",
+        "given": "S. F."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "824-832",
+    "DOI": "10.1021/acs.biochem.6b01215",
+    "PMID": "28121423",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28121423/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R03",
+    "type": "article-journal",
+    "title": "Selective and membrane-permeable small molecule inhibitors of nicotinamide N-methyltransferase reverse high fat diet-induced obesity in mice.",
+    "author": [
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Vance",
+        "given": "V."
+      },
+      {
+        "family": "Wetzel",
+        "given": "M. D."
+      },
+      {
+        "family": "Wang",
+        "given": "H. L."
+      },
+      {
+        "family": "McHardy",
+        "given": "S. F."
+      },
+      {
+        "family": "Finnerty",
+        "given": "C. C."
+      },
+      {
+        "family": "Hommel",
+        "given": "J. D."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Biochemical pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "147",
+    "page": "141-152",
+    "DOI": "10.1016/j.bcp.2017.11.007",
+    "PMID": "29155147",
+    "PMCID": "PMC5826726",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29155147/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R04",
+    "type": "article-journal",
+    "title": "Small molecule nicotinamide N-methyltransferase inhibitor activates senescent muscle stem cells and improves regenerative capacity of aged skeletal muscle.",
+    "author": [
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Brightwell",
+        "given": "C. R."
+      },
+      {
+        "family": "Graber",
+        "given": "T. G."
+      },
+      {
+        "family": "Maroto",
+        "given": "R."
+      },
+      {
+        "family": "Wang",
+        "given": "H. L."
+      },
+      {
+        "family": "McHardy",
+        "given": "S. F."
+      },
+      {
+        "family": "Papaconstantinou",
+        "given": "J."
+      },
+      {
+        "family": "Fry",
+        "given": "C. S."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Biochemical pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "163",
+    "page": "481-492",
+    "DOI": "10.1016/j.bcp.2019.02.008",
+    "PMID": "30753815",
+    "PMCID": "PMC6469996",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30753815/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R05",
+    "type": "article-journal",
+    "title": "Combined nicotinamide N-methyltransferase inhibition and reduced-calorie diet normalizes body composition and enhances metabolic benefits in obese mice.",
+    "author": [
+      {
+        "family": "Sampson",
+        "given": "C. M."
+      },
+      {
+        "family": "Dimet",
+        "given": "A. L."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Ogunseye",
+        "given": "K. O."
+      },
+      {
+        "family": "Stevenson",
+        "given": "H. L."
+      },
+      {
+        "family": "Hommel",
+        "given": "J. D."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Scientific reports",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "5637",
+    "DOI": "10.1038/s41598-021-85051-6",
+    "PMID": "33707534",
+    "PMCID": "PMC7952898",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33707534/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R06",
+    "type": "article-journal",
+    "title": "Development & validation of LC-MS/MS assay for 5-amino-1-methyl quinolinium in rat plasma: Application to pharmacokinetic and oral bioavailability studies.",
+    "author": [
+      {
+        "family": "Awosemo",
+        "given": "O."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Watowich",
+        "given": "S."
+      },
+      {
+        "family": "Ma",
+        "given": "J."
+      },
+      {
+        "family": "Wu",
+        "given": "L."
+      },
+      {
+        "family": "Chow",
+        "given": "D. S."
+      },
+      {
+        "family": "Liang",
+        "given": "D."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical and biomedical analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "204",
+    "page": "114255",
+    "DOI": "10.1016/j.jpba.2021.114255",
+    "PMID": "34304009",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34304009/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R07",
+    "type": "article-journal",
+    "title": "Reduced calorie diet combined with NNMT inhibition establishes a distinct microbiome in DIO mice.",
+    "author": [
+      {
+        "family": "Dimet-Wiley",
+        "given": "A."
+      },
+      {
+        "family": "Wu",
+        "given": "Q."
+      },
+      {
+        "family": "Wiley",
+        "given": "J. T."
+      },
+      {
+        "family": "Eswar",
+        "given": "A."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Savidge",
+        "given": "T."
+      },
+      {
+        "family": "Watowich",
+        "given": "S."
+      }
+    ],
+    "container-title": "Scientific reports",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "484",
+    "DOI": "10.1038/s41598-021-03670-5",
+    "PMID": "35013352",
+    "PMCID": "PMC8748953",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35013352/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R08",
+    "type": "article-journal",
+    "title": "Nicotinamide N-methyltransferase inhibition mimics and boosts exercise-mediated improvements in muscle function in aged mice.",
+    "author": [
+      {
+        "family": "Dimet-Wiley",
+        "given": "A. L."
+      },
+      {
+        "family": "Latham",
+        "given": "C. M."
+      },
+      {
+        "family": "Brightwell",
+        "given": "C. R."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Keeble",
+        "given": "A. R."
+      },
+      {
+        "family": "Thomas",
+        "given": "N. T."
+      },
+      {
+        "family": "Noehren",
+        "given": "H."
+      },
+      {
+        "family": "Fry",
+        "given": "C. S."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Scientific reports",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "15554",
+    "DOI": "10.1038/s41598-024-66034-9",
+    "PMID": "38969654",
+    "PMCID": "PMC11226645",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38969654/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R09",
+    "type": "article-journal",
+    "title": "Nicotinamide N-methyltransferase inhibition mitigates obesity-related metabolic dysfunction.",
+    "author": [
+      {
+        "family": "Babula",
+        "given": "J. J."
+      },
+      {
+        "family": "Bui",
+        "given": "D."
+      },
+      {
+        "family": "Stevenson",
+        "given": "H. L."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      }
+    ],
+    "container-title": "Diabetes, obesity & metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "5272-5282",
+    "DOI": "10.1111/dom.15879",
+    "PMID": "39161060",
+    "PMCID": "PMC11622326",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39161060/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R10",
+    "type": "article-journal",
+    "title": "Small molecule inhibitor of nicotinamide N-methyltransferase shows anti-proliferative activity in HeLa cells.",
+    "author": [
+      {
+        "family": "Akar",
+        "given": "S."
+      },
+      {
+        "family": "Duran",
+        "given": "T."
+      },
+      {
+        "family": "Azzawri",
+        "given": "A. A."
+      },
+      {
+        "family": "Koçak",
+        "given": "N."
+      },
+      {
+        "literal": "Çelik Ç"
+      },
+      {
+        "literal": "Yıldırım Hİ"
+      }
+    ],
+    "container-title": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "1240-1245",
+    "DOI": "10.1080/01443615.2020.1854696",
+    "PMID": "33645410",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33645410/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R11",
+    "type": "article-journal",
+    "title": "Small Molecule Inhibitors of Nicotinamide N-Methyltransferase Enzyme for the Treatment of Osteosarcoma and Merkel Cell Carcinoma: Potential for the Development of a Targeted Therapeutic Strategy.",
+    "author": [
+      {
+        "family": "Pompei",
+        "given": "V."
+      },
+      {
+        "family": "Cecati",
+        "given": "M."
+      },
+      {
+        "family": "Serritelli",
+        "given": "E. N."
+      },
+      {
+        "family": "Gerini",
+        "given": "E."
+      },
+      {
+        "family": "Campagna",
+        "given": "R."
+      },
+      {
+        "family": "Pozzi",
+        "given": "V."
+      },
+      {
+        "family": "Van Haren",
+        "given": "M. J."
+      },
+      {
+        "family": "Martin",
+        "given": "N. I."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "15",
+    "DOI": "10.3390/biom15111553",
+    "PMID": "41301471",
+    "PMCID": "PMC12650368",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41301471/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R12",
+    "type": "article-journal",
+    "title": "Structural basis of substrate recognition in human nicotinamide N-methyltransferase.",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Y."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      },
+      {
+        "family": "Pozzi",
+        "given": "V."
+      },
+      {
+        "family": "Wilk",
+        "given": "D."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Yee",
+        "given": "V. C."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "50",
+    "page": "7800-8",
+    "DOI": "10.1021/bi2007614",
+    "PMID": "21823666",
+    "PMCID": "PMC3989893",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21823666/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R13",
+    "type": "dataset",
+    "title": "Crystal structure of human nicotinamide N-methyltransferase in complex with S-adenosyl-L-homocysteine and nicotinamide.",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Y."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      },
+      {
+        "family": "Pozzi",
+        "given": "V."
+      },
+      {
+        "family": "Wilk",
+        "given": "D."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Yee",
+        "given": "V. C."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 3ROD",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb3rod/pdb",
+    "URL": "https://www.rcsb.org/structure/3ROD",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R15",
+    "type": "document",
+    "title": "Correction to Discovery of Bisubstrate Inhibitors of Nicotinamide N-Methyltransferase (NNMT).",
+    "author": [
+      {
+        "family": "Babault",
+        "given": "N."
+      },
+      {
+        "family": "Allali-Hassani",
+        "given": "A."
+      },
+      {
+        "family": "Li",
+        "given": "F."
+      },
+      {
+        "family": "Fan",
+        "given": "J."
+      },
+      {
+        "family": "Yue",
+        "given": "A."
+      },
+      {
+        "family": "Ju",
+        "given": "K."
+      },
+      {
+        "family": "Liu",
+        "given": "F."
+      },
+      {
+        "family": "Vedadi",
+        "given": "M."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Jin",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of medicinal chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "5771-5772",
+    "DOI": "10.1021/acs.jmedchem.8b00849",
+    "PMID": "29947518",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29947518/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R16",
+    "type": "article-journal",
+    "title": "Bisubstrate Inhibitors of Nicotinamide N-Methyltransferase (NNMT) with Enhanced Activity.",
+    "author": [
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "van Haren",
+        "given": "M. J."
+      },
+      {
+        "family": "Moret",
+        "given": "E. E."
+      },
+      {
+        "family": "Rood",
+        "given": "J. J. M."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      },
+      {
+        "family": "Salvucci",
+        "given": "A."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Craveur",
+        "given": "P."
+      },
+      {
+        "family": "Babault",
+        "given": "N."
+      },
+      {
+        "family": "Jin",
+        "given": "J."
+      },
+      {
+        "family": "Martin",
+        "given": "N. I."
+      }
+    ],
+    "container-title": "Journal of medicinal chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "62",
+    "page": "6597-6614",
+    "DOI": "10.1021/acs.jmedchem.9b00413",
+    "PMID": "31265285",
+    "PMCID": "PMC6713424",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31265285/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R17",
+    "type": "article-journal",
+    "title": "Inhibitors of nicotinamide N-methyltransferase designed to mimic the methylation reaction transition state.",
+    "author": [
+      {
+        "family": "van Haren",
+        "given": "M. J."
+      },
+      {
+        "family": "Taig",
+        "given": "R."
+      },
+      {
+        "family": "Kuppens",
+        "given": "J."
+      },
+      {
+        "family": "Sastre Toraño",
+        "given": "J."
+      },
+      {
+        "family": "Moret",
+        "given": "E. E."
+      },
+      {
+        "family": "Parsons",
+        "given": "R. B."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Martin",
+        "given": "N. I."
+      }
+    ],
+    "container-title": "Organic & biomolecular chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "6656-6667",
+    "DOI": "10.1039/c7ob01357d",
+    "PMID": "28758655",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28758655/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R18",
+    "type": "article-journal",
+    "title": "A small molecule inhibitor of Nicotinamide N-methyltransferase for the treatment of metabolic disorders.",
+    "author": [
+      {
+        "family": "Kannt",
+        "given": "A."
+      },
+      {
+        "family": "Rajagopal",
+        "given": "S."
+      },
+      {
+        "family": "Kadnur",
+        "given": "S. V."
+      },
+      {
+        "family": "Suresh",
+        "given": "J."
+      },
+      {
+        "family": "Bhamidipati",
+        "given": "R. K."
+      },
+      {
+        "family": "Swaminathan",
+        "given": "S."
+      },
+      {
+        "family": "Hallur",
+        "given": "M. S."
+      },
+      {
+        "family": "Kristam",
+        "given": "R."
+      },
+      {
+        "family": "Elvert",
+        "given": "R."
+      },
+      {
+        "family": "Czech",
+        "given": "J."
+      },
+      {
+        "family": "Pfenninger",
+        "given": "A."
+      },
+      {
+        "family": "Rudolph",
+        "given": "C."
+      },
+      {
+        "family": "Schreuder",
+        "given": "H."
+      },
+      {
+        "family": "Chandrasekar",
+        "given": "D. V."
+      },
+      {
+        "family": "Mane",
+        "given": "V. S."
+      },
+      {
+        "family": "Birudukota",
+        "given": "S."
+      },
+      {
+        "family": "Shaik",
+        "given": "S."
+      },
+      {
+        "family": "Zope",
+        "given": "B. R."
+      },
+      {
+        "family": "Burri",
+        "given": "R. R."
+      },
+      {
+        "family": "Anand",
+        "given": "N. N."
+      },
+      {
+        "family": "Thakur",
+        "given": "M. K."
+      },
+      {
+        "family": "Singh",
+        "given": "M."
+      },
+      {
+        "family": "Parveen",
+        "given": "R."
+      },
+      {
+        "family": "Kandan",
+        "given": "S."
+      },
+      {
+        "family": "Mullangi",
+        "given": "R."
+      },
+      {
+        "family": "Yura",
+        "given": "T."
+      },
+      {
+        "family": "Gosu",
+        "given": "R."
+      },
+      {
+        "family": "Ruf",
+        "given": "S."
+      },
+      {
+        "family": "Dhakshinamoorthy",
+        "given": "S."
+      }
+    ],
+    "container-title": "Scientific reports",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "3660",
+    "DOI": "10.1038/s41598-018-22081-7",
+    "PMID": "29483571",
+    "PMCID": "PMC5826917",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29483571/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R19",
+    "type": "article-journal",
+    "title": "Novel tricyclic small molecule inhibitors of Nicotinamide N-methyltransferase for the treatment of metabolic disorders.",
+    "author": [
+      {
+        "family": "Ruf",
+        "given": "S."
+      },
+      {
+        "family": "Rajagopal",
+        "given": "S."
+      },
+      {
+        "family": "Kadnur",
+        "given": "S. V."
+      },
+      {
+        "family": "Hallur",
+        "given": "M. S."
+      },
+      {
+        "family": "Rani",
+        "given": "S."
+      },
+      {
+        "family": "Kristam",
+        "given": "R."
+      },
+      {
+        "family": "Swaminathan",
+        "given": "S."
+      },
+      {
+        "family": "Zope",
+        "given": "B. R."
+      },
+      {
+        "family": "Gondrala",
+        "given": "P. K."
+      },
+      {
+        "family": "Swamy",
+        "given": "I."
+      },
+      {
+        "family": "Putta",
+        "given": "V. P. R. K."
+      },
+      {
+        "family": "Kandan",
+        "given": "S."
+      },
+      {
+        "family": "Zech",
+        "given": "G."
+      },
+      {
+        "family": "Schreuder",
+        "given": "H."
+      },
+      {
+        "family": "Rudolph",
+        "given": "C."
+      },
+      {
+        "family": "Elvert",
+        "given": "R."
+      },
+      {
+        "family": "Czech",
+        "given": "J."
+      },
+      {
+        "family": "Birudukota",
+        "given": "S."
+      },
+      {
+        "family": "Siddiqui",
+        "given": "M. A."
+      },
+      {
+        "family": "Anand",
+        "given": "N. N."
+      },
+      {
+        "family": "Mane",
+        "given": "V. S."
+      },
+      {
+        "family": "Dittakavi",
+        "given": "S."
+      },
+      {
+        "family": "Suresh",
+        "given": "J."
+      },
+      {
+        "family": "Gosu",
+        "given": "R."
+      },
+      {
+        "family": "Ramesh",
+        "given": "M."
+      },
+      {
+        "family": "Yura",
+        "given": "T."
+      },
+      {
+        "family": "Dhakshinamoorthy",
+        "given": "S."
+      },
+      {
+        "family": "Kannt",
+        "given": "A."
+      }
+    ],
+    "container-title": "Scientific reports",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "15440",
+    "DOI": "10.1038/s41598-022-19634-2",
+    "PMID": "36104373",
+    "PMCID": "PMC9474883",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36104373/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R20",
+    "type": "article-journal",
+    "title": "Crystal structures of monkey and mouse nicotinamide N-methyltransferase (NNMT) bound with end product, 1-methyl nicotinamide.",
+    "author": [
+      {
+        "family": "Swaminathan",
+        "given": "S."
+      },
+      {
+        "family": "Birudukota",
+        "given": "S."
+      },
+      {
+        "family": "Thakur",
+        "given": "M. K."
+      },
+      {
+        "family": "Parveen",
+        "given": "R."
+      },
+      {
+        "family": "Kandan",
+        "given": "S."
+      },
+      {
+        "family": "Juluri",
+        "given": "S."
+      },
+      {
+        "family": "Shaik",
+        "given": "S."
+      },
+      {
+        "family": "Anand",
+        "given": "N. N."
+      },
+      {
+        "family": "Burri",
+        "given": "R. R."
+      },
+      {
+        "family": "Kristam",
+        "given": "R."
+      },
+      {
+        "family": "Hallur",
+        "given": "M. S."
+      },
+      {
+        "family": "Rajagopal",
+        "given": "S."
+      },
+      {
+        "family": "Schreuder",
+        "given": "H."
+      },
+      {
+        "family": "Langer",
+        "given": "T."
+      },
+      {
+        "family": "Rudolph",
+        "given": "C."
+      },
+      {
+        "family": "Ruf",
+        "given": "S."
+      },
+      {
+        "family": "Dhakshinamoorthy",
+        "given": "S."
+      },
+      {
+        "family": "Gosu",
+        "given": "R."
+      },
+      {
+        "family": "Kannt",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemical and biophysical research communications",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "491",
+    "page": "416-422",
+    "DOI": "10.1016/j.bbrc.2017.07.087",
+    "PMID": "28720493",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28720493/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R21",
+    "type": "article-journal",
+    "title": "Nicotinamide N-methyltransferase knockdown protects against diet-induced obesity.",
+    "author": [
+      {
+        "family": "Kraus",
+        "given": "D."
+      },
+      {
+        "family": "Yang",
+        "given": "Q."
+      },
+      {
+        "family": "Kong",
+        "given": "D."
+      },
+      {
+        "family": "Banks",
+        "given": "A. S."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Rodgers",
+        "given": "J. T."
+      },
+      {
+        "family": "Pirinen",
+        "given": "E."
+      },
+      {
+        "family": "Pulinilkunnil",
+        "given": "T. C."
+      },
+      {
+        "family": "Gong",
+        "given": "F."
+      },
+      {
+        "family": "Wang",
+        "given": "Y. C."
+      },
+      {
+        "family": "Cen",
+        "given": "Y."
+      },
+      {
+        "family": "Sauve",
+        "given": "A. A."
+      },
+      {
+        "family": "Asara",
+        "given": "J. M."
+      },
+      {
+        "family": "Peroni",
+        "given": "O. D."
+      },
+      {
+        "family": "Monia",
+        "given": "B. P."
+      },
+      {
+        "family": "Bhanot",
+        "given": "S."
+      },
+      {
+        "family": "Alhonen",
+        "given": "L."
+      },
+      {
+        "family": "Puigserver",
+        "given": "P."
+      },
+      {
+        "family": "Kahn",
+        "given": "B. B."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "508",
+    "page": "258-62",
+    "DOI": "10.1038/nature13198",
+    "PMID": "24717514",
+    "PMCID": "PMC4107212",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24717514/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R22",
+    "type": "article-journal",
+    "title": "Mechanisms and inhibitors of nicotinamide N-methyltransferase.",
+    "author": [
+      {
+        "family": "Iyamu",
+        "given": "I. D."
+      },
+      {
+        "family": "Huang",
+        "given": "R."
+      }
+    ],
+    "container-title": "RSC medicinal chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1254-1261",
+    "DOI": "10.1039/d1md00016k",
+    "PMID": "34458733",
+    "PMCID": "PMC8372200",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34458733/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R23",
+    "type": "article-journal",
+    "title": "Nicotinamide N-methyl transferase (NNMT): An emerging therapeutic target.",
+    "author": [
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Martin",
+        "given": "N. I."
+      },
+      {
+        "family": "van Haren",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "Drug discovery today",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "2699-2706",
+    "DOI": "10.1016/j.drudis.2021.05.011",
+    "PMID": "34029690",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34029690/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "5-amino-1mq",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R24",
+    "type": "dataset",
+    "title": "1-Methylquinolin-1-ium-5-amine, CID 950107.",
+    "author": [
+      {
+        "literal": "PubChem Compound Summary"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/950107",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R25",
+    "type": "dataset",
+    "title": "1-Methylquinolin-1-ium-5-amine iodide, CID 66522933.",
+    "author": [
+      {
+        "literal": "PubChem Compound Summary"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/66522933",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R26",
+    "type": "dataset",
+    "title": "Nicotinamide N-methyltransferase, Homo sapiens, UniProtKB P40261 (NNMT_HUMAN).",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/P40261/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R27",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R28",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R29",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R30",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for 5-amino-1MQ",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=5-amino-1MQ",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "5-amino-1mq",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R31",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "5-amino-1mq_R32",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "5-amino-1mq",
+      "referenceId": "R32"
+    }
+  }
+]

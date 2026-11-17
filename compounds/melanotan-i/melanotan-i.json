@@ -1,0 +1,1901 @@
+[
+  {
+    "id": "melanotan-i_R01",
+    "type": "article-journal",
+    "title": "4-Norleucine, 7-D-phenylalanine-alpha-melanocyte-stimulating hormone: a highly potent alpha-melanotropin with ultralong biological activity.",
+    "author": [
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Sanfilippo",
+        "given": "P. J."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      },
+      {
+        "family": "Engel",
+        "given": "M. H."
+      },
+      {
+        "family": "Heward",
+        "given": "C. B."
+      },
+      {
+        "family": "Burnett",
+        "given": "J. B."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "5754-5758",
+    "DOI": "10.1073/pnas.77.10.5754",
+    "PMID": "6777774",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6777774/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "melanotan-i_R02",
+    "type": "article-journal",
+    "title": "Calcium-dependent prolonged effects on melanophores of [4-norleucine, 7-D-phenylalanine]-alpha-melanotropin.",
+    "author": [
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      },
+      {
+        "family": "Anderson",
+        "given": "B."
+      },
+      {
+        "family": "Heward",
+        "given": "C. B."
+      },
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "213",
+    "page": "1025-1027",
+    "DOI": "10.1126/science.6973820",
+    "PMID": "6973820",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6973820/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "melanotan-i_R03",
+    "type": "article-journal",
+    "title": "Synthesis and structure-function studies of melanocyte stimulating hormone analogues modified in the 2 and 4(7) positions: comparison of activities on frog skin melanophores and melanoma adenylate cyclase.",
+    "author": [
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      },
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Yang",
+        "given": "Y. C."
+      },
+      {
+        "family": "Bregman",
+        "given": "M. D."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      },
+      {
+        "family": "Heward",
+        "given": "C. B."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "1432-1437",
+    "DOI": "10.1021/jm00186a026",
+    "PMID": "7452698",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7452698/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "melanotan-i_R04",
+    "type": "article-journal",
+    "title": "Behavioral effects of [4-norleucine, 7-D-phenylalanine]-alpha-melanocyte-stimulating hormone.",
+    "author": [
+      {
+        "family": "Kobobun",
+        "given": "K."
+      },
+      {
+        "family": "O'Donohue",
+        "given": "T. L."
+      },
+      {
+        "family": "Handelmann",
+        "given": "G. E."
+      },
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "721-724",
+    "DOI": "10.1016/0196-9781(83)90025-6",
+    "PMID": "6657517",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6657517/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "melanotan-i_R05",
+    "type": "article-journal",
+    "title": "Alpha-melanotropin: the minimal active sequence in the lizard skin bioassay.",
+    "author": [
+      {
+        "family": "Castrucci",
+        "given": "A. M."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      },
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Wilkes",
+        "given": "B. C."
+      },
+      {
+        "family": "al-Obeidi",
+        "given": "F."
+      },
+      {
+        "family": "Staples",
+        "given": "D. J."
+      },
+      {
+        "family": "de Vaux",
+        "given": "A. E."
+      },
+      {
+        "family": "Dym",
+        "given": "O."
+      },
+      {
+        "family": "Hintz",
+        "given": "M. F."
+      },
+      {
+        "family": "Riehm",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "General and Comparative Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "73",
+    "page": "157-163",
+    "DOI": "10.1016/0016-6480(89)90066-x",
+    "PMID": "2537778",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2537778/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "melanotan-i_R06",
+    "type": "article-journal",
+    "title": "The cloning of a family of genes that encode the melanocortin receptors.",
+    "author": [
+      {
+        "family": "Mountjoy",
+        "given": "K. G."
+      },
+      {
+        "family": "Robbins",
+        "given": "L. S."
+      },
+      {
+        "family": "Mortrud",
+        "given": "M. T."
+      },
+      {
+        "family": "Cone",
+        "given": "R. D."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "257",
+    "page": "1248-1251",
+    "DOI": "10.1126/science.1325670",
+    "PMID": "1325670",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1325670/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "melanotan-i_R07",
+    "type": "article-journal",
+    "title": "Discovery of prototype peptidomimetic agonists at the human melanocortin receptors MC1R and MC4R.",
+    "author": [
+      {
+        "family": "Haskell-Luevano",
+        "given": "C."
+      },
+      {
+        "family": "Hendrata",
+        "given": "S."
+      },
+      {
+        "family": "North",
+        "given": "C."
+      },
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      },
+      {
+        "family": "Dickinson",
+        "given": "C."
+      },
+      {
+        "family": "Gantz",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "2133-2139",
+    "DOI": "10.1021/jm960840h",
+    "PMID": "9216831",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9216831/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "melanotan-i_R08",
+    "type": "article-journal",
+    "title": "Characterisation of the melanocortin 4 receptor by radioligand binding.",
+    "author": [
+      {
+        "family": "Schioth",
+        "given": "H. B."
+      },
+      {
+        "family": "Muceniece",
+        "given": "R."
+      },
+      {
+        "family": "Wikberg",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Pharmacology & Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "79",
+    "page": "161-165",
+    "DOI": "10.1111/j.1600-0773.1996.tb00261.x",
+    "PMID": "8884876",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8884876/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "melanotan-i_R09",
+    "type": "article-journal",
+    "title": "Major pharmacological distinction of the ACTH receptor from other melanocortin receptors.",
+    "author": [
+      {
+        "family": "Schioth",
+        "given": "H. B."
+      },
+      {
+        "family": "Chhajlani",
+        "given": "V."
+      },
+      {
+        "family": "Muceniece",
+        "given": "R."
+      },
+      {
+        "family": "Klusa",
+        "given": "V."
+      },
+      {
+        "family": "Wikberg",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "797-801",
+    "DOI": "10.1016/0024-3205(96)00370-0",
+    "PMID": "8761313",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8761313/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "melanotan-i_R10",
+    "type": "article-journal",
+    "title": "Structural mechanism of calcium-mediated hormone recognition and Gbeta interaction by the human melanocortin-1 receptor.",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "S."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "Guo",
+        "given": "J."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1061-1071",
+    "DOI": "10.1038/s41422-021-00557-y",
+    "PMID": "34453129",
+    "PMCID": "PMC8486761",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34453129/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "melanotan-i_R11",
+    "type": "article-journal",
+    "title": "Structures of active melanocortin-4 receptor-Gs-protein complexes with NDP-alpha-MSH and setmelanotide.",
+    "author": [
+      {
+        "family": "Heyder",
+        "given": "N. A."
+      },
+      {
+        "family": "Kleinau",
+        "given": "G."
+      },
+      {
+        "family": "Speck",
+        "given": "D."
+      },
+      {
+        "family": "Schmidt",
+        "given": "A."
+      },
+      {
+        "family": "Zschunke",
+        "given": "S."
+      },
+      {
+        "family": "Szczepek",
+        "given": "M."
+      },
+      {
+        "family": "Bauer",
+        "given": "B."
+      },
+      {
+        "family": "Koch",
+        "given": "A."
+      },
+      {
+        "family": "Gallandi",
+        "given": "M."
+      },
+      {
+        "family": "Kwiatkowski",
+        "given": "D."
+      },
+      {
+        "family": "Burger",
+        "given": "J."
+      },
+      {
+        "family": "Mielke",
+        "given": "T."
+      },
+      {
+        "family": "Beck-Sickinger",
+        "given": "A. G."
+      },
+      {
+        "family": "Hildebrand",
+        "given": "P. W."
+      },
+      {
+        "family": "Spahn",
+        "given": "C. M. T."
+      },
+      {
+        "family": "Hilger",
+        "given": "D."
+      },
+      {
+        "family": "Schacherl",
+        "given": "M."
+      },
+      {
+        "family": "Biebermann",
+        "given": "H."
+      },
+      {
+        "family": "Hilal",
+        "given": "T."
+      },
+      {
+        "family": "Kuhnen",
+        "given": "P."
+      },
+      {
+        "family": "Kobilka",
+        "given": "B. K."
+      },
+      {
+        "family": "Scheerer",
+        "given": "P."
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1176-1189",
+    "DOI": "10.1038/s41422-021-00569-8",
+    "PMID": "34561620",
+    "PMCID": "PMC8563958",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34561620/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "melanotan-i_R12",
+    "type": "article-journal",
+    "title": "Structural insights into ligand recognition and activation of the melanocortin-4 receptor.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "L. N."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Shen",
+        "given": "Q."
+      },
+      {
+        "family": "Feng",
+        "given": "W."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Xie",
+        "given": "S."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Qin",
+        "given": "J."
+      },
+      {
+        "family": "Sun",
+        "given": "J. P."
+      },
+      {
+        "family": "Scharf",
+        "given": "D. H."
+      },
+      {
+        "family": "Hou",
+        "given": "T."
+      },
+      {
+        "family": "Zhou",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1163-1175",
+    "DOI": "10.1038/s41422-021-00552-3",
+    "PMID": "34433901",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34433901/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "melanotan-i_R13",
+    "type": "article-journal",
+    "title": "Structural basis for the constitutive activity of the melanocortin receptor family.",
+    "author": [
+      {
+        "family": "Feng",
+        "given": "W."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Zheng",
+        "given": "C."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "1074-1087.e5",
+    "DOI": "10.1016/j.str.2025.03.004",
+    "PMID": "40157361",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40157361/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "melanotan-i_R14",
+    "type": "article-journal",
+    "title": "Afamelanotide for Erythropoietic Protoporphyria.",
+    "author": [
+      {
+        "family": "Langendonk",
+        "given": "J. G."
+      },
+      {
+        "family": "Balwani",
+        "given": "M."
+      },
+      {
+        "family": "Anderson",
+        "given": "K. E."
+      },
+      {
+        "family": "Bonkovsky",
+        "given": "H. L."
+      },
+      {
+        "family": "Anstey",
+        "given": "A. V."
+      },
+      {
+        "family": "Bissell",
+        "given": "D. M."
+      },
+      {
+        "family": "Bloomer",
+        "given": "J."
+      },
+      {
+        "family": "Edwards",
+        "given": "C."
+      },
+      {
+        "family": "Neumann",
+        "given": "N. J."
+      },
+      {
+        "family": "Parker",
+        "given": "C."
+      },
+      {
+        "family": "Phillips",
+        "given": "J. D."
+      },
+      {
+        "family": "Lim",
+        "given": "H. W."
+      },
+      {
+        "family": "Hamzavi",
+        "given": "I."
+      },
+      {
+        "family": "Deybach",
+        "given": "J. C."
+      },
+      {
+        "family": "Kauppinen",
+        "given": "R."
+      },
+      {
+        "family": "Rhodes",
+        "given": "L. E."
+      },
+      {
+        "family": "Frank",
+        "given": "J."
+      },
+      {
+        "family": "Murphy",
+        "given": "G. M."
+      },
+      {
+        "family": "Karstens",
+        "given": "F. P. J."
+      },
+      {
+        "family": "Sijbrands",
+        "given": "E. J. G."
+      },
+      {
+        "family": "de Rooij",
+        "given": "F. W. M."
+      },
+      {
+        "family": "Lebwohl",
+        "given": "M."
+      },
+      {
+        "family": "Naik",
+        "given": "H."
+      },
+      {
+        "family": "Goding",
+        "given": "C. R."
+      },
+      {
+        "family": "Wilson",
+        "given": "J. H. P."
+      },
+      {
+        "family": "Desnick",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "The New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "373",
+    "page": "48-59",
+    "DOI": "10.1056/NEJMoa1411481",
+    "PMID": "26132941",
+    "PMCID": "PMC4780255",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26132941/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "melanotan-i_R15",
+    "type": "article-journal",
+    "title": "Evaluation of the immunogenicity of the synthetic alpha-melanocyte-stimulating hormone (alpha-MSH) analogue afamelanotide ([Nle4-D-Phe7]-alpha-MSH, Scenesse) in erythropoietic protoporphyria patients by ELISA detecting both anti-afamelanotide and anti-alpha-MSH antibodies.",
+    "author": [
+      {
+        "family": "Lengweiler",
+        "given": "S."
+      },
+      {
+        "family": "Kreim",
+        "given": "S."
+      },
+      {
+        "family": "Barman-Aksozen",
+        "given": "J."
+      },
+      {
+        "family": "Maurer",
+        "given": "M."
+      },
+      {
+        "family": "Minder",
+        "given": "E. I."
+      }
+    ],
+    "container-title": "Skin Pharmacology and Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "103-113",
+    "DOI": "10.1159/000362174",
+    "PMID": "25402764",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25402764/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "melanotan-i_R16",
+    "type": "article-journal",
+    "title": "Identification and characterization by LC-UV-MS/MS of melanotan II skin-tanning products sold illegally on the Internet.",
+    "author": [
+      {
+        "family": "Breindahl",
+        "given": "T."
+      },
+      {
+        "family": "Evans-Brown",
+        "given": "M."
+      },
+      {
+        "family": "Hindersson",
+        "given": "P."
+      },
+      {
+        "family": "McVeigh",
+        "given": "J."
+      },
+      {
+        "family": "Bellis",
+        "given": "M."
+      },
+      {
+        "family": "Stensballe",
+        "given": "A."
+      },
+      {
+        "family": "Kimergard",
+        "given": "A."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "164-172",
+    "DOI": "10.1002/dta.1655",
+    "PMID": "24771717",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24771717/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "melanotan-i_R17",
+    "type": "article-journal",
+    "title": "Recommended Tool Compounds for the Melanocortin Receptor (MCR) G Protein-Coupled Receptors (GPCRs).",
+    "author": [
+      {
+        "family": "Weirath",
+        "given": "N. A."
+      },
+      {
+        "family": "Haskell-Luevano",
+        "given": "C."
+      }
+    ],
+    "container-title": "ACS Pharmacology & Translational Science",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "2706-2724",
+    "DOI": "10.1021/acsptsci.4c00129",
+    "PMID": "39296259",
+    "PMCID": "PMC11406693",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39296259/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "melanotan-i_R18",
+    "type": "article-journal",
+    "title": "[Hormones and skin pigmentation: fundamentals and clinical relevance].",
+    "author": [
+      {
+        "family": "Bohm",
+        "given": "M."
+      }
+    ],
+    "container-title": "Dermatologie (Heidelberg)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "9-17",
+    "DOI": "10.1007/s00105-025-05636-4",
+    "PMID": "41489668",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41489668/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "melanotan-i_R19",
+    "type": "dataset",
+    "title": "Compound summary CID 16197727: Afamelanotide.",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16197727",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "melanotan-i_R20",
+    "type": "dataset",
+    "title": "PDB 7PIV: Active melanocortin-4 receptor (MC4R)-Gs protein complex bound to agonist NDP-alpha-MSH at 2.86 A resolution.",
+    "author": [
+      {
+        "family": "wwPDB; structure determined by Heyder",
+        "given": "N. A."
+      },
+      {
+        "family": "Kleinau",
+        "given": "G."
+      },
+      {
+        "literal": "Scheerer P and colleagues"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7PIV/pdb",
+    "URL": "https://www.rcsb.org/structure/7PIV",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "melanotan-i_R21",
+    "type": "dataset",
+    "title": "PDB 7F4H: Cryo-EM structure of afamelanotide-bound melanocortin-1 receptor in complex with Gs protein, Nb35 and scFv16.",
+    "author": [
+      {
+        "family": "wwPDB; structure determined by Ma",
+        "given": "S."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "Guo",
+        "given": "J."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7F4H/pdb",
+    "URL": "https://www.rcsb.org/structure/7F4H",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "melanotan-i_R22",
+    "type": "dataset",
+    "title": "PDB 7F54: Cryo-EM structure of afamelanotide-MC4R-Gs_Nb35 complex.",
+    "author": [
+      {
+        "family": "wwPDB; structure determined by Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "L. N."
+      },
+      {
+        "literal": "Yang D and colleagues"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7F54/pdb",
+    "URL": "https://www.rcsb.org/structure/7F54",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "melanotan-i_R23",
+    "type": "dataset",
+    "title": "UniProtKB Q01726 (MSHR_HUMAN): Melanocyte-stimulating hormone receptor.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/Q01726/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "melanotan-i_R24",
+    "type": "dataset",
+    "title": "CHEBI:136034: afamelanotide.",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:136034",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "melanotan-i_R25",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 16154396, a second record for the same peptide, titled Scenesse",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16154396",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "melanotan-i_R26",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "melanotan-i_R27",
+    "type": "report",
+    "title": "Indications and Usage section of the prescribing information indexed in openFDA for application NDA210797 (afamelanotide)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA210797%22&limit=1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "melanotan-i_R28",
+    "type": "dataset",
+    "title": "Drug Product Database product information, drug code 107203 (afamelanotide (afamelanotide acetate); current status Approved, dated 9 July 2026; schedule Prescription)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=107203",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melanotan-i",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "melanotan-i_R29",
+    "type": "report",
+    "title": "SCENESSE (afamelanotide) full prescribing information, structured product label setid 94f53286-11dd-7fbb-e053-2a95a90a7c48, revised August 2024: Indications and Usage, Warnings and Precautions, and the pooled Clinical Trials Experience table for studies CUV029, CUV030 and CUV039.",
+    "author": [
+      {
+        "literal": "Clinuvel Inc. / U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "DailyMed, U.S. National Library of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94f53286-11dd-7fbb-e053-2a95a90a7c48",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "melanotan-i_R30",
+    "type": "report",
+    "title": "Drugs@FDA record for application NDA 210797 (SCENESSE, afamelanotide): original approval ORIG-1 recorded as approved 8 October 2019, submission class Type 1 new molecular entity, with labelling supplement SUPPL-7 approved 12 August 2024.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210797",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "melanotan-i_R31",
+    "type": "report",
+    "title": "Scenesse (afamelanotide): European public assessment report overview, EMA product number EMEA/H/C/002548; opinion adopted 23 October 2014, marketing authorisation issued 22 December 2014, marketing authorisation holder Clinuvel Europe Limited, authorised under exceptional circumstances.",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "melanotan-i_R32",
+    "type": "report",
+    "title": "Notice of Compliance and Drug Product Database records for SCENESSE, drug code 107203, DIN 02569825, CLINUVEL, INC.: status Approved with status date 2026-07-09, prescription human drug, medicinal ingredient recorded as AFAMELANOTIDE (AFAMELANOTIDE ACETATE).",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=107203",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "melanotan-i_R33",
+    "type": "dataset",
+    "title": "ATC/DDD Index entry D02BB02 afamelanotide, under D02BB Protectives against UV-radiation for systemic use (index last updated 20 January 2026); no defined daily dose is assigned.",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHOCC ATC/DDD Index",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=D02BB02&showdescription=no",
+    "note": "Source type: database-record. Access: full-text.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "melanotan-i_R34",
+    "type": "dataset",
+    "title": "ChEMBL molecule record CHEMBL441738: preferred name AFAMELANOTIDE, max phase 4, first approval 1 recorded as 2014, molecule type Protein, standard InChIKey UAHFGYDRQSXQEB-LEBBXHLNSA-N.",
+    "author": [
+      {
+        "literal": "EMBL-EBI"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL441738/",
+    "note": "Source type: database-record. Access: full-text.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "melanotan-i_R35",
+    "type": "dataset",
+    "title": "FDA Global Substance Registration System records: AFAMELANOTIDE, UNII QW68W3J66U, and AFAMELANOTIDE ACETATE, UNII 1XCC161YKC, both with record status Approved.",
+    "author": [
+      {
+        "literal": "National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances?q=afamelanotide",
+    "note": "Source type: database-record. Access: full-text.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "melanotan-i_R36",
+    "type": "document",
+    "title": "Melanotropic peptides: what exactly is meant by \"melanotan\"?",
+    "author": [
+      {
+        "family": "Langan",
+        "given": "E. A."
+      },
+      {
+        "family": "Rhodes",
+        "given": "L. E."
+      }
+    ],
+    "container-title": "Acta Dermato-Venereologica",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "91",
+    "page": "377",
+    "DOI": "10.2340/00015555-1130",
+    "PMID": "21547334",
+    "URL": "https://doi.org/10.2340/00015555-1130",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "melanotan-i_R37",
+    "type": "article-journal",
+    "title": "Risks of unregulated use of alpha-melanocyte-stimulating hormone analogues: a review.",
+    "author": [
+      {
+        "family": "Habbema",
+        "given": "L."
+      },
+      {
+        "family": "Halk",
+        "given": "A. B."
+      },
+      {
+        "family": "Neumann",
+        "given": "M."
+      },
+      {
+        "family": "Bergman",
+        "given": "W."
+      }
+    ],
+    "container-title": "International Journal of Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "975-980",
+    "DOI": "10.1111/ijd.13585",
+    "PMID": "28266027",
+    "URL": "https://doi.org/10.1111/ijd.13585",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "melanotan-i_R38",
+    "type": "article-journal",
+    "title": "Melanotropic peptides: more than just 'Barbie drugs' and 'sun-tan jabs'?",
+    "author": [
+      {
+        "family": "Langan",
+        "given": "E. A."
+      },
+      {
+        "family": "Nie",
+        "given": "Z."
+      },
+      {
+        "family": "Rhodes",
+        "given": "L. E."
+      }
+    ],
+    "container-title": "British Journal of Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "163",
+    "page": "451-455",
+    "DOI": "10.1111/j.1365-2133.2010.09891.x",
+    "PMID": "20545686",
+    "URL": "https://doi.org/10.1111/j.1365-2133.2010.09891.x",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "melanotan-i_R39",
+    "type": "report",
+    "title": "Melanotan, illegal therapeutic goods (consumer alert, published 3 November 2017; names Melanotan-I and Melanotan-II).",
+    "author": [
+      {
+        "literal": "Therapeutic Goods Administration"
+      }
+    ],
+    "container-title": "Australian Government Department of Health, Therapeutic Goods Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://www.tga.gov.au/melanotan-illegal-therapeutic-goods",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "melanotan-i_R40",
+    "type": "report",
+    "title": "Don't risk using tanning products containing melanotan (blog, published 24 January 2025).",
+    "author": [
+      {
+        "literal": "Therapeutic Goods Administration"
+      }
+    ],
+    "container-title": "Australian Government Department of Health, Therapeutic Goods Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.tga.gov.au/news/blog/dont-risk-using-tanning-products-containing-melanotan",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "melanotan-i_R41",
+    "type": "report",
+    "title": "Think twice before injecting peptides bought online: unauthorized products can seriously harm you (public advisory, last updated 2026-04-09; Melanotan I and II named among the affected products).",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada, Recalls and safety alerts",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/think-twice-injecting-peptides-bought-online-unauthorized-products-can-seriously-harm",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "melanotan-i_R42",
+    "type": "report",
+    "title": "Warning against the product Melanotan (11 August 2008).",
+    "author": [
+      {
+        "literal": "Danish Medicines Agency"
+      }
+    ],
+    "container-title": "Laegemiddelstyrelsen, Danish Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://laegemiddelstyrelsen.dk/en/pharmacies/medicines-imported-from-abroad/warnings-against-products/warning-against-the-product-melanotan/",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "melanotan-i_R43",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, and the table of nominations withdrawn by their nominators), content current as of 04/22/2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "melanotan-i_R44",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melanotan-i",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "melanotan-i_R45",
+    "type": "article-journal",
+    "title": "Investigation of the stability profile of therapeutic alpha-MSH analogue: Insights from liquid chromatography-high resolution mass spectrometry analysis of afamelanotide.",
+    "author": [
+      {
+        "family": "Chawathe",
+        "given": "A."
+      },
+      {
+        "family": "Sharma",
+        "given": "N."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "272",
+    "page": "117362",
+    "DOI": "10.1016/j.jpba.2026.117362",
+    "PMID": "41547183",
+    "URL": "https://doi.org/10.1016/j.jpba.2026.117362",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melanotan-i",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "melanotan-i_R46",
+    "type": "dataset",
+    "title": "International Nonproprietary Names for Pharmaceutical Substances (INN). Recommended International Nonproprietary Names: List 62. Entry afamelanotidum / afamelanotide, page 238.",
+    "author": [
+      {
+        "literal": "World Health Organization, INN Programme"
+      }
+    ],
+    "container-title": "WHO Drug Information",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "Vol. 23, No. 3",
+    "page": "238",
+    "URL": "https://cdn.who.int/media/docs/default-source/international-nonproprietary-names-(inn)/rl62.pdf",
+    "note": "Source type: database-record. Access: open-access.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "open-access",
+      "compound": "melanotan-i",
+      "referenceId": "R46"
+    }
+  }
+]

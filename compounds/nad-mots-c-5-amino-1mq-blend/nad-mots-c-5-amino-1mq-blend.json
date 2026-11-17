@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 5892, NAD+ (nadide)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5892",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:15846, NAD(+)",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15846",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 146675088, Mots-c",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/146675088",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R04",
+    "type": "dataset",
+    "title": "UniProtKB A0A0C5B5G6: Mitochondrial-derived peptide MOTS-c, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.uniprot.org/uniprotkb/A0A0C5B5G6",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R05",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 950107, 1-Methylquinolin-1-ium-5-amine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/950107",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R06",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 66522933, 1-Methylquinolin-1-ium-5-amine iodide",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/66522933",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R07",
+    "type": "article-journal",
+    "title": "The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Zeng",
+        "given": "J."
+      },
+      {
+        "family": "Drew",
+        "given": "B. G."
+      },
+      {
+        "family": "Sallam",
+        "given": "T."
+      },
+      {
+        "family": "Martin-Montalvo",
+        "given": "A."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Mehta",
+        "given": "H."
+      },
+      {
+        "family": "Hevener",
+        "given": "A. L."
+      },
+      {
+        "family": "de Cabo",
+        "given": "R."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Cell Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "443-54",
+    "DOI": "10.1016/j.cmet.2015.02.009",
+    "PMID": "25738459",
+    "PMCID": "PMC4350682",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25738459/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R08",
+    "type": "article-journal",
+    "title": "Development of a mass spectrometry based detection method for the mitochondrion-derived peptide MOTS-c in plasma samples for doping control purposes",
+    "author": [
+      {
+        "family": "Knoop",
+        "given": "A."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Rapid Communications in Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "371-380",
+    "DOI": "10.1002/rcm.8337",
+    "PMID": "30394592",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30394592/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R09",
+    "type": "article-journal",
+    "title": "Structure-Activity Relationship for Small Molecule Inhibitors of Nicotinamide N-Methyltransferase",
+    "author": [
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "H. Y."
+      },
+      {
+        "family": "Vance",
+        "given": "V."
+      },
+      {
+        "family": "Hommel",
+        "given": "J. D."
+      },
+      {
+        "family": "McHardy",
+        "given": "S. F."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "5015-5028",
+    "DOI": "10.1021/acs.jmedchem.7b00389",
+    "PMID": "28548833",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28548833/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R10",
+    "type": "article-journal",
+    "title": "Selective and membrane-permeable small molecule inhibitors of nicotinamide N-methyltransferase reverse high fat diet-induced obesity in mice",
+    "author": [
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Vance",
+        "given": "V."
+      },
+      {
+        "family": "Wetzel",
+        "given": "M. D."
+      },
+      {
+        "family": "Wang",
+        "given": "H. L."
+      },
+      {
+        "family": "McHardy",
+        "given": "S. F."
+      },
+      {
+        "family": "Finnerty",
+        "given": "C. C."
+      },
+      {
+        "family": "Hommel",
+        "given": "J. D."
+      },
+      {
+        "family": "Watowich",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Biochemical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "147",
+    "page": "141-152",
+    "DOI": "10.1016/j.bcp.2017.11.007",
+    "PMID": "29155147",
+    "PMCID": "PMC5826726",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29155147/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R11",
+    "type": "article-journal",
+    "title": "Development & validation of LC-MS/MS assay for 5-amino-1-methyl quinolinium in rat plasma: Application to pharmacokinetic and oral bioavailability studies",
+    "author": [
+      {
+        "family": "Awosemo",
+        "given": "O."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Watowich",
+        "given": "S."
+      },
+      {
+        "family": "Ma",
+        "given": "J."
+      },
+      {
+        "family": "Wu",
+        "given": "L."
+      },
+      {
+        "family": "Chow",
+        "given": "D. S."
+      },
+      {
+        "family": "Liang",
+        "given": "D."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "204",
+    "page": "114255",
+    "DOI": "10.1016/j.jpba.2021.114255",
+    "PMID": "34304009",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34304009/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R12",
+    "type": "article-journal",
+    "title": "Structural basis of substrate recognition in human nicotinamide N-methyltransferase",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Y."
+      },
+      {
+        "family": "Sartini",
+        "given": "D."
+      },
+      {
+        "family": "Pozzi",
+        "given": "V."
+      },
+      {
+        "family": "Wilk",
+        "given": "D."
+      },
+      {
+        "family": "Emanuelli",
+        "given": "M."
+      },
+      {
+        "family": "Yee",
+        "given": "V. C."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "50",
+    "page": "7800-8",
+    "DOI": "10.1021/bi2007614",
+    "PMID": "21823666",
+    "PMCID": "PMC3989893",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21823666/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R13",
+    "type": "article-journal",
+    "title": "Mechanism and kinetics of turnover inhibitors of nicotinamide N-methyl transferase in vitro and in vivo",
+    "author": [
+      {
+        "family": "Akerud",
+        "given": "T."
+      },
+      {
+        "family": "De Fusco",
+        "given": "C."
+      },
+      {
+        "family": "Brandt",
+        "given": "P."
+      },
+      {
+        "family": "Bergström",
+        "given": "F."
+      },
+      {
+        "family": "Johansson",
+        "given": "P."
+      },
+      {
+        "family": "Ek",
+        "given": "M."
+      },
+      {
+        "family": "Börjesson",
+        "given": "U."
+      },
+      {
+        "family": "Johansson",
+        "given": "A."
+      },
+      {
+        "family": "Danielsson",
+        "given": "J."
+      },
+      {
+        "family": "Bauer",
+        "given": "M."
+      },
+      {
+        "family": "Arnaud",
+        "given": "B."
+      },
+      {
+        "family": "Castaldo",
+        "given": "M."
+      },
+      {
+        "family": "Strömstedt",
+        "given": "M."
+      },
+      {
+        "family": "Rosengren",
+        "given": "B."
+      },
+      {
+        "family": "Jansen",
+        "given": "F."
+      },
+      {
+        "family": "Fredlund",
+        "given": "L."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "301",
+    "page": "108492",
+    "DOI": "10.1016/j.jbc.2025.108492",
+    "PMID": "40209950",
+    "PMCID": "PMC12140953",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40209950/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R14",
+    "type": "article-journal",
+    "title": "Long-Term Stability of Nicotinamide Cofactors in Common Aqueous Buffers: Implications for Cell-Free Biocatalysis",
+    "author": [
+      {
+        "family": "Wolfe",
+        "given": "K. D."
+      },
+      {
+        "family": "Alahuhta",
+        "given": "M."
+      },
+      {
+        "family": "Himmel",
+        "given": "M. E."
+      },
+      {
+        "family": "Bomble",
+        "given": "Y. J."
+      },
+      {
+        "family": "Jennings",
+        "given": "G. K."
+      },
+      {
+        "family": "Cliffel",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "5453",
+    "DOI": "10.3390/molecules29225453",
+    "PMID": "39598842",
+    "PMCID": "PMC11597533",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39598842/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R15",
+    "type": "article-journal",
+    "title": "Structure elucidation of the thermal degradation products of the nucleotide cofactors NADH and NADPH by nano-ESI-FTICR-MS and HPLC-MS",
+    "author": [
+      {
+        "family": "Hofmann",
+        "given": "D."
+      },
+      {
+        "family": "Wirtz",
+        "given": "A."
+      },
+      {
+        "family": "Santiago-Schübel",
+        "given": "B."
+      },
+      {
+        "family": "Disko",
+        "given": "U."
+      },
+      {
+        "family": "Pohl",
+        "given": "M."
+      }
+    ],
+    "container-title": "Analytical and Bioanalytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "398",
+    "page": "2803-11",
+    "DOI": "10.1007/s00216-010-4111-z",
+    "PMID": "20803196",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20803196/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R16",
+    "type": "article-journal",
+    "title": "Degradation of Extracellular NAD(+) Intermediates in Cultures of Human HEK293 Cells",
+    "author": [
+      {
+        "family": "Kulikova",
+        "given": "V."
+      },
+      {
+        "family": "Shabalin",
+        "given": "K."
+      },
+      {
+        "family": "Nerinovski",
+        "given": "K."
+      },
+      {
+        "family": "Yakimov",
+        "given": "A."
+      },
+      {
+        "family": "Svetlova",
+        "given": "M."
+      },
+      {
+        "family": "Solovjeva",
+        "given": "L."
+      },
+      {
+        "family": "Kropotov",
+        "given": "A."
+      },
+      {
+        "family": "Khodorkovskiy",
+        "given": "M."
+      },
+      {
+        "family": "Migaud",
+        "given": "M. E."
+      },
+      {
+        "family": "Ziegler",
+        "given": "M."
+      },
+      {
+        "family": "Nikiforov",
+        "given": "A."
+      }
+    ],
+    "container-title": "Metabolites",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "293",
+    "DOI": "10.3390/metabo9120293",
+    "PMID": "31795381",
+    "PMCID": "PMC6950141",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31795381/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R17",
+    "type": "article-journal",
+    "title": "Pathways and subcellular compartmentation of NAD biosynthesis in human cells: from entry of extracellular precursors to mitochondrial NAD generation",
+    "author": [
+      {
+        "family": "Nikiforov",
+        "given": "A."
+      },
+      {
+        "family": "Dölle",
+        "given": "C."
+      },
+      {
+        "family": "Niere",
+        "given": "M."
+      },
+      {
+        "family": "Ziegler",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "286",
+    "page": "21767-78",
+    "DOI": "10.1074/jbc.M110.213298",
+    "PMID": "21504897",
+    "PMCID": "PMC3122232",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21504897/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R18",
+    "type": "article-journal",
+    "title": "SLC25A51 is a mammalian mitochondrial NAD(+) transporter",
+    "author": [
+      {
+        "family": "Luongo",
+        "given": "T. S."
+      },
+      {
+        "family": "Eller",
+        "given": "J. M."
+      },
+      {
+        "family": "Lu",
+        "given": "M. J."
+      },
+      {
+        "family": "Niere",
+        "given": "M."
+      },
+      {
+        "family": "Raith",
+        "given": "F."
+      },
+      {
+        "family": "Perry",
+        "given": "C."
+      },
+      {
+        "family": "Bornstein",
+        "given": "M. R."
+      },
+      {
+        "family": "Oliphint",
+        "given": "P."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "McReynolds",
+        "given": "M. R."
+      },
+      {
+        "family": "Migaud",
+        "given": "M. E."
+      },
+      {
+        "family": "Rabinowitz",
+        "given": "J. D."
+      },
+      {
+        "family": "Johnson",
+        "given": "F. B."
+      },
+      {
+        "family": "Johnsson",
+        "given": "K."
+      },
+      {
+        "family": "Ziegler",
+        "given": "M."
+      },
+      {
+        "family": "Cambronne",
+        "given": "X. A."
+      },
+      {
+        "family": "Baur",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "588",
+    "page": "174-179",
+    "DOI": "10.1038/s41586-020-2741-7",
+    "PMID": "32906142",
+    "PMCID": "PMC7718333",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32906142/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R19",
+    "type": "article-journal",
+    "title": "MOTS-c attenuates placental vascular endothelial cell apoptosis in intrahepatic cholestasis of pregnancy by inhibiting K33-linked deubiquitination of BACH1",
+    "author": [
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Ai",
+        "given": "L."
+      },
+      {
+        "family": "Ge",
+        "given": "L."
+      },
+      {
+        "family": "Chen",
+        "given": "D."
+      },
+      {
+        "family": "Chen",
+        "given": "S."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Zhu",
+        "given": "W."
+      },
+      {
+        "family": "Han",
+        "given": "S."
+      },
+      {
+        "family": "Pang",
+        "given": "Q."
+      }
+    ],
+    "container-title": "Cell Communication and Signaling",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "578",
+    "DOI": "10.1186/s12964-026-03109-2",
+    "PMID": "42934731",
+    "PMCID": "PMC13711938",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42934731/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R20",
+    "type": "article-journal",
+    "title": "Abnormal levels of mitochondrial proteins in plasma neuronal extracellular vesicles in major depressive disorder",
+    "author": [
+      {
+        "family": "Goetzl",
+        "given": "E. J."
+      },
+      {
+        "family": "Wolkowitz",
+        "given": "O. M."
+      },
+      {
+        "family": "Srihari",
+        "given": "V. H."
+      },
+      {
+        "family": "Reus",
+        "given": "V. I."
+      },
+      {
+        "family": "Goetzl",
+        "given": "L."
+      },
+      {
+        "family": "Kapogiannis",
+        "given": "D."
+      },
+      {
+        "family": "Heninger",
+        "given": "G. R."
+      },
+      {
+        "family": "Mellon",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Molecular Psychiatry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7355-7362",
+    "DOI": "10.1038/s41380-021-01268-x",
+    "PMID": "34471251",
+    "PMCID": "PMC8872999",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34471251/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R22",
+    "type": "article-journal",
+    "title": "Control of NAD(+) homeostasis by autophagic flux modulates mitochondrial and cardiac function",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Li",
+        "given": "Q."
+      },
+      {
+        "family": "Trammell",
+        "given": "S. A."
+      },
+      {
+        "family": "Schmidt",
+        "given": "M. S."
+      },
+      {
+        "family": "Pires",
+        "given": "K. M."
+      },
+      {
+        "family": "Cai",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Kenny",
+        "given": "H."
+      },
+      {
+        "family": "Boudina",
+        "given": "S."
+      },
+      {
+        "family": "Brenner",
+        "given": "C."
+      },
+      {
+        "family": "Abel",
+        "given": "E. D."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "362-390",
+    "DOI": "10.1038/s44318-023-00009-w",
+    "PMID": "38212381",
+    "PMCID": "PMC10897141",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38212381/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R23",
+    "type": "article-journal",
+    "title": "Increasing cellular NAD(+) protects hepatocytes against palmitate-induced lipotoxicity by preventing PARP-1 inhibition and the mTORC1-p300 pathway activation",
+    "author": [
+      {
+        "family": "Guo",
+        "given": "R."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Song",
+        "given": "Q."
+      },
+      {
+        "family": "Huang",
+        "given": "R."
+      },
+      {
+        "family": "Ge",
+        "given": "X."
+      },
+      {
+        "family": "Nieto",
+        "given": "N."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Song",
+        "given": "Z."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Cell Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "328",
+    "page": "C776-C790",
+    "DOI": "10.1152/ajpcell.00946.2024",
+    "PMID": "39871470",
+    "PMCID": "PMC12168241",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39871470/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R24",
+    "type": "article-journal",
+    "title": "ER stress-induced upregulation of NNMT contributes to alcohol-related fatty liver development",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Q."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "J."
+      },
+      {
+        "family": "Hao",
+        "given": "L."
+      },
+      {
+        "family": "Huang",
+        "given": "C."
+      },
+      {
+        "family": "Griffiths",
+        "given": "A."
+      },
+      {
+        "family": "Sun",
+        "given": "Z."
+      },
+      {
+        "family": "Zhou",
+        "given": "Z."
+      },
+      {
+        "family": "Song",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Journal of Hepatology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "73",
+    "page": "783-793",
+    "DOI": "10.1016/j.jhep.2020.04.038",
+    "PMID": "32389809",
+    "PMCID": "PMC8301603",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32389809/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R25",
+    "type": "article-journal",
+    "title": "NAD(+) metabolism enzyme NNMT in cancer-associated fibroblasts drives tumor progression and resistance to immunotherapy by modulating macrophages in urothelial bladder cancer",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "M."
+      },
+      {
+        "family": "Wang",
+        "given": "B."
+      },
+      {
+        "family": "Hou",
+        "given": "W."
+      },
+      {
+        "family": "Zeng",
+        "given": "H."
+      },
+      {
+        "family": "He",
+        "given": "W."
+      },
+      {
+        "family": "Zhang",
+        "given": "X. K."
+      },
+      {
+        "family": "Yan",
+        "given": "D."
+      },
+      {
+        "family": "Yu",
+        "given": "H."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Pei",
+        "given": "L."
+      },
+      {
+        "family": "Li",
+        "given": "K."
+      },
+      {
+        "family": "Qin",
+        "given": "H."
+      },
+      {
+        "family": "Lin",
+        "given": "T."
+      },
+      {
+        "family": "Huang",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal for ImmunoTherapy of Cancer",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "e009281",
+    "DOI": "10.1136/jitc-2024-009281",
+    "PMID": "39067875",
+    "PMCID": "PMC11284830",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39067875/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R26",
+    "type": "article-journal",
+    "title": "Reduced calorie diet combined with NNMT inhibition establishes a distinct microbiome in DIO mice",
+    "author": [
+      {
+        "family": "Dimet-Wiley",
+        "given": "A."
+      },
+      {
+        "family": "Wu",
+        "given": "Q."
+      },
+      {
+        "family": "Wiley",
+        "given": "J. T."
+      },
+      {
+        "family": "Eswar",
+        "given": "A."
+      },
+      {
+        "family": "Neelakantan",
+        "given": "H."
+      },
+      {
+        "family": "Savidge",
+        "given": "T."
+      },
+      {
+        "family": "Watowich",
+        "given": "S."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "484",
+    "DOI": "10.1038/s41598-021-03670-5",
+    "PMID": "35013352",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35013352/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R27",
+    "type": "article-journal",
+    "title": "Small molecule inhibitor of nicotinamide N-methyltransferase shows anti-proliferative activity in HeLa cells",
+    "author": [
+      {
+        "family": "Akar",
+        "given": "S."
+      },
+      {
+        "family": "Duran",
+        "given": "T."
+      },
+      {
+        "family": "Azzawri",
+        "given": "A. A."
+      },
+      {
+        "family": "Koçak",
+        "given": "N."
+      },
+      {
+        "family": "Çelik",
+        "given": "C. B."
+      },
+      {
+        "literal": "Yıldırım Hİ"
+      }
+    ],
+    "container-title": "Journal of Obstetrics and Gynaecology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "1240-1245",
+    "DOI": "10.1080/01443615.2020.1854696",
+    "PMID": "33645410",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33645410/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R28",
+    "type": "article-journal",
+    "title": "Nicotinamide N-methyltransferase: At the crossroads between cellular metabolism and epigenetic regulation",
+    "author": [
+      {
+        "family": "Roberti",
+        "given": "A."
+      },
+      {
+        "family": "Fernández",
+        "given": "A. F."
+      },
+      {
+        "family": "Fraga",
+        "given": "M. F."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "101165",
+    "DOI": "10.1016/j.molmet.2021.101165",
+    "PMID": "33453420",
+    "PMCID": "PMC7868988",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33453420/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"nadide\", \"MOTS-c\", \"5-amino-1-methylquinolinium\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22nadide%22+openfda.generic_name:%22nadide%22+products.active_ingredients.name:%22MOTS-c%22+openfda.generic_name:%22MOTS-c%22+products.active_ingredients.name:%225-amino-1-methylquinolinium%22+openfda.generic_name:%225-amino-1-methylquinolinium%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R30",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R31",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"nadide\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nadide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R32",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"mots\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=mots",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R33",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"methylquinolin\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=methylquinolin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R34",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R35",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "nad-mots-c-5-amino-1mq-blend_R36",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nad-mots-c-5-amino-1mq-blend",
+      "referenceId": "R36"
+    }
+  }
+]

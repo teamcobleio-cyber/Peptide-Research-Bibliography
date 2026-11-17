@@ -1,0 +1,769 @@
+[
+  {
+    "id": "adamax-adamantane_R01",
+    "type": "document",
+    "title": "Adamax",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://en.wikipedia.org/wiki/Adamax",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "adamax-adamantane",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R02",
+    "type": "report",
+    "title": "Classification of Unscheduled Peptides. Submission to the Medicines Classification Committee",
+    "author": [
+      {
+        "literal": "Medsafe, New Zealand Medicines and Medical Devices Safety Authority"
+      }
+    ],
+    "container-title": "Medicines Classification Committee, 74th meeting, agenda item 5.7",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.medsafe.govt.nz/profs/class/Agendas/Agen74/5.7Peptides.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "adamax-adamantane",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R03",
+    "type": "dataset",
+    "title": "Semax, CID 9811102",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem Compound Database, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9811102",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adamax-adamantane",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R04",
+    "type": "dataset",
+    "title": "P021, CID 56589645",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem Compound Database, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/56589645",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adamax-adamantane",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R05",
+    "type": "article-journal",
+    "title": "Semax, a Copper Chelator Peptide, Decreases the Cu(II)-Catalyzed ROS Production and Cytotoxicity of aβ by Metal Ion Stripping and Redox Silencing",
+    "author": [
+      {
+        "family": "Tomasello",
+        "given": "M. F."
+      },
+      {
+        "family": "Di Rosa",
+        "given": "M. C."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      }
+    ],
+    "container-title": "Bioinorganic Chemistry and Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "2025",
+    "page": "4226220",
+    "DOI": "10.1155/bca/4226220",
+    "PMID": "40496623",
+    "PMCID": "PMC12151629",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40496623/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R08",
+    "type": "article-journal",
+    "title": "Semax peptide targets the μ opioid receptor gene Oprm1 to promote deubiquitination and functional recovery after spinal cord injury in female mice",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "R."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "H."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "182",
+    "page": "5489-5516",
+    "DOI": "10.1111/bph.70122",
+    "PMID": "40692165",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40692165/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R09",
+    "type": "article-journal",
+    "title": "Synthetic corticotropins and the GABA-receptor system: Direct and delayed effects",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      }
+    ],
+    "container-title": "Chemical Biology & Drug Design",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "1393-1405",
+    "DOI": "10.1111/cbdd.14221",
+    "PMID": "36828803",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36828803/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R10",
+    "type": "article-journal",
+    "title": "The Potential of the Peptide Drug Semax and Its Derivative for Correcting Pathological Impairments in the Animal Model of Alzheimer's Disease",
+    "author": [
+      {
+        "family": "Radchenko",
+        "given": "A. I."
+      },
+      {
+        "family": "Kuzubova",
+        "given": "E. V."
+      },
+      {
+        "family": "Apostol",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Acta Naturae",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "110-120",
+    "DOI": "10.32607/actanaturae.27808",
+    "PMID": "41479572",
+    "PMCID": "PMC12755871",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41479572/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "adamax-adamantane",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R12",
+    "type": "article-journal",
+    "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Lyapina",
+        "given": "L. A."
+      }
+    ],
+    "container-title": "Pathophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "179-185",
+    "DOI": "10.1016/j.pathophys.2004.10.001",
+    "PMID": "15837162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15837162/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R13",
+    "type": "article-journal",
+    "title": "Proline-containing peptides-New insight and implications: A Review",
+    "author": [
+      {
+        "family": "Misiura",
+        "given": "M."
+      },
+      {
+        "family": "Miltyk",
+        "given": "W."
+      }
+    ],
+    "container-title": "BioFactors",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "857-866",
+    "DOI": "10.1002/biof.1554",
+    "PMID": "31430415",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31430415/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R14",
+    "type": "article-journal",
+    "title": "The lipophilic bullet hits the targets: medicinal chemistry of adamantane derivatives",
+    "author": [
+      {
+        "family": "Wanka",
+        "given": "L."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Schreiner",
+        "given": "P. R."
+      }
+    ],
+    "container-title": "Chemical Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "113",
+    "page": "3516-3604",
+    "DOI": "10.1021/cr100264t",
+    "PMID": "23432396",
+    "PMCID": "PMC3650105",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23432396/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "adamax-adamantane",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R15",
+    "type": "article-journal",
+    "title": "The adamantane scaffold: Beyond a lipophilic moiety",
+    "author": [
+      {
+        "family": "Dane",
+        "given": "C."
+      },
+      {
+        "family": "Montgomery",
+        "given": "A. P."
+      },
+      {
+        "family": "Kassiou",
+        "given": "M."
+      }
+    ],
+    "container-title": "European Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "291",
+    "page": "117592",
+    "DOI": "10.1016/j.ejmech.2025.117592",
+    "PMID": "40199023",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40199023/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R16",
+    "type": "article-journal",
+    "title": "Use of the adamantane structure in medicinal chemistry",
+    "author": [
+      {
+        "family": "Lamoureux",
+        "given": "G."
+      },
+      {
+        "family": "Artavia",
+        "given": "G."
+      }
+    ],
+    "container-title": "Current Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "2967-2978",
+    "DOI": "10.2174/092986710792065027",
+    "PMID": "20858176",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20858176/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R17",
+    "type": "article-journal",
+    "title": "Bioisosteric substitution of adamantane with bicyclic lipophilic groups improves water solubility of human soluble epoxide hydrolase inhibitors",
+    "author": [
+      {
+        "family": "Burmistrov",
+        "given": "V."
+      },
+      {
+        "family": "Morisseau",
+        "given": "C."
+      },
+      {
+        "family": "Karlov",
+        "given": "D."
+      }
+    ],
+    "container-title": "Bioorganic & Medicinal Chemistry Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "127430",
+    "DOI": "10.1016/j.bmcl.2020.127430",
+    "PMID": "32736212",
+    "PMCID": "PMC7494652",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32736212/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R18",
+    "type": "article-journal",
+    "title": "Structure-activity relationship study on new hemorphin-4 analogues containing steric restricted amino acids moiety for evaluation of their anticonvulsant activity",
+    "author": [
+      {
+        "family": "Todorov",
+        "given": "P."
+      },
+      {
+        "family": "Peneva",
+        "given": "P."
+      },
+      {
+        "family": "Tchekalarova",
+        "given": "J."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "52",
+    "page": "1375-1390",
+    "DOI": "10.1007/s00726-020-02898-1",
+    "PMID": "33011823",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33011823/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R19",
+    "type": "article-journal",
+    "title": "Disease modifying effect of chronic oral treatment with a neurotrophic peptidergic compound in a triple transgenic mouse model of Alzheimer's disease",
+    "author": [
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Dai",
+        "given": "C. L."
+      }
+    ],
+    "container-title": "Neurobiology of Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "110-130",
+    "DOI": "10.1016/j.nbd.2014.07.001",
+    "PMID": "25046994",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25046994/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R20",
+    "type": "article-journal",
+    "title": "Neurotrophic factor small-molecule mimetics mediated neuroregeneration and synaptic repair: emerging therapeutic modality for Alzheimer's disease",
+    "author": [
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Molecular Neurodegeneration",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "50",
+    "DOI": "10.1186/s13024-016-0119-y",
+    "PMID": "27400746",
+    "PMCID": "PMC4940708",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27400746/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R22",
+    "type": "article-journal",
+    "title": "Structure-activity analysis for the effects of gamma-MSH/ACTH-like peptides on cerebral hemodynamics in rats",
+    "author": [
+      {
+        "family": "Van Bergen",
+        "given": "P."
+      },
+      {
+        "family": "Van Der Vaart",
+        "given": "J. G."
+      },
+      {
+        "family": "Kasbergen",
+        "given": "C. M."
+      },
+      {
+        "family": "Versteeg",
+        "given": "D. H."
+      },
+      {
+        "family": "De Wildt",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "European Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "318",
+    "page": "357-368",
+    "DOI": "10.1016/s0014-2999(96)00806-0",
+    "PMID": "9016926",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9016926/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax-adamantane",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R23",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adamax-adamantane",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R24",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adamax-adamantane",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R25",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adamax-adamantane",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R26",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for Adamax adamantane",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=Adamax%20adamantane",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adamax-adamantane",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "adamax-adamantane_R27",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "adamax-adamantane",
+      "referenceId": "R27"
+    }
+  }
+]

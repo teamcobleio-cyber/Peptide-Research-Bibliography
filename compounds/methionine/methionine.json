@@ -1,0 +1,1898 @@
+[
+  {
+    "id": "methionine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6137, L-Methionine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6137",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "methionine_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 84815, D-Methionine, and CID 876, DL-Methionine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/876",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "methionine_R03",
+    "type": "dataset",
+    "title": "CHEBI:16643, L-methionine",
+    "author": [
+      {
+        "literal": "ChEBI (European Bioinformatics Institute)"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16643",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "methionine_R04",
+    "type": "dataset",
+    "title": "Chemical component MET (methionine)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "URL": "https://www.rcsb.org/ligand/MET",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "methionine_R05",
+    "type": "dataset",
+    "title": "PDB 6OJA: Crystal structure of the N. meningitides methionine-binding protein in its L-methionine bound conformation",
+    "author": [
+      {
+        "family": "Nguyen",
+        "given": "P. T."
+      },
+      {
+        "family": "Lai",
+        "given": "J. Y."
+      },
+      {
+        "family": "Kaiser",
+        "given": "J. T."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb6OJA/pdb",
+    "URL": "https://www.rcsb.org/structure/6OJA",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "methionine_R06",
+    "type": "article-journal",
+    "title": "Structures of the Neisseria meningitides methionine-binding protein MetQ in substrate-free form and bound to l- and d-methionine isomers.",
+    "author": [
+      {
+        "family": "Nguyen",
+        "given": "P. T."
+      },
+      {
+        "family": "Lai",
+        "given": "J. Y."
+      },
+      {
+        "family": "Kaiser",
+        "given": "J. T."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Protein Science",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "1750-1757",
+    "DOI": "10.1002/pro.3694",
+    "PMID": "31348565",
+    "PMCID": "PMC6739813",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31348565/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "methionine_R07",
+    "type": "article-journal",
+    "title": "Crystal structure of lipoprotein GNA1946 from Neisseria meningitidis.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "X."
+      },
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Yang",
+        "given": "C."
+      },
+      {
+        "family": "Xu",
+        "given": "H."
+      },
+      {
+        "family": "Shen",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Journal of Structural Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "168",
+    "page": "437-443",
+    "DOI": "10.1016/j.jsb.2009.09.001",
+    "PMID": "19733245",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19733245/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "methionine_R08",
+    "type": "article-journal",
+    "title": "The contribution of methionine to the stability of the Escherichia coli MetNIQ ABC transporter-substrate binding protein complex.",
+    "author": [
+      {
+        "family": "Nguyen",
+        "given": "P. T."
+      },
+      {
+        "family": "Li",
+        "given": "Q. W."
+      },
+      {
+        "family": "Kadaba",
+        "given": "N. S."
+      },
+      {
+        "family": "Lai",
+        "given": "J. Y."
+      },
+      {
+        "family": "Yang",
+        "given": "J. G."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "396",
+    "page": "1127-1134",
+    "DOI": "10.1515/hsz-2015-0131",
+    "PMID": "25803078",
+    "PMCID": "PMC4621241",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25803078/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "methionine_R09",
+    "type": "article-journal",
+    "title": "Noncanonical role for the binding protein in substrate uptake by the MetNI methionine ATP Binding Cassette (ABC) transporter.",
+    "author": [
+      {
+        "family": "Nguyen",
+        "given": "P. T."
+      },
+      {
+        "family": "Lai",
+        "given": "J. Y."
+      },
+      {
+        "family": "Lee",
+        "given": "A. T."
+      },
+      {
+        "family": "Kaiser",
+        "given": "J. T."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "115",
+    "page": "E10596-E10604",
+    "DOI": "10.1073/pnas.1811003115",
+    "PMID": "30352853",
+    "PMCID": "PMC6233128",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30352853/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "methionine_R10",
+    "type": "article-journal",
+    "title": "The high-affinity E. coli methionine ABC transporter: structure and allosteric regulation.",
+    "author": [
+      {
+        "family": "Kadaba",
+        "given": "N. S."
+      },
+      {
+        "family": "Kaiser",
+        "given": "J. T."
+      },
+      {
+        "family": "Johnson",
+        "given": "E."
+      },
+      {
+        "family": "Lee",
+        "given": "A."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "321",
+    "page": "250-253",
+    "DOI": "10.1126/science.1157987",
+    "PMID": "18621668",
+    "PMCID": "PMC2527972",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18621668/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "methionine_R11",
+    "type": "article-journal",
+    "title": "Inward facing conformations of the MetNI methionine ABC transporter: Implications for the mechanism of transinhibition.",
+    "author": [
+      {
+        "family": "Johnson",
+        "given": "E."
+      },
+      {
+        "family": "Nguyen",
+        "given": "P. T."
+      },
+      {
+        "family": "Yeates",
+        "given": "T. O."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Protein Science",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "84-96",
+    "DOI": "10.1002/pro.765",
+    "PMID": "22095702",
+    "PMCID": "PMC3323783",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22095702/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "methionine_R12",
+    "type": "article-journal",
+    "title": "The allosteric regulatory mechanism of the Escherichia coli MetNI methionine ATP binding cassette (ABC) transporter.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "J. G."
+      },
+      {
+        "family": "Rees",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "290",
+    "page": "9135-9140",
+    "DOI": "10.1074/jbc.M114.603365",
+    "PMID": "25678706",
+    "PMCID": "PMC4423698",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25678706/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "methionine_R13",
+    "type": "article-journal",
+    "title": "How methionyl-tRNA synthetase creates its amino acid recognition pocket upon L-methionine binding.",
+    "author": [
+      {
+        "family": "Serre",
+        "given": "L."
+      },
+      {
+        "family": "Verdon",
+        "given": "G."
+      },
+      {
+        "family": "Choinowski",
+        "given": "T."
+      },
+      {
+        "family": "Hervouet",
+        "given": "N."
+      },
+      {
+        "family": "Risler",
+        "given": "J. L."
+      },
+      {
+        "family": "Zelwer",
+        "given": "C."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "306",
+    "page": "863-876",
+    "DOI": "10.1006/jmbi.2001.4408",
+    "PMID": "11243794",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11243794/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "methionine_R14",
+    "type": "article-journal",
+    "title": "Use of analogues of methionine and methionyl adenylate to sample conformational changes during catalysis in Escherichia coli methionyl-tRNA synthetase.",
+    "author": [
+      {
+        "family": "Crepin",
+        "given": "T."
+      },
+      {
+        "family": "Schmitt",
+        "given": "E."
+      },
+      {
+        "family": "Mechulam",
+        "given": "Y."
+      },
+      {
+        "family": "Sampson",
+        "given": "P. B."
+      },
+      {
+        "family": "Vaughan",
+        "given": "M. D."
+      },
+      {
+        "family": "Honek",
+        "given": "J. F."
+      },
+      {
+        "family": "Blanquet",
+        "given": "S."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "332",
+    "page": "59-72",
+    "DOI": "10.1016/s0022-2836(03)00917-3",
+    "PMID": "12946347",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12946347/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "methionine_R15",
+    "type": "article-journal",
+    "title": "Distinct states of methionyl-tRNA synthetase indicate inhibitor binding by conformational selection.",
+    "author": [
+      {
+        "family": "Koh",
+        "given": "C. Y."
+      },
+      {
+        "family": "Kim",
+        "given": "J. E."
+      },
+      {
+        "family": "Shibata",
+        "given": "S."
+      },
+      {
+        "family": "Ranade",
+        "given": "R. M."
+      },
+      {
+        "family": "Yu",
+        "given": "M."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Gillespie",
+        "given": "J. R."
+      },
+      {
+        "family": "Buckner",
+        "given": "F. S."
+      },
+      {
+        "family": "Verlinde",
+        "given": "C. L."
+      },
+      {
+        "family": "Fan",
+        "given": "E."
+      },
+      {
+        "family": "Hol",
+        "given": "W. G."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "1681-1691",
+    "DOI": "10.1016/j.str.2012.07.011",
+    "PMID": "22902861",
+    "PMCID": "PMC3472110",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22902861/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "methionine_R16",
+    "type": "article-journal",
+    "title": "Crystal structure of the S-adenosylmethionine synthetase ternary complex: a novel catalytic mechanism of S-adenosylmethionine synthesis from ATP and Met.",
+    "author": [
+      {
+        "family": "Komoto",
+        "given": "J."
+      },
+      {
+        "family": "Yamada",
+        "given": "T."
+      },
+      {
+        "family": "Takata",
+        "given": "Y."
+      },
+      {
+        "family": "Markham",
+        "given": "G. D."
+      },
+      {
+        "family": "Takusagawa",
+        "given": "F."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "1821-1831",
+    "DOI": "10.1021/bi035611t",
+    "PMID": "14967023",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14967023/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "methionine_R17",
+    "type": "article-journal",
+    "title": "Insight into S-adenosylmethionine biosynthesis from the crystal structures of the human methionine adenosyltransferase catalytic and regulatory subunits.",
+    "author": [
+      {
+        "family": "Shafqat",
+        "given": "N."
+      },
+      {
+        "family": "Muniz",
+        "given": "J. R."
+      },
+      {
+        "family": "Pilka",
+        "given": "E. S."
+      },
+      {
+        "family": "Papagrigoriou",
+        "given": "E."
+      },
+      {
+        "family": "von Delft",
+        "given": "F."
+      },
+      {
+        "family": "Oppermann",
+        "given": "U."
+      },
+      {
+        "family": "Yue",
+        "given": "W. W."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "452",
+    "page": "27-36",
+    "DOI": "10.1042/BJ20121580",
+    "PMID": "23425511",
+    "PMCID": "PMC3793261",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23425511/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "methionine_R18",
+    "type": "article-journal",
+    "title": "Crystal structure of the pyridoxal 5'-phosphate dependent L-methionine gamma-lyase from Pseudomonas putida.",
+    "author": [
+      {
+        "family": "Motoshima",
+        "given": "H."
+      },
+      {
+        "family": "Inagaki",
+        "given": "K."
+      },
+      {
+        "family": "Kumasaka",
+        "given": "T."
+      },
+      {
+        "family": "Furuichi",
+        "given": "M."
+      },
+      {
+        "family": "Inoue",
+        "given": "H."
+      },
+      {
+        "family": "Tamura",
+        "given": "T."
+      },
+      {
+        "family": "Esaki",
+        "given": "N."
+      },
+      {
+        "family": "Soda",
+        "given": "K."
+      },
+      {
+        "family": "Tanaka",
+        "given": "N."
+      },
+      {
+        "family": "Yamamoto",
+        "given": "M."
+      },
+      {
+        "family": "Tanaka",
+        "given": "H."
+      }
+    ],
+    "container-title": "Journal of Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "128",
+    "page": "349-354",
+    "DOI": "10.1093/oxfordjournals.jbchem.a022760",
+    "PMID": "10965031",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10965031/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "methionine_R19",
+    "type": "article-journal",
+    "title": "Structure and mechanism of peptide methionine sulfoxide reductase, an \"anti-oxidation\" enzyme.",
+    "author": [
+      {
+        "family": "Lowther",
+        "given": "W. T."
+      },
+      {
+        "family": "Brot",
+        "given": "N."
+      },
+      {
+        "family": "Weissbach",
+        "given": "H."
+      },
+      {
+        "family": "Matthews",
+        "given": "B. W."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "13307-13312",
+    "DOI": "10.1021/bi0020269",
+    "PMID": "11063566",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11063566/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "methionine_R20",
+    "type": "article-journal",
+    "title": "Diastereoselective reduction of protein-bound methionine sulfoxide by methionine sulfoxide reductase.",
+    "author": [
+      {
+        "family": "Sharov",
+        "given": "V. S."
+      },
+      {
+        "family": "Ferrington",
+        "given": "D. A."
+      },
+      {
+        "family": "Squier",
+        "given": "T. C."
+      },
+      {
+        "family": "Schöneich",
+        "given": "C."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "455",
+    "page": "247-250",
+    "DOI": "10.1016/s0014-5793(99)00888-1",
+    "PMID": "10437782",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10437782/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "methionine_R21",
+    "type": "article-journal",
+    "title": "Selenoprotein R is a zinc-containing stereo-specific methionine sulfoxide reductase.",
+    "author": [
+      {
+        "family": "Kryukov",
+        "given": "G. V."
+      },
+      {
+        "family": "Kumar",
+        "given": "R. A."
+      },
+      {
+        "family": "Koc",
+        "given": "A."
+      },
+      {
+        "family": "Sun",
+        "given": "Z."
+      },
+      {
+        "family": "Gladyshev",
+        "given": "V. N."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "99",
+    "page": "4245-4250",
+    "DOI": "10.1073/pnas.072603099",
+    "PMID": "11929995",
+    "PMCID": "PMC123633",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11929995/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "methionine_R22",
+    "type": "article-journal",
+    "title": "Free methionine-(R)-sulfoxide reductase from Escherichia coli reveals a new GAF domain function.",
+    "author": [
+      {
+        "family": "Lin",
+        "given": "Z."
+      },
+      {
+        "family": "Johnson",
+        "given": "L. C."
+      },
+      {
+        "family": "Weissbach",
+        "given": "H."
+      },
+      {
+        "family": "Brot",
+        "given": "N."
+      },
+      {
+        "family": "Lively",
+        "given": "M. O."
+      },
+      {
+        "family": "Lowther",
+        "given": "W. T."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "9597-9602",
+    "DOI": "10.1073/pnas.0703774104",
+    "PMID": "17535911",
+    "PMCID": "PMC1887594",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17535911/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "methionine_R23",
+    "type": "article-journal",
+    "title": "SAMTOR is an S-adenosylmethionine sensor for the mTORC1 pathway.",
+    "author": [
+      {
+        "family": "Gu",
+        "given": "X."
+      },
+      {
+        "family": "Orozco",
+        "given": "J. M."
+      },
+      {
+        "family": "Saxton",
+        "given": "R. A."
+      },
+      {
+        "family": "Condon",
+        "given": "K. J."
+      },
+      {
+        "family": "Liu",
+        "given": "G. Y."
+      },
+      {
+        "family": "Krawczyk",
+        "given": "P. A."
+      },
+      {
+        "family": "Scaria",
+        "given": "S. M."
+      },
+      {
+        "family": "Harper",
+        "given": "J. W."
+      },
+      {
+        "family": "Gygi",
+        "given": "S. P."
+      },
+      {
+        "family": "Sabatini",
+        "given": "D. M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "358",
+    "page": "813-818",
+    "DOI": "10.1126/science.aao3265",
+    "PMID": "29123071",
+    "PMCID": "PMC5747364",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29123071/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "methionine_R24",
+    "type": "article-journal",
+    "title": "Selenomethionyl proteins produced for analysis by multiwavelength anomalous diffraction (MAD): a vehicle for direct determination of three-dimensional structure.",
+    "author": [
+      {
+        "family": "Hendrickson",
+        "given": "W. A."
+      },
+      {
+        "family": "Horton",
+        "given": "J. R."
+      },
+      {
+        "family": "LeMaster",
+        "given": "D. M."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1665-1672",
+    "DOI": "10.1002/j.1460-2075.1990.tb08287.x",
+    "PMID": "2184035",
+    "PMCID": "PMC551863",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2184035/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "methionine_R25",
+    "type": "article-journal",
+    "title": "Non-hydrogen bond interactions involving the methionine sulfur atom.",
+    "author": [
+      {
+        "family": "Pal",
+        "given": "D."
+      },
+      {
+        "family": "Chakrabarti",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Biomolecular Structure and Dynamics",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "115-128",
+    "DOI": "10.1080/07391102.2001.10506725",
+    "PMID": "11565843",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11565843/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "methionine_R26",
+    "type": "article-journal",
+    "title": "The methionine-aromatic motif plays a unique role in stabilizing protein structure.",
+    "author": [
+      {
+        "family": "Valley",
+        "given": "C. C."
+      },
+      {
+        "family": "Cembran",
+        "given": "A."
+      },
+      {
+        "family": "Perlmutter",
+        "given": "J. D."
+      },
+      {
+        "family": "Lewis",
+        "given": "A. K."
+      },
+      {
+        "family": "Labello",
+        "given": "N. P."
+      },
+      {
+        "family": "Gao",
+        "given": "J."
+      },
+      {
+        "family": "Sachs",
+        "given": "J. N."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "287",
+    "page": "34979-34991",
+    "DOI": "10.1074/jbc.M112.374504",
+    "PMID": "22859300",
+    "PMCID": "PMC3471747",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22859300/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "methionine_R27",
+    "type": "article-journal",
+    "title": "Oxidation increases the strength of the methionine-aromatic interaction.",
+    "author": [
+      {
+        "family": "Lewis",
+        "given": "A. K."
+      },
+      {
+        "family": "Dunleavy",
+        "given": "K. M."
+      },
+      {
+        "family": "Senkow",
+        "given": "T. L."
+      },
+      {
+        "family": "Her",
+        "given": "C."
+      },
+      {
+        "family": "Horn",
+        "given": "B. T."
+      },
+      {
+        "family": "Jersett",
+        "given": "M. A."
+      },
+      {
+        "family": "Mahling",
+        "given": "R."
+      },
+      {
+        "family": "McCarthy",
+        "given": "M. R."
+      },
+      {
+        "family": "Perell",
+        "given": "G. T."
+      },
+      {
+        "family": "Valley",
+        "given": "C. C."
+      },
+      {
+        "family": "Karim",
+        "given": "C. B."
+      },
+      {
+        "family": "Gao",
+        "given": "J."
+      },
+      {
+        "family": "Pomerantz",
+        "given": "W. C."
+      },
+      {
+        "family": "Thomas",
+        "given": "D. D."
+      },
+      {
+        "family": "Cembran",
+        "given": "A."
+      },
+      {
+        "family": "Hinderliter",
+        "given": "A."
+      },
+      {
+        "family": "Sachs",
+        "given": "J. N."
+      }
+    ],
+    "container-title": "Nature Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "860-866",
+    "DOI": "10.1038/nchembio.2159",
+    "PMID": "27547920",
+    "PMCID": "PMC5060120",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27547920/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "methionine_R28",
+    "type": "article-journal",
+    "title": "The interaction between methionine and two aromatic amino acids is an abundant and multifunctional motif in proteins.",
+    "author": [
+      {
+        "family": "Weber",
+        "given": "D. S."
+      },
+      {
+        "family": "Warren",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Archives of Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "672",
+    "page": "108053",
+    "DOI": "10.1016/j.abb.2019.07.018",
+    "PMID": "31351863",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31351863/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "methionine_R29",
+    "type": "report",
+    "title": "21 CFR 172.320, Amino acids (Electronic Code of Federal Regulations, version of 1 October 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-21.xml?part=172&section=172.320",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "methionine_R30",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "methionine_R31",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"methionine\" (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=methionine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "methionine_R32",
+    "type": "report",
+    "title": "Methionine, official monograph (United States Pharmacopeia 35 - National Formulary 30)",
+    "author": [
+      {
+        "literal": "United States Pharmacopeial Convention"
+      }
+    ],
+    "container-title": "United States Pharmacopeia - National Formulary",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/USP35/data/v35300/usp35nf30s0_m51170.html",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "methionine_R33",
+    "type": "report",
+    "title": "Methionine, monograph 01/2008:1027 corrected 6.0 (European Pharmacopoeia 6.0)",
+    "author": [
+      {
+        "literal": "European Directorate for the Quality of Medicines and HealthCare"
+      }
+    ],
+    "container-title": "European Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/EP6/data/methionine.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "methionine_R34",
+    "type": "report",
+    "title": "DL-Methionine, monograph 01/2008:0624 corrected 6.0 (European Pharmacopoeia 6.0)",
+    "author": [
+      {
+        "literal": "European Directorate for the Quality of Medicines and HealthCare"
+      }
+    ],
+    "container-title": "European Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/EP6/data/dl-methionine.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "methionine_R35",
+    "type": "dataset",
+    "title": "PubChem experimental-properties record for CID 6137, L-methionine (handbook values compiled from the Merck Index, the CRC Handbook of Chemistry and Physics, Ullmann's Encyclopedia of Industrial Chemistry, Hawley's Condensed Chemical Dictionary and the Handbook of Aqueous Solubility Data)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6137/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "methionine_R36",
+    "type": "article-journal",
+    "title": "Initiation of protein synthesis in bacteria.",
+    "author": [
+      {
+        "family": "Laursen",
+        "given": "B. S."
+      },
+      {
+        "family": "Sørensen",
+        "given": "H. P."
+      },
+      {
+        "family": "Mortensen",
+        "given": "K. K."
+      },
+      {
+        "family": "Sperling-Petersen",
+        "given": "H. U."
+      }
+    ],
+    "container-title": "Microbiology and Molecular Biology Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "69",
+    "page": "101-123",
+    "DOI": "10.1128/MMBR.69.1.101-123.2005",
+    "PMID": "15755955",
+    "PMCID": "PMC1082788",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15755955/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "methionine_R37",
+    "type": "article-journal",
+    "title": "Protein N-terminal methionine excision.",
+    "author": [
+      {
+        "family": "Giglione",
+        "given": "C."
+      },
+      {
+        "family": "Boularot",
+        "given": "A."
+      },
+      {
+        "family": "Meinnel",
+        "given": "T."
+      }
+    ],
+    "container-title": "Cellular and Molecular Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "1455-1474",
+    "DOI": "10.1007/s00018-004-3466-8",
+    "PMID": "15197470",
+    "PMCID": "PMC11138929",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15197470/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "methionine_R38",
+    "type": "article-journal",
+    "title": "One-carbon metabolism in health and disease.",
+    "author": [
+      {
+        "family": "Ducker",
+        "given": "G. S."
+      },
+      {
+        "family": "Rabinowitz",
+        "given": "J. D."
+      }
+    ],
+    "container-title": "Cell Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "27-42",
+    "DOI": "10.1016/j.cmet.2016.08.009",
+    "PMID": "27641100",
+    "PMCID": "PMC5353360",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27641100/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "methionine_R39",
+    "type": "article-journal",
+    "title": "Bacterial methionine biosynthesis.",
+    "author": [
+      {
+        "family": "Ferla",
+        "given": "M. P."
+      },
+      {
+        "family": "Patrick",
+        "given": "W. M."
+      }
+    ],
+    "container-title": "Microbiology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "160",
+    "page": "1571-1584",
+    "DOI": "10.1099/mic.0.077826-0",
+    "PMID": "24939187",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24939187/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "methionine_R40",
+    "type": "article-journal",
+    "title": "Methionine production, a critical review.",
+    "author": [
+      {
+        "family": "Willke",
+        "given": "T."
+      }
+    ],
+    "container-title": "Applied Microbiology and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "98",
+    "page": "9893-9914",
+    "DOI": "10.1007/s00253-014-6156-y",
+    "PMID": "25381187",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25381187/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "methionine_R41",
+    "type": "article-journal",
+    "title": "Crystallography captures catalytic steps in human methionine adenosyltransferase enzymes.",
+    "author": [
+      {
+        "family": "Murray",
+        "given": "B."
+      },
+      {
+        "family": "Antonyuk",
+        "given": "S. V."
+      },
+      {
+        "family": "Marina",
+        "given": "A."
+      },
+      {
+        "family": "Lu",
+        "given": "S. C."
+      },
+      {
+        "family": "Mato",
+        "given": "J. M."
+      },
+      {
+        "family": "Hasnain",
+        "given": "S. S."
+      },
+      {
+        "family": "Rojas",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "113",
+    "page": "2104-2109",
+    "DOI": "10.1073/pnas.1510959113",
+    "PMID": "26858410",
+    "PMCID": "PMC4776477",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26858410/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "methionine_R42",
+    "type": "dataset",
+    "title": "PDB 5A1I: The structure of Human MAT2A in complex with SAM, Adenosine, Methionine and PPNP",
+    "author": [
+      {
+        "family": "Murray",
+        "given": "B."
+      },
+      {
+        "family": "Antonyuk",
+        "given": "S. V."
+      },
+      {
+        "family": "Marina",
+        "given": "A."
+      },
+      {
+        "family": "Rojas",
+        "given": "A. L."
+      },
+      {
+        "family": "Hasnain",
+        "given": "S. S."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5A1I/pdb",
+    "URL": "https://www.rcsb.org/structure/5A1I",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "methionine_R43",
+    "type": "article-journal",
+    "title": "Human methionine aminopeptidase type 2 in complex with L- and D-methionine.",
+    "author": [
+      {
+        "family": "Nonato",
+        "given": "M. C."
+      },
+      {
+        "family": "Widom",
+        "given": "J."
+      },
+      {
+        "family": "Clardy",
+        "given": "J."
+      }
+    ],
+    "container-title": "Bioorganic and Medicinal Chemistry Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "2580-2583",
+    "DOI": "10.1016/j.bmcl.2006.02.047",
+    "PMID": "16540317",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16540317/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "methionine",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "methionine_R44",
+    "type": "dataset",
+    "title": "PDB 5GOY: The crystal structure of human cytosolic methionyl-tRNA synthetase in complex with methionine (deposition marked to be published)",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "H. J."
+      },
+      {
+        "family": "Cho",
+        "given": "H. Y."
+      },
+      {
+        "family": "Kang",
+        "given": "B. S."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5GOY/pdb",
+    "URL": "https://www.rcsb.org/structure/5GOY",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "methionine",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "methionine_R45",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "methionine_R46",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "methionine",
+      "referenceId": "R46"
+    }
+  }
+]

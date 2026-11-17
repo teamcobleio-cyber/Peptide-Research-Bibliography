@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "biotin_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 171548, Biotin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/171548",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "biotin_R02",
+    "type": "dataset",
+    "title": "Chemical Component Dictionary entry BTN (biotin)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/BTN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "biotin_R03",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:15956, biotin",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15956",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "biotin_R04",
+    "type": "dataset",
+    "title": "UniProtKB entries Q9Y289 (SLC5A6, sodium-dependent multivitamin transporter), P50747 (HLCS, biotin--protein ligase) and P43251 (BTD, biotinidase)",
+    "author": [
+      {
+        "literal": "The UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.uniprot.org/uniprotkb/P50747.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "biotin_R05",
+    "type": "article-journal",
+    "title": "Structural origins of high-affinity biotin binding to streptavidin.",
+    "author": [
+      {
+        "family": "Weber",
+        "given": "P. C."
+      },
+      {
+        "family": "Ohlendorf",
+        "given": "D. H."
+      },
+      {
+        "family": "Wendoloski",
+        "given": "J. J."
+      },
+      {
+        "family": "Salemme",
+        "given": "F. R."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "243",
+    "page": "85-88",
+    "DOI": "10.1126/science.2911722",
+    "PMID": "2911722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2911722/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "biotin_R06",
+    "type": "article-journal",
+    "title": "Streptavidin and its biotin complex at atomic resolution.",
+    "author": [
+      {
+        "family": "Le Trong",
+        "given": "I."
+      },
+      {
+        "family": "Wang",
+        "given": "Z."
+      },
+      {
+        "family": "Hyre",
+        "given": "D. E."
+      },
+      {
+        "family": "Lybrand",
+        "given": "T. P."
+      },
+      {
+        "family": "Stayton",
+        "given": "P. S."
+      },
+      {
+        "family": "Stenkamp",
+        "given": "R. E."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section D: Biological Crystallography",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "67",
+    "page": "813-821",
+    "DOI": "10.1107/S0907444911027806",
+    "PMID": "21904034",
+    "PMCID": "PMC3169315",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21904034/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "biotin_R07",
+    "type": "article-journal",
+    "title": "Three-dimensional structures of avidin and the avidin-biotin complex.",
+    "author": [
+      {
+        "family": "Livnah",
+        "given": "O."
+      },
+      {
+        "family": "Bayer",
+        "given": "E. A."
+      },
+      {
+        "family": "Wilchek",
+        "given": "M."
+      },
+      {
+        "family": "Sussman",
+        "given": "J. L."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the USA",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "5076-5080",
+    "DOI": "10.1073/pnas.90.11.5076",
+    "PMID": "8506353",
+    "PMCID": "PMC46657",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8506353/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "biotin_R08",
+    "type": "article-journal",
+    "title": "A streptavidin variant with slower biotin dissociation and increased mechanostability.",
+    "author": [
+      {
+        "family": "Chivers",
+        "given": "C. E."
+      },
+      {
+        "family": "Crozat",
+        "given": "E."
+      },
+      {
+        "family": "Chu",
+        "given": "C."
+      },
+      {
+        "family": "Moy",
+        "given": "V. T."
+      },
+      {
+        "family": "Sherratt",
+        "given": "D. J."
+      },
+      {
+        "family": "Howarth",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature Methods",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "391-393",
+    "DOI": "10.1038/nmeth.1450",
+    "PMID": "20383133",
+    "PMCID": "PMC2862113",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20383133/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "biotin_R09",
+    "type": "article-journal",
+    "title": "How the biotin-streptavidin interaction was made even stronger: investigation via crystallography and a chimaeric tetramer.",
+    "author": [
+      {
+        "family": "Chivers",
+        "given": "C. E."
+      },
+      {
+        "family": "Koner",
+        "given": "A. L."
+      },
+      {
+        "family": "Lowe",
+        "given": "E. D."
+      },
+      {
+        "family": "Howarth",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "435",
+    "page": "55-63",
+    "DOI": "10.1042/BJ20101593",
+    "PMID": "21241253",
+    "PMCID": "PMC3062853",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21241253/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "biotin_R10",
+    "type": "article-journal",
+    "title": "Intermolecular forces and energies between ligands and receptors.",
+    "author": [
+      {
+        "family": "Moy",
+        "given": "V. T."
+      },
+      {
+        "family": "Florin",
+        "given": "E. L."
+      },
+      {
+        "family": "Gaub",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "266",
+    "page": "257-259",
+    "DOI": "10.1126/science.7939660",
+    "PMID": "7939660",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7939660/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "biotin_R11",
+    "type": "article-journal",
+    "title": "The dissociation of avidin-biotin complexes by guanidinium chloride.",
+    "author": [
+      {
+        "family": "Green",
+        "given": "N. M."
+      },
+      {
+        "family": "Toms",
+        "given": "E. J."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "volume": "130",
+    "page": "707-711",
+    "DOI": "10.1042/bj1300707",
+    "PMID": "4664928",
+    "PMCID": "PMC1174509",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4664928/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "biotin_R12",
+    "type": "article-journal",
+    "title": "Escherichia coli biotin holoenzyme synthetase/bio repressor crystal structure delineates the biotin- and DNA-binding domains.",
+    "author": [
+      {
+        "family": "Wilson",
+        "given": "K. P."
+      },
+      {
+        "family": "Shewchuk",
+        "given": "L. M."
+      },
+      {
+        "family": "Brennan",
+        "given": "R. G."
+      },
+      {
+        "family": "Otsuka",
+        "given": "A. J."
+      },
+      {
+        "family": "Matthews",
+        "given": "B. W."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the USA",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "9257-9261",
+    "DOI": "10.1073/pnas.89.19.9257",
+    "PMID": "1409631",
+    "PMCID": "PMC50105",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1409631/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "biotin_R13",
+    "type": "article-journal",
+    "title": "The wing of a winged helix-turn-helix transcription factor organizes the active site of BirA, a bifunctional repressor/ligase.",
+    "author": [
+      {
+        "family": "Chakravartty",
+        "given": "V."
+      },
+      {
+        "family": "Cronan",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "288",
+    "page": "36029-36039",
+    "DOI": "10.1074/jbc.M113.525618",
+    "PMID": "24189073",
+    "PMCID": "PMC3861651",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24189073/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "biotin_R14",
+    "type": "article-journal",
+    "title": "Isolation and characterization of mutations in the human holocarboxylase synthetase cDNA.",
+    "author": [
+      {
+        "family": "Suzuki",
+        "given": "Y."
+      },
+      {
+        "family": "Aoki",
+        "given": "Y."
+      },
+      {
+        "family": "Ishida",
+        "given": "Y."
+      },
+      {
+        "family": "Chiba",
+        "given": "Y."
+      },
+      {
+        "family": "Iwamatsu",
+        "given": "A."
+      },
+      {
+        "family": "Kishino",
+        "given": "T."
+      },
+      {
+        "family": "Niikawa",
+        "given": "N."
+      },
+      {
+        "family": "Matsubara",
+        "given": "Y."
+      },
+      {
+        "family": "Narisawa",
+        "given": "K."
+      }
+    ],
+    "container-title": "Nature Genetics",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "122-128",
+    "DOI": "10.1038/ng1094-122",
+    "PMID": "7842009",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7842009/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "biotin_R15",
+    "type": "article-journal",
+    "title": "Human serum biotinidase. cDNA cloning, sequence, and characterization.",
+    "author": [
+      {
+        "family": "Cole",
+        "given": "H."
+      },
+      {
+        "family": "Reynolds",
+        "given": "T. R."
+      },
+      {
+        "family": "Lockyer",
+        "given": "J. M."
+      },
+      {
+        "family": "Buck",
+        "given": "G. A."
+      },
+      {
+        "family": "Denson",
+        "given": "T."
+      },
+      {
+        "family": "Spence",
+        "given": "J. E."
+      },
+      {
+        "family": "Hymes",
+        "given": "J."
+      },
+      {
+        "family": "Wolf",
+        "given": "B."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "269",
+    "page": "6566-6570",
+    "PMID": "7509806",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7509806/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "biotin_R16",
+    "type": "article-journal",
+    "title": "Three-dimensional structure of the biotin carboxylase subunit of acetyl-CoA carboxylase.",
+    "author": [
+      {
+        "family": "Waldrop",
+        "given": "G. L."
+      },
+      {
+        "family": "Rayment",
+        "given": "I."
+      },
+      {
+        "family": "Holden",
+        "given": "H. M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "10249-10256",
+    "DOI": "10.1021/bi00200a004",
+    "PMID": "7915138",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7915138/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "biotin_R17",
+    "type": "article-journal",
+    "title": "Movement of the biotin carboxylase B-domain as a result of ATP binding.",
+    "author": [
+      {
+        "family": "Thoden",
+        "given": "J. B."
+      },
+      {
+        "family": "Blanchard",
+        "given": "C. Z."
+      },
+      {
+        "family": "Holden",
+        "given": "H. M."
+      },
+      {
+        "family": "Waldrop",
+        "given": "G. L."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "275",
+    "page": "16183-16190",
+    "DOI": "10.1074/jbc.275.21.16183",
+    "PMID": "10821865",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10821865/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "biotin_R18",
+    "type": "article-journal",
+    "title": "Domain architecture of pyruvate carboxylase, a biotin-dependent multifunctional enzyme.",
+    "author": [
+      {
+        "family": "St Maurice",
+        "given": "M."
+      },
+      {
+        "family": "Reinhardt",
+        "given": "L."
+      },
+      {
+        "family": "Surinya",
+        "given": "K. H."
+      },
+      {
+        "family": "Attwood",
+        "given": "P. V."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "Cleland",
+        "given": "W. W."
+      },
+      {
+        "family": "Rayment",
+        "given": "I."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "317",
+    "page": "1076-1079",
+    "DOI": "10.1126/science.1144504",
+    "PMID": "17717183",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17717183/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "biotin_R19",
+    "type": "article-journal",
+    "title": "Carboxybiotin translocation mechanisms suggested by diffraction studies of biotin and its vitamers.",
+    "author": [
+      {
+        "family": "DeTitta",
+        "given": "G. T."
+      },
+      {
+        "family": "Parthasarathy",
+        "given": "R."
+      },
+      {
+        "family": "Blessing",
+        "given": "R. H."
+      },
+      {
+        "family": "Stallings",
+        "given": "W."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the USA",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "333-337",
+    "DOI": "10.1073/pnas.77.1.333",
+    "PMID": "6928626",
+    "PMCID": "PMC348264",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6928626/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "biotin_R20",
+    "type": "article-journal",
+    "title": "Crystal structure of biotin synthase, an S-adenosylmethionine-dependent radical enzyme.",
+    "author": [
+      {
+        "family": "Berkovitch",
+        "given": "F."
+      },
+      {
+        "family": "Nicolet",
+        "given": "Y."
+      },
+      {
+        "family": "Wan",
+        "given": "J. T."
+      },
+      {
+        "family": "Jarrett",
+        "given": "J. T."
+      },
+      {
+        "family": "Drennan",
+        "given": "C. L."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "303",
+    "page": "76-79",
+    "DOI": "10.1126/science.1088493",
+    "PMID": "14704425",
+    "PMCID": "PMC1456065",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14704425/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "biotin_R21",
+    "type": "article-journal",
+    "title": "EPR-Derived Structure of a Paramagnetic Intermediate Generated by Biotin Synthase BioB.",
+    "author": [
+      {
+        "family": "Tao",
+        "given": "L."
+      },
+      {
+        "family": "Stich",
+        "given": "T. A."
+      },
+      {
+        "family": "Fugate",
+        "given": "C. J."
+      },
+      {
+        "family": "Jarrett",
+        "given": "J. T."
+      },
+      {
+        "family": "Britt",
+        "given": "R. D."
+      }
+    ],
+    "container-title": "Journal of the American Chemical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "140",
+    "page": "12947-12963",
+    "DOI": "10.1021/jacs.8b07613",
+    "PMID": "30222930",
+    "PMCID": "PMC6363123",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30222930/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "biotin_R22",
+    "type": "article-journal",
+    "title": "Biotin synthesis begins by hijacking the fatty acid synthetic pathway.",
+    "author": [
+      {
+        "family": "Lin",
+        "given": "S."
+      },
+      {
+        "family": "Hanson",
+        "given": "R. E."
+      },
+      {
+        "family": "Cronan",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Nature Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "682-688",
+    "DOI": "10.1038/nchembio.420",
+    "PMID": "20693992",
+    "PMCID": "PMC2925990",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20693992/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "biotin_R23",
+    "type": "article-journal",
+    "title": "Cloning and functional expression of a cDNA encoding a mammalian sodium-dependent vitamin transporter mediating the uptake of pantothenate, biotin, and lipoate.",
+    "author": [
+      {
+        "family": "Prasad",
+        "given": "P. D."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Kekuda",
+        "given": "R."
+      },
+      {
+        "family": "Fujita",
+        "given": "T."
+      },
+      {
+        "family": "Fei",
+        "given": "Y. J."
+      },
+      {
+        "family": "Devoe",
+        "given": "L. D."
+      },
+      {
+        "family": "Leibach",
+        "given": "F. H."
+      },
+      {
+        "family": "Ganapathy",
+        "given": "V."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "273",
+    "page": "7501-7506",
+    "DOI": "10.1074/jbc.273.13.7501",
+    "PMID": "9516450",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9516450/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "biotin_R24",
+    "type": "article-journal",
+    "title": "Structural basis for multivitamin recognition and transport by human SMVT.",
+    "author": [
+      {
+        "family": "Zhen",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "8036",
+    "DOI": "10.1038/s41467-026-74948-3",
+    "PMID": "42364996",
+    "PMCID": "PMC13454448",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42364996/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "biotin_R25",
+    "type": "article-journal",
+    "title": "Biotin is not a natural histone modification.",
+    "author": [
+      {
+        "family": "Healy",
+        "given": "S."
+      },
+      {
+        "family": "Perez-Cadahia",
+        "given": "B."
+      },
+      {
+        "family": "Jia",
+        "given": "D."
+      },
+      {
+        "family": "McDonald",
+        "given": "M. K."
+      },
+      {
+        "family": "Davie",
+        "given": "J. R."
+      },
+      {
+        "family": "Gravel",
+        "given": "R. A."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "1789",
+    "page": "719-733",
+    "DOI": "10.1016/j.bbagrm.2009.09.003",
+    "PMID": "19770080",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19770080/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "biotin_R26",
+    "type": "article-journal",
+    "title": "Biotinylation is a natural, albeit rare, modification of human histones.",
+    "author": [
+      {
+        "family": "Kuroishi",
+        "given": "T."
+      },
+      {
+        "family": "Rios-Avila",
+        "given": "L."
+      },
+      {
+        "family": "Pestinger",
+        "given": "V."
+      },
+      {
+        "family": "Wijeratne",
+        "given": "S. S."
+      },
+      {
+        "family": "Zempleni",
+        "given": "J."
+      }
+    ],
+    "container-title": "Molecular Genetics and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "537-545",
+    "DOI": "10.1016/j.ymgme.2011.08.030",
+    "PMID": "21930408",
+    "PMCID": "PMC3224183",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21930408/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "biotin_R28",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "biotin_R29",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "biotin_R30",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "biotin_R31",
+    "type": "report",
+    "title": "Dietary Supplements",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/food/dietary-supplements",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "biotin_R32",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "biotin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "biotin_R33",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 171548, Biotin: Experimental Properties section, quoting The Merck Index, the Hazardous Substances Data Bank and supplier safety data",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/171548/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "biotin_R34",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C00120, Biotin (D-biotin, vitamin H, coenzyme R)",
+    "author": [
+      {
+        "literal": "Kyoto Encyclopedia of Genes and Genomes"
+      }
+    ],
+    "container-title": "KEGG",
+    "URL": "https://www.kegg.jp/entry/C00120",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "biotin_R35",
+    "type": "dataset",
+    "title": "UniProtKB entries for the human biotin-dependent carboxylases: Q13085 (ACACA, acetyl-CoA carboxylase 1), O00763 (ACACB, acetyl-CoA carboxylase 2), P11498 (PC, pyruvate carboxylase, mitochondrial), P05165 and P05166 (PCCA and PCCB, propionyl-CoA carboxylase alpha and beta chains, mitochondrial), Q96RQ3 and Q9HCC0 (MCCC1 and MCCC2, methylcrotonoyl-CoA carboxylase alpha and beta chains, mitochondrial)",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.uniprot.org/uniprotkb/P11498",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "biotin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "biotin_R36",
+    "type": "article-journal",
+    "title": "The structure of biotin: a study of desthiobiotin",
+    "author": [
+      {
+        "family": "du Vigneaud",
+        "given": "V."
+      },
+      {
+        "family": "Melville",
+        "given": "D. B."
+      },
+      {
+        "family": "Folkers",
+        "given": "K."
+      },
+      {
+        "family": "Wolf",
+        "given": "D. E."
+      },
+      {
+        "family": "Mozingo",
+        "given": "R."
+      },
+      {
+        "family": "Keresztesy",
+        "given": "J. C."
+      },
+      {
+        "family": "Harris",
+        "given": "S. A."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1942
+        ]
+      ]
+    },
+    "volume": "146",
+    "page": "475-485",
+    "DOI": "10.1016/s0021-9258(18)44968-x",
+    "URL": "https://doi.org/10.1016/s0021-9258(18)44968-x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "biotin_R37",
+    "type": "article-journal",
+    "title": "The isolation of biotin from milk",
+    "author": [
+      {
+        "family": "Melville",
+        "given": "D. B."
+      },
+      {
+        "family": "Hofmann",
+        "given": "K."
+      },
+      {
+        "family": "Hague",
+        "given": "E. D."
+      },
+      {
+        "family": "du Vigneaud",
+        "given": "V."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1942
+        ]
+      ]
+    },
+    "volume": "142",
+    "page": "615-618",
+    "DOI": "10.1016/s0021-9258(18)45060-0",
+    "URL": "https://doi.org/10.1016/s0021-9258(18)45060-0",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "biotin",
+      "referenceId": "R37"
+    }
+  }
+]

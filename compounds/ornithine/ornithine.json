@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "ornithine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6262, L-ornithine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6262",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "ornithine_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:15729, L-ornithine",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15729",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "ornithine_R03",
+    "type": "dataset",
+    "title": "Chemical component ORN (L-ornithine)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/ORN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "ornithine_R04",
+    "type": "dataset",
+    "title": "Crystal of human arginase in complex with L-ornithine. Resolution 1.43 A.",
+    "author": [
+      {
+        "family": "Ilies",
+        "given": "M."
+      },
+      {
+        "family": "Di Costanzo",
+        "given": "L."
+      },
+      {
+        "family": "Dowling",
+        "given": "D. P."
+      },
+      {
+        "family": "Thorn",
+        "given": "K. J."
+      },
+      {
+        "family": "Christianson",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 3GMZ",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/3GMZ",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "ornithine_R05",
+    "type": "article-journal",
+    "title": "Binding of α,α-disubstituted amino acids to arginase suggests new avenues for inhibitor design.",
+    "author": [
+      {
+        "family": "Ilies",
+        "given": "M."
+      },
+      {
+        "family": "Di Costanzo",
+        "given": "L."
+      },
+      {
+        "family": "Dowling",
+        "given": "D. P."
+      },
+      {
+        "family": "Thorn",
+        "given": "K. J."
+      },
+      {
+        "family": "Christianson",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "5432-5443",
+    "DOI": "10.1021/jm200443b",
+    "PMID": "21728378",
+    "PMCID": "PMC3150614",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3150614/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ornithine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "ornithine_R06",
+    "type": "article-journal",
+    "title": "Structure of a unique binuclear manganese cluster in arginase.",
+    "author": [
+      {
+        "family": "Kanyo",
+        "given": "Z. F."
+      },
+      {
+        "family": "Scolnick",
+        "given": "L. R."
+      },
+      {
+        "family": "Ash",
+        "given": "D. E."
+      },
+      {
+        "family": "Christianson",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "383",
+    "page": "554-557",
+    "DOI": "10.1038/383554a0",
+    "PMID": "8849731",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8849731/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "ornithine_R07",
+    "type": "article-journal",
+    "title": "Mechanistic and metabolic inferences from the binding of substrate analogues and products to arginase.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "J. D."
+      },
+      {
+        "family": "Cama",
+        "given": "E."
+      },
+      {
+        "family": "Colleluori",
+        "given": "D. M."
+      },
+      {
+        "family": "Pethe",
+        "given": "S."
+      },
+      {
+        "family": "Boucher",
+        "given": "J. L."
+      },
+      {
+        "family": "Mansuy",
+        "given": "D."
+      },
+      {
+        "family": "Ash",
+        "given": "D. E."
+      },
+      {
+        "family": "Christianson",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "2689-2701",
+    "DOI": "10.1021/bi002318+",
+    "PMID": "11258880",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11258880/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "ornithine_R08",
+    "type": "article-journal",
+    "title": "Structural basis for multiple ligand specificity of the periplasmic lysine-, arginine-, ornithine-binding protein.",
+    "author": [
+      {
+        "family": "Oh",
+        "given": "B. H."
+      },
+      {
+        "family": "Ames",
+        "given": "G. F."
+      },
+      {
+        "family": "Kim",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "269",
+    "page": "26323-26330",
+    "PMID": "7929349",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7929349/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "ornithine_R09",
+    "type": "article-journal",
+    "title": "The mitochondrial ornithine transporter. Bacterial expression, reconstitution, functional characterization, and tissue distribution of two human isoforms.",
+    "author": [
+      {
+        "family": "Fiermonte",
+        "given": "G."
+      },
+      {
+        "family": "Dolce",
+        "given": "V."
+      },
+      {
+        "family": "David",
+        "given": "L."
+      },
+      {
+        "family": "Santorelli",
+        "given": "F. M."
+      },
+      {
+        "family": "Dionisi-Vici",
+        "given": "C."
+      },
+      {
+        "family": "Palmieri",
+        "given": "F."
+      },
+      {
+        "family": "Walker",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "32778-32783",
+    "DOI": "10.1074/jbc.M302317200",
+    "PMID": "12807890",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12807890/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "ornithine_R10",
+    "type": "article-journal",
+    "title": "Hyperornithinaemia-hyperammonaemia-homocitrullinuria syndrome is caused by mutations in a gene encoding a mitochondrial ornithine transporter.",
+    "author": [
+      {
+        "family": "Camacho",
+        "given": "J. A."
+      },
+      {
+        "family": "Obie",
+        "given": "C."
+      },
+      {
+        "family": "Biery",
+        "given": "B."
+      },
+      {
+        "family": "Goodman",
+        "given": "B. K."
+      },
+      {
+        "family": "Hu",
+        "given": "C. A."
+      },
+      {
+        "family": "Almashanu",
+        "given": "S."
+      },
+      {
+        "family": "Steel",
+        "given": "G."
+      },
+      {
+        "family": "Casey",
+        "given": "R."
+      },
+      {
+        "family": "Lambert",
+        "given": "M."
+      },
+      {
+        "family": "Mitchell",
+        "given": "G. A."
+      },
+      {
+        "family": "Valle",
+        "given": "D."
+      }
+    ],
+    "container-title": "Nature Genetics",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "151-158",
+    "DOI": "10.1038/9658",
+    "PMID": "10369256",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10369256/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "ornithine_R11",
+    "type": "article-journal",
+    "title": "Dissection of the conduit for allosteric control of carbamoyl phosphate synthetase by ornithine.",
+    "author": [
+      {
+        "family": "Pierrat",
+        "given": "O. A."
+      },
+      {
+        "family": "Javid-Majd",
+        "given": "F."
+      },
+      {
+        "family": "Raushel",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Archives of Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "400",
+    "page": "26-33",
+    "DOI": "10.1006/abbi.2002.2768",
+    "PMID": "11913967",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11913967/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "ornithine_R12",
+    "type": "article-journal",
+    "title": "Site-directed mutagenesis of the regulatory domain of Escherichia coli carbamoyl phosphate synthetase identifies crucial residues for allosteric regulation and for transduction of the regulatory signals.",
+    "author": [
+      {
+        "family": "Fresquet",
+        "given": "V."
+      },
+      {
+        "family": "Mora",
+        "given": "P."
+      },
+      {
+        "family": "Rochera",
+        "given": "L."
+      },
+      {
+        "family": "Ramón-Maiques",
+        "given": "S."
+      },
+      {
+        "family": "Rubio",
+        "given": "V."
+      },
+      {
+        "family": "Cervera",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "299",
+    "page": "979-991",
+    "DOI": "10.1006/jmbi.2000.3794",
+    "PMID": "10843852",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10843852/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "ornithine_R13",
+    "type": "article-journal",
+    "title": "Allosteric control of the oligomerization of carbamoyl phosphate synthetase from Escherichia coli.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "J."
+      },
+      {
+        "family": "Raushel",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "11030-11036",
+    "DOI": "10.1021/bi011121u",
+    "PMID": "11551199",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11551199/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "ornithine_R14",
+    "type": "article-journal",
+    "title": "Structural insight into the mechanism of oxygen activation and substrate selectivity of flavin-dependent N-hydroxylating monooxygenases.",
+    "author": [
+      {
+        "family": "Franceschini",
+        "given": "S."
+      },
+      {
+        "family": "Fedkenheuer",
+        "given": "M."
+      },
+      {
+        "family": "Vogelaar",
+        "given": "N. J."
+      },
+      {
+        "family": "Robinson",
+        "given": "H. H."
+      },
+      {
+        "family": "Sobrado",
+        "given": "P."
+      },
+      {
+        "family": "Mattevi",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "51",
+    "page": "7043-7045",
+    "DOI": "10.1021/bi301072w",
+    "PMID": "22928747",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22928747/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "ornithine_R15",
+    "type": "article-journal",
+    "title": "Ornithine cyclodeaminase: structure, mechanism of action, and implications for the mu-crystallin family.",
+    "author": [
+      {
+        "family": "Goodman",
+        "given": "J. L."
+      },
+      {
+        "family": "Wang",
+        "given": "S."
+      },
+      {
+        "family": "Alam",
+        "given": "S."
+      },
+      {
+        "family": "Ruzicka",
+        "given": "F. J."
+      },
+      {
+        "family": "Frey",
+        "given": "P. A."
+      },
+      {
+        "family": "Wedekind",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "13883-13891",
+    "DOI": "10.1021/bi048207i",
+    "PMID": "15518536",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15518536/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "ornithine_R16",
+    "type": "article-journal",
+    "title": "Human ornithine transcarbamylase: crystallographic insights into substrate recognition and conformational changes.",
+    "author": [
+      {
+        "family": "Shi",
+        "given": "D."
+      },
+      {
+        "family": "Morizono",
+        "given": "H."
+      },
+      {
+        "family": "Yu",
+        "given": "X."
+      },
+      {
+        "family": "Tong",
+        "given": "L."
+      },
+      {
+        "family": "Allewell",
+        "given": "N. M."
+      },
+      {
+        "family": "Tuchman",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "354",
+    "page": "501-509",
+    "DOI": "10.1042/0264-6021:3540501",
+    "PMID": "11237854",
+    "PMCID": "PMC1221681",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11237854/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "ornithine_R17",
+    "type": "article-journal",
+    "title": "Structural analysis and molecular substrate recognition properties of Arabidopsis thaliana ornithine transcarbamylase, the molecular target of phaseolotoxin produced by Pseudomonas syringae.",
+    "author": [
+      {
+        "family": "Nielipinski",
+        "given": "M."
+      },
+      {
+        "family": "Pietrzyk-Brzezinska",
+        "given": "A. J."
+      },
+      {
+        "family": "Wlodawer",
+        "given": "A."
+      },
+      {
+        "family": "Sekula",
+        "given": "B."
+      }
+    ],
+    "container-title": "Frontiers in Plant Science",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1297956",
+    "DOI": "10.3389/fpls.2023.1297956",
+    "PMID": "38179474",
+    "PMCID": "PMC10765591",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10765591/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ornithine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "ornithine_R18",
+    "type": "article-journal",
+    "title": "Structural insights into cationic amino acid transport and viral receptor engagement by CAT1.",
+    "author": [
+      {
+        "family": "Xia",
+        "given": "L."
+      },
+      {
+        "family": "Lin",
+        "given": "B."
+      },
+      {
+        "family": "Zou",
+        "given": "R."
+      },
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "J."
+      },
+      {
+        "family": "Pan",
+        "given": "Y."
+      },
+      {
+        "family": "Yuan",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1108",
+    "DOI": "10.1038/s41467-025-67704-6",
+    "PMID": "41408058",
+    "PMCID": "PMC12855903",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12855903/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ornithine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "ornithine_R20",
+    "type": "article-journal",
+    "title": "Crystal structure of human ornithine aminotransferase complexed with the highly specific and potent inhibitor 5-fluoromethylornithine.",
+    "author": [
+      {
+        "family": "Storici",
+        "given": "P."
+      },
+      {
+        "family": "Capitani",
+        "given": "G."
+      },
+      {
+        "family": "Müller",
+        "given": "R."
+      },
+      {
+        "family": "Schirmer",
+        "given": "T."
+      },
+      {
+        "family": "Jansonius",
+        "given": "J. N."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "297-309",
+    "DOI": "10.1006/jmbi.1998.2289",
+    "PMID": "9878407",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9878407/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "ornithine_R21",
+    "type": "article-journal",
+    "title": "Crystal structure of human recombinant ornithine aminotransferase.",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "B. W."
+      },
+      {
+        "family": "Hennig",
+        "given": "M."
+      },
+      {
+        "family": "Hohenester",
+        "given": "E."
+      },
+      {
+        "family": "Jansonius",
+        "given": "J. N."
+      },
+      {
+        "family": "Schirmer",
+        "given": "T."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "81-102",
+    "DOI": "10.1006/jmbi.1997.1583",
+    "PMID": "9514741",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9514741/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "ornithine_R22",
+    "type": "article-journal",
+    "title": "Structure of mammalian ornithine decarboxylase at 1.6 A resolution: stereochemical implications of PLP-dependent amino acid decarboxylases.",
+    "author": [
+      {
+        "family": "Kern",
+        "given": "A. D."
+      },
+      {
+        "family": "Oliveira",
+        "given": "M. A."
+      },
+      {
+        "family": "Coffino",
+        "given": "P."
+      },
+      {
+        "family": "Hackert",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "567-581",
+    "DOI": "10.1016/s0969-2126(99)80073-2",
+    "PMID": "10378276",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10378276/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "ornithine_R23",
+    "type": "article-journal",
+    "title": "Misacylation of tRNALys with noncognate amino acids by lysyl-tRNA synthetase.",
+    "author": [
+      {
+        "family": "Jakubowski",
+        "given": "H."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "8088-8093",
+    "DOI": "10.1021/bi990629i",
+    "PMID": "10387054",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10387054/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "ornithine_R24",
+    "type": "article-journal",
+    "title": "Expression, purification and kinetic characterization of wild-type human ornithine transcarbamylase and a recurrent mutant that produces 'late onset' hyperammonaemia.",
+    "author": [
+      {
+        "family": "Morizono",
+        "given": "H."
+      },
+      {
+        "family": "Tuchman",
+        "given": "M."
+      },
+      {
+        "family": "Rajagopal",
+        "given": "B. S."
+      },
+      {
+        "family": "McCann",
+        "given": "M. T."
+      },
+      {
+        "family": "Listrom",
+        "given": "C. D."
+      },
+      {
+        "family": "Yuan",
+        "given": "X."
+      },
+      {
+        "family": "Venugopal",
+        "given": "D."
+      },
+      {
+        "family": "Barany",
+        "given": "G."
+      },
+      {
+        "family": "Allewell",
+        "given": "N. M."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "322",
+    "page": "625-631",
+    "DOI": "10.1042/bj3220625",
+    "PMID": "9065786",
+    "PMCID": "PMC1218235",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9065786/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "ornithine_R25",
+    "type": "article-journal",
+    "title": "Inhibition of arginine-glycine amidinotransferase by ornithine. A possible mechanism for the muscular and chorioretinal atrophies in gyrate atrophy of the choroid and retina with hyperornithinemia.",
+    "author": [
+      {
+        "family": "Sipilä",
+        "given": "I."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "613",
+    "page": "79-84",
+    "DOI": "10.1016/0005-2744(80)90194-1",
+    "PMID": "7378422",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7378422/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ornithine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "ornithine_R26",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 71082, D-ornithine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71082",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "ornithine_R27",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 10220941, L-ornithine L-aspartate",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10220941",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "ornithine_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for ornithine (no matches)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ORNITHINE%22&limit=50",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "ornithine_R29",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "ornithine_R30",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for ornithine",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=ornithine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "ornithine_R31",
+    "type": "dataset",
+    "title": "Drug Product Database API: status record for drug code 60165 (amino acid nutrition product, marketed)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/status/?lang=en&type=json&id=60165",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "ornithine_R32",
+    "type": "dataset",
+    "title": "Drug Product Database API: status record for drug code 19472 (amino acid nutrition product, cancelled post-market)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/status/?lang=en&type=json&id=19472",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "ornithine_R33",
+    "type": "dataset",
+    "title": "Global Substance Registration System: ORNITHINE, UNII E524N2IXA3 (substance record with CAS, PubChem, ChEBI, INN and DrugBank codes)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/api/v1/substances(E524N2IXA3)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "ornithine_R34",
+    "type": "dataset",
+    "title": "The Merck Index monograph for Ornithine (entry covering L-ornithine, DL-ornithine and L-ornithine L-aspartate), as reproduced by DrugFuture",
+    "author": [
+      {
+        "literal": "O'Neil MJ (ed.)"
+      }
+    ],
+    "container-title": "The Merck Index, reproduced by DrugFuture",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/chemdata/Ornithine.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "ornithine_R35",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6262, L-ornithine: Experimental Properties and GHS Classification sections",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6262/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "ornithine_R36",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 76654, L-ornithine hydrochloride: Experimental Properties and GHS Classification sections",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/76654/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "ornithine_R37",
+    "type": "dataset",
+    "title": "ATC/DDD Index 2026: substance-name search for ornithine, and group A05BA, liver therapy",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=A05BA&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ornithine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "ornithine_R38",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ornithine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "ornithine_R39",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, with the withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ornithine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "ornithine_R40",
+    "type": "article-journal",
+    "title": "Biochemical Characterization of Disease-Associated Variants of Human Ornithine Transcarbamylase.",
+    "author": [
+      {
+        "family": "Micheloni",
+        "given": "E."
+      },
+      {
+        "family": "Watson",
+        "given": "S. S."
+      },
+      {
+        "family": "Beuning",
+        "given": "P. J."
+      },
+      {
+        "family": "Ondrechen",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "ACS Chem Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "1059-1067",
+    "DOI": "10.1021/acschembio.5c00043",
+    "PMID": "40059726",
+    "PMCID": "PMC12090190",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12090190/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ornithine",
+      "referenceId": "R40"
+    }
+  }
+]

@@ -1,0 +1,1654 @@
+[
+  {
+    "id": "glutamine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 5961, L-Glutamine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5961",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "glutamine_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:18050, L-glutamine",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18050",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "glutamine_R03",
+    "type": "dataset",
+    "title": "Chemical component GLN (glutamine)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/GLN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "glutamine_R04",
+    "type": "dataset",
+    "title": "PDB 4KQP: Lactococcus lactis GlnP substrate-binding domain 2 in complex with glutamine",
+    "author": [
+      {
+        "family": "Fulyani",
+        "given": "F."
+      },
+      {
+        "family": "Schuurman-Wolters",
+        "given": "G. K."
+      },
+      {
+        "family": "Zagar",
+        "given": "A. V."
+      },
+      {
+        "family": "Guskov",
+        "given": "A."
+      },
+      {
+        "family": "Slotboom",
+        "given": "D. J."
+      },
+      {
+        "family": "Poolman",
+        "given": "B."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/4KQP",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "glutamine_R05",
+    "type": "article-journal",
+    "title": "Functional diversity of tandem substrate-binding domains in ABC transporters from pathogenic bacteria",
+    "author": [
+      {
+        "family": "Fulyani",
+        "given": "F."
+      },
+      {
+        "family": "Schuurman-Wolters",
+        "given": "G. K."
+      },
+      {
+        "family": "Zagar",
+        "given": "A. V."
+      },
+      {
+        "family": "Guskov",
+        "given": "A."
+      },
+      {
+        "family": "Slotboom",
+        "given": "D. J."
+      },
+      {
+        "family": "Poolman",
+        "given": "B."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "1879-88",
+    "DOI": "10.1016/j.str.2013.07.020",
+    "PMID": "23994008",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23994008/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "glutamine_R06",
+    "type": "article-journal",
+    "title": "Relative Rates of Amino Acid Import via the ABC Transporter GlnPQ Determine the Growth Performance of Lactococcus lactis",
+    "author": [
+      {
+        "family": "Fulyani",
+        "given": "F."
+      },
+      {
+        "family": "Schuurman-Wolters",
+        "given": "G. K."
+      },
+      {
+        "family": "Slotboom",
+        "given": "D. J."
+      },
+      {
+        "family": "Poolman",
+        "given": "B."
+      }
+    ],
+    "container-title": "Journal of bacteriology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "198",
+    "page": "477-85",
+    "DOI": "10.1128/JB.00685-15",
+    "PMID": "26553850",
+    "PMCID": "PMC4719449",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26553850/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "glutamine_R07",
+    "type": "article-journal",
+    "title": "The crystal structure of glutamine-binding protein from Escherichia coli",
+    "author": [
+      {
+        "family": "Hsiao",
+        "given": "C. D."
+      },
+      {
+        "family": "Sun",
+        "given": "Y. J."
+      },
+      {
+        "family": "Rose",
+        "given": "J."
+      },
+      {
+        "family": "Wang",
+        "given": "B. C."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "262",
+    "page": "225-42",
+    "DOI": "10.1006/jmbi.1996.0509",
+    "PMID": "8831790",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8831790/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "glutamine_R08",
+    "type": "article-journal",
+    "title": "Crystal structures of mammalian glutamine synthetases illustrate substrate-induced conformational changes and provide opportunities for drug and herbicide design",
+    "author": [
+      {
+        "family": "Krajewski",
+        "given": "W. W."
+      },
+      {
+        "family": "Collins",
+        "given": "R."
+      },
+      {
+        "family": "Holmberg-Schiavone",
+        "given": "L."
+      },
+      {
+        "family": "Jones",
+        "given": "T. A."
+      },
+      {
+        "family": "Karlberg",
+        "given": "T."
+      },
+      {
+        "family": "Mowbray",
+        "given": "S. L."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "375",
+    "page": "217-28",
+    "DOI": "10.1016/j.jmb.2007.10.029",
+    "PMID": "18005987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18005987/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "glutamine_R09",
+    "type": "article-journal",
+    "title": "Structural model for the reaction mechanism of glutamine synthetase, based on five crystal structures of enzyme-substrate complexes",
+    "author": [
+      {
+        "family": "Liaw",
+        "given": "S. H."
+      },
+      {
+        "family": "Eisenberg",
+        "given": "D."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "675-81",
+    "DOI": "10.1021/bi00169a007",
+    "PMID": "7904828",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7904828/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "glutamine_R10",
+    "type": "article-journal",
+    "title": "Discovery of the ammonium substrate site on glutamine synthetase, a third cation binding site",
+    "author": [
+      {
+        "family": "Liaw",
+        "given": "S. H."
+      },
+      {
+        "family": "Kuo",
+        "given": "I."
+      },
+      {
+        "family": "Eisenberg",
+        "given": "D."
+      }
+    ],
+    "container-title": "Protein science : a publication of the Protein Society",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "2358-65",
+    "DOI": "10.1002/pro.5560041114",
+    "PMID": "8563633",
+    "PMCID": "PMC2143006",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8563633/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "glutamine_R11",
+    "type": "article-journal",
+    "title": "Feedback inhibition of fully unadenylylated glutamine synthetase from Salmonella typhimurium by glycine, alanine, and serine",
+    "author": [
+      {
+        "family": "Liaw",
+        "given": "S. H."
+      },
+      {
+        "family": "Pan",
+        "given": "C."
+      },
+      {
+        "family": "Eisenberg",
+        "given": "D."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "4996-5000",
+    "DOI": "10.1073/pnas.90.11.4996",
+    "PMID": "8099447",
+    "PMCID": "PMC46640",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8099447/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "glutamine_R12",
+    "type": "article-journal",
+    "title": "Structure-function relationships of glutamine synthetases",
+    "author": [
+      {
+        "family": "Eisenberg",
+        "given": "D."
+      },
+      {
+        "family": "Gill",
+        "given": "H. S."
+      },
+      {
+        "family": "Pfluegl",
+        "given": "G. M."
+      },
+      {
+        "family": "Rotstein",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Biochimica et biophysica acta",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "1477",
+    "page": "122-45",
+    "DOI": "10.1016/s0167-4838(99)00270-8",
+    "PMID": "10708854",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10708854/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "glutamine_R13",
+    "type": "article-journal",
+    "title": "Full-length human glutaminase in complex with an allosteric inhibitor",
+    "author": [
+      {
+        "family": "DeLaBarre",
+        "given": "B."
+      },
+      {
+        "family": "Gross",
+        "given": "S."
+      },
+      {
+        "family": "Fang",
+        "given": "C."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Jha",
+        "given": "A."
+      },
+      {
+        "family": "Jiang",
+        "given": "F."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "50",
+    "page": "10764-70",
+    "DOI": "10.1021/bi201613d",
+    "PMID": "22049910",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22049910/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "glutamine_R14",
+    "type": "article-journal",
+    "title": "Structural basis for the allosteric inhibitory mechanism of human kidney-type glutaminase (KGA) and its regulation by Raf-Mek-Erk signaling in cancer cell metabolism",
+    "author": [
+      {
+        "family": "Thangavelu",
+        "given": "K."
+      },
+      {
+        "family": "Pan",
+        "given": "C. Q."
+      },
+      {
+        "family": "Karlberg",
+        "given": "T."
+      },
+      {
+        "family": "Balaji",
+        "given": "G."
+      },
+      {
+        "family": "Uttamchandani",
+        "given": "M."
+      },
+      {
+        "family": "Suresh",
+        "given": "V."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "7705-10",
+    "DOI": "10.1073/pnas.1116573109",
+    "PMID": "22538822",
+    "PMCID": "PMC3356676",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22538822/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "glutamine_R15",
+    "type": "article-journal",
+    "title": "Structural basis for the active site inhibition mechanism of human kidney-type glutaminase (KGA)",
+    "author": [
+      {
+        "family": "Thangavelu",
+        "given": "K."
+      },
+      {
+        "family": "Chong",
+        "given": "Q. Y."
+      },
+      {
+        "family": "Low",
+        "given": "B. C."
+      },
+      {
+        "family": "Sivaraman",
+        "given": "J."
+      }
+    ],
+    "container-title": "Scientific reports",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "3827",
+    "DOI": "10.1038/srep03827",
+    "PMID": "24451979",
+    "PMCID": "PMC4929687",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24451979/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "glutamine_R16",
+    "type": "article-journal",
+    "title": "Mitochondrial localization and structure-based phosphate activation mechanism of Glutaminase C with implications for cancer metabolism",
+    "author": [
+      {
+        "family": "Cassago",
+        "given": "A."
+      },
+      {
+        "family": "Ferreira",
+        "given": "A. P."
+      },
+      {
+        "family": "Ferreira",
+        "given": "I. M."
+      },
+      {
+        "family": "Fornezari",
+        "given": "C."
+      },
+      {
+        "family": "Gomes",
+        "given": "E. R."
+      },
+      {
+        "family": "Greene",
+        "given": "K. S."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "1092-7",
+    "DOI": "10.1073/pnas.1112495109",
+    "PMID": "22228304",
+    "PMCID": "PMC3268272",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22228304/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "glutamine_R17",
+    "type": "article-journal",
+    "title": "Cryo-EM structure of the human neutral amino acid transporter ASCT2",
+    "author": [
+      {
+        "family": "Garaeva",
+        "given": "A. A."
+      },
+      {
+        "family": "Oostergetel",
+        "given": "G. T."
+      },
+      {
+        "family": "Gati",
+        "given": "C."
+      },
+      {
+        "family": "Guskov",
+        "given": "A."
+      },
+      {
+        "family": "Paulino",
+        "given": "C."
+      },
+      {
+        "family": "Slotboom",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Nature structural & molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "515-521",
+    "DOI": "10.1038/s41594-018-0076-y",
+    "PMID": "29872227",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29872227/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "glutamine_R18",
+    "type": "article-journal",
+    "title": "A one-gate elevator mechanism for the human neutral amino acid transporter ASCT2",
+    "author": [
+      {
+        "family": "Garaeva",
+        "given": "A. A."
+      },
+      {
+        "family": "Guskov",
+        "given": "A."
+      },
+      {
+        "family": "Slotboom",
+        "given": "D. J."
+      },
+      {
+        "family": "Paulino",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "3427",
+    "DOI": "10.1038/s41467-019-11363-x",
+    "PMID": "31366933",
+    "PMCID": "PMC6668440",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31366933/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "glutamine_R19",
+    "type": "article-journal",
+    "title": "Bidirectional transport of amino acids regulates mTOR and autophagy",
+    "author": [
+      {
+        "family": "Nicklin",
+        "given": "P."
+      },
+      {
+        "family": "Bergman",
+        "given": "P."
+      },
+      {
+        "family": "Zhang",
+        "given": "B."
+      },
+      {
+        "family": "Triantafellow",
+        "given": "E."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Nyfeler",
+        "given": "B."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "136",
+    "page": "521-34",
+    "DOI": "10.1016/j.cell.2008.11.044",
+    "PMID": "19203585",
+    "PMCID": "PMC3733119",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19203585/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "glutamine_R20",
+    "type": "article-journal",
+    "title": "Metabolism. Differential regulation of mTORC1 by leucine and glutamine",
+    "author": [
+      {
+        "family": "Jewell",
+        "given": "J. L."
+      },
+      {
+        "family": "Kim",
+        "given": "Y. C."
+      },
+      {
+        "family": "Russell",
+        "given": "R. C."
+      },
+      {
+        "family": "Yu",
+        "given": "F. X."
+      },
+      {
+        "family": "Park",
+        "given": "H. W."
+      },
+      {
+        "family": "Plouffe",
+        "given": "S. W."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "347",
+    "page": "194-8",
+    "DOI": "10.1126/science.1259472",
+    "PMID": "25567907",
+    "PMCID": "PMC4384888",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25567907/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "glutamine_R21",
+    "type": "article-journal",
+    "title": "Glutamine and asparagine activate mTORC1 independently of Rag GTPases",
+    "author": [
+      {
+        "family": "Meng",
+        "given": "D."
+      },
+      {
+        "family": "Yang",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Melick",
+        "given": "C. H."
+      },
+      {
+        "family": "Navlani",
+        "given": "R."
+      },
+      {
+        "family": "Frank",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "2890-2899",
+    "DOI": "10.1074/jbc.AC119.011578",
+    "PMID": "32019866",
+    "PMCID": "PMC7062167",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32019866/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "glutamine_R22",
+    "type": "article-journal",
+    "title": "Beyond aerobic glycolysis: transformed cells can engage in glutamine metabolism that exceeds the requirement for protein and nucleotide synthesis",
+    "author": [
+      {
+        "family": "DeBerardinis",
+        "given": "R. J."
+      },
+      {
+        "family": "Mancuso",
+        "given": "A."
+      },
+      {
+        "family": "Daikhin",
+        "given": "E."
+      },
+      {
+        "family": "Nissim",
+        "given": "I."
+      },
+      {
+        "family": "Yudkoff",
+        "given": "M."
+      },
+      {
+        "family": "Wehrli",
+        "given": "S."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "19345-50",
+    "DOI": "10.1073/pnas.0709747104",
+    "PMID": "18032601",
+    "PMCID": "PMC2148292",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18032601/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "glutamine_R23",
+    "type": "article-journal",
+    "title": "Enzymes utilizing glutamine as an amide donor",
+    "author": [
+      {
+        "family": "Zalkin",
+        "given": "H."
+      },
+      {
+        "family": "Smith",
+        "given": "J. L."
+      }
+    ],
+    "container-title": "Advances in enzymology and related areas of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "72",
+    "page": "87-144",
+    "DOI": "10.1002/9780470123188.ch4",
+    "PMID": "9559052",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9559052/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "glutamine_R24",
+    "type": "article-journal",
+    "title": "Carbamoyl phosphate synthetase: a tunnel runs through it",
+    "author": [
+      {
+        "family": "Holden",
+        "given": "H. M."
+      },
+      {
+        "family": "Thoden",
+        "given": "J. B."
+      },
+      {
+        "family": "Raushel",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Current opinion in structural biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "679-85",
+    "DOI": "10.1016/s0959-440x(98)80086-9",
+    "PMID": "9914247",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9914247/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "glutamine_R25",
+    "type": "article-journal",
+    "title": "Degradation kinetics of L-glutamine in aqueous solution",
+    "author": [
+      {
+        "family": "Arii",
+        "given": "K."
+      },
+      {
+        "family": "Kobayashi",
+        "given": "H."
+      },
+      {
+        "family": "Kai",
+        "given": "T."
+      },
+      {
+        "family": "Kokuba",
+        "given": "Y."
+      }
+    ],
+    "container-title": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "75-8",
+    "DOI": "10.1016/s0928-0987(99)00047-0",
+    "PMID": "10493999",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10493999/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "glutamine_R26",
+    "type": "article-journal",
+    "title": "Phosphate ions and glutaminyl cyclases catalyze the cyclization of glutaminyl residues by facilitating synchronized proton transfers",
+    "author": [
+      {
+        "family": "Seifert",
+        "given": "F."
+      },
+      {
+        "family": "Demuth",
+        "given": "H. U."
+      },
+      {
+        "family": "Weichler",
+        "given": "T."
+      },
+      {
+        "family": "Ludwig",
+        "given": "H. H."
+      },
+      {
+        "family": "Tittmann",
+        "given": "K."
+      },
+      {
+        "family": "Schilling",
+        "given": "S."
+      }
+    ],
+    "container-title": "Bioorganic chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "98-101",
+    "DOI": "10.1016/j.bioorg.2015.04.005",
+    "PMID": "25981125",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25981125/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "glutamine_R27",
+    "type": "article-journal",
+    "title": "Crystal structures of human glutaminyl cyclase, an enzyme responsible for protein N-terminal pyroglutamate formation",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "K. F."
+      },
+      {
+        "family": "Liu",
+        "given": "Y. L."
+      },
+      {
+        "family": "Cheng",
+        "given": "W. J."
+      },
+      {
+        "family": "Ko",
+        "given": "T. P."
+      },
+      {
+        "family": "Wang",
+        "given": "A. H."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "13117-22",
+    "DOI": "10.1073/pnas.0504184102",
+    "PMID": "16135565",
+    "PMCID": "PMC1201592",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16135565/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "glutamine_R28",
+    "type": "article-journal",
+    "title": "Stability of Minimum Essential Medium functionality despite L-glutamine decomposition",
+    "author": [
+      {
+        "family": "Jagušić",
+        "given": "M."
+      },
+      {
+        "family": "Forčić",
+        "given": "D."
+      },
+      {
+        "family": "Brgles",
+        "given": "M."
+      },
+      {
+        "family": "Kutle",
+        "given": "L."
+      },
+      {
+        "family": "Šantak",
+        "given": "M."
+      },
+      {
+        "family": "Jergović",
+        "given": "M."
+      }
+    ],
+    "container-title": "Cytotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "1171-83",
+    "DOI": "10.1007/s10616-015-9875-8",
+    "PMID": "25904557",
+    "PMCID": "PMC4960165",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25904557/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "glutamine_R29",
+    "type": "article-journal",
+    "title": "Thermal decomposition of the amino acids glycine, cysteine, aspartic acid, asparagine, glutamic acid, glutamine, arginine and histidine",
+    "author": [
+      {
+        "family": "Weiss",
+        "given": "I. M."
+      },
+      {
+        "family": "Muth",
+        "given": "C."
+      },
+      {
+        "family": "Drumm",
+        "given": "R."
+      },
+      {
+        "family": "Kirchner",
+        "given": "H. O. K."
+      }
+    ],
+    "container-title": "BMC biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "2",
+    "DOI": "10.1186/s13628-018-0042-4",
+    "PMID": "29449937",
+    "PMCID": "PMC5807855",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29449937/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutamine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "glutamine_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA: application overview, NDA 208587 (L-glutamine)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208587",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "glutamine_R31",
+    "type": "report",
+    "title": "Label: [L-glutamine product], glutamine powder, for solution",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5a783f4-12ef-4326-8faa-40018e45ba3b",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "glutamine_R32",
+    "type": "dataset",
+    "title": "openFDA drugsfda endpoint, query for active ingredient L-glutamine",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:GLUTAMINE*&limit=20",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "glutamine_R33",
+    "type": "dataset",
+    "title": "Drugs@FDA: application overview, NDA 021667 (L-glutamine)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021667",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "glutamine_R34",
+    "type": "report",
+    "title": "[Glutamine]: withdrawn application (EMEA/H/C/004734)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency, medicines",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyndari",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "glutamine_R35",
+    "type": "dataset",
+    "title": "Drug Product Database API, active ingredient search: GLUTAMINE",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=GLUTAMINE",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "glutamine_R36",
+    "type": "report",
+    "title": "21 CFR 172.320, Amino acids",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Code of Federal Regulations, Title 21 (Legal Information Institute)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.law.cornell.edu/cfr/text/21/172.320",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "glutamine_R37",
+    "type": "dataset",
+    "title": "HSDB record 8165, Glutamine",
+    "author": [
+      {
+        "literal": "National Library of Medicine"
+      },
+      {
+        "family": "Hazardous Substances Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "Hazardous Substances Data Bank, through PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/source/hsdb/8165",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutamine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "glutamine_R38",
+    "type": "report",
+    "title": "Glutamine, official monograph",
+    "author": [
+      {
+        "literal": "United States Pharmacopeial Convention"
+      }
+    ],
+    "container-title": "USP 32-NF 27",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "page": "2508",
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/USP32/pub/data/v32270/usp32nf27s0_m35284.html",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "glutamine_R39",
+    "type": "article-journal",
+    "title": "Glutamine: Metabolism and Immune Function, Supplementation and Clinical Translation",
+    "author": [
+      {
+        "family": "Cruzat",
+        "given": "V."
+      },
+      {
+        "family": "Macedo Rogero",
+        "given": "M."
+      },
+      {
+        "family": "Noel Keane",
+        "given": "K."
+      },
+      {
+        "family": "Curi",
+        "given": "R."
+      },
+      {
+        "family": "Newsholme",
+        "given": "P."
+      }
+    ],
+    "container-title": "Nutrients",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "1564",
+    "DOI": "10.3390/nu10111564",
+    "PMID": "30360490",
+    "PMCID": "PMC6266414",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30360490/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "glutamine_R40",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "glutamine_R41",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act (updated May 14, 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "glutamine_R42",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutamine",
+      "referenceId": "R42"
+    }
+  }
+]

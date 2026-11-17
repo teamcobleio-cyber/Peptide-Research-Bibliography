@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "gaba_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 119, 4-aminobutanoic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/119",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "gaba_R02",
+    "type": "dataset",
+    "title": "ChEBI entries CHEBI:16865 (gamma-aminobutyric acid) and CHEBI:59888 (gamma-aminobutyric acid zwitterion)",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16865",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "gaba_R03",
+    "type": "dataset",
+    "title": "PDB entry 4MS3: Crystal structure of the extracellular domain of human GABA(B) receptor bound to the endogenous agonist GABA",
+    "author": [
+      {
+        "family": "Geng",
+        "given": "Y."
+      },
+      {
+        "family": "Bush",
+        "given": "M."
+      },
+      {
+        "family": "Mosyak",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "F."
+      },
+      {
+        "family": "Fan QR (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb4MS3/pdb",
+    "URL": "https://www.rcsb.org/structure/4MS3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "gaba_R04",
+    "type": "article-journal",
+    "title": "Structural mechanism of ligand activation in human GABA(B) receptor",
+    "author": [
+      {
+        "family": "Geng",
+        "given": "Y."
+      },
+      {
+        "family": "Bush",
+        "given": "M."
+      },
+      {
+        "family": "Mosyak",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "F."
+      },
+      {
+        "family": "Fan",
+        "given": "Q. R."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "504",
+    "page": "254-259",
+    "DOI": "10.1038/nature12725",
+    "PMID": "24305054",
+    "PMCID": "PMC3865065",
+    "URL": "https://doi.org/10.1038/nature12725",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "gaba_R05",
+    "type": "article-journal",
+    "title": "Structure of a human synaptic GABA(A) receptor",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "S."
+      },
+      {
+        "family": "Noviello",
+        "given": "C. M."
+      },
+      {
+        "family": "Teng",
+        "given": "J."
+      },
+      {
+        "family": "Walsh RM",
+        "given": "J. r."
+      },
+      {
+        "family": "Kim",
+        "given": "J. J."
+      },
+      {
+        "family": "Hibbs",
+        "given": "R. E."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "559",
+    "page": "67-72",
+    "DOI": "10.1038/s41586-018-0255-3",
+    "PMID": "29950725",
+    "PMCID": "PMC6220708",
+    "URL": "https://doi.org/10.1038/s41586-018-0255-3",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "gaba_R07",
+    "type": "article-journal",
+    "title": "Shared structural mechanisms of general anaesthetics and benzodiazepines",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "J. J."
+      },
+      {
+        "family": "Gharpure",
+        "given": "A."
+      },
+      {
+        "family": "Teng",
+        "given": "J."
+      },
+      {
+        "family": "Zhuang",
+        "given": "Y."
+      },
+      {
+        "family": "Howard",
+        "given": "R. J."
+      },
+      {
+        "family": "Zhu",
+        "given": "S."
+      },
+      {
+        "family": "Noviello",
+        "given": "C. M."
+      },
+      {
+        "family": "Walsh RM",
+        "given": "J. r."
+      },
+      {
+        "family": "Lindahl",
+        "given": "E."
+      },
+      {
+        "family": "Hibbs",
+        "given": "R. E."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "585",
+    "page": "303-308",
+    "DOI": "10.1038/s41586-020-2654-5",
+    "PMID": "32879488",
+    "PMCID": "PMC7486282",
+    "URL": "https://doi.org/10.1038/s41586-020-2654-5",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "gaba_R08",
+    "type": "article-journal",
+    "title": "Structural basis of the activation of a metabotropic GABA receptor",
+    "author": [
+      {
+        "family": "Shaye",
+        "given": "H."
+      },
+      {
+        "family": "Ishchenko",
+        "given": "A."
+      },
+      {
+        "family": "Lam",
+        "given": "J. H."
+      },
+      {
+        "family": "Han",
+        "given": "G. W."
+      },
+      {
+        "family": "Xue",
+        "given": "L."
+      },
+      {
+        "family": "Rondard",
+        "given": "P."
+      },
+      {
+        "family": "Pin",
+        "given": "J. P."
+      },
+      {
+        "family": "Katritch",
+        "given": "V."
+      },
+      {
+        "family": "Gati",
+        "given": "C."
+      },
+      {
+        "family": "Cherezov",
+        "given": "V."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "584",
+    "page": "298-303",
+    "DOI": "10.1038/s41586-020-2408-4",
+    "PMID": "32555460",
+    "PMCID": "PMC8020835",
+    "URL": "https://doi.org/10.1038/s41586-020-2408-4",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "gaba_R09",
+    "type": "article-journal",
+    "title": "Structures of metabotropic GABA(B) receptor",
+    "author": [
+      {
+        "family": "Papasergi-Scott",
+        "given": "M. M."
+      },
+      {
+        "family": "Robertson",
+        "given": "M. J."
+      },
+      {
+        "family": "Seven",
+        "given": "A. B."
+      },
+      {
+        "family": "Panova",
+        "given": "O."
+      },
+      {
+        "family": "Mathiesen",
+        "given": "J. M."
+      },
+      {
+        "family": "Skiniotis",
+        "given": "G."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "584",
+    "page": "310-314",
+    "DOI": "10.1038/s41586-020-2469-4",
+    "PMID": "32580208",
+    "PMCID": "PMC7429364",
+    "URL": "https://doi.org/10.1038/s41586-020-2469-4",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "gaba_R10",
+    "type": "article-journal",
+    "title": "Cryo-EM structure of GABA transporter 1 reveals substrate recognition and transport mechanism",
+    "author": [
+      {
+        "family": "Nayak",
+        "given": "S. R."
+      },
+      {
+        "family": "Joseph",
+        "given": "D."
+      },
+      {
+        "family": "Höfner",
+        "given": "G."
+      },
+      {
+        "family": "Dakua",
+        "given": "A."
+      },
+      {
+        "family": "Athreya",
+        "given": "A."
+      },
+      {
+        "family": "Wanner",
+        "given": "K. T."
+      },
+      {
+        "family": "Kanner",
+        "given": "B. I."
+      },
+      {
+        "family": "Penmatsa",
+        "given": "A."
+      }
+    ],
+    "container-title": "Nature Structural & Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "1023-1032",
+    "DOI": "10.1038/s41594-023-01011-w",
+    "PMID": "37400654",
+    "PMCID": "PMC10352132",
+    "URL": "https://doi.org/10.1038/s41594-023-01011-w",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "gaba_R11",
+    "type": "article-journal",
+    "title": "Expression cloning of GABA(B) receptors uncovers similarity to metabotropic glutamate receptors",
+    "author": [
+      {
+        "family": "Kaupmann",
+        "given": "K."
+      },
+      {
+        "family": "Huggel",
+        "given": "K."
+      },
+      {
+        "family": "Heid",
+        "given": "J."
+      },
+      {
+        "family": "Flor",
+        "given": "P. J."
+      },
+      {
+        "family": "Bischoff",
+        "given": "S."
+      },
+      {
+        "family": "Mickel",
+        "given": "S. J."
+      },
+      {
+        "family": "McMaster",
+        "given": "G."
+      },
+      {
+        "family": "Angst",
+        "given": "C."
+      },
+      {
+        "family": "Bittiger",
+        "given": "H."
+      },
+      {
+        "family": "Froestl",
+        "given": "W."
+      },
+      {
+        "family": "Bettler",
+        "given": "B."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "386",
+    "page": "239-246",
+    "DOI": "10.1038/386239a0",
+    "PMID": "9069281",
+    "URL": "https://doi.org/10.1038/386239a0",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "gaba_R12",
+    "type": "article-journal",
+    "title": "Heterodimerization is required for the formation of a functional GABA(B) receptor",
+    "author": [
+      {
+        "family": "White",
+        "given": "J. H."
+      },
+      {
+        "family": "Wise",
+        "given": "A."
+      },
+      {
+        "family": "Main",
+        "given": "M. J."
+      },
+      {
+        "family": "Green",
+        "given": "A."
+      },
+      {
+        "family": "Fraser",
+        "given": "N. J."
+      },
+      {
+        "family": "Disney",
+        "given": "G. H."
+      },
+      {
+        "family": "Barnes",
+        "given": "A. A."
+      },
+      {
+        "family": "Emson",
+        "given": "P."
+      },
+      {
+        "family": "Foord",
+        "given": "S. M."
+      },
+      {
+        "family": "Marshall",
+        "given": "F. H."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "396",
+    "page": "679-682",
+    "DOI": "10.1038/25354",
+    "PMID": "9872316",
+    "URL": "https://doi.org/10.1038/25354",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "gaba_R13",
+    "type": "article-journal",
+    "title": "GABA(B) receptors function as a heteromeric assembly of the subunits GABA(B)R1 and GABA(B)R2",
+    "author": [
+      {
+        "family": "Jones",
+        "given": "K. A."
+      },
+      {
+        "family": "Borowsky",
+        "given": "B."
+      },
+      {
+        "family": "Tamm",
+        "given": "J. A."
+      },
+      {
+        "family": "Craig",
+        "given": "D. A."
+      },
+      {
+        "family": "Durkin",
+        "given": "M. M."
+      },
+      {
+        "family": "Dai",
+        "given": "M."
+      },
+      {
+        "family": "Yao",
+        "given": "W. J."
+      },
+      {
+        "family": "Johnson",
+        "given": "M."
+      },
+      {
+        "family": "Gunwaldsen",
+        "given": "C."
+      },
+      {
+        "family": "Huang",
+        "given": "L. Y."
+      },
+      {
+        "family": "Tang",
+        "given": "C."
+      },
+      {
+        "family": "Shen",
+        "given": "Q."
+      },
+      {
+        "family": "Salon",
+        "given": "J. A."
+      },
+      {
+        "family": "Morse",
+        "given": "K."
+      },
+      {
+        "family": "Laz",
+        "given": "T."
+      },
+      {
+        "family": "Smith",
+        "given": "K. E."
+      },
+      {
+        "family": "Nagarathnam",
+        "given": "D."
+      },
+      {
+        "family": "Noble",
+        "given": "S. A."
+      },
+      {
+        "family": "Branchek",
+        "given": "T. A."
+      },
+      {
+        "family": "Gerald",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "396",
+    "page": "674-679",
+    "DOI": "10.1038/25348",
+    "PMID": "9872315",
+    "URL": "https://doi.org/10.1038/25348",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "gaba_R14",
+    "type": "article-journal",
+    "title": "Mutagenesis and modeling of the GABAB receptor extracellular domain support a venus flytrap mechanism for ligand binding",
+    "author": [
+      {
+        "family": "Galvez",
+        "given": "T."
+      },
+      {
+        "family": "Parmentier",
+        "given": "M. L."
+      },
+      {
+        "family": "Joly",
+        "given": "C."
+      },
+      {
+        "family": "Malitschek",
+        "given": "B."
+      },
+      {
+        "family": "Kaupmann",
+        "given": "K."
+      },
+      {
+        "family": "Kuhn",
+        "given": "R."
+      },
+      {
+        "family": "Bittiger",
+        "given": "H."
+      },
+      {
+        "family": "Froestl",
+        "given": "W."
+      },
+      {
+        "family": "Bettler",
+        "given": "B."
+      },
+      {
+        "family": "Pin",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "274",
+    "page": "13362-13369",
+    "DOI": "10.1074/jbc.274.19.13362",
+    "PMID": "10224098",
+    "URL": "https://doi.org/10.1074/jbc.274.19.13362",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "gaba_R15",
+    "type": "article-journal",
+    "title": "Point mutations affecting antagonist affinity and agonist dependent gating of GABAA receptor channels",
+    "author": [
+      {
+        "family": "Sigel",
+        "given": "E."
+      },
+      {
+        "family": "Baur",
+        "given": "R."
+      },
+      {
+        "family": "Kellenberger",
+        "given": "S."
+      },
+      {
+        "family": "Malherbe",
+        "given": "P."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "2017-2023",
+    "DOI": "10.1002/j.1460-2075.1992.tb05258.x",
+    "PMID": "1376242",
+    "PMCID": "PMC556666",
+    "URL": "https://doi.org/10.1002/j.1460-2075.1992.tb05258.x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "gaba_R16",
+    "type": "article-journal",
+    "title": "GABAA receptor needs two homologous domains of the beta-subunit for activation by GABA but not by pentobarbital",
+    "author": [
+      {
+        "family": "Amin",
+        "given": "J."
+      },
+      {
+        "family": "Weiss",
+        "given": "D. S."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "366",
+    "page": "565-569",
+    "DOI": "10.1038/366565a0",
+    "PMID": "7504783",
+    "URL": "https://doi.org/10.1038/366565a0",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "gaba_R17",
+    "type": "article-journal",
+    "title": "Mapping the agonist binding site of the GABAA receptor: evidence for a beta-strand",
+    "author": [
+      {
+        "family": "Boileau",
+        "given": "A. J."
+      },
+      {
+        "family": "Evers",
+        "given": "A. R."
+      },
+      {
+        "family": "Davis",
+        "given": "A. F."
+      },
+      {
+        "family": "Czajkowski",
+        "given": "C."
+      }
+    ],
+    "container-title": "Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "4847-4854",
+    "DOI": "10.1523/JNEUROSCI.19-12-04847.1999",
+    "PMID": "10366619",
+    "PMCID": "PMC6782682",
+    "URL": "https://doi.org/10.1523/JNEUROSCI.19-12-04847.1999",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "gaba_R18",
+    "type": "article-journal",
+    "title": "Crystal structure of GABA-aminotransferase, a target for antiepileptic drug therapy",
+    "author": [
+      {
+        "family": "Storici",
+        "given": "P."
+      },
+      {
+        "family": "Capitani",
+        "given": "G."
+      },
+      {
+        "family": "De Biase",
+        "given": "D."
+      },
+      {
+        "family": "Moser",
+        "given": "M."
+      },
+      {
+        "family": "John",
+        "given": "R. A."
+      },
+      {
+        "family": "Jansonius",
+        "given": "J. N."
+      },
+      {
+        "family": "Schirmer",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "8628-8634",
+    "DOI": "10.1021/bi990478j",
+    "PMID": "10393538",
+    "URL": "https://doi.org/10.1021/bi990478j",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "gaba_R19",
+    "type": "article-journal",
+    "title": "Structures of gamma-aminobutyric acid (GABA) aminotransferase, a pyridoxal 5'-phosphate, and [2Fe-2S] cluster-containing enzyme, complexed with gamma-ethynyl-GABA and with the antiepilepsy drug vigabatrin",
+    "author": [
+      {
+        "family": "Storici",
+        "given": "P."
+      },
+      {
+        "family": "De Biase",
+        "given": "D."
+      },
+      {
+        "family": "Bossa",
+        "given": "F."
+      },
+      {
+        "family": "Bruno",
+        "given": "S."
+      },
+      {
+        "family": "Mozzarelli",
+        "given": "A."
+      },
+      {
+        "family": "Peneff",
+        "given": "C."
+      },
+      {
+        "family": "Silverman",
+        "given": "R. B."
+      },
+      {
+        "family": "Schirmer",
+        "given": "T."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "363-373",
+    "DOI": "10.1074/jbc.M305884200",
+    "PMID": "14534310",
+    "URL": "https://doi.org/10.1074/jbc.M305884200",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "gaba_R20",
+    "type": "article-journal",
+    "title": "Structures of a γ-aminobutyrate (GABA) transaminase from the s-triazine-degrading organism Arthrobacter aurescens TC1 in complex with PLP and with its external aldimine PLP-GABA adduct",
+    "author": [
+      {
+        "family": "Bruce",
+        "given": "H."
+      },
+      {
+        "family": "Nguyen Tuan",
+        "given": "A."
+      },
+      {
+        "family": "Mangas Sánchez",
+        "given": "J."
+      },
+      {
+        "family": "Leese",
+        "given": "C."
+      },
+      {
+        "family": "Hopwood",
+        "given": "J."
+      },
+      {
+        "family": "Hyde",
+        "given": "R."
+      },
+      {
+        "family": "Hart",
+        "given": "S."
+      },
+      {
+        "family": "Turkenburg",
+        "given": "J. P."
+      },
+      {
+        "family": "Grogan",
+        "given": "G."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section F: Structural Biology and Crystallization Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "1175-1180",
+    "DOI": "10.1107/S1744309112030023",
+    "PMID": "23027742",
+    "PMCID": "PMC3497974",
+    "URL": "https://doi.org/10.1107/S1744309112030023",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "gaba_R21",
+    "type": "article-journal",
+    "title": "GABA production by glutamic acid decarboxylase is regulated by a dynamic catalytic loop",
+    "author": [
+      {
+        "family": "Fenalti",
+        "given": "G."
+      },
+      {
+        "family": "Law",
+        "given": "R. H."
+      },
+      {
+        "family": "Buckle",
+        "given": "A. M."
+      },
+      {
+        "family": "Langendorf",
+        "given": "C."
+      },
+      {
+        "family": "Tuck",
+        "given": "K."
+      },
+      {
+        "family": "Rosado",
+        "given": "C. J."
+      },
+      {
+        "family": "Faux",
+        "given": "N. G."
+      },
+      {
+        "family": "Mahmood",
+        "given": "K."
+      },
+      {
+        "family": "Hampe",
+        "given": "C. S."
+      },
+      {
+        "family": "Banga",
+        "given": "J. P."
+      },
+      {
+        "family": "Wilce",
+        "given": "M."
+      },
+      {
+        "family": "Schmidberger",
+        "given": "J."
+      },
+      {
+        "family": "Rossjohn",
+        "given": "J."
+      },
+      {
+        "family": "El-Kabbani",
+        "given": "O."
+      },
+      {
+        "family": "Pike",
+        "given": "R. N."
+      },
+      {
+        "family": "Smith",
+        "given": "A. I."
+      },
+      {
+        "family": "Mackay",
+        "given": "I. R."
+      },
+      {
+        "family": "Rowley",
+        "given": "M. J."
+      },
+      {
+        "family": "Whisstock",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "Nature Structural & Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "280-286",
+    "DOI": "10.1038/nsmb1228",
+    "PMID": "17384644",
+    "URL": "https://doi.org/10.1038/nsmb1228",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "gaba_R22",
+    "type": "article-journal",
+    "title": "Two genes encode distinct glutamate decarboxylases",
+    "author": [
+      {
+        "family": "Erlander",
+        "given": "M. G."
+      },
+      {
+        "family": "Tillakaratne",
+        "given": "N. J."
+      },
+      {
+        "family": "Feldblum",
+        "given": "S."
+      },
+      {
+        "family": "Patel",
+        "given": "N."
+      },
+      {
+        "family": "Tobin",
+        "given": "A. J."
+      }
+    ],
+    "container-title": "Neuron",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "91-100",
+    "DOI": "10.1016/0896-6273(91)90077-d",
+    "PMID": "2069816",
+    "URL": "https://doi.org/10.1016/0896-6273(91)90077-d",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "gaba_R23",
+    "type": "article-journal",
+    "title": "Transport of 14C-gamma-aminobutyric acid into brain, cerebrospinal fluid and choroid plexus in neonatal and adult rats",
+    "author": [
+      {
+        "family": "Al-Sarraf",
+        "given": "H."
+      }
+    ],
+    "container-title": "Brain Research. Developmental Brain Research",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "139",
+    "page": "121-129",
+    "DOI": "10.1016/s0165-3806(02)00537-0",
+    "PMID": "12480126",
+    "URL": "https://doi.org/10.1016/s0165-3806(02)00537-0",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "gaba_R24",
+    "type": "article-journal",
+    "title": "Neurotransmitters as food supplements: the effects of GABA on brain and behavior",
+    "author": [
+      {
+        "family": "Boonstra",
+        "given": "E."
+      },
+      {
+        "family": "de Kleijn",
+        "given": "R."
+      },
+      {
+        "family": "Colzato",
+        "given": "L. S."
+      },
+      {
+        "family": "Alkemade",
+        "given": "A."
+      },
+      {
+        "family": "Forstmann",
+        "given": "B. U."
+      },
+      {
+        "family": "Nieuwenhuis",
+        "given": "S."
+      }
+    ],
+    "container-title": "Frontiers in Psychology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "1520",
+    "DOI": "10.3389/fpsyg.2015.01520",
+    "PMID": "26500584",
+    "PMCID": "PMC4594160",
+    "URL": "https://doi.org/10.3389/fpsyg.2015.01520",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "gaba_R25",
+    "type": "article-journal",
+    "title": "Structure, function, and modulation of GABA(A) receptors",
+    "author": [
+      {
+        "family": "Sigel",
+        "given": "E."
+      },
+      {
+        "family": "Steinmann",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "287",
+    "page": "40224-40231",
+    "DOI": "10.1074/jbc.R112.386664",
+    "PMID": "23038269",
+    "PMCID": "PMC3504738",
+    "URL": "https://doi.org/10.1074/jbc.R112.386664",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "gaba_R26",
+    "type": "article-journal",
+    "title": "Mechanism of anion permeation through channels gated by glycine and gamma-aminobutyric acid in mouse cultured spinal neurones",
+    "author": [
+      {
+        "family": "Bormann",
+        "given": "J."
+      },
+      {
+        "family": "Hamill",
+        "given": "O. P."
+      },
+      {
+        "family": "Sakmann",
+        "given": "B."
+      }
+    ],
+    "container-title": "Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "385",
+    "page": "243-286",
+    "DOI": "10.1113/jphysiol.1987.sp016493",
+    "PMID": "2443667",
+    "PMCID": "PMC1192346",
+    "URL": "https://doi.org/10.1113/jphysiol.1987.sp016493",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "gaba_R27",
+    "type": "document",
+    "title": "JBC: The discovery of GABA in the brain",
+    "author": [
+      {
+        "family": "Spiering",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "ASBMB Today",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://www.asbmb.org/asbmb-today/science/jbc-the-discovery-of-gaba-in-the-brain",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "gaba_R28",
+    "type": "dataset",
+    "title": "KEGG DRUG D00058, gamma-Aminobutyric acid (JAN); KEGG COMPOUND C00334, 4-Aminobutanoate",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "URL": "https://www.kegg.jp/entry/D00058",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "gaba_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for GAMMA-AMINOBUTYRIC and AMINOBUTYRIC* (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:GAMMA-AMINOBUTYRIC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "gaba_R30",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for gamma-aminobutyric acid, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "gaba_R31",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for aminobutyric (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=aminobutyric",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "gaba_R32",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "gaba_R33",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "gaba_R34",
+    "type": "article-journal",
+    "title": "Insights and progress on the biosynthesis, metabolism, and physiological functions of gamma-aminobutyric acid (GABA): a review.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Q."
+      },
+      {
+        "family": "Zhu",
+        "given": "L."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "N."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Zhao",
+        "given": "Z."
+      },
+      {
+        "family": "Xiao",
+        "given": "D."
+      },
+      {
+        "family": "Tang",
+        "given": "T."
+      },
+      {
+        "family": "Bi",
+        "given": "C."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "G."
+      },
+      {
+        "family": "Li",
+        "given": "M."
+      },
+      {
+        "family": "Zhu",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Kong",
+        "given": "J."
+      }
+    ],
+    "container-title": "PeerJ",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "e18712",
+    "DOI": "10.7717/peerj.18712",
+    "PMID": "39703920",
+    "PMCID": "PMC11657192",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39703920/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "gaba_R35",
+    "type": "article-journal",
+    "title": "GABA(C) Receptors in the Vertebrate Retina. In: Kolb H, Fernandez E, Jones B, Nelson R, editors. Webvision: The Organization of the Retina and Visual System.",
+    "author": [
+      {
+        "family": "Qian",
+        "given": "H."
+      }
+    ],
+    "container-title": "University of Utah Health Sciences Center (NCBI Bookshelf)",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "PMID": "21413398",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21413398/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "gaba",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "gaba_R36",
+    "type": "article-journal",
+    "title": "Mechanism and effects of pulsatile GABA secretion from cytosolic pools in the human beta cell.",
+    "author": [
+      {
+        "family": "Menegaz",
+        "given": "D."
+      },
+      {
+        "family": "Hagan",
+        "given": "D. W."
+      },
+      {
+        "family": "Almaca",
+        "given": "J."
+      },
+      {
+        "family": "Cianciaruso",
+        "given": "C."
+      },
+      {
+        "family": "Rodriguez-Diaz",
+        "given": "R."
+      },
+      {
+        "family": "Molina",
+        "given": "J."
+      },
+      {
+        "family": "Dolan",
+        "given": "R. M."
+      },
+      {
+        "family": "Becker",
+        "given": "M. W."
+      },
+      {
+        "family": "Schwalie",
+        "given": "P. C."
+      },
+      {
+        "family": "Nano",
+        "given": "R."
+      },
+      {
+        "family": "Lebreton",
+        "given": "F."
+      },
+      {
+        "family": "Kang",
+        "given": "C."
+      },
+      {
+        "family": "Sah",
+        "given": "R."
+      },
+      {
+        "family": "Gaisano",
+        "given": "H. Y."
+      },
+      {
+        "family": "Berggren",
+        "given": "P. O."
+      },
+      {
+        "family": "Baekkeskov",
+        "given": "S."
+      },
+      {
+        "family": "Caicedo",
+        "given": "A."
+      },
+      {
+        "family": "Phelps",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Nature Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "1",
+    "page": "1110-1126",
+    "DOI": "10.1038/s42255-019-0135-7",
+    "PMID": "32432213",
+    "PMCID": "PMC7236889",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32432213/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "gaba_R37",
+    "type": "article-journal",
+    "title": "International Union of Pharmacology. LXX. Subtypes of gamma-aminobutyric acid(A) receptors: classification on the basis of subunit composition, pharmacology, and function. Update.",
+    "author": [
+      {
+        "family": "Olsen",
+        "given": "R. W."
+      },
+      {
+        "family": "Sieghart",
+        "given": "W."
+      }
+    ],
+    "container-title": "Pharmacological Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "243-60",
+    "DOI": "10.1124/pr.108.00505",
+    "PMID": "18790874",
+    "PMCID": "PMC2847512",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18790874/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "gaba",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "gaba_R38",
+    "type": "dataset",
+    "title": "UniProtKB entries P14867 (GBRA1_HUMAN), P62813 (GBRA1_RAT) and Q9UBS5 (GABR1_HUMAN), read November 2026.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt",
+    "URL": "https://rest.uniprot.org/uniprotkb/P14867.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba",
+      "referenceId": "R38"
+    }
+  }
+]

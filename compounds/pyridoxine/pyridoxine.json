@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "pyridoxine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 1054, Pyridoxine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1054",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "pyridoxine_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6019, Pyridoxine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6019",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "pyridoxine_R03",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:16709, pyridoxine",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16709",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "pyridoxine_R04",
+    "type": "dataset",
+    "title": "Chemical component UEG (4,5-bis(hydroxymethyl)-2-methyl-pyridin-3-ol), with related components PXL, PXM, PXP and PLP",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/UEG",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "pyridoxine_R05",
+    "type": "dataset",
+    "title": "PDB 8Z7T: SLC19A3-Pyridoxine outward structure",
+    "author": [
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Zhu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb8Z7T/pdb",
+    "URL": "https://www.rcsb.org/structure/8Z7T",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "pyridoxine_R06",
+    "type": "article-journal",
+    "title": "Substrate transport and drug interaction of human thiamine transporters SLC19A2/A3",
+    "author": [
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Zhu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "10924",
+    "DOI": "10.1038/s41467-024-55359-8",
+    "PMID": "39738067",
+    "PMCID": "PMC11686366",
+    "URL": "https://doi.org/10.1038/s41467-024-55359-8",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "pyridoxine_R07",
+    "type": "article-journal",
+    "title": "pH-dependent pyridoxine transport by SLC19A2 and SLC19A3: Implications for absorption in acidic microclimates",
+    "author": [
+      {
+        "family": "Yamashiro",
+        "given": "T."
+      },
+      {
+        "family": "Yasujima",
+        "given": "T."
+      },
+      {
+        "family": "Said",
+        "given": "H. M."
+      },
+      {
+        "family": "Yuasa",
+        "given": "H."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "16998-17008",
+    "DOI": "10.1074/jbc.RA120.013610",
+    "PMID": "33008889",
+    "PMCID": "PMC7863892",
+    "URL": "https://doi.org/10.1074/jbc.RA120.013610",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "pyridoxine_R08",
+    "type": "article-journal",
+    "title": "Identification of the amino acid residues involved in the species-dependent differences in the pyridoxine transport function of SLC19A3",
+    "author": [
+      {
+        "family": "Miyake",
+        "given": "K."
+      },
+      {
+        "family": "Yasujima",
+        "given": "T."
+      },
+      {
+        "family": "Takahashi",
+        "given": "S."
+      },
+      {
+        "family": "Yamashiro",
+        "given": "T."
+      },
+      {
+        "family": "Yuasa",
+        "given": "H."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "298",
+    "page": "102161",
+    "DOI": "10.1016/j.jbc.2022.102161",
+    "PMID": "35724964",
+    "PMCID": "PMC9293782",
+    "URL": "https://doi.org/10.1016/j.jbc.2022.102161",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "pyridoxine_R09",
+    "type": "article-journal",
+    "title": "Animal species differences in the pyridoxine transport function of SLC19A3: Absence of Slc19a3-mediated pyridoxine uptake in the rat small intestine",
+    "author": [
+      {
+        "family": "Yamashiro",
+        "given": "T."
+      },
+      {
+        "family": "Yasujima",
+        "given": "T."
+      },
+      {
+        "family": "Yuasa",
+        "given": "H."
+      }
+    ],
+    "container-title": "Drug Metab Pharmacokinet",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "100456",
+    "DOI": "10.1016/j.dmpk.2022.100456",
+    "PMID": "35512554",
+    "URL": "https://doi.org/10.1016/j.dmpk.2022.100456",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "pyridoxine_R10",
+    "type": "article-journal",
+    "title": "Disrupted in renal carcinoma 2 (DIRC2/SLC49A4) is an H(+)-driven lysosomal pyridoxine exporter",
+    "author": [
+      {
+        "family": "Akino",
+        "given": "S."
+      },
+      {
+        "family": "Yasujima",
+        "given": "T."
+      },
+      {
+        "family": "Yamashiro",
+        "given": "T."
+      },
+      {
+        "family": "Yuasa",
+        "given": "H."
+      }
+    ],
+    "container-title": "Life Sci Alliance",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "e202201629",
+    "DOI": "10.26508/lsa.202201629",
+    "PMID": "36456177",
+    "PMCID": "PMC9719028",
+    "URL": "https://doi.org/10.26508/lsa.202201629",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "pyridoxine_R11",
+    "type": "article-journal",
+    "title": "Crystal Structure of human pyridoxal kinase: structural basis of M(+) and M(2+) activation",
+    "author": [
+      {
+        "family": "Musayev",
+        "given": "F. N."
+      },
+      {
+        "family": "di Salvo",
+        "given": "M. L."
+      },
+      {
+        "family": "Ko",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "Protein Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "2184-94",
+    "DOI": "10.1110/ps.073022107",
+    "PMID": "17766369",
+    "PMCID": "PMC2204131",
+    "URL": "https://doi.org/10.1110/ps.073022107",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "pyridoxine_R12",
+    "type": "article-journal",
+    "title": "Crystal structures of human pyridoxal kinase in complex with the neurotoxins, ginkgotoxin and theophylline: insights into pyridoxal kinase inhibition",
+    "author": [
+      {
+        "family": "Gandhi",
+        "given": "A. K."
+      },
+      {
+        "family": "Desai",
+        "given": "J. V."
+      },
+      {
+        "family": "Ghatge",
+        "given": "M. S."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "e40954",
+    "DOI": "10.1371/journal.pone.0040954",
+    "PMID": "22879864",
+    "PMCID": "PMC3412620",
+    "URL": "https://doi.org/10.1371/journal.pone.0040954",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "pyridoxine_R13",
+    "type": "article-journal",
+    "title": "Crystal structure of pyridoxal kinase from the Escherichia coli pdxK gene: implications for the classification of pyridoxal kinases",
+    "author": [
+      {
+        "family": "Safo",
+        "given": "M. K."
+      },
+      {
+        "family": "Musayev",
+        "given": "F. N."
+      },
+      {
+        "family": "di Salvo",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "J Bacteriol",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "188",
+    "page": "4542-52",
+    "DOI": "10.1128/JB.00122-06",
+    "PMID": "16740960",
+    "PMCID": "PMC1482971",
+    "URL": "https://doi.org/10.1128/JB.00122-06",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "pyridoxine_R14",
+    "type": "article-journal",
+    "title": "Structural attributes and substrate specificity of pyridoxal kinase from Leishmania donovani",
+    "author": [
+      {
+        "family": "Are",
+        "given": "S."
+      },
+      {
+        "family": "Gatreddi",
+        "given": "S."
+      },
+      {
+        "family": "Jakkula",
+        "given": "P."
+      },
+      {
+        "family": "Qureshi",
+        "given": "I. A."
+      }
+    ],
+    "container-title": "Int J Biol Macromol",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "152",
+    "page": "812-827",
+    "DOI": "10.1016/j.ijbiomac.2020.02.257",
+    "PMID": "32105687",
+    "URL": "https://doi.org/10.1016/j.ijbiomac.2020.02.257",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "pyridoxine_R15",
+    "type": "article-journal",
+    "title": "A subfamily of bacterial ribokinases utilizes a hemithioacetal for pyridoxal phosphate salvage",
+    "author": [
+      {
+        "family": "Nodwell",
+        "given": "M. B."
+      },
+      {
+        "family": "Koch",
+        "given": "M. F."
+      },
+      {
+        "family": "Alte",
+        "given": "F."
+      }
+    ],
+    "container-title": "J Am Chem Soc",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "136",
+    "page": "4992-9",
+    "DOI": "10.1021/ja411785r",
+    "PMID": "24601602",
+    "URL": "https://doi.org/10.1021/ja411785r",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "pyridoxine_R16",
+    "type": "article-journal",
+    "title": "Functional and structural properties of pyridoxal reductase (PdxI) from Escherichia coli: a pivotal enzyme in the vitamin B6 salvage pathway",
+    "author": [
+      {
+        "family": "Tramonti",
+        "given": "A."
+      },
+      {
+        "family": "Donkor",
+        "given": "A. K."
+      },
+      {
+        "family": "Parroni",
+        "given": "A."
+      }
+    ],
+    "container-title": "FEBS J",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "290",
+    "page": "5628-5651",
+    "DOI": "10.1111/febs.16962",
+    "PMID": "37734924",
+    "PMCID": "PMC10872706",
+    "URL": "https://doi.org/10.1111/febs.16962",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "pyridoxine_R17",
+    "type": "article-journal",
+    "title": "Structure and properties of recombinant human pyridoxine 5'-phosphate oxidase",
+    "author": [
+      {
+        "family": "Musayev",
+        "given": "F. N."
+      },
+      {
+        "family": "Di Salvo",
+        "given": "M. L."
+      },
+      {
+        "family": "Ko",
+        "given": "T. P."
+      },
+      {
+        "family": "Schirch",
+        "given": "V."
+      },
+      {
+        "family": "Safo",
+        "given": "M. K."
+      }
+    ],
+    "container-title": "Protein Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1455-63",
+    "DOI": "10.1110/ps.0356203",
+    "PMID": "12824491",
+    "PMCID": "PMC2323923",
+    "URL": "https://doi.org/10.1110/ps.0356203",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "pyridoxine_R18",
+    "type": "article-journal",
+    "title": "Vitamin B6 biosynthesis: formation of pyridoxine 5'-phosphate from 4-(phosphohydroxy)-L-threonine and 1-deoxy-D-xylulose-5-phosphate by PdxA and PdxJ protein",
+    "author": [
+      {
+        "family": "Laber",
+        "given": "B."
+      },
+      {
+        "family": "Maurer",
+        "given": "W."
+      },
+      {
+        "family": "Scharf",
+        "given": "S."
+      },
+      {
+        "family": "Stepusin",
+        "given": "K."
+      },
+      {
+        "family": "Schmidt",
+        "given": "F. S."
+      }
+    ],
+    "container-title": "FEBS Lett",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "449",
+    "page": "45-8",
+    "DOI": "10.1016/s0014-5793(99)00393-2",
+    "PMID": "10225425",
+    "URL": "https://doi.org/10.1016/s0014-5793(99)00393-2",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "pyridoxine_R19",
+    "type": "article-journal",
+    "title": "Structural basis for the function of pyridoxine 5'-phosphate synthase",
+    "author": [
+      {
+        "family": "Franco",
+        "given": "M. G."
+      },
+      {
+        "family": "Laber",
+        "given": "B."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      },
+      {
+        "family": "Clausen",
+        "given": "T."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "245-53",
+    "DOI": "10.1016/s0969-2126(01)00584-6",
+    "PMID": "11286891",
+    "URL": "https://doi.org/10.1016/s0969-2126(01)00584-6",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "pyridoxine_R20",
+    "type": "article-journal",
+    "title": "Enzyme-ligand complexes of pyridoxine 5'-phosphate synthase: implications for substrate binding and catalysis",
+    "author": [
+      {
+        "family": "Garrido-Franco",
+        "given": "M."
+      },
+      {
+        "family": "Laber",
+        "given": "B."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      },
+      {
+        "family": "Clausen",
+        "given": "T."
+      }
+    ],
+    "container-title": "J Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "321",
+    "page": "601-12",
+    "DOI": "10.1016/s0022-2836(02)00695-2",
+    "PMID": "12206776",
+    "URL": "https://doi.org/10.1016/s0022-2836(02)00695-2",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "pyridoxine_R21",
+    "type": "article-journal",
+    "title": "Structure of a bacterial pyridoxal 5'-phosphate synthase complex",
+    "author": [
+      {
+        "family": "Strohmeier",
+        "given": "M."
+      },
+      {
+        "family": "Raschle",
+        "given": "T."
+      },
+      {
+        "family": "Mazurkiewicz",
+        "given": "J."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "19284-9",
+    "DOI": "10.1073/pnas.0604950103",
+    "PMID": "17159152",
+    "PMCID": "PMC1748218",
+    "URL": "https://doi.org/10.1073/pnas.0604950103",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "pyridoxine_R22",
+    "type": "article-journal",
+    "title": "A highly conserved sequence is a novel gene involved in de novo vitamin B6 biosynthesis",
+    "author": [
+      {
+        "family": "Ehrenshaft",
+        "given": "M."
+      },
+      {
+        "family": "Bilski",
+        "given": "P."
+      },
+      {
+        "family": "Li",
+        "given": "M. Y."
+      },
+      {
+        "family": "Chignell",
+        "given": "C. F."
+      },
+      {
+        "family": "Daub",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "96",
+    "page": "9374-8",
+    "DOI": "10.1073/pnas.96.16.9374",
+    "PMID": "10430950",
+    "PMCID": "PMC17790",
+    "URL": "https://doi.org/10.1073/pnas.96.16.9374",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "pyridoxine_R23",
+    "type": "article-journal",
+    "title": "Vitamin B6 (pyridoxine) and its derivatives are efficient singlet oxygen quenchers and potential fungal antioxidants",
+    "author": [
+      {
+        "family": "Bilski",
+        "given": "P."
+      },
+      {
+        "family": "Li",
+        "given": "M. Y."
+      },
+      {
+        "family": "Ehrenshaft",
+        "given": "M."
+      },
+      {
+        "family": "Daub",
+        "given": "M. E."
+      },
+      {
+        "family": "Chignell",
+        "given": "C. F."
+      }
+    ],
+    "container-title": "Photochem Photobiol",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "129-34",
+    "DOI": "10.1562/0031-8655(2000)071<0129:sipvbp>2.0.co;2",
+    "PMID": "10687384",
+    "URL": "https://doi.org/10.1562/0031-8655(2000)071<0129:sipvbp>2.0.co;2",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "pyridoxine_R24",
+    "type": "article-journal",
+    "title": "Characterization of endoperoxide and hydroperoxide intermediates in the reaction of pyridoxine with singlet oxygen",
+    "author": [
+      {
+        "family": "Ohta",
+        "given": "B. K."
+      },
+      {
+        "family": "Foote",
+        "given": "C. S."
+      }
+    ],
+    "container-title": "J Am Chem Soc",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "124",
+    "page": "12064-5",
+    "DOI": "10.1021/ja0205481",
+    "PMID": "12371824",
+    "URL": "https://doi.org/10.1021/ja0205481",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "pyridoxine_R25",
+    "type": "article-journal",
+    "title": "Purification, molecular cloning, and characterization of pyridoxine 4-oxidase from Microbacterium luteolum",
+    "author": [
+      {
+        "family": "Kaneda",
+        "given": "Y."
+      },
+      {
+        "family": "Ohnishi",
+        "given": "K."
+      },
+      {
+        "family": "Yagi",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biosci Biotechnol Biochem",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "1022-31",
+    "DOI": "10.1271/bbb.66.1022",
+    "PMID": "12092811",
+    "URL": "https://doi.org/10.1271/bbb.66.1022",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "pyridoxine_R26",
+    "type": "article-journal",
+    "title": "The nitrogen-fixing symbiotic bacterium Mesorhizobium loti has and expresses the gene encoding pyridoxine 4-oxidase involved in the degradation of vitamin B6",
+    "author": [
+      {
+        "family": "Yuan",
+        "given": "B."
+      },
+      {
+        "family": "Yoshikane",
+        "given": "Y."
+      },
+      {
+        "family": "Yokochi",
+        "given": "N."
+      },
+      {
+        "family": "Ohnishi",
+        "given": "K."
+      },
+      {
+        "family": "Yagi",
+        "given": "T."
+      }
+    ],
+    "container-title": "FEMS Microbiol Lett",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "234",
+    "page": "225-30",
+    "DOI": "10.1016/j.femsle.2004.03.031",
+    "PMID": "15135526",
+    "URL": "https://doi.org/10.1016/j.femsle.2004.03.031",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "pyridoxine_R27",
+    "type": "article-journal",
+    "title": "The vitamin B6 paradox: Supplementation with high concentrations of pyridoxine leads to decreased vitamin B6 function",
+    "author": [
+      {
+        "family": "Vrolijk",
+        "given": "M. F."
+      },
+      {
+        "family": "Opperhuizen",
+        "given": "A."
+      },
+      {
+        "family": "Jansen",
+        "given": "E. H. J. M."
+      }
+    ],
+    "container-title": "Toxicol In Vitro",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "206-212",
+    "DOI": "10.1016/j.tiv.2017.07.009",
+    "PMID": "28716455",
+    "URL": "https://doi.org/10.1016/j.tiv.2017.07.009",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "pyridoxine_R28",
+    "type": "article-journal",
+    "title": "The in vitro and crystallographic studies reveal the inhibitory potential of vitamin B(6) analogues against a serine protease trypsin",
+    "author": [
+      {
+        "family": "Akbar",
+        "given": "Z."
+      },
+      {
+        "family": "Shah",
+        "given": "N."
+      },
+      {
+        "family": "Mirza",
+        "given": "S."
+      },
+      {
+        "family": "Rasheed",
+        "given": "S."
+      },
+      {
+        "family": "Ahmad",
+        "given": "M. S."
+      }
+    ],
+    "container-title": "Int J Biol Macromol",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "308",
+    "page": "142433",
+    "DOI": "10.1016/j.ijbiomac.2025.142433",
+    "PMID": "40132700",
+    "URL": "https://doi.org/10.1016/j.ijbiomac.2025.142433",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "pyridoxine_R29",
+    "type": "article-journal",
+    "title": "Structural insights into the regulatory mechanism of the Pseudomonas aeruginosa YfiBNR system",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "M."
+      },
+      {
+        "family": "Yang",
+        "given": "X."
+      },
+      {
+        "family": "Yang",
+        "given": "X. A."
+      }
+    ],
+    "container-title": "Protein Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "403-16",
+    "DOI": "10.1007/s13238-016-0264-7",
+    "PMID": "27113583",
+    "PMCID": "PMC4887326",
+    "URL": "https://doi.org/10.1007/s13238-016-0264-7",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "pyridoxine_R30",
+    "type": "article-journal",
+    "title": "Neonatal epileptic encephalopathy caused by mutations in the PNPO gene encoding pyridox(am)ine 5'-phosphate oxidase",
+    "author": [
+      {
+        "family": "Mills",
+        "given": "P. B."
+      },
+      {
+        "family": "Surtees",
+        "given": "R. A."
+      },
+      {
+        "family": "Champion",
+        "given": "M. P."
+      }
+    ],
+    "container-title": "Hum Mol Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1077-86",
+    "DOI": "10.1093/hmg/ddi120",
+    "PMID": "15772097",
+    "URL": "https://doi.org/10.1093/hmg/ddi120",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "pyridoxine_R31",
+    "type": "article-journal",
+    "title": "Two independent routes of de novo vitamin B6 biosynthesis: not that different after all",
+    "author": [
+      {
+        "family": "Fitzpatrick",
+        "given": "T. B."
+      },
+      {
+        "family": "Amrhein",
+        "given": "N."
+      },
+      {
+        "family": "Kappes",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biochem J",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "407",
+    "page": "1-13",
+    "DOI": "10.1042/BJ20070765",
+    "PMID": "17822383",
+    "URL": "https://doi.org/10.1042/BJ20070765",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "pyridoxine_R32",
+    "type": "article-journal",
+    "title": "A history of the isolation and identification of vitamin B(6)",
+    "author": [
+      {
+        "family": "Rosenberg",
+        "given": "I. H."
+      }
+    ],
+    "container-title": "Ann Nutr Metab",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "236-8",
+    "DOI": "10.1159/000343113",
+    "PMID": "23183295",
+    "URL": "https://doi.org/10.1159/000343113",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "pyridoxine_R33",
+    "type": "dataset",
+    "title": "Global Substance Registration System: PYRIDOXINE, UNII KV2JZ1BI6Z",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/KV2JZ1BI6Z",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "pyridoxine_R34",
+    "type": "dataset",
+    "title": "ChEMBL compound report card CHEMBL1364, pyridoxine",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1364",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "pyridoxine_R35",
+    "type": "dataset",
+    "title": "KEGG DRUG D08454, pyridoxine",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D08454",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "pyridoxine_R36",
+    "type": "dataset",
+    "title": "Drugs@FDA: application ANDA 080618 (pyridoxine hydrochloride)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=080618",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "pyridoxine_R37",
+    "type": "report",
+    "title": "Prescribing information for pyridoxine hydrochloride under ANDA 080618 (DailyMed set id 946c8e50-08d0-755d-e053-2a95a90a84de)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=946c8e50-08d0-755d-e053-2a95a90a84de",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "pyridoxine_R38",
+    "type": "dataset",
+    "title": "Drugs@FDA: application NDA 021876 (doxylamine succinate and pyridoxine hydrochloride)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021876",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "pyridoxine_R39",
+    "type": "report",
+    "title": "Prescribing information for doxylamine succinate and pyridoxine hydrochloride (DailyMed set id 76d10d65-0279-4e86-8104-cade4343f839)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76d10d65-0279-4e86-8104-cade4343f839",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "pyridoxine_R40",
+    "type": "report",
+    "title": "21 CFR 184.1676 Pyridoxine hydrochloride (direct food substances affirmed as generally recognized as safe)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations, Title 21",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184/subpart-B/section-184.1676",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "pyridoxine_R41",
+    "type": "dataset",
+    "title": "Drug Product Database: pyridoxine hydrochloride, DIN 02245215 (status: marketed)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=69230",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "pyridoxine_R42",
+    "type": "dataset",
+    "title": "Drug Product Database: doxylamine succinate and pyridoxine hydrochloride, DIN 00609129 (status: marketed)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=5509",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "pyridoxine_R43",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "pyridoxine_R44",
+    "type": "dataset",
+    "title": "Pyridoxine, ChemSpider record 1025",
+    "author": [
+      {
+        "literal": "ChemSpider"
+      }
+    ],
+    "container-title": "ChemSpider, Royal Society of Chemistry",
+    "URL": "https://www.chemspider.com/Chemical-Structure.1025.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "pyridoxine_R45",
+    "type": "dataset",
+    "title": "Experimental Properties, Compound Summaries CID 1054 (pyridoxine) and CID 6019 (pyridoxine hydrochloride)",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1054#section=Experimental-Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pyridoxine",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "pyridoxine_R46",
+    "type": "report",
+    "title": "Pyridoxine, WHO Model List of Essential Medicines, vitamins and minerals section",
+    "author": [
+      {
+        "literal": "World Health Organization"
+      }
+    ],
+    "container-title": "Electronic Essential Medicines List, World Health Organization",
+    "URL": "https://list.essentialmeds.org/medicines/265",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pyridoxine",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "pyridoxine_R47",
+    "type": "article-journal",
+    "title": "Sensory neuropathy from pyridoxine abuse. A new megavitamin syndrome",
+    "author": [
+      {
+        "family": "Schaumburg",
+        "given": "H."
+      },
+      {
+        "family": "Kaplan",
+        "given": "J."
+      },
+      {
+        "family": "Windebank",
+        "given": "A."
+      },
+      {
+        "family": "Vick",
+        "given": "N."
+      },
+      {
+        "family": "Rasmus",
+        "given": "S."
+      },
+      {
+        "family": "Pleasure",
+        "given": "D."
+      },
+      {
+        "family": "Brown",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "The New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "309",
+    "page": "445-448",
+    "DOI": "10.1056/NEJM198308253090801",
+    "PMID": "6308447",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6308447/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "pyridoxine_R48",
+    "type": "report",
+    "title": "Scientific opinion on the tolerable upper intake level for vitamin B6",
+    "author": [
+      {
+        "literal": "EFSA Panel on Nutrition, Novel Foods and Food Allergens"
+      }
+    ],
+    "container-title": "EFSA Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "e08006",
+    "DOI": "10.2903/j.efsa.2023.8006",
+    "PMID": "37207271",
+    "PMCID": "PMC10189633",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37207271/",
+    "note": "Source type: regulatory-document. Access: abstract-only.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "pyridoxine_R49",
+    "type": "article-journal",
+    "title": "Intestinal brush border membrane catalyzes hydrolysis of pyridoxine-5'-beta-D-glucoside and exhibits parallel developmental changes of hydrolytic activities toward pyridoxine-5'-beta-D-glucoside and lactose in rats",
+    "author": [
+      {
+        "family": "Armada",
+        "given": "L. J."
+      },
+      {
+        "family": "Mackey",
+        "given": "A. D."
+      },
+      {
+        "literal": "Gregory JF 3rd"
+      }
+    ],
+    "container-title": "The Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "132",
+    "page": "2695-2699",
+    "DOI": "10.1093/jn/132.9.2695",
+    "PMID": "12221231",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12221231/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R49"
+    }
+  },
+  {
+    "id": "pyridoxine_R50",
+    "type": "article-journal",
+    "title": "Pyridoxine-5'-beta-D-glucoside exhibits incomplete bioavailability as a source of vitamin B-6 and partially inhibits the utilization of co-ingested pyridoxine in humans",
+    "author": [
+      {
+        "family": "Nakano",
+        "given": "H."
+      },
+      {
+        "family": "McMahon",
+        "given": "L. G."
+      },
+      {
+        "literal": "Gregory JF 3rd"
+      }
+    ],
+    "container-title": "The Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "127",
+    "page": "1508-1513",
+    "DOI": "10.1093/jn/127.8.1508",
+    "PMID": "9237945",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9237945/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pyridoxine",
+      "referenceId": "R50"
+    }
+  }
+]

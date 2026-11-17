@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "ahk-cu_pyo2007",
+    "type": "article-journal",
+    "title": "The effect of tripeptide-copper complex on human hair growth in vitro.",
+    "author": [
+      {
+        "family": "Pyo",
+        "given": "H. K."
+      },
+      {
+        "family": "Yoo",
+        "given": "H. G."
+      },
+      {
+        "family": "Won",
+        "given": "C. H."
+      },
+      {
+        "family": "Lee",
+        "given": "S. H."
+      },
+      {
+        "family": "Kang",
+        "given": "Y. J."
+      },
+      {
+        "family": "Eun",
+        "given": "H. C."
+      },
+      {
+        "family": "Cho",
+        "given": "K. H."
+      },
+      {
+        "family": "Kim",
+        "given": "K. H."
+      }
+    ],
+    "container-title": "Arch Pharm Res",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "834-839",
+    "DOI": "10.1007/BF02978833",
+    "PMID": "17703734",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17703734/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "pyo2007"
+    }
+  },
+  {
+    "id": "ahk-cu_jung2018",
+    "type": "article-journal",
+    "title": "Vitamin C-linker-conjugated tripeptide AHK stimulates BMP-2-induced osteogenic differentiation of mouse myoblast C2C12 cells.",
+    "author": [
+      {
+        "family": "Jung",
+        "given": "J. I."
+      },
+      {
+        "family": "Park",
+        "given": "K. Y."
+      },
+      {
+        "family": "Lee",
+        "given": "Y."
+      },
+      {
+        "family": "Park",
+        "given": "M."
+      },
+      {
+        "family": "Kim",
+        "given": "J."
+      }
+    ],
+    "container-title": "Differentiation",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "1-7",
+    "DOI": "10.1016/j.diff.2018.03.001",
+    "PMID": "29567599",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29567599/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "jung2018"
+    }
+  },
+  {
+    "id": "ahk-cu_pat-us5550183",
+    "type": "patent",
+    "title": "Metal-peptide compositions and methods for stimulating hair growth",
+    "author": [
+      {
+        "literal": "Pickart LR (inventor); ProCyte Corporation (assignee)"
+      }
+    ],
+    "container-title": "US Patent 5,550,183",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/US5550183",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "pat-us5550183"
+    }
+  },
+  {
+    "id": "ahk-cu_gonzalez2018",
+    "type": "article-journal",
+    "title": "N-Terminal Cu-Binding Motifs (Xxx-Zzz-His, Xxx-His) and Their Derivatives: Chemistry, Biology and Medicinal Applications.",
+    "author": [
+      {
+        "family": "Gonzalez",
+        "given": "P."
+      },
+      {
+        "family": "Bossak",
+        "given": "K."
+      },
+      {
+        "family": "Stefaniak",
+        "given": "E."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Raibaut",
+        "given": "L."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "8029-8041",
+    "DOI": "10.1002/chem.201705398",
+    "PMID": "29336493",
+    "PMCID": "PMC6152890",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29336493/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "gonzalez2018"
+    }
+  },
+  {
+    "id": "ahk-cu_gonzalez2017",
+    "type": "article-journal",
+    "title": "Cu(II) Binding to the Peptide Ala-His-His, a Chimera of the Canonical Cu(II)-Binding Motifs Xxx-His and Xxx-Zzz-His.",
+    "author": [
+      {
+        "family": "Gonzalez",
+        "given": "P."
+      },
+      {
+        "family": "Vileno",
+        "given": "B."
+      },
+      {
+        "family": "Bossak",
+        "given": "K."
+      },
+      {
+        "family": "El Khoury",
+        "given": "Y."
+      },
+      {
+        "family": "Hellwig",
+        "given": "P."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "14870-14879",
+    "DOI": "10.1021/acs.inorgchem.7b01996",
+    "PMID": "29190078",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29190078/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "gonzalez2017"
+    }
+  },
+  {
+    "id": "ahk-cu_gonzalez2019",
+    "type": "article-journal",
+    "title": "Triggering Cu-coordination change in Cu(ii)-Ala-His-His by external ligands.",
+    "author": [
+      {
+        "family": "Gonzalez",
+        "given": "P."
+      },
+      {
+        "family": "Bossak-Ahmad",
+        "given": "K."
+      },
+      {
+        "family": "Vileno",
+        "given": "B."
+      },
+      {
+        "family": "Wezynfeld",
+        "given": "N. E."
+      },
+      {
+        "family": "El Khoury",
+        "given": "Y."
+      },
+      {
+        "family": "Hellwig",
+        "given": "P."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "Chem Commun (Camb)",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "8110-8113",
+    "DOI": "10.1039/c9cc03174j",
+    "PMID": "31233054",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31233054/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "gonzalez2019"
+    }
+  },
+  {
+    "id": "ahk-cu_bouraguba2020",
+    "type": "article-journal",
+    "title": "Copper-binding motifs Xxx-His or Xxx-Zzz-His (ATCUN) linked to an antimicrobial peptide: Cu-binding, antimicrobial activity and ROS production.",
+    "author": [
+      {
+        "family": "Bouraguba",
+        "given": "M."
+      },
+      {
+        "family": "Glattard",
+        "given": "E."
+      },
+      {
+        "family": "Naudé",
+        "given": "M."
+      },
+      {
+        "family": "Pelletier",
+        "given": "R."
+      },
+      {
+        "family": "Aisenbrey",
+        "given": "C."
+      },
+      {
+        "family": "Bechinger",
+        "given": "B."
+      },
+      {
+        "family": "Raibaut",
+        "given": "L."
+      },
+      {
+        "family": "Lebrun",
+        "given": "V."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "J Inorg Biochem",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "213",
+    "page": "111255",
+    "DOI": "10.1016/j.jinorgbio.2020.111255",
+    "PMID": "32980641",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32980641/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "bouraguba2020"
+    }
+  },
+  {
+    "id": "ahk-cu_conato2001",
+    "type": "article-journal",
+    "title": "Copper complexes of glycyl-histidyl-lysine and two of its synthetic analogues: chemical behaviour and biological activity.",
+    "author": [
+      {
+        "family": "Conato",
+        "given": "C."
+      },
+      {
+        "family": "Gavioli",
+        "given": "R."
+      },
+      {
+        "family": "Guerrini",
+        "given": "R."
+      },
+      {
+        "family": "Kozlowski",
+        "given": "H."
+      },
+      {
+        "family": "Mlynarz",
+        "given": "P."
+      },
+      {
+        "family": "Pasti",
+        "given": "C."
+      },
+      {
+        "family": "Pulidori",
+        "given": "F."
+      },
+      {
+        "family": "Remelli",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochim Biophys Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "1526",
+    "page": "199-210",
+    "DOI": "10.1016/s0304-4165(01)00127-1",
+    "PMID": "11325542",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11325542/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "conato2001"
+    }
+  },
+  {
+    "id": "ahk-cu_pickart1980",
+    "type": "article-journal",
+    "title": "Growth-modulating plasma tripeptide may function by facilitating copper uptake into cells.",
+    "author": [
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Freedman",
+        "given": "J. H."
+      },
+      {
+        "family": "Loker",
+        "given": "W. J."
+      },
+      {
+        "family": "Peisach",
+        "given": "J."
+      },
+      {
+        "family": "Perkins",
+        "given": "C. M."
+      },
+      {
+        "family": "Stenkamp",
+        "given": "R. E."
+      },
+      {
+        "family": "Weinstein",
+        "given": "B."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "288",
+    "page": "715-717",
+    "DOI": "10.1038/288715a0",
+    "PMID": "7453802",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7453802/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "pickart1980"
+    }
+  },
+  {
+    "id": "ahk-cu_freedman1982",
+    "type": "article-journal",
+    "title": "Structure of the Glycyl-L-histidyl-L-lysine--copper(II) complex in solution.",
+    "author": [
+      {
+        "family": "Freedman",
+        "given": "J. H."
+      },
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Weinstein",
+        "given": "B."
+      },
+      {
+        "family": "Mims",
+        "given": "W. B."
+      },
+      {
+        "family": "Peisach",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "4540-4544",
+    "DOI": "10.1021/bi00262a004",
+    "PMID": "6291585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6291585/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "freedman1982"
+    }
+  },
+  {
+    "id": "ahk-cu_hureau2011",
+    "type": "article-journal",
+    "title": "X-ray and solution structures of Cu(II) GHK and Cu(II) DAHK complexes: influence on their redox properties.",
+    "author": [
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Eury",
+        "given": "H."
+      },
+      {
+        "family": "Guillot",
+        "given": "R."
+      },
+      {
+        "family": "Bijani",
+        "given": "C."
+      },
+      {
+        "family": "Sayen",
+        "given": "S."
+      },
+      {
+        "family": "Solari",
+        "given": "P. L."
+      },
+      {
+        "family": "Guillon",
+        "given": "E."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      },
+      {
+        "family": "Dorlet",
+        "given": "P."
+      }
+    ],
+    "container-title": "Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "10151-10160",
+    "DOI": "10.1002/chem.201100751",
+    "PMID": "21780203",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21780203/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "hureau2011"
+    }
+  },
+  {
+    "id": "ahk-cu_trapaidze2012",
+    "type": "article-journal",
+    "title": "Thermodynamic study of Cu2+ binding to the DAHK and GHK peptides by isothermal titration calorimetry (ITC) with the weaker competitor glycine.",
+    "author": [
+      {
+        "family": "Trapaidze",
+        "given": "A."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Winterhalter",
+        "given": "M."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "J Biol Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "37-47",
+    "DOI": "10.1007/s00775-011-0824-5",
+    "PMID": "21898044",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21898044/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "trapaidze2012"
+    }
+  },
+  {
+    "id": "ahk-cu_lau1981",
+    "type": "article-journal",
+    "title": "The interaction of copper(II) and glycyl-L-histidyl-L-lysine, a growth-modulating tripeptide from plasma.",
+    "author": [
+      {
+        "family": "Lau",
+        "given": "S. J."
+      },
+      {
+        "family": "Sarkar",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biochem J",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "199",
+    "page": "649-656",
+    "DOI": "10.1042/bj1990649",
+    "PMID": "7340824",
+    "PMCID": "PMC1163421",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7340824/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "lau1981"
+    }
+  },
+  {
+    "id": "ahk-cu_bossak2020",
+    "type": "article-journal",
+    "title": "Ternary Cu(II) Complex with GHK Peptide and Cis-Urocanic Acid as a Potential Physiologically Functional Copper Chelate.",
+    "author": [
+      {
+        "family": "Bossak-Ahmad",
+        "given": "K."
+      },
+      {
+        "family": "Wiśniewska",
+        "given": "M. D."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Drew",
+        "given": "S. C."
+      },
+      {
+        "family": "Frączyk",
+        "given": "T."
+      }
+    ],
+    "container-title": "Int J Mol Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "6190",
+    "DOI": "10.3390/ijms21176190",
+    "PMID": "32867146",
+    "PMCID": "PMC7503498",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32867146/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "bossak2020"
+    }
+  },
+  {
+    "id": "ahk-cu_bossak2021",
+    "type": "article-journal",
+    "title": "Ternary Cu(2+) Complexes of Human Serum Albumin and Glycyl-l-histidyl-l-lysine.",
+    "author": [
+      {
+        "family": "Bossak-Ahmad",
+        "given": "K."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Frączyk",
+        "given": "T."
+      },
+      {
+        "family": "Drew",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "16927-16931",
+    "DOI": "10.1021/acs.inorgchem.1c03084",
+    "PMID": "34730942",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34730942/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "bossak2021"
+    }
+  },
+  {
+    "id": "ahk-cu_fraczyk2021",
+    "type": "article-journal",
+    "title": "Cu(II)-Binding N-Terminal Sequences of Human Proteins.",
+    "author": [
+      {
+        "family": "Frączyk",
+        "given": "T."
+      }
+    ],
+    "container-title": "Chem Biodivers",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "e2100043",
+    "DOI": "10.1002/cbdv.202100043",
+    "PMID": "33617675",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33617675/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "fraczyk2021"
+    }
+  },
+  {
+    "id": "ahk-cu_fan2026",
+    "type": "article-journal",
+    "title": "Overview of Short Peptides for Hair Loss.",
+    "author": [
+      {
+        "family": "Fan",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "Q."
+      },
+      {
+        "family": "Ou",
+        "given": "W. Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Sun",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "T."
+      },
+      {
+        "family": "Leung",
+        "given": "O. Y."
+      },
+      {
+        "family": "Iu",
+        "given": "H. C."
+      },
+      {
+        "family": "Shi",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biomedicines",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "864",
+    "DOI": "10.3390/biomedicines14040864",
+    "PMID": "42072405",
+    "PMCID": "PMC13113319",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42072405/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "fan2026"
+    }
+  },
+  {
+    "id": "ahk-cu_db-pubchem-ahk",
+    "type": "dataset",
+    "title": "PubChem Compound record for L-alanyl-L-histidyl-L-lysine (CID 7408502)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/7408502",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-pubchem-ahk"
+    }
+  },
+  {
+    "id": "ahk-cu_db-pubchem-ahk-cu",
+    "type": "dataset",
+    "title": "PubChem Compound record for AHK-Cu, [L-alanyl-N-L-histidyl-N,N3-L-lysinato(2-)]copper monohydrochloride (CID 168431292)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/168431292",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-pubchem-ahk-cu"
+    }
+  },
+  {
+    "id": "ahk-cu_db-gsrs-ahk",
+    "type": "dataset",
+    "title": "ALANYLHISTIDYLLYSINE (UNII 1AVY5QO8WR)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/1AVY5QO8WR",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-gsrs-ahk"
+    }
+  },
+  {
+    "id": "ahk-cu_db-drugsfda",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-drugsfda"
+    }
+  },
+  {
+    "id": "ahk-cu_db-ema-medicines",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-ema-medicines"
+    }
+  },
+  {
+    "id": "ahk-cu_db-dpd",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-dpd"
+    }
+  },
+  {
+    "id": "ahk-cu_cat-cayman-45777",
+    "type": "document",
+    "title": "Copper Tripeptide-3 (hydrochloride), Item No. 45777: product record for [L-alanyl-kN-L-histidyl-kN,kN3-L-lysinato(2-)]-copper, dihydrochloride",
+    "author": [
+      {
+        "literal": "Cayman Chemical"
+      }
+    ],
+    "container-title": "Cayman Chemical product records",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.caymanchem.com/product/45777/copper-tripeptide-3-hydrochloride",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "cat-cayman-45777"
+    }
+  },
+  {
+    "id": "ahk-cu_jeong2021",
+    "type": "article-journal",
+    "title": "Synthesis and biological evaluation of dimeric peptide derivatives as proliferation-stimulating agents in human follicle dermal papilla cells",
+    "author": [
+      {
+        "family": "Jeong",
+        "given": "J."
+      },
+      {
+        "family": "Park",
+        "given": "K. Y."
+      },
+      {
+        "family": "Kim",
+        "given": "J."
+      }
+    ],
+    "container-title": "Bull Korean Chem Soc",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "1435-1439",
+    "DOI": "10.1002/bkcs.12395",
+    "URL": "https://doi.org/10.1002/bkcs.12395",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ahk-cu",
+      "referenceId": "jeong2021"
+    }
+  },
+  {
+    "id": "ahk-cu_cat-cayman-45938",
+    "type": "document",
+    "title": "L-alanyl-L-histidyl-L-lysine (trifluoroacetate salt), Item No. 45938: product record for the copper-free tripeptide",
+    "author": [
+      {
+        "literal": "Cayman Chemical"
+      }
+    ],
+    "container-title": "Cayman Chemical product records",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.caymanchem.com/product/45938",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "cat-cayman-45938"
+    }
+  },
+  {
+    "id": "ahk-cu_db-gsrs-prezatide-copper",
+    "type": "dataset",
+    "title": "PREZATIDE COPPER (UNII 6BJQ43T1I9)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/6BJQ43T1I9",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ahk-cu",
+      "referenceId": "db-gsrs-prezatide-copper"
+    }
+  },
+  {
+    "id": "ahk-cu_reg-fda-bulks-category2",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "reg-fda-bulks-category2"
+    }
+  },
+  {
+    "id": "ahk-cu_reg-wada-2026",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ahk-cu",
+      "referenceId": "reg-wada-2026"
+    }
+  }
+]

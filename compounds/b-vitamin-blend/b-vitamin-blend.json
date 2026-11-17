@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "b-vitamin-blend_R01",
+    "type": "article-journal",
+    "title": "Effect of riboflavin on the photolysis of folic acid in aqueous solution.",
+    "author": [
+      {
+        "family": "Akhtar",
+        "given": "M. J."
+      },
+      {
+        "family": "Khan",
+        "given": "M. A."
+      },
+      {
+        "family": "Ahmad",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical and biomedical analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "1039-44",
+    "DOI": "10.1016/s0731-7085(00)00383-6",
+    "PMID": "11095306",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11095306/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R02",
+    "type": "article-journal",
+    "title": "High performance liquid chromatographic determination of folic acid and its photodegradation products in the presence of riboflavin.",
+    "author": [
+      {
+        "family": "Akhtar",
+        "given": "M. J."
+      },
+      {
+        "family": "Khan",
+        "given": "M. A."
+      },
+      {
+        "family": "Ahmad",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical and biomedical analysis",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "95-9",
+    "DOI": "10.1016/s0731-7085(96)02028-6",
+    "PMID": "9447556",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9447556/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R03",
+    "type": "article-journal",
+    "title": "Photodegradation of folate sensitized by riboflavin.",
+    "author": [
+      {
+        "family": "Scurachio",
+        "given": "R. S."
+      },
+      {
+        "family": "Skibsted",
+        "given": "L. H."
+      },
+      {
+        "family": "Metzker",
+        "given": "G."
+      },
+      {
+        "family": "Cardoso",
+        "given": "D. R."
+      }
+    ],
+    "container-title": "Photochemistry and photobiology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "840-5",
+    "DOI": "10.1111/j.1751-1097.2011.00916.x",
+    "PMID": "21375537",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21375537/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R04",
+    "type": "article-journal",
+    "title": "Stability of hydrophilic vitamins mixtures in the presence of electrolytes and trace elements for parenteral nutrition: a nuclear magnetic resonance spectroscopy investigation.",
+    "author": [
+      {
+        "family": "Uccello-Barretta",
+        "given": "G."
+      },
+      {
+        "family": "Balzano",
+        "given": "F."
+      },
+      {
+        "family": "Aiello",
+        "given": "F."
+      },
+      {
+        "family": "Falugiani",
+        "given": "N."
+      },
+      {
+        "family": "Desideri",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical and biomedical analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "107",
+    "page": "7-10",
+    "DOI": "10.1016/j.jpba.2014.12.008",
+    "PMID": "25560848",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25560848/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R05",
+    "type": "article-journal",
+    "title": "Stability of folic acid in 25% dextrose, 3.5% amino acids, and multivitamin solution.",
+    "author": [
+      {
+        "family": "Louie",
+        "given": "N."
+      },
+      {
+        "family": "Stennett",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "JPEN. Journal of parenteral and enteral nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "421-6",
+    "DOI": "10.1177/0148607184008004421",
+    "PMID": "6540318",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6540318/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R07",
+    "type": "article-journal",
+    "title": "Effect of pH and concentration on the chemical stability and reaction kinetics of thiamine mononitrate and thiamine chloride hydrochloride in solution.",
+    "author": [
+      {
+        "family": "Voelker",
+        "given": "A. L."
+      },
+      {
+        "family": "Taylor",
+        "given": "L. S."
+      },
+      {
+        "family": "Mauer",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "BMC chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "47",
+    "DOI": "10.1186/s13065-021-00773-y",
+    "PMID": "34384471",
+    "PMCID": "PMC8362232",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34384471/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R08",
+    "type": "article-journal",
+    "title": "Chemical stability and reaction kinetics of two thiamine salts (thiamine mononitrate and thiamine chloride hydrochloride) in solution.",
+    "author": [
+      {
+        "family": "Voelker",
+        "given": "A. L."
+      },
+      {
+        "family": "Miller",
+        "given": "J."
+      },
+      {
+        "family": "Running",
+        "given": "C. A."
+      },
+      {
+        "family": "Taylor",
+        "given": "L. S."
+      },
+      {
+        "family": "Mauer",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "Food research international (Ottawa, Ont.)",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "112",
+    "page": "443-456",
+    "DOI": "10.1016/j.foodres.2018.06.056",
+    "PMID": "30131156",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30131156/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R09",
+    "type": "article-journal",
+    "title": "Hydrotropic Solubilization of Sparingly Soluble Riboflavin Drug Molecule in Aqueous Nicotinamide Solution.",
+    "author": [
+      {
+        "family": "Das",
+        "given": "S."
+      },
+      {
+        "family": "Paul",
+        "given": "S."
+      }
+    ],
+    "container-title": "The journal of physical chemistry. B",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "121",
+    "page": "8774-8785",
+    "DOI": "10.1021/acs.jpcb.7b05774",
+    "PMID": "28825492",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28825492/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R10",
+    "type": "article-journal",
+    "title": "Effect of nicotinamide and urea on the solubility of riboflavin in various solvents.",
+    "author": [
+      {
+        "family": "Coffman",
+        "given": "R. E."
+      },
+      {
+        "family": "Kildsig",
+        "given": "D. O."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "85",
+    "page": "951-4",
+    "DOI": "10.1021/js960012b",
+    "PMID": "8877885",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8877885/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R11",
+    "type": "article-journal",
+    "title": "Effect of a mixture of caffeine and nicotinamide on the solubility of vitamin (B2) in aqueous solution.",
+    "author": [
+      {
+        "family": "Evstigneev",
+        "given": "M. P."
+      },
+      {
+        "family": "Evstigneev",
+        "given": "V. P."
+      },
+      {
+        "family": "Santiago",
+        "given": "A. A."
+      },
+      {
+        "family": "Davies",
+        "given": "D. B."
+      }
+    ],
+    "container-title": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "59-66",
+    "DOI": "10.1016/j.ejps.2005.12.010",
+    "PMID": "16483751",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16483751/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R12",
+    "type": "article-journal",
+    "title": "Effect of Nicotinamide on the Photolysis of Riboflavin in Aqueous Solution.",
+    "author": [
+      {
+        "family": "Ahmad",
+        "given": "I."
+      },
+      {
+        "family": "Ahmed",
+        "given": "S."
+      },
+      {
+        "family": "Sheraz",
+        "given": "M. A."
+      },
+      {
+        "family": "Anwar",
+        "given": "Z."
+      },
+      {
+        "family": "Qadeer",
+        "given": "K."
+      },
+      {
+        "family": "Noor",
+        "given": "A."
+      },
+      {
+        "family": "Evstigneev",
+        "given": "M. P."
+      }
+    ],
+    "container-title": "Scientia pharmaceutica",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "289-303",
+    "DOI": "10.3797/scipharm.1507-04",
+    "PMID": "27222605",
+    "PMCID": "PMC4871182",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27222605/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R13",
+    "type": "article-journal",
+    "title": "Development of a validated HPLC method for the determination of B-complex vitamins in pharmaceuticals and biological fluids after solid phase extraction.",
+    "author": [
+      {
+        "family": "Chatzimichalakis",
+        "given": "P. F."
+      },
+      {
+        "family": "Samanidou",
+        "given": "V. F."
+      },
+      {
+        "family": "Verpoorte",
+        "given": "R."
+      },
+      {
+        "family": "Papadoyannis",
+        "given": "I. N."
+      }
+    ],
+    "container-title": "Journal of separation science",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "1181-8",
+    "DOI": "10.1002/jssc.200401858",
+    "PMID": "15537074",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15537074/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R14",
+    "type": "article-journal",
+    "title": "Analysis of water-soluble vitamins in total parenteral nutrition solution by high pressure liquid chromatography.",
+    "author": [
+      {
+        "family": "van der Horst",
+        "given": "A."
+      },
+      {
+        "family": "Martens",
+        "given": "H. J."
+      },
+      {
+        "family": "de Goede",
+        "given": "P. N."
+      }
+    ],
+    "container-title": "Pharmaceutisch weekblad. Scientific edition",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "169-74",
+    "DOI": "10.1007/BF01959466",
+    "PMID": "2531857",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2531857/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R15",
+    "type": "article-journal",
+    "title": "Simultaneous determination of water-soluble vitamins in beverages and dietary supplements by LC-MS/MS.",
+    "author": [
+      {
+        "family": "Kakitani",
+        "given": "A."
+      },
+      {
+        "family": "Inoue",
+        "given": "T."
+      },
+      {
+        "family": "Matsumoto",
+        "given": "K."
+      },
+      {
+        "family": "Watanabe",
+        "given": "J."
+      },
+      {
+        "family": "Nagatomi",
+        "given": "Y."
+      },
+      {
+        "family": "Mochizuki",
+        "given": "N."
+      }
+    ],
+    "container-title": "Food additives & contaminants. Part A, Chemistry, analysis, control, exposure & risk assessment",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1939-48",
+    "DOI": "10.1080/19440049.2014.977965",
+    "PMID": "25325190",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25325190/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R16",
+    "type": "article-journal",
+    "title": "Single-laboratory validation of a high-performance liquid chromatographic-diode array detector-fluorescence detector/mass spectrometric method for simultaneous determination of water-soluble vitamins in multivitamin dietary tablets.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "P."
+      },
+      {
+        "family": "Atkinson",
+        "given": "R."
+      },
+      {
+        "family": "Wolf",
+        "given": "W. R."
+      }
+    ],
+    "container-title": "Journal of AOAC International",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "680-7",
+    "PMID": "19485230",
+    "PMCID": "PMC4159756",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19485230/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R17",
+    "type": "article-journal",
+    "title": "Lipid peroxide and hydrogen peroxide formation in parenteral nutrition solutions containing multivitamins.",
+    "author": [
+      {
+        "family": "Silvers",
+        "given": "K. M."
+      },
+      {
+        "family": "Darlow",
+        "given": "B. A."
+      },
+      {
+        "family": "Winterbourn",
+        "given": "C. C."
+      }
+    ],
+    "container-title": "JPEN. Journal of parenteral and enteral nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "14-7",
+    "DOI": "10.1177/014860710102500114",
+    "PMID": "11190984",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11190984/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R18",
+    "type": "article-journal",
+    "title": "Hydrotropic solubilization--mechanistic studies.",
+    "author": [
+      {
+        "family": "Coffman",
+        "given": "R. E."
+      },
+      {
+        "family": "Kildsig",
+        "given": "D. O."
+      }
+    ],
+    "container-title": "Pharmaceutical research",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1460-3",
+    "DOI": "10.1023/a:1016011125302",
+    "PMID": "8899835",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8899835/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R19",
+    "type": "dataset",
+    "title": "Folic Acid (PubChem CID 135398658)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/135398658",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R20",
+    "type": "dataset",
+    "title": "Riboflavin (PubChem CID 493570)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/493570",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R21",
+    "type": "dataset",
+    "title": "Pantothenic Acid (PubChem CID 6613)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6613",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R22",
+    "type": "dataset",
+    "title": "Biotin (PubChem CID 171548)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/171548",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R23",
+    "type": "dataset",
+    "title": "Thiamine Hydrochloride (PubChem CID 6202)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6202",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R24",
+    "type": "dataset",
+    "title": "Choline Chloride (PubChem CID 6209); Choline (CID 305)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6209",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R25",
+    "type": "dataset",
+    "title": "Nicotinamide (PubChem CID 936)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R26",
+    "type": "dataset",
+    "title": "Nicotinic Acid (PubChem CID 938)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/938",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R27",
+    "type": "dataset",
+    "title": "An inositol (PubChem CID 892)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/892",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R28",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R29",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R30",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R31",
+    "type": "report",
+    "title": "Questions and Answers on Dietary Supplements",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R33",
+    "type": "article-journal",
+    "title": "A comprehensive approach for the simultaneous analysis of all main water-soluble vitamins in multivitamin preparations by a stability-indicating HPLC-DAD method.",
+    "author": [
+      {
+        "literal": "Temova Rakuša Ž"
+      },
+      {
+        "family": "Grobin",
+        "given": "A."
+      },
+      {
+        "family": "Roškar",
+        "given": "R."
+      }
+    ],
+    "container-title": "Food Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "337",
+    "page": "127768",
+    "DOI": "10.1016/j.foodchem.2020.127768",
+    "PMID": "32889326",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32889326/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R34",
+    "type": "article-journal",
+    "title": "Content and stability of B complex vitamins in commercial cosmetic products.",
+    "author": [
+      {
+        "literal": "Temova Rakuša Ž"
+      },
+      {
+        "family": "Šenk",
+        "given": "A."
+      },
+      {
+        "family": "Roškar",
+        "given": "R."
+      }
+    ],
+    "container-title": "Journal of Cosmetic Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "628-636",
+    "DOI": "10.1111/jocd.15321",
+    "PMID": "35997631",
+    "PMCID": "PMC10087468",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35997631/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R35",
+    "type": "patent",
+    "title": "Modified injection containing 13 compound vitamins and preparation method thereof (CN102652744B)",
+    "author": [
+      {
+        "family": "Haisco Pharmaceutical Group Co Ltd (inventors Tao",
+        "given": "J."
+      },
+      {
+        "family": "Yu",
+        "given": "Y."
+      },
+      {
+        "family": "Zuo",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "literal": "Deng S)"
+      }
+    ],
+    "container-title": "China National Intellectual Property Administration; read via Google Patents",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/CN102652744B/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "b-vitamin-blend_R32",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "b-vitamin-blend",
+      "referenceId": "R32"
+    }
+  }
+]

@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "mots-c_R01",
+    "type": "article-journal",
+    "title": "The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Zeng",
+        "given": "J."
+      },
+      {
+        "family": "Drew",
+        "given": "B. G."
+      },
+      {
+        "family": "Sallam",
+        "given": "T."
+      },
+      {
+        "family": "Martin-Montalvo",
+        "given": "A."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Mehta",
+        "given": "H."
+      },
+      {
+        "family": "Hevener",
+        "given": "A. L."
+      },
+      {
+        "family": "de Cabo",
+        "given": "R."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Cell Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "443-454",
+    "DOI": "10.1016/j.cmet.2015.02.009",
+    "PMID": "25738459",
+    "PMCID": "PMC4350682",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25738459/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "mots-c_R02",
+    "type": "article-journal",
+    "title": "The Mitochondrial-Encoded Peptide MOTS-c Translocates to the Nucleus to Regulate Nuclear Gene Expression in Response to Metabolic Stress.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "K. H."
+      },
+      {
+        "family": "Son",
+        "given": "J. M."
+      },
+      {
+        "family": "Benayoun",
+        "given": "B. A."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      }
+    ],
+    "container-title": "Cell Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "516-524.e7",
+    "DOI": "10.1016/j.cmet.2018.06.008",
+    "PMID": "29983246",
+    "PMCID": "PMC6185997",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29983246/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "mots-c_R03",
+    "type": "article-journal",
+    "title": "MOTS-c is an exercise-induced mitochondrial-encoded regulator of age-dependent physical decline and muscle homeostasis.",
+    "author": [
+      {
+        "family": "Reynolds",
+        "given": "J. C."
+      },
+      {
+        "family": "Lai",
+        "given": "R. W."
+      },
+      {
+        "family": "Woodhead",
+        "given": "J. S. T."
+      },
+      {
+        "family": "Joly",
+        "given": "J. H."
+      },
+      {
+        "family": "Mitchell",
+        "given": "C. J."
+      },
+      {
+        "family": "Cameron-Smith",
+        "given": "D."
+      },
+      {
+        "family": "Lu",
+        "given": "R."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      },
+      {
+        "family": "Graham",
+        "given": "N. A."
+      },
+      {
+        "family": "Benayoun",
+        "given": "B. A."
+      },
+      {
+        "family": "Merry",
+        "given": "T. L."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "470",
+    "DOI": "10.1038/s41467-020-20790-0",
+    "PMID": "33473109",
+    "PMCID": "PMC7817689",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33473109/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "mots-c_R04",
+    "type": "article-journal",
+    "title": "A pro-diabetogenic mtDNA polymorphism in the mitochondrial-derived peptide, MOTS-c.",
+    "author": [
+      {
+        "family": "Zempo",
+        "given": "H."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Fuku",
+        "given": "N."
+      },
+      {
+        "family": "Nishida",
+        "given": "Y."
+      },
+      {
+        "family": "Higaki",
+        "given": "Y."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Yen",
+        "given": "K."
+      },
+      {
+        "family": "Miller",
+        "given": "B."
+      },
+      {
+        "family": "Vicinanza",
+        "given": "R."
+      },
+      {
+        "family": "Miyamoto-Mikami",
+        "given": "E."
+      },
+      {
+        "family": "Kumagai",
+        "given": "H."
+      },
+      {
+        "family": "Naito",
+        "given": "H."
+      },
+      {
+        "family": "Xiao",
+        "given": "J."
+      },
+      {
+        "family": "Mehta",
+        "given": "H. H."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Hara",
+        "given": "M."
+      },
+      {
+        "family": "Patel",
+        "given": "S. A."
+      },
+      {
+        "family": "Longo",
+        "given": "V. D."
+      },
+      {
+        "family": "Lee",
+        "given": "H. M."
+      },
+      {
+        "family": "Stoyneva",
+        "given": "M."
+      },
+      {
+        "family": "Yeh",
+        "given": "J. R."
+      },
+      {
+        "family": "Nakamichi",
+        "given": "I."
+      },
+      {
+        "family": "Taira",
+        "given": "K."
+      },
+      {
+        "family": "Takeuchi",
+        "given": "K."
+      },
+      {
+        "family": "Hirose",
+        "given": "N."
+      },
+      {
+        "family": "Tanaka",
+        "given": "H."
+      },
+      {
+        "family": "Shimokata",
+        "given": "H."
+      },
+      {
+        "family": "Tanaka",
+        "given": "K."
+      },
+      {
+        "family": "Arai",
+        "given": "Y."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1692-1717",
+    "DOI": "10.18632/aging.202529",
+    "PMID": "33468709",
+    "PMCID": "PMC7880332",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33468709/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "mots-c_R05",
+    "type": "article-journal",
+    "title": "MOTS-c reduces myostatin and muscle atrophy signaling.",
+    "author": [
+      {
+        "family": "Kumagai",
+        "given": "H."
+      },
+      {
+        "family": "Coelho",
+        "given": "A. R."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Mehta",
+        "given": "H. H."
+      },
+      {
+        "family": "Yen",
+        "given": "K."
+      },
+      {
+        "family": "Huang",
+        "given": "A."
+      },
+      {
+        "family": "Zempo",
+        "given": "H."
+      },
+      {
+        "family": "Fuku",
+        "given": "N."
+      },
+      {
+        "family": "Maeda",
+        "given": "S."
+      },
+      {
+        "family": "Oliveira",
+        "given": "P. J."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "320",
+    "page": "E680-E690",
+    "DOI": "10.1152/ajpendo.00275.2020",
+    "PMID": "33554779",
+    "PMCID": "PMC8238132",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33554779/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "mots-c_R06",
+    "type": "article-journal",
+    "title": "Mitochondria-encoded peptide MOTS-c participates in plasma membrane repair by facilitating the translocation of TRIM72 to membrane.",
+    "author": [
+      {
+        "family": "Jia",
+        "given": "H."
+      },
+      {
+        "family": "Zhou",
+        "given": "L. C."
+      },
+      {
+        "family": "Chen",
+        "given": "Y. F."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Qi",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "P."
+      },
+      {
+        "family": "Huang",
+        "given": "X."
+      },
+      {
+        "family": "Guo",
+        "given": "J. W."
+      },
+      {
+        "family": "Hou",
+        "given": "W. F."
+      },
+      {
+        "family": "Zhang",
+        "given": "R. R."
+      },
+      {
+        "family": "Zhou",
+        "given": "J. J."
+      },
+      {
+        "family": "Zhang",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Theranostics",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "5001-5021",
+    "DOI": "10.7150/thno.100321",
+    "PMID": "39267782",
+    "PMCID": "PMC11388074",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39267782/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "mots-c_R07",
+    "type": "article-journal",
+    "title": "MOTS-c attenuates lung ischemia-reperfusion injury via MYH9-Dependent nuclear translocation and transcriptional activation of antioxidant genes.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Zhan",
+        "given": "F."
+      },
+      {
+        "family": "Qiu",
+        "given": "G."
+      },
+      {
+        "family": "Lu",
+        "given": "P."
+      },
+      {
+        "family": "Shen",
+        "given": "Z."
+      },
+      {
+        "family": "Qi",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "M."
+      },
+      {
+        "family": "Chu",
+        "given": "M."
+      },
+      {
+        "family": "Feng",
+        "given": "J."
+      },
+      {
+        "family": "Wen",
+        "given": "Z."
+      },
+      {
+        "family": "Yao",
+        "given": "X."
+      },
+      {
+        "family": "Wang",
+        "given": "A."
+      }
+    ],
+    "container-title": "Redox Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "103681",
+    "DOI": "10.1016/j.redox.2025.103681",
+    "PMID": "40403491",
+    "PMCID": "PMC12150175",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40403491/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "mots-c_R08",
+    "type": "article-journal",
+    "title": "MOTS-c attenuates placental vascular endothelial cell apoptosis in intrahepatic cholestasis of pregnancy by inhibiting K33-linked deubiquitination of BACH1.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Ai",
+        "given": "L."
+      },
+      {
+        "family": "Ge",
+        "given": "L."
+      },
+      {
+        "family": "Chen",
+        "given": "D."
+      },
+      {
+        "family": "Chen",
+        "given": "S."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Zhu",
+        "given": "W."
+      },
+      {
+        "family": "Han",
+        "given": "S."
+      },
+      {
+        "family": "Pang",
+        "given": "Q."
+      }
+    ],
+    "container-title": "Cell Communication and Signaling",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "24",
+    "DOI": "10.1186/s12964-026-03109-2",
+    "PMID": "42934731",
+    "PMCID": "PMC13711938",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42934731/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "mots-c_R09",
+    "type": "article-journal",
+    "title": "MOTS-c peptide increases survival and decreases bacterial load in mice infected with MRSA.",
+    "author": [
+      {
+        "family": "Zhai",
+        "given": "D."
+      },
+      {
+        "family": "Ye",
+        "given": "Z."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "C."
+      },
+      {
+        "family": "Ruan",
+        "given": "B."
+      },
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Lei",
+        "given": "X."
+      },
+      {
+        "family": "Xiang",
+        "given": "A."
+      },
+      {
+        "family": "Lu",
+        "given": "H."
+      },
+      {
+        "family": "Zhu",
+        "given": "Z."
+      },
+      {
+        "family": "Yan",
+        "given": "Z."
+      },
+      {
+        "family": "Wei",
+        "given": "D."
+      },
+      {
+        "family": "Li",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      }
+    ],
+    "container-title": "Molecular Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "151-160",
+    "DOI": "10.1016/j.molimm.2017.10.017",
+    "PMID": "29096170",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29096170/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "mots-c_R10",
+    "type": "article-journal",
+    "title": "Mitochondrial peptides modulate mitochondrial function during cellular senescence.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Mehta",
+        "given": "H. H."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Kuehnemann",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "J."
+      },
+      {
+        "family": "Hu",
+        "given": "J. F."
+      },
+      {
+        "family": "Hoffman",
+        "given": "A. R."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "1239-1256",
+    "DOI": "10.18632/aging.101463",
+    "PMID": "29886458",
+    "PMCID": "PMC6046248",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29886458/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "mots-c_R11",
+    "type": "article-journal",
+    "title": "Increased expression of the mitochondrial derived peptide, MOTS-c, in skeletal muscle of healthy aging men is associated with myofiber composition.",
+    "author": [
+      {
+        "family": "D'Souza",
+        "given": "R. F."
+      },
+      {
+        "family": "Woodhead",
+        "given": "J. S. T."
+      },
+      {
+        "family": "Hedges",
+        "given": "C. P."
+      },
+      {
+        "family": "Zeng",
+        "given": "N."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Kumagai",
+        "given": "H."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      },
+      {
+        "family": "Cameron-Smith",
+        "given": "D."
+      },
+      {
+        "family": "Mitchell",
+        "given": "C. J."
+      },
+      {
+        "family": "Merry",
+        "given": "T. L."
+      }
+    ],
+    "container-title": "Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "5244-5258",
+    "DOI": "10.18632/aging.102944",
+    "PMID": "32182209",
+    "PMCID": "PMC7138593",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32182209/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "mots-c_R12",
+    "type": "article-journal",
+    "title": "Plasma mitochondrial derived peptides MOTS-c and SHLP2 positively associate with android and liver fat in people without diabetes.",
+    "author": [
+      {
+        "family": "Sequeira",
+        "given": "I. R."
+      },
+      {
+        "family": "Woodhead",
+        "given": "J. S. T."
+      },
+      {
+        "family": "Chan",
+        "given": "A."
+      },
+      {
+        "family": "D'Souza",
+        "given": "R. F."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Hollingsworth",
+        "given": "K. G."
+      },
+      {
+        "family": "Plank",
+        "given": "L. D."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      },
+      {
+        "family": "Poppitt",
+        "given": "S. D."
+      },
+      {
+        "family": "Merry",
+        "given": "T. L."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta. General Subjects",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "1865",
+    "page": "129991",
+    "DOI": "10.1016/j.bbagen.2021.129991",
+    "PMID": "34419510",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34419510/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "mots-c_R13",
+    "type": "article-journal",
+    "title": "MOTS-c interacts synergistically with exercise intervention to regulate PGC-1α expression, attenuate insulin resistance and enhance glucose metabolism in mice via AMPK signaling pathway.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "B."
+      },
+      {
+        "family": "Yu",
+        "given": "Q."
+      },
+      {
+        "family": "Chang",
+        "given": "B."
+      },
+      {
+        "family": "Guo",
+        "given": "Q."
+      },
+      {
+        "family": "Xu",
+        "given": "S."
+      },
+      {
+        "family": "Yi",
+        "given": "X."
+      },
+      {
+        "family": "Cao",
+        "given": "S."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta. Molecular Basis of Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "1867",
+    "page": "166126",
+    "DOI": "10.1016/j.bbadis.2021.166126",
+    "PMID": "33722744",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33722744/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "mots-c_R14",
+    "type": "article-journal",
+    "title": "Insights into the Biomarker Potential of Humanin and Mots-c Expression and Telomere Length in Alzheimer's Disease.",
+    "author": [
+      {
+        "family": "Rodríguez-Esparragón",
+        "given": "F."
+      },
+      {
+        "family": "Cazorla-Rivero",
+        "given": "S. E."
+      },
+      {
+        "family": "Torrealba",
+        "given": "E."
+      },
+      {
+        "literal": "Cánovas-Molina Á"
+      },
+      {
+        "family": "González-Hernández",
+        "given": "A. N."
+      },
+      {
+        "family": "Martín-Alfaro",
+        "given": "R."
+      },
+      {
+        "family": "Afonso-Medina",
+        "given": "M. P."
+      },
+      {
+        "family": "Martínez de Saavedra-Álvarez",
+        "given": "M. T."
+      },
+      {
+        "family": "Pérez-Santana",
+        "given": "C. G."
+      },
+      {
+        "family": "Bartolomé",
+        "given": "C."
+      },
+      {
+        "family": "Estupiñán",
+        "given": "L."
+      },
+      {
+        "family": "González-Martín",
+        "given": "J. M."
+      },
+      {
+        "family": "Clavo",
+        "given": "B."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "10866",
+    "DOI": "10.3390/ijms262210866",
+    "PMID": "41303353",
+    "PMCID": "PMC12652385",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41303353/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "mots-c_R15",
+    "type": "article-journal",
+    "title": "Exogenous MOTS-c mitigates myocardial ischemia-reperfusion injury: experimental and in silico evidence from rat heart models.",
+    "author": [
+      {
+        "family": "Santhanam",
+        "given": "S. S."
+      },
+      {
+        "family": "Jayaraman",
+        "given": "S."
+      },
+      {
+        "family": "Kurian",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "399",
+    "page": "9969-9984",
+    "DOI": "10.1007/s00210-026-05018-0",
+    "PMID": "41593376",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41593376/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "mots-c_R16",
+    "type": "article-journal",
+    "title": "Repeated Heat Stress Modulates the Levels of the Mitokines MOTS-C and FGF21 in Active Men during Calf Muscle Immobilization.",
+    "author": [
+      {
+        "family": "Elhusseiny",
+        "given": "R."
+      },
+      {
+        "family": "Ihsan",
+        "given": "M."
+      },
+      {
+        "family": "Labidi",
+        "given": "M."
+      },
+      {
+        "family": "Alhammoud",
+        "given": "M."
+      },
+      {
+        "family": "Mtibaa",
+        "given": "K."
+      },
+      {
+        "family": "Nader",
+        "given": "N."
+      },
+      {
+        "family": "Nasir",
+        "given": "N."
+      },
+      {
+        "family": "Farooq",
+        "given": "A."
+      },
+      {
+        "family": "Papakostas",
+        "given": "E."
+      },
+      {
+        "family": "Olory",
+        "given": "B."
+      },
+      {
+        "family": "Cruz",
+        "given": "F."
+      },
+      {
+        "family": "D'Hooghe",
+        "given": "P."
+      },
+      {
+        "family": "Racinais",
+        "given": "S."
+      },
+      {
+        "family": "Deldicque",
+        "given": "L."
+      }
+    ],
+    "container-title": "Medicine and Science in Sports and Exercise",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "57",
+    "page": "2764-2774",
+    "DOI": "10.1249/MSS.0000000000003825",
+    "PMID": "40674654",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40674654/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "mots-c_R17",
+    "type": "article-journal",
+    "title": "Abnormal levels of mitochondrial proteins in plasma neuronal extracellular vesicles in major depressive disorder.",
+    "author": [
+      {
+        "family": "Goetzl",
+        "given": "E. J."
+      },
+      {
+        "family": "Wolkowitz",
+        "given": "O. M."
+      },
+      {
+        "family": "Srihari",
+        "given": "V. H."
+      },
+      {
+        "family": "Reus",
+        "given": "V. I."
+      },
+      {
+        "family": "Goetzl",
+        "given": "L."
+      },
+      {
+        "family": "Kapogiannis",
+        "given": "D."
+      },
+      {
+        "family": "Heninger",
+        "given": "G. R."
+      },
+      {
+        "family": "Mellon",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Molecular Psychiatry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7355-7362",
+    "DOI": "10.1038/s41380-021-01268-x",
+    "PMID": "34471251",
+    "PMCID": "PMC8872999",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34471251/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "mots-c_R18",
+    "type": "article-journal",
+    "title": "Mitochondrial-derived peptides in energy metabolism.",
+    "author": [
+      {
+        "family": "Merry",
+        "given": "T. L."
+      },
+      {
+        "family": "Chan",
+        "given": "A."
+      },
+      {
+        "family": "Woodhead",
+        "given": "J. S. T."
+      },
+      {
+        "family": "Reynolds",
+        "given": "J. C."
+      },
+      {
+        "family": "Kumagai",
+        "given": "H."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "319",
+    "page": "E659-E666",
+    "DOI": "10.1152/ajpendo.00249.2020",
+    "PMID": "32776825",
+    "PMCID": "PMC7750512",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32776825/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "mots-c_R19",
+    "type": "article-journal",
+    "title": "MOTS-c: A Mitochondrial-Encoded Regulator of the Nucleus.",
+    "author": [
+      {
+        "family": "Benayoun",
+        "given": "B. A."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      }
+    ],
+    "container-title": "BioEssays",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "e1900046",
+    "DOI": "10.1002/bies.201900046",
+    "PMID": "31378979",
+    "PMCID": "PMC8224472",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31378979/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "mots-c_R20",
+    "type": "article-journal",
+    "title": "Novel Insights into Mitochondrial DNA: Mitochondrial Microproteins and mtDNA Variants Modulate Athletic Performance and Age-Related Diseases.",
+    "author": [
+      {
+        "family": "Kumagai",
+        "given": "H."
+      },
+      {
+        "family": "Miller",
+        "given": "B."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Leelaprachakul",
+        "given": "N."
+      },
+      {
+        "family": "Kikuchi",
+        "given": "N."
+      },
+      {
+        "family": "Yen",
+        "given": "K."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Genes",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "286",
+    "DOI": "10.3390/genes14020286",
+    "PMID": "36833212",
+    "PMCID": "PMC9956216",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36833212/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "mots-c_R21",
+    "type": "article-journal",
+    "title": "MOTS-c: A novel mitochondrial-derived peptide regulating muscle and fat metabolism.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Kim",
+        "given": "K. H."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Free Radical Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "182-187",
+    "DOI": "10.1016/j.freeradbiomed.2016.05.015",
+    "PMID": "27216708",
+    "PMCID": "PMC5116416",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27216708/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "mots-c_R22",
+    "type": "article-journal",
+    "title": "The mitochondrial-derived peptide MOTS-c: a player in exceptional longevity?",
+    "author": [
+      {
+        "family": "Fuku",
+        "given": "N."
+      },
+      {
+        "family": "Pareja-Galeano",
+        "given": "H."
+      },
+      {
+        "family": "Zempo",
+        "given": "H."
+      },
+      {
+        "family": "Alis",
+        "given": "R."
+      },
+      {
+        "family": "Arai",
+        "given": "Y."
+      },
+      {
+        "family": "Lucia",
+        "given": "A."
+      },
+      {
+        "family": "Hirose",
+        "given": "N."
+      }
+    ],
+    "container-title": "Aging Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "921-923",
+    "DOI": "10.1111/acel.12389",
+    "PMID": "26289118",
+    "PMCID": "PMC4693465",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26289118/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "mots-c_R23",
+    "type": "dataset",
+    "title": "UniProtKB A0A0C5B5G6: Mitochondrial-derived peptide MOTS-c, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/A0A0C5B5G6.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "mots-c_R24",
+    "type": "dataset",
+    "title": "PubChem Compound Summary CID 146675088, Mots-c.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/146675088",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "mots-c_R25",
+    "type": "dataset",
+    "title": "GenBank KP715230.1: Homo sapiens MOTS-c gene, complete cds.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "GenBank",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://www.ncbi.nlm.nih.gov/nuccore/KP715230",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "mots-c_R26",
+    "type": "dataset",
+    "title": "RCSB PDB search service: full-text query “MOTS-c” and sequence query MRWQEMGYIFYPRKLR, with entry records 9LJK, 9LJL and 9LJM.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "URL": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "mots-c_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"MOTS-c\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22MOTS-c%22+openfda.generic_name:%22MOTS-c%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "mots-c_R29",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "mots-c_R30",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"mots\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=mots",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "mots-c_R31",
+    "type": "dataset",
+    "title": "A Phase 2a, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy, Safety, and Pharmacodynamics of MOTS-c (a Mitochondrial-Derived Peptide) in Adults With Prediabetes and Overweight/Obesity (NCT07505745)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (U.S. National Library of Medicine)"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT07505745",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "mots-c_R32",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "mots-c_R33",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (page content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "mots-c_R34",
+    "type": "article-journal",
+    "title": "MOTS-c is a mitochondrial-encoded interferon-linked host defense peptide.",
+    "author": [
+      {
+        "family": "Rice",
+        "given": "M. C."
+      },
+      {
+        "family": "Imun",
+        "given": "M."
+      },
+      {
+        "family": "Jung",
+        "given": "S. W."
+      },
+      {
+        "family": "Park",
+        "given": "C. Y."
+      },
+      {
+        "family": "Kim",
+        "given": "J. S."
+      },
+      {
+        "family": "Lai",
+        "given": "R. W."
+      },
+      {
+        "family": "Barr",
+        "given": "C. R."
+      },
+      {
+        "family": "Son",
+        "given": "J. M."
+      },
+      {
+        "family": "Tor",
+        "given": "K."
+      },
+      {
+        "family": "Kim",
+        "given": "E."
+      },
+      {
+        "family": "Lu",
+        "given": "R. J."
+      },
+      {
+        "family": "Cohen",
+        "given": "I."
+      },
+      {
+        "family": "Benayoun",
+        "given": "B. A."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      }
+    ],
+    "container-title": "eLife",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "RP87615",
+    "DOI": "10.7554/eLife.87615",
+    "PMID": "42611943",
+    "PMCID": "PMC13485304",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42611943/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "mots-c_R35",
+    "type": "dataset",
+    "title": "Global Substance Registration System record for UNII A5CV6JFB78, mitochondria-derived peptide MOTS-c (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration, National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances(A5CV6JFB78)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "mots-c_R36",
+    "type": "dataset",
+    "title": "NCT03998514: A Phase 1a/1b Study of CB4211 in Healthy Non-obese Subjects and Subjects With Nonalcoholic Fatty Liver Disease (completed 19 April 2021; 88 participants; no results posted as of November 2026)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (U.S. National Library of Medicine)"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT03998514",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "mots-c_R37",
+    "type": "document",
+    "title": "CohBar Announces First Subjects Dosed in its Phase 1b Clinical Trial for CB4211 Under Development for NASH and Obesity (company announcement, 24 August 2020)",
+    "author": [
+      {
+        "literal": "CohBar, Inc."
+      }
+    ],
+    "container-title": "GlobeNewswire, republished by BioSpace",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://www.biospace.com/cohbar-announces-first-subjects-dosed-in-its-phase-1b-clinical-trial-for-cb4211-under-development-for-nash-and-obesity",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "mots-c",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "mots-c_R38",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 11764719, Elamipretide",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/11764719",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mots-c",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "mots-c_R39",
+    "type": "article-journal",
+    "title": "The mitochondrial-targeted compound SS-31 re-energizes ischemic mitochondria by interacting with cardiolipin.",
+    "author": [
+      {
+        "family": "Birk",
+        "given": "A. V."
+      },
+      {
+        "family": "Liu",
+        "given": "S."
+      },
+      {
+        "family": "Soong",
+        "given": "Y."
+      },
+      {
+        "family": "Mills",
+        "given": "W."
+      },
+      {
+        "family": "Singh",
+        "given": "P."
+      },
+      {
+        "family": "Warren",
+        "given": "J. D."
+      },
+      {
+        "family": "Seshan",
+        "given": "S. V."
+      },
+      {
+        "family": "Pardee",
+        "given": "J. D."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Journal of the American Society of Nephrology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "1250-1261",
+    "DOI": "10.1681/ASN.2012121216",
+    "PMID": "23813215",
+    "PMCID": "PMC3736700",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23813215/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mots-c",
+      "referenceId": "R39"
+    }
+  }
+]

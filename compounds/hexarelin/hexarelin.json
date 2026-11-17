@@ -1,0 +1,2335 @@
+[
+  {
+    "id": "hexarelin_R01",
+    "type": "article-journal",
+    "title": "Identification of a new G-protein-linked receptor for growth hormone secretagogues.",
+    "author": [
+      {
+        "family": "Pong",
+        "given": "S. S."
+      },
+      {
+        "family": "Chaung",
+        "given": "L. Y."
+      },
+      {
+        "family": "Dean",
+        "given": "D. C."
+      },
+      {
+        "family": "Nargund",
+        "given": "R. P."
+      },
+      {
+        "family": "Patchett",
+        "given": "A. A."
+      },
+      {
+        "family": "Smith",
+        "given": "R. G."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "57-61",
+    "DOI": "10.1210/mend.10.1.8838145",
+    "PMID": "8838145",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8838145/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "hexarelin_R03",
+    "type": "article-journal",
+    "title": "Identification of a pituitary growth hormone-releasing peptide (GHRP) receptor subtype by photoaffinity labeling.",
+    "author": [
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "McNicoll",
+        "given": "N."
+      },
+      {
+        "family": "Escher",
+        "given": "E."
+      },
+      {
+        "family": "Collu",
+        "given": "R."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      },
+      {
+        "family": "Boghen",
+        "given": "M."
+      },
+      {
+        "family": "Nilsson",
+        "given": "M."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "139",
+    "page": "432-5",
+    "DOI": "10.1210/endo.139.1.5811",
+    "PMID": "9421445",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9421445/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "hexarelin_R04",
+    "type": "article-journal",
+    "title": "Specific receptors for synthetic GH secretagogues in the human brain and pituitary gland.",
+    "author": [
+      {
+        "family": "Muccioli",
+        "given": "G."
+      },
+      {
+        "family": "Ghè",
+        "given": "C."
+      },
+      {
+        "family": "Ghigo",
+        "given": "M. C."
+      },
+      {
+        "family": "Papotti",
+        "given": "M."
+      },
+      {
+        "family": "Arvat",
+        "given": "E."
+      },
+      {
+        "family": "Boghen",
+        "given": "M. F."
+      },
+      {
+        "family": "Nilsson",
+        "given": "M. H."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "157",
+    "page": "99-106",
+    "DOI": "10.1677/joe.0.1570099",
+    "PMID": "9614363",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9614363/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "hexarelin_R05",
+    "type": "article-journal",
+    "title": "Identification and characterization of a new growth hormone-releasing peptide receptor in the heart.",
+    "author": [
+      {
+        "family": "Bodart",
+        "given": "V."
+      },
+      {
+        "family": "Bouchard",
+        "given": "J. F."
+      },
+      {
+        "family": "McNicoll",
+        "given": "N."
+      },
+      {
+        "family": "Escher",
+        "given": "E."
+      },
+      {
+        "family": "Carrière",
+        "given": "P."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Sejlitz",
+        "given": "T."
+      },
+      {
+        "family": "Sirois",
+        "given": "M. G."
+      },
+      {
+        "family": "Lamontagne",
+        "given": "D."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      }
+    ],
+    "container-title": "Circulation Research",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "85",
+    "page": "796-802",
+    "DOI": "10.1161/01.res.85.9.796",
+    "PMID": "10532947",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10532947/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "hexarelin_R06",
+    "type": "article-journal",
+    "title": "CD36 mediates the cardiovascular action of growth hormone-releasing peptides in the heart.",
+    "author": [
+      {
+        "family": "Bodart",
+        "given": "V."
+      },
+      {
+        "family": "Febbraio",
+        "given": "M."
+      },
+      {
+        "family": "Demers",
+        "given": "A."
+      },
+      {
+        "family": "McNicoll",
+        "given": "N."
+      },
+      {
+        "family": "Pohankova",
+        "given": "P."
+      },
+      {
+        "family": "Perreault",
+        "given": "A."
+      },
+      {
+        "family": "Sejlitz",
+        "given": "T."
+      },
+      {
+        "family": "Escher",
+        "given": "E."
+      },
+      {
+        "family": "Silverstein",
+        "given": "R. L."
+      },
+      {
+        "family": "Lamontagne",
+        "given": "D."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      }
+    ],
+    "container-title": "Circulation Research",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "844-9",
+    "DOI": "10.1161/01.res.0000016164.02525.b4",
+    "PMID": "11988484",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11988484/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "hexarelin_R07",
+    "type": "article-journal",
+    "title": "Identification of the growth hormone-releasing peptide binding site in CD36: a photoaffinity cross-linking study.",
+    "author": [
+      {
+        "family": "Demers",
+        "given": "A."
+      },
+      {
+        "family": "McNicoll",
+        "given": "N."
+      },
+      {
+        "family": "Febbraio",
+        "given": "M."
+      },
+      {
+        "family": "Servant",
+        "given": "M."
+      },
+      {
+        "family": "Marleau",
+        "given": "S."
+      },
+      {
+        "family": "Silverstein",
+        "given": "R."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "382",
+    "page": "417-24",
+    "DOI": "10.1042/BJ20040036",
+    "PMID": "15176951",
+    "PMCID": "PMC1133797",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15176951/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "hexarelin_R08",
+    "type": "article-journal",
+    "title": "Growth hormone secretagogue binding sites in peripheral human tissues.",
+    "author": [
+      {
+        "family": "Papotti",
+        "given": "M."
+      },
+      {
+        "family": "Ghè",
+        "given": "C."
+      },
+      {
+        "family": "Cassoni",
+        "given": "P."
+      },
+      {
+        "family": "Catapano",
+        "given": "F."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      }
+    ],
+    "container-title": "Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "85",
+    "page": "3803-7",
+    "DOI": "10.1210/jcem.85.10.6846",
+    "PMID": "11061542",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11061542/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "hexarelin_R09",
+    "type": "article-journal",
+    "title": "Cortistatin, but not somatostatin, binds to growth hormone secretagogue (GHS) receptors of human pituitary gland.",
+    "author": [
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Papotti",
+        "given": "M."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      }
+    ],
+    "container-title": "Journal of Endocrinological Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "RC1-3",
+    "DOI": "10.1007/BF03343800",
+    "PMID": "11227737",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11227737/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "hexarelin_R10",
+    "type": "article-journal",
+    "title": "Identification, characterization, and biological activity of specific receptors for natural (ghrelin) and synthetic growth hormone secretagogues and analogs in human breast carcinomas and cell lines.",
+    "author": [
+      {
+        "family": "Cassoni",
+        "given": "P."
+      },
+      {
+        "family": "Papotti",
+        "given": "M."
+      },
+      {
+        "family": "Ghè",
+        "given": "C."
+      },
+      {
+        "family": "Catapano",
+        "given": "F."
+      },
+      {
+        "family": "Sapino",
+        "given": "A."
+      },
+      {
+        "family": "Graziani",
+        "given": "A."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Reissmann",
+        "given": "T."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      }
+    ],
+    "container-title": "Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "1738-45",
+    "DOI": "10.1210/jcem.86.4.7402",
+    "PMID": "11297611",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11297611/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "hexarelin_R11",
+    "type": "article-journal",
+    "title": "Rapid desensitisation of the GH secretagogue (ghrelin) receptor to hexarelin in vitro.",
+    "author": [
+      {
+        "family": "Orkin",
+        "given": "R. D."
+      },
+      {
+        "family": "New",
+        "given": "D. I."
+      },
+      {
+        "family": "Norman",
+        "given": "D."
+      },
+      {
+        "family": "Chew",
+        "given": "S. L."
+      },
+      {
+        "family": "Clark",
+        "given": "A. J."
+      },
+      {
+        "family": "Grossman",
+        "given": "A. B."
+      },
+      {
+        "family": "Korbonits",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Endocrinological Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "743-7",
+    "DOI": "10.1007/BF03347357",
+    "PMID": "14669829",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14669829/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "hexarelin_R12",
+    "type": "article-journal",
+    "title": "Natural (ghrelin) and synthetic (hexarelin) GH secretagogues stimulate H9c2 cardiomyocyte cell proliferation.",
+    "author": [
+      {
+        "family": "Pettersson",
+        "given": "I."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      },
+      {
+        "family": "Granata",
+        "given": "R."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Ohlsson",
+        "given": "C."
+      },
+      {
+        "family": "Isgaard",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "175",
+    "page": "201-9",
+    "DOI": "10.1677/joe.0.1750201",
+    "PMID": "12379504",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12379504/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "hexarelin_R13",
+    "type": "article-journal",
+    "title": "Hexarelin protects rat cardiomyocytes from angiotensin II-induced apoptosis in vitro.",
+    "author": [
+      {
+        "family": "Pang",
+        "given": "J. J."
+      },
+      {
+        "family": "Xu",
+        "given": "R. K."
+      },
+      {
+        "family": "Xu",
+        "given": "X. B."
+      },
+      {
+        "family": "Cao",
+        "given": "J. M."
+      },
+      {
+        "family": "Ni",
+        "given": "C."
+      },
+      {
+        "family": "Zhu",
+        "given": "W. L."
+      },
+      {
+        "family": "Asotra",
+        "given": "K."
+      },
+      {
+        "family": "Chen",
+        "given": "M. C."
+      },
+      {
+        "family": "Chen",
+        "given": "C."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Heart and Circulatory Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "286",
+    "page": "H1063-9",
+    "DOI": "10.1152/ajpheart.00648.2003",
+    "PMID": "14615277",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14615277/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "hexarelin_R14",
+    "type": "article-journal",
+    "title": "Ghrelin plays a minor role in the physiological control of cardiac function in the rat.",
+    "author": [
+      {
+        "family": "Torsello",
+        "given": "A."
+      },
+      {
+        "family": "Bresciani",
+        "given": "E."
+      },
+      {
+        "family": "Rossoni",
+        "given": "G."
+      },
+      {
+        "family": "Avallone",
+        "given": "R."
+      },
+      {
+        "family": "Tulipano",
+        "given": "G."
+      },
+      {
+        "family": "Cocchi",
+        "given": "D."
+      },
+      {
+        "family": "Bulgarelli",
+        "given": "I."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Berti",
+        "given": "F."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "144",
+    "page": "1787-92",
+    "DOI": "10.1210/en.2002-221048",
+    "PMID": "12697684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12697684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "hexarelin_R15",
+    "type": "article-journal",
+    "title": "A growth hormone-releasing peptide that binds scavenger receptor CD36 and ghrelin receptor up-regulates sterol transporters and cholesterol efflux in macrophages through a peroxisome proliferator-activated receptor gamma-dependent pathway.",
+    "author": [
+      {
+        "family": "Avallone",
+        "given": "R."
+      },
+      {
+        "family": "Demers",
+        "given": "A."
+      },
+      {
+        "family": "Rodrigue-Way",
+        "given": "A."
+      },
+      {
+        "family": "Bujold",
+        "given": "K."
+      },
+      {
+        "family": "Harb",
+        "given": "D."
+      },
+      {
+        "family": "Anghel",
+        "given": "S."
+      },
+      {
+        "family": "Wahli",
+        "given": "W."
+      },
+      {
+        "family": "Marleau",
+        "given": "S."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Tremblay",
+        "given": "A."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "3165-78",
+    "DOI": "10.1210/me.2006-0146",
+    "PMID": "16959872",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16959872/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "hexarelin_R16",
+    "type": "article-journal",
+    "title": "A growth hormone-releasing peptide promotes mitochondrial biogenesis and a fat burning-like phenotype through scavenger receptor CD36 in white adipocytes.",
+    "author": [
+      {
+        "family": "Rodrigue-Way",
+        "given": "A."
+      },
+      {
+        "family": "Demers",
+        "given": "A."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Tremblay",
+        "given": "A."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "148",
+    "page": "1009-18",
+    "DOI": "10.1210/en.2006-0975",
+    "PMID": "17138655",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17138655/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "hexarelin_R17",
+    "type": "article-journal",
+    "title": "Hexarelin Signaling to PPARgamma in Metabolic Diseases.",
+    "author": [
+      {
+        "family": "Demers",
+        "given": "A."
+      },
+      {
+        "family": "Rodrigue-Way",
+        "given": "A."
+      },
+      {
+        "family": "Tremblay",
+        "given": "A."
+      }
+    ],
+    "container-title": "PPAR Research",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "2008",
+    "page": "364784",
+    "DOI": "10.1155/2008/364784",
+    "PMID": "18288286",
+    "PMCID": "PMC2233980",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18288286/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "hexarelin_R18",
+    "type": "article-journal",
+    "title": "Novel domain-selective ACE-inhibiting activity of synthetic growth hormone secretagogues.",
+    "author": [
+      {
+        "family": "Torsello",
+        "given": "A."
+      },
+      {
+        "family": "Bresciani",
+        "given": "E."
+      },
+      {
+        "family": "Ravelli",
+        "given": "M."
+      },
+      {
+        "family": "Rizzi",
+        "given": "L."
+      },
+      {
+        "family": "Bulgarelli",
+        "given": "I."
+      },
+      {
+        "family": "Ricci",
+        "given": "G."
+      },
+      {
+        "family": "Ghiazza",
+        "given": "B."
+      },
+      {
+        "family": "Del Puppo",
+        "given": "M."
+      },
+      {
+        "family": "Mainini",
+        "given": "V."
+      },
+      {
+        "family": "Omeljaniuk",
+        "given": "R. J."
+      },
+      {
+        "family": "Tamiazzo",
+        "given": "L."
+      },
+      {
+        "family": "Mancia",
+        "given": "G."
+      },
+      {
+        "family": "Magni",
+        "given": "F."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      }
+    ],
+    "container-title": "Pharmacological Research",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "317-24",
+    "DOI": "10.1016/j.phrs.2012.06.006",
+    "PMID": "22732396",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22732396/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "hexarelin_R19",
+    "type": "article-journal",
+    "title": "Structure-activity relationships of GHRP-6 azapeptide ligands of the CD36 scavenger receptor by solid-phase submonomer azapeptide synthesis.",
+    "author": [
+      {
+        "family": "Sabatino",
+        "given": "D."
+      },
+      {
+        "family": "Proulx",
+        "given": "C."
+      },
+      {
+        "family": "Pohankova",
+        "given": "P."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Lubell",
+        "given": "W. D."
+      }
+    ],
+    "container-title": "Journal of the American Chemical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "133",
+    "page": "12493-506",
+    "DOI": "10.1021/ja203007u",
+    "PMID": "21692501",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21692501/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "hexarelin_R20",
+    "type": "article-journal",
+    "title": "Azapeptide analogues of the growth hormone releasing peptide 6 as cluster of differentiation 36 receptor ligands with reduced affinity for the growth hormone secretagogue receptor 1a.",
+    "author": [
+      {
+        "family": "Proulx",
+        "given": "C."
+      },
+      {
+        "literal": "Picard É"
+      },
+      {
+        "family": "Boeglin",
+        "given": "D."
+      },
+      {
+        "family": "Pohankova",
+        "given": "P."
+      },
+      {
+        "family": "Chemtob",
+        "given": "S."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Lubell",
+        "given": "W. D."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "6502-11",
+    "DOI": "10.1021/jm300557t",
+    "PMID": "22712585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22712585/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "hexarelin_R21",
+    "type": "article-journal",
+    "title": "Growth hormone secretagogues exert differential effects on skeletal muscle calcium homeostasis in male rats depending on the peptidyl/nonpeptidyl structure.",
+    "author": [
+      {
+        "family": "Liantonio",
+        "given": "A."
+      },
+      {
+        "family": "Gramegna",
+        "given": "G."
+      },
+      {
+        "family": "Carbonara",
+        "given": "G."
+      },
+      {
+        "family": "Sblendorio",
+        "given": "V. T."
+      },
+      {
+        "family": "Pierno",
+        "given": "S."
+      },
+      {
+        "family": "Fraysse",
+        "given": "B."
+      },
+      {
+        "family": "Giannuzzi",
+        "given": "V."
+      },
+      {
+        "family": "Rizzi",
+        "given": "L."
+      },
+      {
+        "family": "Torsello",
+        "given": "A."
+      },
+      {
+        "family": "Camerino",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "154",
+    "page": "3764-75",
+    "DOI": "10.1210/en.2013-1334",
+    "PMID": "23836033",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23836033/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "hexarelin_R22",
+    "type": "article-journal",
+    "title": "Hexarelin--evaluation of factors influencing oral bioavailability and ways to improve absorption.",
+    "author": [
+      {
+        "family": "Westberg",
+        "given": "C."
+      },
+      {
+        "family": "Benkestock",
+        "given": "K."
+      },
+      {
+        "family": "Fatouros",
+        "given": "A."
+      },
+      {
+        "family": "Svensson",
+        "given": "M."
+      },
+      {
+        "family": "Sjöström",
+        "given": "B."
+      }
+    ],
+    "container-title": "Journal of Pharmacy and Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "1257-64",
+    "DOI": "10.1211/0022357011776540",
+    "PMID": "11578108",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11578108/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "hexarelin_R23",
+    "type": "article-journal",
+    "title": "Determination of growth hormone releasing peptides metabolites in human urine after nasal administration of GHRP-1, GHRP-2, GHRP-6, Hexarelin, and Ipamorelin.",
+    "author": [
+      {
+        "family": "Semenistaya",
+        "given": "E."
+      },
+      {
+        "family": "Zvereva",
+        "given": "I."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Krotov",
+        "given": "G."
+      },
+      {
+        "family": "Rodchenkov",
+        "given": "G."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "919-25",
+    "DOI": "10.1002/dta.1787",
+    "PMID": "25869809",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25869809/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "hexarelin_R24",
+    "type": "article-journal",
+    "title": "Structure-activity relationship for peptídic growth hormone secretagogues.",
+    "author": [
+      {
+        "family": "Ferro",
+        "given": "P."
+      },
+      {
+        "family": "Krotov",
+        "given": "G."
+      },
+      {
+        "family": "Zvereva",
+        "given": "I."
+      },
+      {
+        "family": "Rodchenkov",
+        "given": "G."
+      },
+      {
+        "family": "Segura",
+        "given": "J."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "87-95",
+    "DOI": "10.1002/dta.1947",
+    "PMID": "26811125",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26811125/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "hexarelin_R25",
+    "type": "article-journal",
+    "title": "New active series of growth hormone secretagogues.",
+    "author": [
+      {
+        "family": "Guerlavais",
+        "given": "V."
+      },
+      {
+        "family": "Boeglin",
+        "given": "D."
+      },
+      {
+        "family": "Mousseaux",
+        "given": "D."
+      },
+      {
+        "family": "Oiry",
+        "given": "C."
+      },
+      {
+        "family": "Heitz",
+        "given": "A."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      },
+      {
+        "family": "Torsello",
+        "given": "A."
+      },
+      {
+        "family": "Ghé",
+        "given": "C."
+      },
+      {
+        "family": "Catapano",
+        "given": "F."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      },
+      {
+        "family": "Galleyrand",
+        "given": "J. C."
+      },
+      {
+        "family": "Fehrentz",
+        "given": "J. A."
+      },
+      {
+        "family": "Martinez",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "1191-203",
+    "DOI": "10.1021/jm020985q",
+    "PMID": "12646029",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12646029/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "hexarelin_R26",
+    "type": "article-journal",
+    "title": "Hexarelin modulates the expression of growth hormone secretagogue receptor type 1a mRNA at hypothalamic and pituitary sites.",
+    "author": [
+      {
+        "family": "Bresciani",
+        "given": "E."
+      },
+      {
+        "family": "Nass",
+        "given": "R."
+      },
+      {
+        "family": "Torsello",
+        "given": "A."
+      },
+      {
+        "family": "Gaylinn",
+        "given": "B."
+      },
+      {
+        "family": "Avallone",
+        "given": "R."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      },
+      {
+        "family": "Thorner",
+        "given": "M. O."
+      },
+      {
+        "family": "Müller",
+        "given": "E. E."
+      }
+    ],
+    "container-title": "Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "80",
+    "page": "52-9",
+    "DOI": "10.1159/000080793",
+    "PMID": "15361691",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15361691/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "hexarelin_R27",
+    "type": "article-journal",
+    "title": "Hexarelin attenuates atherosclerosis via inhibiting LOX-1-NF-κB signaling pathway-mediated macrophage ox-LDL uptake in ApoE(-/-) mice.",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "X. L."
+      },
+      {
+        "family": "Ding",
+        "given": "F."
+      },
+      {
+        "family": "Wang",
+        "given": "D. P."
+      },
+      {
+        "family": "Zhou",
+        "given": "L."
+      },
+      {
+        "family": "Cao",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "121",
+    "page": "170122",
+    "DOI": "10.1016/j.peptides.2019.170122",
+    "PMID": "31386895",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31386895/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "hexarelin_R28",
+    "type": "article-journal",
+    "title": "Growth hormone secretagogues hexarelin and JMV2894 protect skeletal muscle from mitochondrial damages in a rat model of cisplatin-induced cachexia.",
+    "author": [
+      {
+        "family": "Sirago",
+        "given": "G."
+      },
+      {
+        "family": "Conte",
+        "given": "E."
+      },
+      {
+        "family": "Fracasso",
+        "given": "F."
+      },
+      {
+        "family": "Cormio",
+        "given": "A."
+      },
+      {
+        "family": "Fehrentz",
+        "given": "J. A."
+      },
+      {
+        "family": "Martinez",
+        "given": "J."
+      },
+      {
+        "family": "Musicco",
+        "given": "C."
+      },
+      {
+        "family": "Camerino",
+        "given": "G. M."
+      },
+      {
+        "family": "Fonzino",
+        "given": "A."
+      },
+      {
+        "family": "Rizzi",
+        "given": "L."
+      },
+      {
+        "family": "Torsello",
+        "given": "A."
+      },
+      {
+        "family": "Lezza",
+        "given": "A. M. S."
+      },
+      {
+        "family": "Liantonio",
+        "given": "A."
+      },
+      {
+        "family": "Cantatore",
+        "given": "P."
+      },
+      {
+        "family": "Pesce",
+        "given": "V."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "13017",
+    "DOI": "10.1038/s41598-017-13504-y",
+    "PMID": "29026190",
+    "PMCID": "PMC5638899",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29026190/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "hexarelin_R29",
+    "type": "article-journal",
+    "title": "Protective Effects of Hexarelin and JMV2894 in a Human Neuroblastoma Cell Line Expressing the SOD1-G93A Mutated Protein.",
+    "author": [
+      {
+        "family": "Meanti",
+        "given": "R."
+      },
+      {
+        "family": "Licata",
+        "given": "M."
+      },
+      {
+        "family": "Rizzi",
+        "given": "L."
+      },
+      {
+        "family": "Bresciani",
+        "given": "E."
+      },
+      {
+        "family": "Molteni",
+        "given": "L."
+      },
+      {
+        "family": "Coco",
+        "given": "S."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      },
+      {
+        "family": "Omeljaniuk",
+        "given": "R. J."
+      },
+      {
+        "family": "Torsello",
+        "given": "A."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "993",
+    "DOI": "10.3390/ijms24020993",
+    "PMID": "36674509",
+    "PMCID": "PMC9863688",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36674509/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "hexarelin_R30",
+    "type": "article-journal",
+    "title": "The cardiovascular action of hexarelin.",
+    "author": [
+      {
+        "family": "Mao",
+        "given": "Y."
+      },
+      {
+        "family": "Tokudome",
+        "given": "T."
+      },
+      {
+        "family": "Kishimoto",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of Geriatric Cardiology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "253-8",
+    "DOI": "10.11909/j.issn.1671-5411.2014.03.007",
+    "PMID": "25278975",
+    "PMCID": "PMC4178518",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25278975/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "hexarelin_R31",
+    "type": "article-journal",
+    "title": "Structural basis of human ghrelin receptor signaling by ghrelin and the synthetic agonist [a non-peptide spiroindoline ghrelin-receptor agonist].",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "Sun",
+        "given": "D."
+      },
+      {
+        "family": "Myasnikov",
+        "given": "A."
+      },
+      {
+        "family": "Damian",
+        "given": "M."
+      },
+      {
+        "family": "Baneres",
+        "given": "J. L."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "6410",
+    "DOI": "10.1038/s41467-021-26735-5",
+    "PMID": "34737341",
+    "PMCID": "PMC8568970",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34737341/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "hexarelin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "hexarelin_R32",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6918297, Hexarelin.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6918297",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "hexarelin_R33",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 88325556, Hexarelin acetate.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/88325556",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "hexarelin_R34",
+    "type": "dataset",
+    "title": "ChEMBL compound record CHEMBL108335 (EXAMORELIN) and its curated bioactivity rows.",
+    "author": [
+      {
+        "literal": "European Molecular Biology Laboratory, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL108335/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "hexarelin_R35",
+    "type": "dataset",
+    "title": "UniProtKB Q92847: Growth hormone secretagogue receptor type 1, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/Q92847/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "hexarelin_R36",
+    "type": "dataset",
+    "title": "UniProtKB P16671: Platelet glycoprotein 4 (CD36), Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P16671/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "hexarelin_R37",
+    "type": "dataset",
+    "title": "RCSB PDB entry 7W2Z: Cryo-EM structure of the ghrelin-bound human ghrelin receptor-Go complex.",
+    "author": [
+      {
+        "family": "Qin",
+        "given": "J."
+      },
+      {
+        "family": "Ming",
+        "given": "Q."
+      },
+      {
+        "family": "Ji",
+        "given": "S."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Shen",
+        "given": "D."
+      },
+      {
+        "literal": "Zhang Y (deposition authors)"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7W2Z/pdb",
+    "URL": "https://www.rcsb.org/structure/7W2Z",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "hexarelin_R38",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "hexarelin_R39",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "hexarelin_R40",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "hexarelin_R41",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hexarelin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "hexarelin_R42",
+    "type": "article-journal",
+    "title": "Mechanism of action of hexarelin and GHRP-6: analysis of the involvement of GHRH and somatostatin in the rat",
+    "author": [
+      {
+        "family": "Conley",
+        "given": "L. K."
+      },
+      {
+        "family": "Teik",
+        "given": "J. A."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Imbimbo",
+        "given": "B. P."
+      },
+      {
+        "family": "Giustina",
+        "given": "A."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      },
+      {
+        "family": "Wehrenberg",
+        "given": "W. B."
+      }
+    ],
+    "container-title": "Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "44-50",
+    "DOI": "10.1159/000126826",
+    "PMID": "7731497",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7731497/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "hexarelin_R43",
+    "type": "article-journal",
+    "title": "Hexarelin-induced growth hormone, cortisol, and prolactin release: a dose-response study",
+    "author": [
+      {
+        "family": "Massoud",
+        "given": "A. F."
+      },
+      {
+        "family": "Hindmarsh",
+        "given": "P. C."
+      },
+      {
+        "family": "Brook",
+        "given": "C. G."
+      }
+    ],
+    "container-title": "The Journal of clinical endocrinology and metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "4338-41",
+    "DOI": "10.1210/jcem.81.12.8954038",
+    "PMID": "8954038",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8954038/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "hexarelin_R44",
+    "type": "article-journal",
+    "title": "Growth hormone status during long-term hexarelin therapy",
+    "author": [
+      {
+        "family": "Rahim",
+        "given": "A."
+      },
+      {
+        "family": "O'Neill",
+        "given": "P. A."
+      },
+      {
+        "family": "Shalet",
+        "given": "S. M."
+      }
+    ],
+    "container-title": "The Journal of clinical endocrinology and metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "1644-9",
+    "DOI": "10.1210/jcem.83.5.4812",
+    "PMID": "9589671",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9589671/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "hexarelin_R45",
+    "type": "article-journal",
+    "title": "Radioimmunoassay for hexarelin, a peptidic growth hormone secretagogue, and its pharmacokinetic studies",
+    "author": [
+      {
+        "family": "Roumi",
+        "given": "M."
+      },
+      {
+        "family": "Lenaerts",
+        "given": "V."
+      },
+      {
+        "family": "Boutignon",
+        "given": "F."
+      },
+      {
+        "family": "Wuthrich",
+        "given": "P."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Bellemare",
+        "given": "M."
+      },
+      {
+        "family": "Adam",
+        "given": "A."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1301-6",
+    "DOI": "10.1016/0196-9781(95)02022-o",
+    "PMID": "8545255",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8545255/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "hexarelin_R46",
+    "type": "article-journal",
+    "title": "Kinetics and disposition of hexarelin, a peptidic growth hormone secretagogue, in rats",
+    "author": [
+      {
+        "family": "Roumi",
+        "given": "M."
+      },
+      {
+        "family": "Marleau",
+        "given": "S."
+      },
+      {
+        "family": "du Souich",
+        "given": "P."
+      },
+      {
+        "family": "Maggi",
+        "given": "T."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      }
+    ],
+    "container-title": "Drug metabolism and disposition",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "44-50",
+    "PMID": "10611139",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10611139/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hexarelin",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "hexarelin_R47",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act (updated May 14, 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hexarelin",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "hexarelin_R48",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hexarelin",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "hexarelin_R49",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search for hexarelin and for examorelin, no registered studies",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.term=hexarelin&countTotal=true",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hexarelin",
+      "referenceId": "R49"
+    }
+  }
+]

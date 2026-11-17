@@ -1,0 +1,1885 @@
+[
+  {
+    "id": "nad-plus_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 5892, NAD+ (nadide)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5892",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "nad-plus_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:15846, NAD(+)",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15846",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "nad-plus_R03",
+    "type": "dataset",
+    "title": "Quinate dehydrogenase from Corynebacterium glutamicum in complex with NAD",
+    "author": [
+      {
+        "family": "Hoppner",
+        "given": "A."
+      },
+      {
+        "family": "Schomburg",
+        "given": "D."
+      },
+      {
+        "family": "Niefind",
+        "given": "K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 3JYO",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb3jyo/pdb",
+    "URL": "https://www.rcsb.org/structure/3JYO",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "nad-plus_R04",
+    "type": "article-journal",
+    "title": "Enzyme-substrate complexes of the quinate/shikimate dehydrogenase from Corynebacterium glutamicum enable new insights in substrate and cofactor binding, specificity, and discrimination.",
+    "author": [
+      {
+        "family": "Höppner",
+        "given": "A."
+      },
+      {
+        "family": "Schomburg",
+        "given": "D."
+      },
+      {
+        "family": "Niefind",
+        "given": "K."
+      }
+    ],
+    "container-title": "Biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "394",
+    "page": "1505-16",
+    "DOI": "10.1515/hsz-2013-0170",
+    "PMID": "23929881",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23929881/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "nad-plus_R05",
+    "type": "article-journal",
+    "title": "Structural evidence for a ligand coordination switch in liver alcohol dehydrogenase.",
+    "author": [
+      {
+        "family": "Meijers",
+        "given": "R."
+      },
+      {
+        "family": "Adolph",
+        "given": "H. W."
+      },
+      {
+        "family": "Dauter",
+        "given": "Z."
+      },
+      {
+        "family": "Wilson",
+        "given": "K. S."
+      },
+      {
+        "family": "Lamzin",
+        "given": "V. S."
+      },
+      {
+        "family": "Cedergren-Zeppezauer",
+        "given": "E. S."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "5446-54",
+    "DOI": "10.1021/bi6023594",
+    "PMID": "17429946",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17429946/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "nad-plus_R06",
+    "type": "article-journal",
+    "title": "Unusual conformation of nicotinamide adenine dinucleotide (NAD) bound to diphtheria toxin: a comparison with NAD bound to the oxidoreductase enzymes.",
+    "author": [
+      {
+        "family": "Bell",
+        "given": "C. E."
+      },
+      {
+        "family": "Yeates",
+        "given": "T. O."
+      },
+      {
+        "family": "Eisenberg",
+        "given": "D."
+      }
+    ],
+    "container-title": "Protein science : a publication of the Protein Society",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "2084-96",
+    "DOI": "10.1002/pro.5560061004",
+    "PMID": "9336832",
+    "PMCID": "PMC2143571",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9336832/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "nad-plus_R07",
+    "type": "article-journal",
+    "title": "Crystal structure of a SIR2 homolog-NAD complex.",
+    "author": [
+      {
+        "family": "Min",
+        "given": "J."
+      },
+      {
+        "family": "Landry",
+        "given": "J."
+      },
+      {
+        "family": "Sternglanz",
+        "given": "R."
+      },
+      {
+        "family": "Xu",
+        "given": "R. M."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "105",
+    "page": "269-79",
+    "DOI": "10.1016/s0092-8674(01)00317-8",
+    "PMID": "11336676",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11336676/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "nad-plus_R08",
+    "type": "article-journal",
+    "title": "Mechanism of sirtuin inhibition by nicotinamide: altering the NAD(+) cosubstrate specificity of a Sir2 enzyme.",
+    "author": [
+      {
+        "family": "Avalos",
+        "given": "J. L."
+      },
+      {
+        "family": "Bever",
+        "given": "K. M."
+      },
+      {
+        "family": "Wolberger",
+        "given": "C."
+      }
+    ],
+    "container-title": "Molecular cell",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "855-68",
+    "DOI": "10.1016/j.molcel.2005.02.022",
+    "PMID": "15780941",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15780941/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "nad-plus_R09",
+    "type": "article-journal",
+    "title": "Insights into the sirtuin mechanism from ternary complexes containing NAD+ and acetylated peptide.",
+    "author": [
+      {
+        "family": "Hoff",
+        "given": "K. G."
+      },
+      {
+        "family": "Avalos",
+        "given": "J. L."
+      },
+      {
+        "family": "Sens",
+        "given": "K."
+      },
+      {
+        "family": "Wolberger",
+        "given": "C."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1231-40",
+    "DOI": "10.1016/j.str.2006.06.006",
+    "PMID": "16905097",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16905097/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "nad-plus_R10",
+    "type": "article-journal",
+    "title": "Crystal structures of human SIRT3 displaying substrate-induced conformational changes.",
+    "author": [
+      {
+        "family": "Jin",
+        "given": "L."
+      },
+      {
+        "family": "Wei",
+        "given": "W."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Peng",
+        "given": "H."
+      },
+      {
+        "family": "Cai",
+        "given": "J."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "284",
+    "page": "24394-405",
+    "DOI": "10.1074/jbc.M109.014928",
+    "PMID": "19535340",
+    "PMCID": "PMC2782032",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19535340/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "nad-plus_R11",
+    "type": "article-journal",
+    "title": "Transcriptional silencing and longevity protein Sir2 is an NAD-dependent histone deacetylase.",
+    "author": [
+      {
+        "family": "Imai",
+        "given": "S."
+      },
+      {
+        "family": "Armstrong",
+        "given": "C. M."
+      },
+      {
+        "family": "Kaeberlein",
+        "given": "M."
+      },
+      {
+        "family": "Guarente",
+        "given": "L."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "403",
+    "page": "795-800",
+    "DOI": "10.1038/35001622",
+    "PMID": "10693811",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10693811/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "nad-plus_R12",
+    "type": "article-journal",
+    "title": "The silencing protein SIR2 and its homologs are NAD-dependent protein deacetylases.",
+    "author": [
+      {
+        "family": "Landry",
+        "given": "J."
+      },
+      {
+        "family": "Sutton",
+        "given": "A."
+      },
+      {
+        "family": "Tafrov",
+        "given": "S. T."
+      },
+      {
+        "family": "Heller",
+        "given": "R. C."
+      },
+      {
+        "family": "Stebbins",
+        "given": "J."
+      },
+      {
+        "family": "Pillus",
+        "given": "L."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "5807-11",
+    "DOI": "10.1073/pnas.110148297",
+    "PMID": "10811920",
+    "PMCID": "PMC18515",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10811920/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "nad-plus_R13",
+    "type": "article-journal",
+    "title": "Biosensor reveals multiple sources for mitochondrial NAD⁺.",
+    "author": [
+      {
+        "family": "Cambronne",
+        "given": "X. A."
+      },
+      {
+        "family": "Stewart",
+        "given": "M. L."
+      },
+      {
+        "family": "Kim",
+        "given": "D."
+      },
+      {
+        "family": "Jones-Brunette",
+        "given": "A. M."
+      },
+      {
+        "family": "Morgan",
+        "given": "R. K."
+      },
+      {
+        "family": "Farrens",
+        "given": "D. L."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "352",
+    "page": "1474-7",
+    "DOI": "10.1126/science.aad5168",
+    "PMID": "27313049",
+    "PMCID": "PMC6530784",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27313049/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "nad-plus_R14",
+    "type": "article-journal",
+    "title": "Pathways and subcellular compartmentation of NAD biosynthesis in human cells: from entry of extracellular precursors to mitochondrial NAD generation.",
+    "author": [
+      {
+        "family": "Nikiforov",
+        "given": "A."
+      },
+      {
+        "family": "Dölle",
+        "given": "C."
+      },
+      {
+        "family": "Niere",
+        "given": "M."
+      },
+      {
+        "family": "Ziegler",
+        "given": "M."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "286",
+    "page": "21767-78",
+    "DOI": "10.1074/jbc.M110.213298",
+    "PMID": "21504897",
+    "PMCID": "PMC3122232",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21504897/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "nad-plus_R15",
+    "type": "article-journal",
+    "title": "Degradation of Extracellular NAD(+) Intermediates in Cultures of Human HEK293 Cells.",
+    "author": [
+      {
+        "family": "Kulikova",
+        "given": "V."
+      },
+      {
+        "family": "Shabalin",
+        "given": "K."
+      },
+      {
+        "family": "Nerinovski",
+        "given": "K."
+      },
+      {
+        "family": "Yakimov",
+        "given": "A."
+      },
+      {
+        "family": "Svetlova",
+        "given": "M."
+      },
+      {
+        "family": "Solovjeva",
+        "given": "L."
+      }
+    ],
+    "container-title": "Metabolites",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "9",
+    "DOI": "10.3390/metabo9120293",
+    "PMID": "31795381",
+    "PMCID": "PMC6950141",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31795381/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "nad-plus_R16",
+    "type": "article-journal",
+    "title": "NRK1 controls nicotinamide mononucleotide and nicotinamide riboside metabolism in mammalian cells.",
+    "author": [
+      {
+        "family": "Ratajczak",
+        "given": "J."
+      },
+      {
+        "family": "Joffraud",
+        "given": "M."
+      },
+      {
+        "family": "Trammell",
+        "given": "S. A."
+      },
+      {
+        "family": "Ras",
+        "given": "R."
+      },
+      {
+        "family": "Canela",
+        "given": "N."
+      },
+      {
+        "family": "Boutant",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "13103",
+    "DOI": "10.1038/ncomms13103",
+    "PMID": "27725675",
+    "PMCID": "PMC5476803",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27725675/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "nad-plus_R17",
+    "type": "article-journal",
+    "title": "CD73 protein as a source of extracellular precursors for sustained NAD+ biosynthesis in FK866-treated tumor cells.",
+    "author": [
+      {
+        "family": "Grozio",
+        "given": "A."
+      },
+      {
+        "family": "Sociali",
+        "given": "G."
+      },
+      {
+        "family": "Sturla",
+        "given": "L."
+      },
+      {
+        "family": "Caffa",
+        "given": "I."
+      },
+      {
+        "family": "Soncini",
+        "given": "D."
+      },
+      {
+        "family": "Salis",
+        "given": "A."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "288",
+    "page": "25938-25949",
+    "DOI": "10.1074/jbc.M113.470435",
+    "PMID": "23880765",
+    "PMCID": "PMC3764798",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23880765/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "nad-plus_R18",
+    "type": "article-journal",
+    "title": "Characterization of NAD uptake in mammalian cells.",
+    "author": [
+      {
+        "family": "Billington",
+        "given": "R. A."
+      },
+      {
+        "family": "Travelli",
+        "given": "C."
+      },
+      {
+        "family": "Ercolano",
+        "given": "E."
+      },
+      {
+        "family": "Galli",
+        "given": "U."
+      },
+      {
+        "family": "Roman",
+        "given": "C. B."
+      },
+      {
+        "family": "Grolla",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "283",
+    "page": "6367-74",
+    "DOI": "10.1074/jbc.M706204200",
+    "PMID": "18180302",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18180302/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "nad-plus_R19",
+    "type": "article-journal",
+    "title": "NAD+ depletion is necessary and sufficient for poly(ADP-ribose) polymerase-1-mediated neuronal death.",
+    "author": [
+      {
+        "family": "Alano",
+        "given": "C. C."
+      },
+      {
+        "family": "Garnier",
+        "given": "P."
+      },
+      {
+        "family": "Ying",
+        "given": "W."
+      },
+      {
+        "family": "Higashi",
+        "given": "Y."
+      },
+      {
+        "family": "Kauppinen",
+        "given": "T. M."
+      },
+      {
+        "family": "Swanson",
+        "given": "R. A."
+      }
+    ],
+    "container-title": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "2967-78",
+    "DOI": "10.1523/JNEUROSCI.5552-09.2010",
+    "PMID": "20181594",
+    "PMCID": "PMC2864043",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20181594/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "nad-plus_R20",
+    "type": "article-journal",
+    "title": "SLC25A51 is a mammalian mitochondrial NAD(+) transporter.",
+    "author": [
+      {
+        "family": "Luongo",
+        "given": "T. S."
+      },
+      {
+        "family": "Eller",
+        "given": "J. M."
+      },
+      {
+        "family": "Lu",
+        "given": "M. J."
+      },
+      {
+        "family": "Niere",
+        "given": "M."
+      },
+      {
+        "family": "Raith",
+        "given": "F."
+      },
+      {
+        "family": "Perry",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "588",
+    "page": "174-179",
+    "DOI": "10.1038/s41586-020-2741-7",
+    "PMID": "32906142",
+    "PMCID": "PMC7718333",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32906142/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "nad-plus_R21",
+    "type": "article-journal",
+    "title": "MCART1/SLC25A51 is required for mitochondrial NAD transport.",
+    "author": [
+      {
+        "family": "Kory",
+        "given": "N."
+      },
+      {
+        "family": "Uit de Bos",
+        "given": "J."
+      },
+      {
+        "family": "van der Rijt",
+        "given": "S."
+      },
+      {
+        "family": "Jankovic",
+        "given": "N."
+      },
+      {
+        "family": "Güra",
+        "given": "M."
+      },
+      {
+        "family": "Arp",
+        "given": "N."
+      }
+    ],
+    "container-title": "Science advances",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "6",
+    "DOI": "10.1126/sciadv.abe5310",
+    "PMID": "33087354",
+    "PMCID": "PMC7577609",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33087354/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "nad-plus_R22",
+    "type": "article-journal",
+    "title": "Epistasis-driven identification of SLC25A51 as a regulator of human mitochondrial NAD import.",
+    "author": [
+      {
+        "family": "Girardi",
+        "given": "E."
+      },
+      {
+        "family": "Agrimi",
+        "given": "G."
+      },
+      {
+        "family": "Goldmann",
+        "given": "U."
+      },
+      {
+        "family": "Fiume",
+        "given": "G."
+      },
+      {
+        "family": "Lindinger",
+        "given": "S."
+      },
+      {
+        "family": "Sedlyarov",
+        "given": "V."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "6145",
+    "DOI": "10.1038/s41467-020-19871-x",
+    "PMID": "33262325",
+    "PMCID": "PMC7708531",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33262325/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "nad-plus_R23",
+    "type": "article-journal",
+    "title": "The NAD(+)-mediated self-inhibition mechanism of pro-neurodegenerative SARM1.",
+    "author": [
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "T."
+      },
+      {
+        "family": "Lee",
+        "given": "C. H."
+      },
+      {
+        "family": "Chang",
+        "given": "Q."
+      },
+      {
+        "family": "Yang",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "588",
+    "page": "658-663",
+    "DOI": "10.1038/s41586-020-2862-z",
+    "PMID": "33053563",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33053563/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "nad-plus_R24",
+    "type": "article-journal",
+    "title": "Structural basis for SARM1 inhibition and activation under energetic stress.",
+    "author": [
+      {
+        "family": "Sporny",
+        "given": "M."
+      },
+      {
+        "family": "Guez-Haddad",
+        "given": "J."
+      },
+      {
+        "family": "Khazma",
+        "given": "T."
+      },
+      {
+        "family": "Yaron",
+        "given": "A."
+      },
+      {
+        "family": "Dessau",
+        "given": "M."
+      },
+      {
+        "family": "Shkolnisky",
+        "given": "Y."
+      }
+    ],
+    "container-title": "eLife",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "9",
+    "DOI": "10.7554/eLife.62021",
+    "PMID": "33185189",
+    "PMCID": "PMC7688312",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33185189/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "nad-plus_R25",
+    "type": "article-journal",
+    "title": "SARM1 is a metabolic sensor activated by an increased NMN/NAD(+) ratio to trigger axon degeneration.",
+    "author": [
+      {
+        "family": "Figley",
+        "given": "M. D."
+      },
+      {
+        "family": "Gu",
+        "given": "W."
+      },
+      {
+        "family": "Nanson",
+        "given": "J. D."
+      },
+      {
+        "family": "Shi",
+        "given": "Y."
+      },
+      {
+        "family": "Sasaki",
+        "given": "Y."
+      },
+      {
+        "family": "Cunnea",
+        "given": "K."
+      }
+    ],
+    "container-title": "Neuron",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "1118-1136.e11",
+    "DOI": "10.1016/j.neuron.2021.02.009",
+    "PMID": "33657413",
+    "PMCID": "PMC8174188",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33657413/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "nad-plus_R26",
+    "type": "article-journal",
+    "title": "Crystal structure of human CD38 extracellular domain.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Kriksunov",
+        "given": "I. A."
+      },
+      {
+        "family": "Graeff",
+        "given": "R."
+      },
+      {
+        "family": "Munshi",
+        "given": "C."
+      },
+      {
+        "family": "Lee",
+        "given": "H. C."
+      },
+      {
+        "family": "Hao",
+        "given": "Q."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1331-9",
+    "DOI": "10.1016/j.str.2005.05.012",
+    "PMID": "16154090",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16154090/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "nad-plus_R27",
+    "type": "article-journal",
+    "title": "CD38 Dictates Age-Related NAD Decline and Mitochondrial Dysfunction through an SIRT3-Dependent Mechanism.",
+    "author": [
+      {
+        "family": "Camacho-Pereira",
+        "given": "J."
+      },
+      {
+        "family": "Tarragó",
+        "given": "M. G."
+      },
+      {
+        "family": "Chini",
+        "given": "C. C. S."
+      },
+      {
+        "family": "Nin",
+        "given": "V."
+      },
+      {
+        "family": "Escande",
+        "given": "C."
+      },
+      {
+        "family": "Warner",
+        "given": "G. M."
+      }
+    ],
+    "container-title": "Cell metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "1127-1139",
+    "DOI": "10.1016/j.cmet.2016.05.006",
+    "PMID": "27304511",
+    "PMCID": "PMC4911708",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27304511/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "nad-plus_R28",
+    "type": "article-journal",
+    "title": "The NAD biosynthesis pathway mediated by nicotinamide phosphoribosyltransferase regulates Sir2 activity in mammalian cells.",
+    "author": [
+      {
+        "family": "Revollo",
+        "given": "J. R."
+      },
+      {
+        "family": "Grimm",
+        "given": "A. A."
+      },
+      {
+        "family": "Imai",
+        "given": "S."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "50754-63",
+    "DOI": "10.1074/jbc.M408388200",
+    "PMID": "15381699",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15381699/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "nad-plus_R29",
+    "type": "article-journal",
+    "title": "Discoveries of nicotinamide riboside as a nutrient and conserved NRK genes establish a Preiss-Handler independent route to NAD+ in fungi and humans.",
+    "author": [
+      {
+        "family": "Bieganowski",
+        "given": "P."
+      },
+      {
+        "family": "Brenner",
+        "given": "C."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "117",
+    "page": "495-502",
+    "DOI": "10.1016/s0092-8674(04)00416-7",
+    "PMID": "15137942",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15137942/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "nad-plus_R30",
+    "type": "article-journal",
+    "title": "A Pilot Study Investigating Changes in the Human Plasma and Urine NAD+ Metabolome During a 6 Hour Intravenous Infusion of NAD.",
+    "author": [
+      {
+        "family": "Grant",
+        "given": "R."
+      },
+      {
+        "family": "Berg",
+        "given": "J."
+      },
+      {
+        "family": "Mestayer",
+        "given": "R."
+      },
+      {
+        "family": "Braidy",
+        "given": "N."
+      },
+      {
+        "family": "Bennett",
+        "given": "J."
+      },
+      {
+        "family": "Broom",
+        "given": "S."
+      }
+    ],
+    "container-title": "Frontiers in aging neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "257",
+    "DOI": "10.3389/fnagi.2019.00257",
+    "PMID": "31572171",
+    "PMCID": "PMC6751327",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31572171/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "nad-plus_R31",
+    "type": "article-journal",
+    "title": "Age-associated changes in oxidative stress and NAD+ metabolism in human tissue.",
+    "author": [
+      {
+        "family": "Massudi",
+        "given": "H."
+      },
+      {
+        "family": "Grant",
+        "given": "R."
+      },
+      {
+        "family": "Braidy",
+        "given": "N."
+      },
+      {
+        "family": "Guest",
+        "given": "J."
+      },
+      {
+        "family": "Farnsworth",
+        "given": "B."
+      },
+      {
+        "family": "Guillemin",
+        "given": "G. J."
+      }
+    ],
+    "container-title": "PloS one",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "e42357",
+    "DOI": "10.1371/journal.pone.0042357",
+    "PMID": "22848760",
+    "PMCID": "PMC3407129",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22848760/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "nad-plus_R32",
+    "type": "article-journal",
+    "title": "Targeted, LCMS-based Metabolomics for Quantitative Measurement of NAD(+) Metabolites.",
+    "author": [
+      {
+        "family": "Trammell",
+        "given": "S. A."
+      },
+      {
+        "family": "Brenner",
+        "given": "C."
+      }
+    ],
+    "container-title": "Computational and structural biotechnology journal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "e201301012",
+    "DOI": "10.5936/csbj.201301012",
+    "PMID": "24688693",
+    "PMCID": "PMC3962138",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24688693/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "nad-plus_R33",
+    "type": "article-journal",
+    "title": "Sirtuin catalysis and regulation.",
+    "author": [
+      {
+        "family": "Feldman",
+        "given": "J. L."
+      },
+      {
+        "family": "Dittenhafer-Reed",
+        "given": "K. E."
+      },
+      {
+        "family": "Denu",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "287",
+    "page": "42419-27",
+    "DOI": "10.1074/jbc.R112.378877",
+    "PMID": "23086947",
+    "PMCID": "PMC3522242",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23086947/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "nad-plus_R34",
+    "type": "article-journal",
+    "title": "NAD⁺ in aging, metabolism, and neurodegeneration.",
+    "author": [
+      {
+        "family": "Verdin",
+        "given": "E."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "350",
+    "page": "1208-13",
+    "DOI": "10.1126/science.aac4854",
+    "PMID": "26785480",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26785480/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "nad-plus_R35",
+    "type": "article-journal",
+    "title": "NAD(+) metabolism and its roles in cellular processes during ageing.",
+    "author": [
+      {
+        "family": "Covarrubias",
+        "given": "A. J."
+      },
+      {
+        "family": "Perrone",
+        "given": "R."
+      },
+      {
+        "family": "Grozio",
+        "given": "A."
+      },
+      {
+        "family": "Verdin",
+        "given": "E."
+      }
+    ],
+    "container-title": "Nature reviews. Molecular cell biology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "119-141",
+    "DOI": "10.1038/s41580-020-00313-x",
+    "PMID": "33353981",
+    "PMCID": "PMC7963035",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33353981/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "nad-plus_R36",
+    "type": "article-journal",
+    "title": "NAD+/NADH and NADP+/NADPH in cellular functions and cell death: regulation and biological consequences.",
+    "author": [
+      {
+        "family": "Ying",
+        "given": "W."
+      }
+    ],
+    "container-title": "Antioxidants & redox signaling",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "179-206",
+    "DOI": "10.1089/ars.2007.1672",
+    "PMID": "18020963",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18020963/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "nad-plus_R37",
+    "type": "article-journal",
+    "title": "Therapeutic Potential of NAD-Boosting Molecules: The In Vivo Evidence.",
+    "author": [
+      {
+        "family": "Rajman",
+        "given": "L."
+      },
+      {
+        "family": "Chwalek",
+        "given": "K."
+      },
+      {
+        "family": "Sinclair",
+        "given": "D. A."
+      }
+    ],
+    "container-title": "Cell metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "529-547",
+    "DOI": "10.1016/j.cmet.2018.02.011",
+    "PMID": "29514064",
+    "PMCID": "PMC6342515",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29514064/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "nad-plus",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "nad-plus_R38",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"nadide\", \"nicotinamide adenine dinucleotide\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22nadide%22+openfda.generic_name:%22nadide%22+products.active_ingredients.name:%22nicotinamide%20adenine%20dinucleotide%22+openfda.generic_name:%22nicotinamide%20adenine%20dinucleotide%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "nad-plus_R39",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "nad-plus_R40",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"nadide\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nadide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "nad-plus_R41",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"nicotinamide adenine\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nicotinamide%20adenine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "nad-plus_R42",
+    "type": "article-journal",
+    "title": "Long-Term Stability of Nicotinamide Cofactors in Common Aqueous Buffers: Implications for Cell-Free Biocatalysis.",
+    "author": [
+      {
+        "family": "Wolfe",
+        "given": "K. D."
+      },
+      {
+        "family": "Alahuhta",
+        "given": "M."
+      },
+      {
+        "family": "Himmel",
+        "given": "M. E."
+      },
+      {
+        "family": "Bomble",
+        "given": "Y. J."
+      },
+      {
+        "family": "Jennings",
+        "given": "G. K."
+      },
+      {
+        "family": "Cliffel",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "5453",
+    "DOI": "10.3390/molecules29225453",
+    "PMID": "39598842",
+    "PMCID": "PMC11597533",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39598842/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "nad-plus_R43",
+    "type": "dataset",
+    "title": "PubChem experimental-properties record for CID 5892, NAD+ (the hygroscopicity attributed there to the Merck Index; the melting point and solubility entries carry no named source)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5892/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nad-plus",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "nad-plus_R44",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "nad-plus_R45",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nad-plus",
+      "referenceId": "R45"
+    }
+  }
+]

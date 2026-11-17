@@ -1,0 +1,1837 @@
+[
+  {
+    "id": "peg-mgf_R01",
+    "type": "dataset",
+    "title": "UniProtKB entry P05019 (IGF1_HUMAN): Insulin-like growth factor 1, Homo sapiens, including isoform 4 and alternative-sequence features VSP_039637 and VSP_047399.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/P05019/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "peg-mgf_R02",
+    "type": "dataset",
+    "title": "PubChem compound name queries for mechano growth factor, MGF peptide, PEG-MGF and the two candidate E-domain sequences, each returning no CID.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "peg-mgf_R03",
+    "type": "dataset",
+    "title": "PDB entry 8EYR, Cryo-EM structure of two IGF1 bound full-length mouse IGF1R mutant (four glycine residues inserted in the alpha-CT; IGF1R-P674G4): symmetric conformation, with polymer entity 2 and the observed range of chain C.",
+    "author": [
+      {
+        "literal": "Research Collaboratory for Structural Bioinformatics Protein Data Bank"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "URL": "https://www.rcsb.org/structure/8EYR",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "peg-mgf_R04",
+    "type": "article-journal",
+    "title": "Cloning and characterization of an IGF-1 isoform expressed in skeletal muscle subjected to stretch.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "S."
+      },
+      {
+        "family": "Alnaqeeb",
+        "given": "M."
+      },
+      {
+        "family": "Simpson",
+        "given": "H."
+      },
+      {
+        "family": "Goldspink",
+        "given": "G."
+      }
+    ],
+    "container-title": "Journal of Muscle Research and Cell Motility",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "487-495",
+    "DOI": "10.1007/BF00123364",
+    "PMID": "8884603",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8884603/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "peg-mgf_R05",
+    "type": "article-journal",
+    "title": "Effects of activity on growth factor expression.",
+    "author": [
+      {
+        "family": "Goldspink",
+        "given": "G."
+      },
+      {
+        "family": "Yang",
+        "given": "S. Y."
+      }
+    ],
+    "container-title": "International Journal of Sport Nutrition and Exercise Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "11 Suppl",
+    "page": "S21-S27",
+    "DOI": "10.1123/ijsnem.11.s1.s21",
+    "PMID": "11915923",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11915923/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "peg-mgf_R08",
+    "type": "article-journal",
+    "title": "A mitogenic peptide amide encoded within the E peptide domain of the insulin-like growth factor IB prohormone.",
+    "author": [
+      {
+        "family": "Siegfried",
+        "given": "J. M."
+      },
+      {
+        "family": "Kasprzyk",
+        "given": "P. G."
+      },
+      {
+        "family": "Treston",
+        "given": "A. M."
+      },
+      {
+        "family": "Mulshine",
+        "given": "J. L."
+      },
+      {
+        "family": "Quinn",
+        "given": "K. A."
+      },
+      {
+        "family": "Cuttitta",
+        "given": "F."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "8107-8111",
+    "DOI": "10.1073/pnas.89.17.8107",
+    "PMID": "1325646",
+    "PMCID": "PMC49865",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1325646/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "peg-mgf_R09",
+    "type": "article-journal",
+    "title": "A new pro-migratory activity on human myogenic precursor cells for a synthetic peptide within the E domain of the mechano growth factor.",
+    "author": [
+      {
+        "family": "Mills",
+        "given": "P."
+      },
+      {
+        "family": "Lafreniere",
+        "given": "J. F."
+      },
+      {
+        "family": "Benabdallah",
+        "given": "B. F."
+      },
+      {
+        "family": "El Fahime el",
+        "given": "M."
+      },
+      {
+        "family": "Tremblay",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Experimental Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "313",
+    "page": "527-537",
+    "DOI": "10.1016/j.yexcr.2006.10.032",
+    "PMID": "17156777",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17156777/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "peg-mgf_R10",
+    "type": "article-journal",
+    "title": "The IGF-I splice variant MGF increases progenitor cells in ALS, dystrophic, and normal muscle.",
+    "author": [
+      {
+        "family": "Ates",
+        "given": "K."
+      },
+      {
+        "family": "Yang",
+        "given": "S. Y."
+      },
+      {
+        "family": "Orrell",
+        "given": "R. W."
+      },
+      {
+        "family": "Sinanan",
+        "given": "A. C."
+      },
+      {
+        "family": "Simons",
+        "given": "P."
+      },
+      {
+        "family": "Solomon",
+        "given": "A."
+      },
+      {
+        "family": "Beech",
+        "given": "S."
+      },
+      {
+        "family": "Goldspink",
+        "given": "G."
+      },
+      {
+        "family": "Lewis",
+        "given": "M. P."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "581",
+    "page": "2727-2732",
+    "DOI": "10.1016/j.febslet.2007.05.030",
+    "PMID": "17531227",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17531227/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "peg-mgf_R11",
+    "type": "article-journal",
+    "title": "IGF-1 expression in infarcted myocardium and MGF E peptide actions in rat cardiomyocytes in vitro.",
+    "author": [
+      {
+        "family": "Stavropoulou",
+        "given": "A."
+      },
+      {
+        "family": "Halapas",
+        "given": "A."
+      },
+      {
+        "family": "Sourla",
+        "given": "A."
+      },
+      {
+        "family": "Philippou",
+        "given": "A."
+      },
+      {
+        "family": "Papageorgiou",
+        "given": "E."
+      },
+      {
+        "family": "Papalois",
+        "given": "A."
+      },
+      {
+        "family": "Koutsilieris",
+        "given": "M."
+      }
+    ],
+    "container-title": "Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "127-135",
+    "DOI": "10.2119/molmed.2009.00012",
+    "PMID": "19295919",
+    "PMCID": "PMC2656994",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19295919/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "peg-mgf_R12",
+    "type": "article-journal",
+    "title": "Insulinlike growth factor-1Ec (MGF) expression in eutopic and ectopic endometrium: characterization of the MGF E-peptide actions in vitro.",
+    "author": [
+      {
+        "family": "Milingos",
+        "given": "D. S."
+      },
+      {
+        "family": "Philippou",
+        "given": "A."
+      },
+      {
+        "family": "Armakolas",
+        "given": "A."
+      },
+      {
+        "family": "Papageorgiou",
+        "given": "E."
+      },
+      {
+        "family": "Sourla",
+        "given": "A."
+      },
+      {
+        "family": "Protopapas",
+        "given": "A."
+      },
+      {
+        "family": "Liapi",
+        "given": "A."
+      },
+      {
+        "family": "Antsaklis",
+        "given": "A."
+      },
+      {
+        "family": "Mastrominas",
+        "given": "M."
+      },
+      {
+        "family": "Koutsilieris",
+        "given": "M."
+      }
+    ],
+    "container-title": "Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "21-28",
+    "DOI": "10.2119/molmed.2010.00043",
+    "PMID": "20844834",
+    "PMCID": "PMC3022988",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20844834/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "peg-mgf_R13",
+    "type": "article-journal",
+    "title": "Mechano Growth Factor E peptide (MGF-E), derived from an isoform of IGF-1, activates human muscle progenitor cells and induces an increase in their fusion potential at different ages.",
+    "author": [
+      {
+        "family": "Kandalla",
+        "given": "P. K."
+      },
+      {
+        "family": "Goldspink",
+        "given": "G."
+      },
+      {
+        "family": "Butler-Browne",
+        "given": "G."
+      },
+      {
+        "family": "Mouly",
+        "given": "V."
+      }
+    ],
+    "container-title": "Mechanisms of Ageing and Development",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "132",
+    "page": "154-162",
+    "DOI": "10.1016/j.mad.2011.02.007",
+    "PMID": "21354439",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21354439/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "peg-mgf_R14",
+    "type": "article-journal",
+    "title": "Characterization and identification of a C-terminal amidated mechano growth factor (MGF) analogue in black market products.",
+    "author": [
+      {
+        "family": "Esposito",
+        "given": "S."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      }
+    ],
+    "container-title": "Rapid Communications in Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "686-692",
+    "DOI": "10.1002/rcm.6144",
+    "PMID": "22328223",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22328223/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "peg-mgf_R15",
+    "type": "article-journal",
+    "title": "Insulin-like growth factor-I E-peptide activity is dependent on the IGF-I receptor.",
+    "author": [
+      {
+        "family": "Brisson",
+        "given": "B. K."
+      },
+      {
+        "family": "Barton",
+        "given": "E. R."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "e45588",
+    "DOI": "10.1371/journal.pone.0045588",
+    "PMID": "23029120",
+    "PMCID": "PMC3448668",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23029120/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "peg-mgf_R16",
+    "type": "article-journal",
+    "title": "E-peptides control bioavailability of IGF-1.",
+    "author": [
+      {
+        "family": "Hede",
+        "given": "M. S."
+      },
+      {
+        "family": "Salimova",
+        "given": "E."
+      },
+      {
+        "family": "Piszczek",
+        "given": "A."
+      },
+      {
+        "family": "Perlas",
+        "given": "E."
+      },
+      {
+        "family": "Winn",
+        "given": "N."
+      },
+      {
+        "family": "Nastasi",
+        "given": "T."
+      },
+      {
+        "family": "Rosenthal",
+        "given": "N."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "e51152",
+    "DOI": "10.1371/journal.pone.0051152",
+    "PMID": "23251442",
+    "PMCID": "PMC3519493",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23251442/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "peg-mgf_R17",
+    "type": "article-journal",
+    "title": "The E-domain region of mechano-growth factor inhibits cellular apoptosis and preserves cardiac function during myocardial infarction.",
+    "author": [
+      {
+        "family": "Mavrommatis",
+        "given": "E."
+      },
+      {
+        "family": "Shioura",
+        "given": "K. M."
+      },
+      {
+        "family": "Los",
+        "given": "T."
+      },
+      {
+        "family": "Goldspink",
+        "given": "P. H."
+      }
+    ],
+    "container-title": "Molecular and Cellular Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "381",
+    "page": "69-83",
+    "DOI": "10.1007/s11010-013-1689-4",
+    "PMID": "23712705",
+    "PMCID": "PMC3720995",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23712705/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "peg-mgf_R18",
+    "type": "article-journal",
+    "title": "Intramuscular administration of PEGylated IGF-I improves skeletal muscle regeneration after myotoxic injury.",
+    "author": [
+      {
+        "family": "Martins",
+        "given": "K. J."
+      },
+      {
+        "family": "Gehrig",
+        "given": "S. M."
+      },
+      {
+        "family": "Naim",
+        "given": "T."
+      },
+      {
+        "family": "Saenger",
+        "given": "S."
+      },
+      {
+        "family": "Baum",
+        "given": "D."
+      },
+      {
+        "family": "Metzger",
+        "given": "F."
+      },
+      {
+        "family": "Lynch",
+        "given": "G. S."
+      }
+    ],
+    "container-title": "Growth Hormone and IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "128-133",
+    "DOI": "10.1016/j.ghir.2013.03.002",
+    "PMID": "23608055",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23608055/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "peg-mgf_R19",
+    "type": "article-journal",
+    "title": "Mechano-growth factor peptide, the COOH terminus of unprocessed insulin-like growth factor 1, has no apparent effect on myoblasts or primary muscle stem cells.",
+    "author": [
+      {
+        "family": "Fornaro",
+        "given": "M."
+      },
+      {
+        "family": "Hinken",
+        "given": "A. C."
+      },
+      {
+        "family": "Needle",
+        "given": "S."
+      },
+      {
+        "family": "Hu",
+        "given": "E."
+      },
+      {
+        "family": "Trendelenburg",
+        "given": "A. U."
+      },
+      {
+        "family": "Mayer",
+        "given": "A."
+      },
+      {
+        "family": "Rosenstiel",
+        "given": "A."
+      },
+      {
+        "family": "Chang",
+        "given": "C."
+      },
+      {
+        "family": "Meier",
+        "given": "V."
+      },
+      {
+        "family": "Billin",
+        "given": "A. N."
+      },
+      {
+        "family": "Becherer",
+        "given": "J. D."
+      },
+      {
+        "family": "Brace",
+        "given": "A. D."
+      },
+      {
+        "family": "Evans",
+        "given": "W. J."
+      },
+      {
+        "family": "Glass",
+        "given": "D. J."
+      },
+      {
+        "family": "Russell",
+        "given": "A. J."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "306",
+    "page": "E150-E156",
+    "DOI": "10.1152/ajpendo.00408.2013",
+    "PMID": "24253050",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24253050/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "peg-mgf_R20",
+    "type": "article-journal",
+    "title": "Mass spectrometric characterization of a biotechnologically produced full-length mechano growth factor (MGF) relevant for doping controls.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Geyer",
+        "given": "H."
+      },
+      {
+        "family": "Schanzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Growth Hormone and IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "276-280",
+    "DOI": "10.1016/j.ghir.2014.10.004",
+    "PMID": "25466910",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25466910/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "peg-mgf_R21",
+    "type": "article-journal",
+    "title": "Detecting peptidic drugs, drug candidates and analogs in sports doping: current status and future directions.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Schanzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Expert Review of Proteomics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "663-673",
+    "DOI": "10.1586/14789450.2014.965159",
+    "PMID": "25382550",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25382550/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "peg-mgf_R22",
+    "type": "article-journal",
+    "title": "Administration of a Synthetic Peptide Derived from the E-domain Region of Mechano-Growth Factor Delays Decompensation Following Myocardial Infarction.",
+    "author": [
+      {
+        "family": "Shioura",
+        "given": "K."
+      },
+      {
+        "family": "Pena",
+        "given": "J."
+      },
+      {
+        "family": "Goldspink",
+        "given": "P."
+      }
+    ],
+    "container-title": "International Journal of Cardiovascular Research",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "1000169",
+    "DOI": "10.4172/2324-8602.1000169",
+    "PMID": "25606570",
+    "PMCID": "PMC4297642",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25606570/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "peg-mgf_R23",
+    "type": "article-journal",
+    "title": "Localized delivery of mechano-growth factor E-domain peptide via polymeric microstructures improves cardiac function following myocardial infarction.",
+    "author": [
+      {
+        "family": "Pena",
+        "given": "J. R."
+      },
+      {
+        "family": "Pinney",
+        "given": "J. R."
+      },
+      {
+        "family": "Ayala",
+        "given": "P."
+      },
+      {
+        "family": "Desai",
+        "given": "T. A."
+      },
+      {
+        "family": "Goldspink",
+        "given": "P. H."
+      }
+    ],
+    "container-title": "Biomaterials",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "26-34",
+    "DOI": "10.1016/j.biomaterials.2014.12.050",
+    "PMID": "25678113",
+    "PMCID": "PMC4328136",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25678113/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "peg-mgf_R24",
+    "type": "article-journal",
+    "title": "Potency of Full-Length MGF to Induce Maximal Activation of the IGF-I R Is Similar to Recombinant Human IGF-I at High Equimolar Concentrations.",
+    "author": [
+      {
+        "family": "Janssen",
+        "given": "J. A."
+      },
+      {
+        "family": "Hofland",
+        "given": "L. J."
+      },
+      {
+        "family": "Strasburger",
+        "given": "C. J."
+      },
+      {
+        "family": "van den Dungen",
+        "given": "E. S."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "e0150453",
+    "DOI": "10.1371/journal.pone.0150453",
+    "PMID": "26991004",
+    "PMCID": "PMC4798685",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26991004/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "peg-mgf",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "peg-mgf_R25",
+    "type": "article-journal",
+    "title": "Intramuscular injection of mechano growth factor E domain peptide regulated expression of memory-related sod, miR-134 and miR-125b-3p in rat hippocampus under simulated weightlessness.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "H."
+      },
+      {
+        "family": "Lv",
+        "given": "K."
+      },
+      {
+        "family": "Dai",
+        "given": "Z."
+      },
+      {
+        "family": "Ji",
+        "given": "G."
+      },
+      {
+        "family": "Wang",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Kan",
+        "given": "G."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Qu",
+        "given": "L."
+      }
+    ],
+    "container-title": "Biotechnology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "2071-2080",
+    "DOI": "10.1007/s10529-016-2210-4",
+    "PMID": "27623796",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27623796/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "peg-mgf_R26",
+    "type": "article-journal",
+    "title": "Detection and in vitro metabolism of the confiscated peptides BPC 157 and MGF R23H.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "H. D."
+      },
+      {
+        "family": "Miller",
+        "given": "G. D."
+      },
+      {
+        "family": "Eichner",
+        "given": "D."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1490-1498",
+    "DOI": "10.1002/dta.2152",
+    "PMID": "28035768",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28035768/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "peg-mgf_R27",
+    "type": "article-journal",
+    "title": "Potential effect of mechano growth factor E-domain peptide on axonal guidance growth in primary cultured cortical neurons of rats.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "M."
+      },
+      {
+        "family": "Niu",
+        "given": "X."
+      },
+      {
+        "family": "Zhou",
+        "given": "G."
+      },
+      {
+        "family": "Jia",
+        "given": "Z."
+      },
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Fan",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Journal of Tissue Engineering and Regenerative Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "70-79",
+    "DOI": "10.1002/term.2364",
+    "PMID": "27863093",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27863093/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "peg-mgf_R29",
+    "type": "article-journal",
+    "title": "Mechano growth factor interacts with nucleolin to protect against cisplatin-induced neurotoxicity.",
+    "author": [
+      {
+        "family": "Podratz",
+        "given": "J. L."
+      },
+      {
+        "family": "Tang",
+        "given": "J. J."
+      },
+      {
+        "family": "Polzin",
+        "given": "M. J."
+      },
+      {
+        "family": "Schmeichel",
+        "given": "A. M."
+      },
+      {
+        "family": "Nesbitt",
+        "given": "J. J."
+      },
+      {
+        "family": "Windebank",
+        "given": "A. J."
+      },
+      {
+        "family": "Madigan",
+        "given": "N. N."
+      }
+    ],
+    "container-title": "Experimental Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "331",
+    "page": "113376",
+    "DOI": "10.1016/j.expneurol.2020.113376",
+    "PMID": "32511954",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32511954/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "peg-mgf_R30",
+    "type": "article-journal",
+    "title": "Mechano-growth factor E-domain modulates cardiac contractile function through 14-3-3 protein interactomes.",
+    "author": [
+      {
+        "family": "Solis",
+        "given": "C."
+      },
+      {
+        "family": "Thompson",
+        "given": "W. C."
+      },
+      {
+        "family": "Pena",
+        "given": "J. R."
+      },
+      {
+        "family": "McDermott-Roe",
+        "given": "C."
+      },
+      {
+        "family": "Langa",
+        "given": "P."
+      },
+      {
+        "family": "Warren",
+        "given": "C. M."
+      },
+      {
+        "family": "Chrzanowska",
+        "given": "M."
+      },
+      {
+        "family": "Wolska",
+        "given": "B. M."
+      },
+      {
+        "family": "Solaro",
+        "given": "R. J."
+      },
+      {
+        "family": "de Tombe",
+        "given": "P."
+      },
+      {
+        "family": "Goldspink",
+        "given": "P. H."
+      }
+    ],
+    "container-title": "Frontiers in Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1028345",
+    "DOI": "10.3389/fphys.2022.1028345",
+    "PMID": "36467694",
+    "PMCID": "PMC9709209",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36467694/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "peg-mgf_R31",
+    "type": "article-journal",
+    "title": "Detection of insulin analogues and large peptides >2 kDa in urine.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "H. D."
+      },
+      {
+        "family": "Knussmann",
+        "given": "G. N."
+      },
+      {
+        "family": "Moore",
+        "given": "C."
+      },
+      {
+        "family": "Eichner",
+        "given": "D."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1264-1272",
+    "DOI": "10.1002/dta.3249",
+    "PMID": "35261185",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35261185/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "peg-mgf_R32",
+    "type": "article-journal",
+    "title": "Chromatographic-mass spectrometric analysis of peptidic analytes (2-10 kDa) in doping control urine samples.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Walpurgis",
+        "given": "K."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "e4996",
+    "DOI": "10.1002/jms.4996",
+    "PMID": "38197510",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38197510/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "peg-mgf_R33",
+    "type": "article-journal",
+    "title": "The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration.",
+    "author": [
+      {
+        "family": "Dominikowski",
+        "given": "A."
+      },
+      {
+        "family": "Rekos",
+        "given": "Z."
+      },
+      {
+        "family": "Olejarz",
+        "given": "M."
+      },
+      {
+        "family": "Szczepanek-Parulska",
+        "given": "E."
+      },
+      {
+        "family": "Domin",
+        "given": "R."
+      },
+      {
+        "family": "Ruchala",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1822475",
+    "DOI": "10.3389/fendo.2026.1822475",
+    "PMID": "42395176",
+    "PMCID": "PMC13322892",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42395176/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "peg-mgf_R34",
+    "type": "article-journal",
+    "title": "Mechano Growth Factor Accelerates ACL Repair and Improves Cell Mobility of Mechanically Injured Human ACL Fibroblasts by Targeting Rac1-PAK1/2 and RhoA-ROCK1 Pathways.",
+    "author": [
+      {
+        "family": "Sha",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "B."
+      },
+      {
+        "family": "Chen",
+        "given": "L."
+      },
+      {
+        "family": "Hong",
+        "given": "H."
+      },
+      {
+        "family": "Chi",
+        "given": "Q."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "4331",
+    "DOI": "10.3390/ijms23084331",
+    "PMID": "35457148",
+    "PMCID": "PMC9026312",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35457148/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "peg-mgf_R35",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "peg-mgf_R36",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "peg-mgf_R37",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "peg-mgf_R38",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov study search",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "peg-mgf_R39",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "peg-mgf",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "peg-mgf_R40",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "peg-mgf",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "peg-mgf_R41",
+    "type": "dataset",
+    "title": "Compound Summary CID 175675731 (the IGF-1Ec E-domain 24-mer, YQPPSTNKNTKSQRRKGSTFEERK)",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/175675731",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "peg-mgf",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "peg-mgf_R42",
+    "type": "document",
+    "title": "Mechano growth factor",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://en.wikipedia.org/wiki/Mechano_growth_factor",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "peg-mgf",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "peg-mgf_R43",
+    "type": "article-journal",
+    "title": "Oncogenic Role of the Ec Peptide of the IGF-1Ec Isoform in Prostate Cancer",
+    "author": [
+      {
+        "family": "Armakolas",
+        "given": "A."
+      },
+      {
+        "family": "Kaparelou",
+        "given": "M."
+      },
+      {
+        "family": "Dimakakos",
+        "given": "A."
+      },
+      {
+        "family": "Papageorgiou",
+        "given": "E."
+      },
+      {
+        "family": "Armakolas",
+        "given": "N."
+      },
+      {
+        "family": "Antonopoulos",
+        "given": "A."
+      },
+      {
+        "family": "Petraki",
+        "given": "C."
+      },
+      {
+        "family": "Lekarakou",
+        "given": "M."
+      },
+      {
+        "family": "Lelovas",
+        "given": "P."
+      },
+      {
+        "family": "Stathaki",
+        "given": "M."
+      },
+      {
+        "family": "Psarros",
+        "given": "C."
+      },
+      {
+        "family": "Donta",
+        "given": "I."
+      },
+      {
+        "family": "Galanos",
+        "given": "P. S."
+      },
+      {
+        "family": "Msaouel",
+        "given": "P."
+      },
+      {
+        "family": "Gorgoulis",
+        "given": "V. G."
+      },
+      {
+        "family": "Koutsilieris",
+        "given": "M."
+      }
+    ],
+    "container-title": "Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "167-179",
+    "DOI": "10.2119/molmed.2014.00222",
+    "PMID": "25569803",
+    "PMCID": "PMC4461578",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25569803/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "peg-mgf_R44",
+    "type": "article-journal",
+    "title": "The human Ec peptide: the active core of a progression growth factor with species-specific mode of action",
+    "author": [
+      {
+        "family": "Papageorgiou",
+        "given": "E."
+      },
+      {
+        "family": "Philippou",
+        "given": "A."
+      },
+      {
+        "family": "Armakolas",
+        "given": "A."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "P. F."
+      },
+      {
+        "family": "Dimakakos",
+        "given": "A."
+      },
+      {
+        "family": "Koutsilieris",
+        "given": "M."
+      }
+    ],
+    "container-title": "Hormones (Athens)",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "423-434",
+    "DOI": "10.14310/horm.2002.1699",
+    "PMID": "27838607",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27838607/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "peg-mgf",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "peg-mgf_R45",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "peg-mgf",
+      "referenceId": "R45"
+    }
+  }
+]

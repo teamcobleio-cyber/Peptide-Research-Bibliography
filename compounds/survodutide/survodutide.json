@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "survodutide_R01",
+    "type": "article-journal",
+    "title": "BI 456906: Discovery and preclinical pharmacology of a novel GCGR/GLP-1R dual agonist with robust anti-obesity efficacy.",
+    "author": [
+      {
+        "family": "Zimmermann",
+        "given": "T."
+      },
+      {
+        "family": "Thomas",
+        "given": "L."
+      },
+      {
+        "family": "Baader-Pagler",
+        "given": "T."
+      },
+      {
+        "family": "Haebel",
+        "given": "P."
+      },
+      {
+        "family": "Simon",
+        "given": "E."
+      },
+      {
+        "family": "Reindl",
+        "given": "W."
+      },
+      {
+        "family": "Bajrami",
+        "given": "B."
+      },
+      {
+        "family": "Rist",
+        "given": "W."
+      },
+      {
+        "family": "Uphues",
+        "given": "I."
+      },
+      {
+        "family": "Drucker",
+        "given": "D. J."
+      },
+      {
+        "family": "Klein",
+        "given": "H."
+      },
+      {
+        "family": "Santhanam",
+        "given": "R."
+      },
+      {
+        "family": "Hamprecht",
+        "given": "D."
+      },
+      {
+        "family": "Neubauer",
+        "given": "H."
+      },
+      {
+        "family": "Augustin",
+        "given": "R."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "101633",
+    "DOI": "10.1016/j.molmet.2022.101633",
+    "PMID": "36356832",
+    "PMCID": "PMC9679702",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36356832/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "survodutide",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "survodutide_R02",
+    "type": "article-journal",
+    "title": "The dual GCGR/GLP-1R agonist survodutide: Biomarkers and pharmacological profiling for clinical candidate selection.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "L."
+      },
+      {
+        "family": "Martel",
+        "given": "E."
+      },
+      {
+        "family": "Rist",
+        "given": "W."
+      },
+      {
+        "family": "Uphues",
+        "given": "I."
+      },
+      {
+        "family": "Hamprecht",
+        "given": "D."
+      },
+      {
+        "family": "Neubauer",
+        "given": "H."
+      },
+      {
+        "family": "Augustin",
+        "given": "R."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "2368-2378",
+    "DOI": "10.1111/dom.15551",
+    "PMID": "38560764",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38560764/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "survodutide_R03",
+    "type": "article-journal",
+    "title": "Survodutide acts through circumventricular organs in the brain and activates neuronal regions associated with appetite regulation.",
+    "author": [
+      {
+        "family": "Zimmermann",
+        "given": "T."
+      },
+      {
+        "family": "Bleymehl",
+        "given": "K."
+      },
+      {
+        "family": "Haebel",
+        "given": "P."
+      },
+      {
+        "family": "Perens",
+        "given": "J."
+      },
+      {
+        "family": "Roostalu",
+        "given": "U."
+      },
+      {
+        "family": "Hecksher-Sorensen",
+        "given": "J."
+      },
+      {
+        "family": "Doerr",
+        "given": "J."
+      },
+      {
+        "family": "Jarosch",
+        "given": "S."
+      },
+      {
+        "family": "Lam",
+        "given": "D."
+      },
+      {
+        "family": "Klein",
+        "given": "H."
+      },
+      {
+        "family": "Pekcec",
+        "given": "A."
+      },
+      {
+        "family": "Chehimi",
+        "given": "S. N."
+      },
+      {
+        "family": "Crist",
+        "given": "R. C."
+      },
+      {
+        "family": "Reiner",
+        "given": "B. C."
+      },
+      {
+        "family": "Hayes",
+        "given": "M. R."
+      },
+      {
+        "family": "Augustin",
+        "given": "R."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "105",
+    "page": "102326",
+    "DOI": "10.1016/j.molmet.2026.102326",
+    "PMID": "41638399",
+    "PMCID": "PMC12925197",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41638399/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "survodutide_R04",
+    "type": "article-journal",
+    "title": "Novel NPY2R agonist BI 1820237 provides synergistic anti-obesity efficacy when combined with the GCGR/GLP-1R dual agonist survodutide.",
+    "author": [
+      {
+        "family": "Augustin",
+        "given": "R."
+      },
+      {
+        "family": "Oldenburger",
+        "given": "A."
+      },
+      {
+        "family": "Baader-Pagler",
+        "given": "T."
+      },
+      {
+        "family": "Zimmermann",
+        "given": "T."
+      },
+      {
+        "family": "Borghardt",
+        "given": "J."
+      },
+      {
+        "family": "Hecksher-Sorensen",
+        "given": "J."
+      },
+      {
+        "family": "Baljuls",
+        "given": "A."
+      },
+      {
+        "family": "Reindl",
+        "given": "W."
+      },
+      {
+        "family": "Krawczyk",
+        "given": "B."
+      },
+      {
+        "family": "Martel",
+        "given": "E."
+      },
+      {
+        "family": "Brennauer",
+        "given": "A."
+      },
+      {
+        "family": "Peters",
+        "given": "S."
+      },
+      {
+        "family": "Grube",
+        "given": "A."
+      },
+      {
+        "family": "Rudkjaer",
+        "given": "L. B."
+      },
+      {
+        "family": "Haebel",
+        "given": "P."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "99",
+    "page": "102205",
+    "DOI": "10.1016/j.molmet.2025.102205",
+    "PMID": "40619099",
+    "PMCID": "PMC12311552",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40619099/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "survodutide_R05",
+    "type": "article-journal",
+    "title": "Hepatic GCGR is required for the superior weight loss and metabolic effects of a structurally related analogue of the dual GCGR/GLP-1R agonist survodutide in mice.",
+    "author": [
+      {
+        "family": "Long",
+        "given": "F."
+      },
+      {
+        "family": "Challa",
+        "given": "T. D."
+      },
+      {
+        "family": "Efthymiou",
+        "given": "V."
+      },
+      {
+        "family": "Klug",
+        "given": "M."
+      },
+      {
+        "family": "Klein",
+        "given": "T."
+      },
+      {
+        "family": "Neubauer",
+        "given": "H."
+      },
+      {
+        "family": "Wolfrum",
+        "given": "C."
+      },
+      {
+        "family": "Horvath",
+        "given": "C."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "2437-2442",
+    "DOI": "10.1111/dom.70359",
+    "PMID": "41388343",
+    "PMCID": "PMC12890723",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41388343/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "survodutide",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "survodutide_R06",
+    "type": "article-journal",
+    "title": "Development and validation of a multiplexed LC-HRMS method for nine GLP-1 receptor agonists and its pharmaceutical application.",
+    "author": [
+      {
+        "family": "Tong",
+        "given": "L. H."
+      },
+      {
+        "family": "Leung",
+        "given": "K. K."
+      },
+      {
+        "family": "Hung",
+        "given": "C. T."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1786",
+    "page": "467288",
+    "DOI": "10.1016/j.chroma.2026.467288",
+    "PMID": "42603384",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42603384/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "survodutide_R07",
+    "type": "article-journal",
+    "title": "Nephroprotective Effects of the Dual GCGR/GLP-1R Agonist Survodutide in Hypertension-Accelerated Diabetic Kidney Disease.",
+    "author": [
+      {
+        "family": "Hamilton",
+        "given": "A."
+      },
+      {
+        "family": "Thisted",
+        "given": "L."
+      },
+      {
+        "family": "Ougaard",
+        "given": "M."
+      },
+      {
+        "family": "Hahn",
+        "given": "M."
+      },
+      {
+        "family": "Andersen",
+        "given": "K."
+      },
+      {
+        "family": "Perens",
+        "given": "J."
+      },
+      {
+        "family": "Augustin",
+        "given": "R."
+      },
+      {
+        "family": "Bajrami",
+        "given": "B."
+      },
+      {
+        "family": "Rist",
+        "given": "W."
+      },
+      {
+        "family": "Christensen",
+        "given": "M."
+      },
+      {
+        "family": "Hansen",
+        "given": "H. H."
+      },
+      {
+        "family": "Klein",
+        "given": "T."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1111/dom.71387",
+    "PMID": "42823075",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42823075/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "survodutide_R08",
+    "type": "article-journal",
+    "title": "Dual Glucagon and GLP-1 Receptor Agonist Survodutide Improves Biomarkers of Beta-Cell Function and Insulin Sensitivity in People With Type 2 Diabetes or Living With Overweight/Obesity.",
+    "author": [
+      {
+        "family": "Ekinci",
+        "given": "E. I."
+      },
+      {
+        "family": "Maldonado",
+        "given": "S. G."
+      },
+      {
+        "family": "Unseld",
+        "given": "A."
+      },
+      {
+        "family": "Martinez",
+        "given": "J. A."
+      },
+      {
+        "family": "Hennige",
+        "given": "A. M."
+      },
+      {
+        "family": "Schoelch",
+        "given": "C."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "8242-8253",
+    "DOI": "10.1111/dom.70861",
+    "PMID": "42331726",
+    "PMCID": "PMC13448873",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42331726/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "survodutide_R09",
+    "type": "article-journal",
+    "title": "Charcoal-Based Depletion Method to Improve Drug Tolerance in Neutralizing Antibody Assays for Therapeutic Peptides.",
+    "author": [
+      {
+        "family": "Sanville",
+        "given": "M."
+      },
+      {
+        "family": "Dambra",
+        "given": "R."
+      },
+      {
+        "family": "Werth",
+        "given": "E."
+      },
+      {
+        "family": "Oquendo",
+        "given": "E."
+      },
+      {
+        "family": "Herrmann",
+        "given": "M."
+      },
+      {
+        "family": "Saini",
+        "given": "G."
+      }
+    ],
+    "container-title": "The AAPS Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "173",
+    "DOI": "10.1208/s12248-026-01311-1",
+    "PMID": "42963450",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42963450/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "survodutide_R10",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 171378821, Survodutide.",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/171378821",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "survodutide_R11",
+    "type": "dataset",
+    "title": "SURVODUTIDE: substance record, unique ingredient identifier 2ALA66NS64.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://drugs.ncats.io/substance/2ALA66NS64",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "survodutide_R12",
+    "type": "dataset",
+    "title": "ChEMBL molecule record CHEMBL5314776: SURVODUTIDE.",
+    "author": [
+      {
+        "literal": "ChEMBL, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314776",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "survodutide_R13",
+    "type": "dataset",
+    "title": "KEGG DRUG entry D12898: Survodutide (USAN/INN).",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D12898",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "survodutide_R14",
+    "type": "dataset",
+    "title": "UniProtKB P47871 (GLR_HUMAN): Glucagon receptor, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/P47871",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "survodutide_R15",
+    "type": "dataset",
+    "title": "UniProtKB P43220 (GLP1R_HUMAN): Glucagon-like peptide 1 receptor, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/P43220",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "survodutide_R16",
+    "type": "dataset",
+    "title": "UniProtKB P01275 (GLUC_HUMAN): Pro-glucagon, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/P01275",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "survodutide_R17",
+    "type": "dataset",
+    "title": "RCSB PDB full-text and sequence searches for survodutide and BI 456906, run 2 November 2026.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/search",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "survodutide_R18",
+    "type": "article-journal",
+    "title": "Phase I studies of the safety, tolerability, pharmacokinetics and pharmacodynamics of the dual glucagon receptor/glucagon-like peptide-1 receptor agonist BI 456906.",
+    "author": [
+      {
+        "family": "Jungnik",
+        "given": "A."
+      },
+      {
+        "family": "Arrubla Martinez",
+        "given": "J."
+      },
+      {
+        "family": "Plum-Morschel",
+        "given": "L."
+      },
+      {
+        "family": "Kapitza",
+        "given": "C."
+      },
+      {
+        "family": "Lamers",
+        "given": "D."
+      },
+      {
+        "family": "Thamer",
+        "given": "C."
+      },
+      {
+        "family": "Scholch",
+        "given": "C."
+      },
+      {
+        "family": "Desch",
+        "given": "M."
+      },
+      {
+        "family": "Hennige",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "1011-1023",
+    "DOI": "10.1111/dom.14948",
+    "PMID": "36527386",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36527386/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "survodutide_R19",
+    "type": "article-journal",
+    "title": "A randomized Phase I study of the safety, tolerability, pharmacokinetics and pharmacodynamics of BI 456906, a dual glucagon receptor/glucagon-like peptide-1 receptor agonist, in healthy Japanese men with overweight/obesity.",
+    "author": [
+      {
+        "family": "Yazawa",
+        "given": "R."
+      },
+      {
+        "family": "Ishida",
+        "given": "M."
+      },
+      {
+        "family": "Balavarca",
+        "given": "Y."
+      },
+      {
+        "family": "Hennige",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "1973-1984",
+    "DOI": "10.1111/dom.15064",
+    "PMID": "36974349",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36974349/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "survodutide_R22",
+    "type": "article-journal",
+    "title": "A Phase 2 Randomized Trial of Survodutide in MASH and Fibrosis.",
+    "author": [
+      {
+        "family": "Sanyal",
+        "given": "A. J."
+      },
+      {
+        "family": "Bedossa",
+        "given": "P."
+      },
+      {
+        "family": "Fraessdorf",
+        "given": "M."
+      },
+      {
+        "family": "Neff",
+        "given": "G. W."
+      },
+      {
+        "family": "Lawitz",
+        "given": "E."
+      },
+      {
+        "family": "Bugianesi",
+        "given": "E."
+      },
+      {
+        "family": "Anstee",
+        "given": "Q. M."
+      },
+      {
+        "family": "Hussain",
+        "given": "S. A."
+      },
+      {
+        "family": "Newsome",
+        "given": "P. N."
+      },
+      {
+        "family": "Ratziu",
+        "given": "V."
+      },
+      {
+        "family": "Hosseini-Tabatabaei",
+        "given": "A."
+      },
+      {
+        "family": "Schattenberg",
+        "given": "J. M."
+      },
+      {
+        "family": "Noureddin",
+        "given": "M."
+      },
+      {
+        "family": "Alkhouri",
+        "given": "N."
+      },
+      {
+        "literal": "Younes R; 1404-0043 Trial Investigators"
+      }
+    ],
+    "container-title": "The New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "391",
+    "page": "311-319",
+    "DOI": "10.1056/NEJMoa2401755",
+    "PMID": "38847460",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38847460/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "survodutide_R23",
+    "type": "article-journal",
+    "title": "Survodutide Once Weekly for the Treatment of Adults with Obesity.",
+    "author": [
+      {
+        "family": "le Roux",
+        "given": "C. W."
+      },
+      {
+        "family": "Wharton",
+        "given": "S."
+      },
+      {
+        "family": "Startseva",
+        "given": "E."
+      },
+      {
+        "family": "Kloer",
+        "given": "I. M."
+      },
+      {
+        "family": "Hussain",
+        "given": "S. A."
+      },
+      {
+        "family": "Unseld",
+        "given": "A."
+      },
+      {
+        "family": "Bozkurt",
+        "given": "B."
+      },
+      {
+        "family": "Ard",
+        "given": "J. D."
+      },
+      {
+        "family": "Bays",
+        "given": "H. E."
+      },
+      {
+        "family": "Bogdanski",
+        "given": "P."
+      },
+      {
+        "family": "Ekinci",
+        "given": "E. I."
+      },
+      {
+        "family": "Jastreboff",
+        "given": "A. M."
+      },
+      {
+        "family": "Ji",
+        "given": "L."
+      },
+      {
+        "family": "Ogawa",
+        "given": "W."
+      },
+      {
+        "family": "Pedersen",
+        "given": "S. D."
+      },
+      {
+        "family": "Pietilainen",
+        "given": "K. H."
+      },
+      {
+        "family": "Sattar",
+        "given": "N."
+      },
+      {
+        "family": "Seufert",
+        "given": "J."
+      },
+      {
+        "family": "Stenlof",
+        "given": "K."
+      },
+      {
+        "family": "van Beek",
+        "given": "A. P."
+      },
+      {
+        "family": "Vangoitsenhoven",
+        "given": "R."
+      },
+      {
+        "family": "Brueckmann",
+        "given": "M."
+      },
+      {
+        "family": "Younes",
+        "given": "R."
+      },
+      {
+        "literal": "Kaplan LM; SYNCHRONIZE-1 Investigators"
+      }
+    ],
+    "container-title": "The New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "395",
+    "page": "776-787",
+    "DOI": "10.1056/NEJMoa2600751",
+    "PMID": "42253238",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42253238/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "survodutide_R25",
+    "type": "article-journal",
+    "title": "Weight reduction-dependent/-independent effects of survodutide on liver endpoints: Mediation analysis of a phase 2 trial in MASH.",
+    "author": [
+      {
+        "family": "Noureddin",
+        "given": "M."
+      },
+      {
+        "family": "Sanyal",
+        "given": "A. J."
+      },
+      {
+        "family": "Bedossa",
+        "given": "P."
+      },
+      {
+        "family": "Fraessdorf",
+        "given": "M."
+      },
+      {
+        "family": "Schoelch",
+        "given": "C."
+      },
+      {
+        "family": "Startseva",
+        "given": "E."
+      },
+      {
+        "family": "Marshall",
+        "given": "S. R."
+      },
+      {
+        "family": "Alhussein",
+        "given": "A."
+      },
+      {
+        "family": "Neff",
+        "given": "G. W."
+      },
+      {
+        "family": "Lawitz",
+        "given": "E. J."
+      },
+      {
+        "family": "Bugianesi",
+        "given": "E."
+      },
+      {
+        "family": "Anstee",
+        "given": "Q. M."
+      },
+      {
+        "family": "Newsome",
+        "given": "P. N."
+      },
+      {
+        "family": "Ratziu",
+        "given": "V."
+      },
+      {
+        "family": "Hosseini-Tabatabaei",
+        "given": "A."
+      },
+      {
+        "family": "Schattenberg",
+        "given": "J. M."
+      },
+      {
+        "family": "Alkhouri",
+        "given": "N."
+      },
+      {
+        "family": "Younes",
+        "given": "R."
+      }
+    ],
+    "container-title": "Hepatology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1097/HEP.0000000000001825",
+    "PMID": "42545725",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42545725/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "survodutide_R26",
+    "type": "article-journal",
+    "title": "IUPHAR review: From foe to friend: Repurposing glucagon to treat obesity and type 2 diabetes.",
+    "author": [
+      {
+        "family": "Elmendorf",
+        "given": "A. J."
+      },
+      {
+        "family": "Yousefian",
+        "given": "M."
+      },
+      {
+        "family": "Kim",
+        "given": "I. M."
+      },
+      {
+        "family": "Hardaway",
+        "given": "J. A."
+      },
+      {
+        "family": "Habegger",
+        "given": "K."
+      },
+      {
+        "family": "Flak",
+        "given": "J. N."
+      }
+    ],
+    "container-title": "Pharmacological Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "223",
+    "page": "108077",
+    "DOI": "10.1016/j.phrs.2025.108077",
+    "PMID": "41478576",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41478576/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "survodutide_R27",
+    "type": "article-journal",
+    "title": "Shared mechanistic pathways of glucagon signalling: Unlocking its potential for treating obesity, metabolic dysfunction-associated steatotic liver disease, and other cardio-kidney-metabolic conditions.",
+    "author": [
+      {
+        "family": "Neff",
+        "given": "G. W."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "6869-6883",
+    "DOI": "10.1111/dom.70148",
+    "PMID": "41025406",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41025406/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "survodutide_R28",
+    "type": "article-journal",
+    "title": "Survodutide for the treatment of obesity: Mechanistic rationale, clinical evidence, and remaining uncertainties.",
+    "author": [
+      {
+        "family": "Sergi",
+        "given": "C. M."
+      }
+    ],
+    "container-title": "Contemporary Clinical Trials",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "170",
+    "page": "108493",
+    "DOI": "10.1016/j.cct.2026.108493",
+    "PMID": "42822760",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42822760/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "survodutide_R29",
+    "type": "article-journal",
+    "title": "Survodutide: a novel peptide for treatment of obesity and metabolic diseases.",
+    "author": [
+      {
+        "family": "Vinton",
+        "given": "T. Y."
+      }
+    ],
+    "container-title": "Proceedings (Baylor University Medical Center)",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "523",
+    "DOI": "10.1080/08998280.2025.2498840",
+    "PMID": "40557206",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40557206/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "survodutide",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "survodutide_R30",
+    "type": "dataset",
+    "title": "openFDA Drugs@FDA dataset query for active ingredient survodutide: no matching application.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:SURVODUTIDE&limit=5",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "survodutide_R31",
+    "type": "dataset",
+    "title": "Medicines output: human and veterinary medicines (JSON report), searched for survodutide, 2 November 2026.",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "survodutide_R32",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for survodutide: no matching product.",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=survodutide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "survodutide_R33",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov record NCT06066515: phase 3, randomised, double-blind, placebo-controlled study of BI 456906 in participants with overweight or obesity without type 2 diabetes (completed).",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT06066515",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "survodutide_R34",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov record NCT06632444: phase 3, randomised, double-blind, placebo-controlled trial of survodutide in adults with non-cirrhotic MASH and F2 to F3 liver fibrosis (recruiting).",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT06632444",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "survodutide_R35",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "survodutide",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "survodutide_R36",
+    "type": "dataset",
+    "title": "KEGG DRUG records for the four comparator peptides read for the comparison in this entry: D12225 mazdutide, D10025 [GLP-1 SM], D11360 [GLP-2 TZ], D12430 [GLP-3 RT]. Read 3 November 2026.",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D12225",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "survodutide_R37",
+    "type": "dataset",
+    "title": "Global Substance Registration System substance records for the four comparator peptides: unique ingredient identifiers MB76Z4IBZ5 (mazdutide), 53AXN4NNHX ([GLP-1 SM]), OYN3CCI6QE ([GLP-2 TZ]), NOP2Y096GV ([GLP-3 RT]). Read 3 November 2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/MB76Z4IBZ5",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "survodutide",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "survodutide_R38",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, and the table of nominations withdrawn by their nominators), content current as of 04/22/2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "survodutide",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "survodutide_R39",
+    "type": "dataset",
+    "title": "International Nonproprietary Names for Pharmaceutical Substances (INN). Recommended International Nonproprietary Names: List 90. Entry survodutidum / survodutide, page 855.",
+    "author": [
+      {
+        "literal": "World Health Organization, INN Programme"
+      }
+    ],
+    "container-title": "WHO Drug Information",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "Vol. 37, No. 3",
+    "page": "855",
+    "URL": "https://cdn.who.int/media/docs/default-source/international-nonproprietary-names-(inn)/rl90.pdf",
+    "note": "Source type: database-record. Access: open-access.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "open-access",
+      "compound": "survodutide",
+      "referenceId": "R39"
+    }
+  }
+]

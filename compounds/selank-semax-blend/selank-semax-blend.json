@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "selank-semax-blend_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 11765600, Selank",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/11765600",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9811102, Semax",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9811102",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R03",
+    "type": "dataset",
+    "title": "Substance record SELANK, UNII TS9JR8EP1G",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/TS9JR8EP1G",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R04",
+    "type": "dataset",
+    "title": "Substance record ACTH (4-7), PRO-GLY-PRO-, UNII I5FAL2585H",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/I5FAL2585H",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R05",
+    "type": "article-journal",
+    "title": "[Semax and selank inhibit the enkephalin-degrading enzymes from human serum].",
+    "author": [
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bioorganicheskaia khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "180-3",
+    "DOI": "10.1023/a:1011373002885",
+    "PMID": "11443939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11443939/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R06",
+    "type": "article-journal",
+    "title": "Functional Connectomic Approach to Studying Selank and Semax Effects.",
+    "author": [
+      {
+        "family": "Panikratova",
+        "given": "Y. R."
+      },
+      {
+        "family": "Lebedeva",
+        "given": "I. S."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. Y."
+      },
+      {
+        "family": "Rumshiskaya",
+        "given": "A. D."
+      },
+      {
+        "family": "Kupriyanov",
+        "given": "D. A."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Doklady biological sciences : proceedings of the Academy of Sciences of the USSR, Biological sciences sections",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "490",
+    "page": "9-11",
+    "DOI": "10.1134/S001249662001007X",
+    "PMID": "32342318",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32342318/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R07",
+    "type": "article-journal",
+    "title": "The occurrence of putative cognitive enhancing research peptides in seized pharmaceutical preparations: An incentive for controlling agencies to prepare for future encounters of the kind.",
+    "author": [
+      {
+        "family": "Vanhee",
+        "given": "C."
+      },
+      {
+        "family": "Francotte",
+        "given": "A."
+      },
+      {
+        "family": "Janvier",
+        "given": "S."
+      },
+      {
+        "family": "Deconinck",
+        "given": "E."
+      }
+    ],
+    "container-title": "Drug testing and analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "371-381",
+    "DOI": "10.1002/dta.2717",
+    "PMID": "31667971",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31667971/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R08",
+    "type": "article-journal",
+    "title": "Peptides semax and selank affect the behavior of rats with 6-OHDA induced PD-like parkinsonism.",
+    "author": [
+      {
+        "family": "Slominsky",
+        "given": "P. A."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M. I."
+      },
+      {
+        "family": "Kolomin",
+        "given": "T. A."
+      },
+      {
+        "family": "Stavrovskaya",
+        "given": "A. V."
+      },
+      {
+        "family": "Filatova",
+        "given": "E. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Illarioshkin",
+        "given": "S. N."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Doklady biological sciences : proceedings of the Academy of Sciences of the USSR, Biological sciences sections",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "474",
+    "page": "106-109",
+    "DOI": "10.1134/S0012496617030048",
+    "PMID": "28702721",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28702721/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R09",
+    "type": "article-journal",
+    "title": "Studying the Toxic Effects of Some Biologically Active Peptides on the Model of Mouse Embryonic Stem Cells.",
+    "author": [
+      {
+        "family": "Kobylyanskii",
+        "given": "A. G."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bulletin of experimental biology and medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "163",
+    "page": "731-736",
+    "DOI": "10.1007/s10517-017-3891-y",
+    "PMID": "29063333",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29063333/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R10",
+    "type": "article-journal",
+    "title": "[Evenly tritium-labeled peptides and their in vivo and in vitro biodegradation].",
+    "author": [
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Dadaian",
+        "given": "A. K."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Kozik",
+        "given": "V. S."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Meshavkin",
+        "given": "V. K."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Pavlov",
+        "given": "T. S."
+      },
+      {
+        "family": "Badmaeva",
+        "given": "K. E."
+      },
+      {
+        "family": "Badmaeva",
+        "given": "S. E."
+      },
+      {
+        "family": "Bakaeva",
+        "given": "Z. V."
+      },
+      {
+        "family": "Kopylova",
+        "given": "G. N."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Vas'kovskiĭ",
+        "given": "B. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "183-91",
+    "PMID": "16637290",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16637290/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R11",
+    "type": "article-journal",
+    "title": "[Comparison of anticoagulant effects of regulatory proline-containing oligopeptides. Specificity of glyprolines, semax, and selank and potential of their practical application].",
+    "author": [
+      {
+        "family": "Liapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Pastorova",
+        "given": "V. E."
+      },
+      {
+        "family": "Obergan",
+        "given": "T. I. u."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Izvestiia Akademii nauk. Seriia biologicheskaia",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "page": "193-203",
+    "PMID": "16634437",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16634437/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R12",
+    "type": "article-journal",
+    "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides.",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Lyapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Kamenskii",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Pathophysiology : the official journal of the International Society for Pathophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "179-185",
+    "DOI": "10.1016/j.pathophys.2004.10.001",
+    "PMID": "15837162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15837162/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R13",
+    "type": "article-journal",
+    "title": "[A comparative analysis of distribution of glyprolines administered by various routes].",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Baglikova",
+        "given": "K. E."
+      },
+      {
+        "family": "Edeeva",
+        "given": "S. E."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Kozik",
+        "given": "V. S."
+      },
+      {
+        "family": "Dadaian",
+        "given": "A. K."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Kopylova",
+        "given": "G. N."
+      },
+      {
+        "family": "Pavlov",
+        "given": "T. S."
+      },
+      {
+        "family": "Vas'kovskiĭ",
+        "given": "B. V."
+      },
+      {
+        "family": "Meshavkin",
+        "given": "V. K."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "464-70",
+    "DOI": "10.1134/s1068162008040043",
+    "PMID": "18695718",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18695718/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R14",
+    "type": "article-journal",
+    "title": "[Effect of tripeptide Pro-Gly-Pro on rat brain transcriptome in focal ischemia].",
+    "author": [
+      {
+        "family": "Medvedeva",
+        "given": "E. V."
+      },
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Povarova",
+        "given": "O. V."
+      },
+      {
+        "family": "Limborskaia",
+        "given": "S. A."
+      },
+      {
+        "family": "Skvortsova",
+        "given": "V. I."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Molekuliarnaia biologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "277-87",
+    "PMID": "25850296",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25850296/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R15",
+    "type": "article-journal",
+    "title": "Insight into Glyproline Peptides' Activity through the Modulation of the Inflammatory and Neurosignaling Genetic Response Following Cerebral Ischemia-Reperfusion.",
+    "author": [
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Remizova",
+        "given": "J. A."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Mozgovoy",
+        "given": "I. V."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Genes",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "DOI": "10.3390/genes13122380",
+    "PMID": "36553646",
+    "PMCID": "PMC9777888",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36553646/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R16",
+    "type": "article-journal",
+    "title": "[Proteolysis of simple glyprolines by leucine aminopeptidase and enzymes from nasal slime, brain membranes, and rat blood].",
+    "author": [
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "V'iunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Nagaev",
+        "given": "I. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "320-5",
+    "DOI": "10.1134/s1068162013030151",
+    "PMID": "24397030",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24397030/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R17",
+    "type": "article-journal",
+    "title": "Anticoagulant Effects of Arginine-Containing Peptides of the Glyproline Family (His-Phe-Arg-Trp-Pro-Gly-Pro and Thr-Lys-Pro-Arg-Pro-Gly-Pro) Revealed by Thromboelastography.",
+    "author": [
+      {
+        "family": "Rogozinskaya",
+        "given": "E. Y."
+      },
+      {
+        "family": "Lyapina",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Bulletin of experimental biology and medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "164",
+    "page": "170-172",
+    "DOI": "10.1007/s10517-017-3950-4",
+    "PMID": "29181670",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29181670/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R18",
+    "type": "article-journal",
+    "title": "Development of Peptide Biopharmaceuticals in Russia.",
+    "author": [
+      {
+        "family": "Deigin",
+        "given": "V. I."
+      },
+      {
+        "family": "Poluektova",
+        "given": "E. A."
+      },
+      {
+        "family": "Beniashvili",
+        "given": "A. G."
+      },
+      {
+        "family": "Kozin",
+        "given": "S. A."
+      },
+      {
+        "family": "Poluektov",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "14",
+    "DOI": "10.3390/pharmaceutics14040716",
+    "PMID": "35456550",
+    "PMCID": "PMC9030433",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35456550/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R19",
+    "type": "article-journal",
+    "title": "The Influence of Selank on the Level of Cytokines Under the Conditions of \"Social\" Stress.",
+    "author": [
+      {
+        "family": "Leonidovna",
+        "given": "Y. A."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "S. M."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "T. A."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "B. O."
+      },
+      {
+        "family": "Fedorovich",
+        "given": "M. N."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "Current reviews in clinical and experimental pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "162-167",
+    "DOI": "10.2174/1574884715666200704152810",
+    "PMID": "32621722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32621722/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R20",
+    "type": "article-journal",
+    "title": "[Highly stable regulatory oligopeptides: experience and applications].",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Bakaeva",
+        "given": "Z. V."
+      },
+      {
+        "family": "Vas'kovskiĭ",
+        "given": "B. V."
+      },
+      {
+        "family": "Zheliaznik",
+        "given": "N. I. a."
+      },
+      {
+        "family": "Zhuĭkova",
+        "given": "S. E."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Kamenskiĭ",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaia",
+        "given": "N. G."
+      },
+      {
+        "family": "Liapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Patologicheskaia fiziologiia i eksperimental'naia terapiia",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "page": "2-5",
+    "PMID": "14682258",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14682258/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R21",
+    "type": "article-journal",
+    "title": "[Anticipated and unexpected physiological effects of oligopeptides (glyprolines, ACTH (4-10) analogs, taftsin, and thyroliberin)].",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      }
+    ],
+    "container-title": "Rossiiskii fiziologicheskii zhurnal imeni I.M. Sechenova",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "1471-6",
+    "PMID": "11816278",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11816278/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R22",
+    "type": "patent",
+    "title": "New peptides and use thereof",
+    "author": [
+      {
+        "family": "Majewski",
+        "given": "F."
+      }
+    ],
+    "container-title": "WIPO patent application WO2025037992A1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/WO2025037992A1/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R23",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R24",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R25",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R26",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R27",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R28",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search by intervention: Selank OR Semax",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?intr=Selank%20OR%20Semax",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "selank-semax-blend_R29",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 155489759 (Selank acetate) and CID 155977617 (Semax acetate)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/155489759",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-blend",
+      "referenceId": "R29"
+    }
+  }
+]

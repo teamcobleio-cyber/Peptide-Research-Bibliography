@@ -1,0 +1,1741 @@
+[
+  {
+    "id": "adipotide_R01",
+    "type": "article-journal",
+    "title": "Reversal of obesity by targeted ablation of adipose tissue.",
+    "author": [
+      {
+        "family": "Kolonin",
+        "given": "M. G."
+      },
+      {
+        "family": "Saha",
+        "given": "P. K."
+      },
+      {
+        "family": "Chan",
+        "given": "L."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      }
+    ],
+    "container-title": "Nature Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "625-632",
+    "DOI": "10.1038/nm1048",
+    "PMID": "15133506",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15133506/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "adipotide_R02",
+    "type": "article-journal",
+    "title": "A peptidomimetic targeting white fat causes weight loss and improved insulin resistance in obese monkeys.",
+    "author": [
+      {
+        "family": "Barnhart",
+        "given": "K. F."
+      },
+      {
+        "family": "Christianson",
+        "given": "D. R."
+      },
+      {
+        "family": "Hanley",
+        "given": "P. W."
+      },
+      {
+        "family": "Driessen",
+        "given": "W. H."
+      },
+      {
+        "family": "Bernacky",
+        "given": "B. J."
+      },
+      {
+        "family": "Baze",
+        "given": "W. B."
+      },
+      {
+        "family": "Wen",
+        "given": "S."
+      },
+      {
+        "family": "Tian",
+        "given": "M."
+      },
+      {
+        "family": "Ma",
+        "given": "J."
+      },
+      {
+        "family": "Kolonin",
+        "given": "M. G."
+      },
+      {
+        "family": "Saha",
+        "given": "P. K."
+      },
+      {
+        "family": "Do",
+        "given": "K. A."
+      },
+      {
+        "family": "Hulvat",
+        "given": "J. F."
+      },
+      {
+        "family": "Gelovani",
+        "given": "J. G."
+      },
+      {
+        "family": "Chan",
+        "given": "L."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "108ra112",
+    "DOI": "10.1126/scitranslmed.3002621",
+    "PMID": "22072637",
+    "PMCID": "PMC3666164",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22072637/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "adipotide",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "adipotide_R03",
+    "type": "article-journal",
+    "title": "Peptide designed to elicit apoptosis in adipose tissue endothelium reduces food intake and body weight.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "D. H."
+      },
+      {
+        "family": "Woods",
+        "given": "S. C."
+      },
+      {
+        "family": "Seeley",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "Diabetes",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "907-915",
+    "DOI": "10.2337/db09-1141",
+    "PMID": "20103704",
+    "PMCID": "PMC2844838",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20103704/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "adipotide_R04",
+    "type": "article-journal",
+    "title": "Rapid and weight-independent improvement of glucose tolerance induced by a peptide designed to elicit apoptosis in adipose tissue endothelium.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "D. H."
+      },
+      {
+        "family": "Sartor",
+        "given": "M. A."
+      },
+      {
+        "family": "Bain",
+        "given": "J. R."
+      },
+      {
+        "family": "Sandoval",
+        "given": "D."
+      },
+      {
+        "family": "Stevens",
+        "given": "R. D."
+      },
+      {
+        "family": "Medvedovic",
+        "given": "M."
+      },
+      {
+        "family": "Newgard",
+        "given": "C. B."
+      },
+      {
+        "family": "Woods",
+        "given": "S. C."
+      },
+      {
+        "family": "Seeley",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "Diabetes",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "2299-2310",
+    "DOI": "10.2337/db11-1579",
+    "PMID": "22733798",
+    "PMCID": "PMC3425411",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22733798/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "adipotide_R05",
+    "type": "article-journal",
+    "title": "Anti-cancer activity of targeted pro-apoptotic peptides.",
+    "author": [
+      {
+        "family": "Ellerby",
+        "given": "H. M."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      },
+      {
+        "family": "Ellerby",
+        "given": "L. M."
+      },
+      {
+        "family": "Kain",
+        "given": "R."
+      },
+      {
+        "family": "Andrusiak",
+        "given": "R."
+      },
+      {
+        "family": "Rio",
+        "given": "G. D."
+      },
+      {
+        "family": "Krajewski",
+        "given": "S."
+      },
+      {
+        "family": "Lombardo",
+        "given": "C. R."
+      },
+      {
+        "family": "Rao",
+        "given": "R."
+      },
+      {
+        "family": "Ruoslahti",
+        "given": "E."
+      },
+      {
+        "family": "Bredesen",
+        "given": "D. E."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      }
+    ],
+    "container-title": "Nature Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "1032-1038",
+    "DOI": "10.1038/12469",
+    "PMID": "10470080",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10470080/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "adipotide_R06",
+    "type": "article-journal",
+    "title": "De novo antimicrobial peptides with low mammalian cell toxicity.",
+    "author": [
+      {
+        "family": "Javadpour",
+        "given": "M. M."
+      },
+      {
+        "family": "Juban",
+        "given": "M. M."
+      },
+      {
+        "family": "Lo",
+        "given": "W. C."
+      },
+      {
+        "family": "Bishop",
+        "given": "S. M."
+      },
+      {
+        "family": "Alberty",
+        "given": "J. B."
+      },
+      {
+        "family": "Cowell",
+        "given": "S. M."
+      },
+      {
+        "family": "Becker",
+        "given": "C. L."
+      },
+      {
+        "family": "McLaughlin",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "3107-3113",
+    "DOI": "10.1021/jm9509410",
+    "PMID": "8759631",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8759631/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "adipotide_R07",
+    "type": "article-journal",
+    "title": "Vascular ligand-receptor mapping by direct combinatorial selection in cancer patients.",
+    "author": [
+      {
+        "family": "Staquicini",
+        "given": "F. I."
+      },
+      {
+        "family": "Cardó-Vila",
+        "given": "M."
+      },
+      {
+        "family": "Kolonin",
+        "given": "M. G."
+      },
+      {
+        "family": "Trepel",
+        "given": "M."
+      },
+      {
+        "family": "Edwards",
+        "given": "J. K."
+      },
+      {
+        "family": "Nunes",
+        "given": "D. N."
+      },
+      {
+        "family": "Sergeeva",
+        "given": "A."
+      },
+      {
+        "family": "Efstathiou",
+        "given": "E."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Almeida",
+        "given": "N. F."
+      },
+      {
+        "family": "Tu",
+        "given": "S. M."
+      },
+      {
+        "family": "Botz",
+        "given": "G. H."
+      },
+      {
+        "family": "Wallace",
+        "given": "M. J."
+      },
+      {
+        "family": "O'Connell",
+        "given": "D. J."
+      },
+      {
+        "family": "Krajewski",
+        "given": "S."
+      },
+      {
+        "family": "Gershenwald",
+        "given": "J. E."
+      },
+      {
+        "family": "Molldrem",
+        "given": "J. J."
+      },
+      {
+        "family": "Flamm",
+        "given": "A. L."
+      },
+      {
+        "family": "Koivunen",
+        "given": "E."
+      },
+      {
+        "family": "Pentz",
+        "given": "R. D."
+      },
+      {
+        "family": "Dias-Neto",
+        "given": "E."
+      },
+      {
+        "family": "Setubal",
+        "given": "J. C."
+      },
+      {
+        "family": "Cahill",
+        "given": "D. J."
+      },
+      {
+        "family": "Troncoso",
+        "given": "P."
+      },
+      {
+        "family": "Do",
+        "given": "K. A."
+      },
+      {
+        "family": "Logothetis",
+        "given": "C. J."
+      },
+      {
+        "family": "Sidman",
+        "given": "R. L."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "18637-18642",
+    "DOI": "10.1073/pnas.1114503108",
+    "PMID": "22049339",
+    "PMCID": "PMC3219136",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22049339/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "adipotide_R08",
+    "type": "article-journal",
+    "title": "Prohibitin/annexin 2 interaction regulates fatty acid transport in adipose tissue.",
+    "author": [
+      {
+        "family": "Salameh",
+        "given": "A."
+      },
+      {
+        "family": "Daquinag",
+        "given": "A. C."
+      },
+      {
+        "family": "Staquicini",
+        "given": "D. I."
+      },
+      {
+        "family": "An",
+        "given": "Z."
+      },
+      {
+        "family": "Hajjar",
+        "given": "K. A."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      },
+      {
+        "family": "Kolonin",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "JCI Insight",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "1",
+    "page": "e86351",
+    "DOI": "10.1172/jci.insight.86351",
+    "PMID": "27468426",
+    "PMCID": "PMC4959783",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27468426/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "adipotide_R09",
+    "type": "article-journal",
+    "title": "Fatty acid mobilization from adipose tissue is mediated by CD36 posttranslational modifications and intracellular trafficking.",
+    "author": [
+      {
+        "family": "Daquinag",
+        "given": "A. C."
+      },
+      {
+        "family": "Gao",
+        "given": "Z."
+      },
+      {
+        "family": "Fussell",
+        "given": "C."
+      },
+      {
+        "family": "Immaraj",
+        "given": "L."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      },
+      {
+        "family": "Akimzhanov",
+        "given": "A. M."
+      },
+      {
+        "family": "Febbraio",
+        "given": "M."
+      },
+      {
+        "family": "Kolonin",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "JCI Insight",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "e147057",
+    "DOI": "10.1172/jci.insight.147057",
+    "PMID": "34314388",
+    "PMCID": "PMC8492349",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34314388/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "adipotide_R10",
+    "type": "article-journal",
+    "title": "Ligand-based targeted delivery of a peptide modified nanocarrier to endothelial cells in adipose tissue.",
+    "author": [
+      {
+        "family": "Hossen",
+        "given": "M. N."
+      },
+      {
+        "family": "Kajimoto",
+        "given": "K."
+      },
+      {
+        "family": "Akita",
+        "given": "H."
+      },
+      {
+        "family": "Hyodo",
+        "given": "M."
+      },
+      {
+        "family": "Ishitsuka",
+        "given": "T."
+      },
+      {
+        "family": "Harashima",
+        "given": "H."
+      }
+    ],
+    "container-title": "Journal of Controlled Release",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "147",
+    "page": "261-268",
+    "DOI": "10.1016/j.jconrel.2010.07.100",
+    "PMID": "20647023",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20647023/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "adipotide_R11",
+    "type": "article-journal",
+    "title": "A comparative study between nanoparticle-targeted therapeutics and bioconjugates as obesity medication.",
+    "author": [
+      {
+        "family": "Hossen",
+        "given": "N."
+      },
+      {
+        "family": "Kajimoto",
+        "given": "K."
+      },
+      {
+        "family": "Akita",
+        "given": "H."
+      },
+      {
+        "family": "Hyodo",
+        "given": "M."
+      },
+      {
+        "family": "Harashima",
+        "given": "H."
+      }
+    ],
+    "container-title": "Journal of Controlled Release",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "171",
+    "page": "104-112",
+    "DOI": "10.1016/j.jconrel.2013.07.013",
+    "PMID": "23871959",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23871959/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "adipotide_R12",
+    "type": "article-journal",
+    "title": "Adipose tissue-targeted 11β-hydroxysteroid dehydrogenase type 1 inhibitor protects against diet-induced obesity.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Zhang",
+        "given": "A."
+      },
+      {
+        "family": "Di",
+        "given": "W."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Wu",
+        "given": "L."
+      },
+      {
+        "family": "Yu",
+        "given": "J."
+      },
+      {
+        "family": "Zha",
+        "given": "J."
+      },
+      {
+        "family": "Lv",
+        "given": "S."
+      },
+      {
+        "family": "Cheng",
+        "given": "P."
+      },
+      {
+        "family": "Hu",
+        "given": "M."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Qi",
+        "given": "H."
+      },
+      {
+        "family": "Ding",
+        "given": "G."
+      },
+      {
+        "family": "Zhong",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Endocrine Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "199-209",
+    "DOI": "10.1507/endocrj.k10e-318",
+    "PMID": "21325744",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21325744/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "adipotide_R13",
+    "type": "article-journal",
+    "title": "Targeted delivery of CRISPR interference system against Fabp4 to white adipocytes ameliorates obesity, inflammation, hepatic steatosis, and insulin resistance.",
+    "author": [
+      {
+        "family": "Chung",
+        "given": "J. Y."
+      },
+      {
+        "family": "Ain",
+        "given": "Q. U."
+      },
+      {
+        "family": "Song",
+        "given": "Y."
+      },
+      {
+        "family": "Yong",
+        "given": "S. B."
+      },
+      {
+        "family": "Kim",
+        "given": "Y. H."
+      }
+    ],
+    "container-title": "Genome Research",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "1442-1452",
+    "DOI": "10.1101/gr.246900.118",
+    "PMID": "31467027",
+    "PMCID": "PMC6724665",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31467027/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "adipotide_R14",
+    "type": "article-journal",
+    "title": "Targeted Molecular Magnetic Resonance Imaging Detects Brown Adipose Tissue with Ultrasmall Superparamagnetic Iron Oxide.",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Q."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Di",
+        "given": "W."
+      },
+      {
+        "family": "Lv",
+        "given": "S."
+      },
+      {
+        "family": "Tang",
+        "given": "L."
+      },
+      {
+        "family": "Ding",
+        "given": "G."
+      }
+    ],
+    "container-title": "BioMed Research International",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "2018",
+    "page": "3619548",
+    "DOI": "10.1155/2018/3619548",
+    "PMID": "30406134",
+    "PMCID": "PMC6199858",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30406134/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "adipotide_R15",
+    "type": "article-journal",
+    "title": "Measurement of BAT activity by targeted molecular magnetic resonance imaging.",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Q."
+      },
+      {
+        "family": "Cao",
+        "given": "H."
+      },
+      {
+        "family": "Zhou",
+        "given": "L."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Di",
+        "given": "W."
+      },
+      {
+        "family": "Lv",
+        "given": "S."
+      },
+      {
+        "family": "Ding",
+        "given": "G."
+      },
+      {
+        "family": "Tang",
+        "given": "L."
+      }
+    ],
+    "container-title": "Magnetic Resonance Imaging",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "1-6",
+    "DOI": "10.1016/j.mri.2020.12.006",
+    "PMID": "33309921",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33309921/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "adipotide_R16",
+    "type": "article-journal",
+    "title": "Activation of neuregulin-4 in adipocytes improves metabolic health by enhancing adipose tissue angiogenesis.",
+    "author": [
+      {
+        "family": "Nugroho",
+        "given": "D. B."
+      },
+      {
+        "family": "Ikeda",
+        "given": "K."
+      },
+      {
+        "family": "Kajimoto",
+        "given": "K."
+      },
+      {
+        "family": "Hirata",
+        "given": "K. I."
+      },
+      {
+        "family": "Emoto",
+        "given": "N."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "504",
+    "page": "427-433",
+    "DOI": "10.1016/j.bbrc.2018.08.197",
+    "PMID": "30195497",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30195497/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "adipotide_R17",
+    "type": "article-journal",
+    "title": "Fatty Liver/Adipose Tissue Dual-Targeting Nanoparticles with Heme Oxygenase-1 Inducer for Amelioration of Obesity, Obesity-Induced Type 2 Diabetes, and Steatohepatitis.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "J."
+      },
+      {
+        "family": "Kim",
+        "given": "Y. H."
+      }
+    ],
+    "container-title": "Advanced Science",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "e2203286",
+    "DOI": "10.1002/advs.202203286",
+    "PMID": "36209391",
+    "PMCID": "PMC9685446",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36209391/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "adipotide_R18",
+    "type": "article-journal",
+    "title": "Targeted induction of lung endothelial cell apoptosis causes emphysema-like changes in the mouse.",
+    "author": [
+      {
+        "family": "Giordano",
+        "given": "R. J."
+      },
+      {
+        "family": "Lahdenranta",
+        "given": "J."
+      },
+      {
+        "family": "Zhen",
+        "given": "L."
+      },
+      {
+        "family": "Chukwueke",
+        "given": "U."
+      },
+      {
+        "family": "Petrache",
+        "given": "I."
+      },
+      {
+        "family": "Langley",
+        "given": "R. R."
+      },
+      {
+        "family": "Fidler",
+        "given": "I. J."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Tuder",
+        "given": "R. M."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "283",
+    "page": "29447-29460",
+    "DOI": "10.1074/jbc.M804595200",
+    "PMID": "18718906",
+    "PMCID": "PMC2570855",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18718906/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "adipotide_R19",
+    "type": "article-journal",
+    "title": "Treatment of hypoxia-induced retinopathy with targeted proapoptotic peptidomimetic in a mouse model of disease.",
+    "author": [
+      {
+        "family": "Lahdenranta",
+        "given": "J."
+      },
+      {
+        "family": "Sidman",
+        "given": "R. L."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      }
+    ],
+    "container-title": "The FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "3272-3278",
+    "DOI": "10.1096/fj.07-8273com",
+    "PMID": "17513561",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17513561/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "adipotide_R20",
+    "type": "article-journal",
+    "title": "Cell surface expression of the stress response chaperone GRP78 enables tumor targeting by circulating ligands.",
+    "author": [
+      {
+        "family": "Arap",
+        "given": "M. A."
+      },
+      {
+        "family": "Lahdenranta",
+        "given": "J."
+      },
+      {
+        "family": "Mintz",
+        "given": "P. J."
+      },
+      {
+        "family": "Hajitou",
+        "given": "A."
+      },
+      {
+        "family": "Sarkis",
+        "given": "A. S."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      }
+    ],
+    "container-title": "Cancer Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "275-284",
+    "DOI": "10.1016/j.ccr.2004.08.018",
+    "PMID": "15380518",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15380518/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "adipotide_R21",
+    "type": "article-journal",
+    "title": "Synchronous selection of homing peptides for multiple tissues by in vivo phage display.",
+    "author": [
+      {
+        "family": "Kolonin",
+        "given": "M. G."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Do",
+        "given": "K. A."
+      },
+      {
+        "family": "Vidal",
+        "given": "C. I."
+      },
+      {
+        "family": "Ji",
+        "given": "Y."
+      },
+      {
+        "family": "Baggerly",
+        "given": "K. A."
+      },
+      {
+        "family": "Pasqualini",
+        "given": "R."
+      },
+      {
+        "family": "Arap",
+        "given": "W."
+      }
+    ],
+    "container-title": "The FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "979-981",
+    "DOI": "10.1096/fj.05-5186fje",
+    "PMID": "16581960",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16581960/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "adipotide_R22",
+    "type": "document",
+    "title": "Comment on \"a peptidomimetic targeting white fat causes weight loss and improved insulin resistance in obese monkeys\".",
+    "author": [
+      {
+        "family": "Criscione",
+        "given": "L."
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "131le2; author reply 131lr2",
+    "DOI": "10.1126/scitranslmed.3003760",
+    "PMID": "22539771",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22539771/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "adipotide_R23",
+    "type": "dataset",
+    "title": "Adipotide, Compound Summary CID 163360068.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/163360068",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "adipotide_R24",
+    "type": "dataset",
+    "title": "UniProtKB P35232 (PHB1_HUMAN), Prohibitin 1.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/P35232/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "adipotide_R25",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the human prohibitin complex, PDB entry 9UNL.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "S."
+      },
+      {
+        "family": "Guan",
+        "given": "Z."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Zhuang",
+        "given": "J."
+      },
+      {
+        "family": "Yan",
+        "given": "L."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Q."
+      },
+      {
+        "family": "Yin",
+        "given": "P."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/9UNL",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "adipotide_R26",
+    "type": "article-journal",
+    "title": "In situ architecture of the human prohibitin complex.",
+    "author": [
+      {
+        "family": "Lange",
+        "given": "F."
+      },
+      {
+        "family": "Ratz",
+        "given": "M."
+      },
+      {
+        "family": "Dohrke",
+        "given": "J. N."
+      },
+      {
+        "family": "Le Vasseur",
+        "given": "M."
+      },
+      {
+        "family": "Wenzel",
+        "given": "D."
+      },
+      {
+        "family": "Ilgen",
+        "given": "P."
+      },
+      {
+        "family": "Riedel",
+        "given": "D."
+      },
+      {
+        "family": "Jakobs",
+        "given": "S."
+      }
+    ],
+    "container-title": "Nature Cell Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "633-640",
+    "DOI": "10.1038/s41556-025-01620-1",
+    "PMID": "40119201",
+    "PMCID": "PMC11991916",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40119201/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "adipotide_R27",
+    "type": "article-journal",
+    "title": "Cryo-EM structure of the prohibitin complex in open conformation.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "S."
+      },
+      {
+        "family": "Guan",
+        "given": "Z."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Zhuang",
+        "given": "J."
+      },
+      {
+        "family": "Yan",
+        "given": "L."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Q."
+      },
+      {
+        "family": "Yin",
+        "given": "P."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "e2512430122",
+    "DOI": "10.1073/pnas.2512430122",
+    "PMID": "40966277",
+    "PMCID": "PMC12478178",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40966277/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "adipotide",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "adipotide_R28",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "adipotide_R29",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "adipotide_R30",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "adipotide_R31",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for adipotide",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=adipotide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "adipotide_R32",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "adipotide",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "adipotide_R33",
+    "type": "dataset",
+    "title": "A First-in-Man, Phase I Evaluation of A Single Cycle of Prohibitin Targeting Peptide 1 in Patients With Metastatic Prostate Cancer and Obesity (NCT01262664)",
+    "author": [
+      {
+        "literal": "M.D. Anderson Cancer Center"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT01262664",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adipotide",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "adipotide_R34",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "adipotide",
+      "referenceId": "R34"
+    }
+  }
+]

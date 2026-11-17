@@ -1,0 +1,1773 @@
+[
+  {
+    "id": "pe-22-28_R01",
+    "type": "article-journal",
+    "title": "Shortened Spadin Analogs Display Better TREK-1 Inhibition, In Vivo Stability and Antidepressant Activity",
+    "author": [
+      {
+        "family": "Djillani",
+        "given": "A."
+      },
+      {
+        "family": "Pietri",
+        "given": "M."
+      },
+      {
+        "family": "Moreno",
+        "given": "S."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "643",
+    "DOI": "10.3389/fphar.2017.00643",
+    "PMID": "28955242",
+    "PMCID": "PMC5601071",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5601071/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "pe-22-28_R02",
+    "type": "article-journal",
+    "title": "Spadin, a sortilin-derived peptide, targeting rodent TREK-1 channels: a new concept in the antidepressant drug design",
+    "author": [
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Petrault",
+        "given": "O."
+      },
+      {
+        "family": "Lucas",
+        "given": "G."
+      },
+      {
+        "family": "Deval",
+        "given": "E."
+      },
+      {
+        "family": "Beraud-Dufour",
+        "given": "S."
+      },
+      {
+        "family": "Gandin",
+        "given": "C."
+      },
+      {
+        "family": "El-Yacoubi",
+        "given": "M."
+      },
+      {
+        "family": "Widmann",
+        "given": "C."
+      },
+      {
+        "family": "Guyon",
+        "given": "A."
+      },
+      {
+        "family": "Chevet",
+        "given": "E."
+      },
+      {
+        "family": "Taouji",
+        "given": "S."
+      },
+      {
+        "family": "Conductier",
+        "given": "G."
+      },
+      {
+        "family": "Corinus",
+        "given": "A."
+      },
+      {
+        "family": "Coppola",
+        "given": "T."
+      },
+      {
+        "family": "Gobbi",
+        "given": "G."
+      },
+      {
+        "family": "Nahon",
+        "given": "J. L."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "PLoS Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "e1000355",
+    "DOI": "10.1371/journal.pbio.1000355",
+    "PMID": "20405001",
+    "PMCID": "PMC2854129",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2854129/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "pe-22-28_R03",
+    "type": "article-journal",
+    "title": "Spadin Selectively Antagonizes Arachidonic Acid Activation of TREK-1 Channels",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "R."
+      },
+      {
+        "family": "Lewis",
+        "given": "A."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "434",
+    "DOI": "10.3389/fphar.2020.00434",
+    "PMID": "32317978",
+    "PMCID": "PMC7154116",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7154116/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "pe-22-28_R04",
+    "type": "article-journal",
+    "title": "Propeptide cleavage conditions sortilin/neurotensin receptor-3 for ligand binding",
+    "author": [
+      {
+        "family": "Munck Petersen",
+        "given": "C."
+      },
+      {
+        "family": "Nielsen",
+        "given": "M. S."
+      },
+      {
+        "family": "Jacobsen",
+        "given": "C."
+      },
+      {
+        "family": "Tauris",
+        "given": "J."
+      },
+      {
+        "family": "Jacobsen",
+        "given": "L."
+      },
+      {
+        "family": "Gliemann",
+        "given": "J."
+      },
+      {
+        "family": "Moestrup",
+        "given": "S. K."
+      },
+      {
+        "family": "Madsen",
+        "given": "P."
+      }
+    ],
+    "container-title": "The EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "595-604",
+    "DOI": "10.1093/emboj/18.3.595",
+    "PMID": "9927419",
+    "PMCID": "PMC1171152",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9927419/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "pe-22-28_R05",
+    "type": "article-journal",
+    "title": "A human TREK-1/HEK cell line: a highly efficient screening tool for drug development in neurological diseases",
+    "author": [
+      {
+        "family": "Moha ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Peyronnet",
+        "given": "R."
+      },
+      {
+        "family": "Devader",
+        "given": "C."
+      },
+      {
+        "family": "Veyssiere",
+        "given": "J."
+      },
+      {
+        "family": "Labbal",
+        "given": "F."
+      },
+      {
+        "family": "Gandin",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "PLoS ONE",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "e25602",
+    "DOI": "10.1371/journal.pone.0025602",
+    "PMID": "22022421",
+    "PMCID": "PMC3194802",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22022421/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "pe-22-28_R06",
+    "type": "article-journal",
+    "title": "Spadin as a new antidepressant: absence of TREK-1-related side effects",
+    "author": [
+      {
+        "family": "Moha Ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Veyssiere",
+        "given": "J."
+      },
+      {
+        "family": "Labbal",
+        "given": "F."
+      },
+      {
+        "family": "Coppola",
+        "given": "T."
+      },
+      {
+        "family": "Gandin",
+        "given": "C."
+      },
+      {
+        "family": "Widmann",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "Neuropharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "62",
+    "page": "278-288",
+    "DOI": "10.1016/j.neuropharm.2011.07.019",
+    "PMID": "21807005",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21807005/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "pe-22-28_R07",
+    "type": "article-journal",
+    "title": "Retroinverso analogs of spadin display increased antidepressant effects",
+    "author": [
+      {
+        "family": "Veyssiere",
+        "given": "J."
+      },
+      {
+        "family": "Moha Ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Gaudriault",
+        "given": "G."
+      },
+      {
+        "family": "Moreno",
+        "given": "S."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "Psychopharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "232",
+    "page": "561-574",
+    "DOI": "10.1007/s00213-014-3683-2",
+    "PMID": "25080852",
+    "PMCID": "PMC4302242",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25080852/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "pe-22-28_R08",
+    "type": "article-journal",
+    "title": "In vitro and in vivo regulation of synaptogenesis by the novel antidepressant spadin",
+    "author": [
+      {
+        "family": "Devader",
+        "given": "C."
+      },
+      {
+        "family": "Khayachi",
+        "given": "A."
+      },
+      {
+        "family": "Veyssiere",
+        "given": "J."
+      },
+      {
+        "family": "Moha Ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Roulot",
+        "given": "M."
+      },
+      {
+        "family": "Moreno",
+        "given": "S."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Martin",
+        "given": "S."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "172",
+    "page": "2604-2617",
+    "DOI": "10.1111/bph.13083",
+    "PMID": "25598009",
+    "PMCID": "PMC4409910",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25598009/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "pe-22-28_R09",
+    "type": "article-journal",
+    "title": "The peptidic antidepressant spadin interacts with prefrontal 5-HT4 and mGluR2 receptors in the control of serotonergic function",
+    "author": [
+      {
+        "family": "Moha ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Bourcier-Lucas",
+        "given": "C."
+      },
+      {
+        "family": "Veyssiere",
+        "given": "J."
+      },
+      {
+        "family": "Kanzari",
+        "given": "A."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Haddjeri",
+        "given": "N."
+      },
+      {
+        "family": "Lucas",
+        "given": "G."
+      }
+    ],
+    "container-title": "Brain Structure and Function",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "221",
+    "page": "21-37",
+    "DOI": "10.1007/s00429-014-0890-x",
+    "PMID": "25233810",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25233810/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "pe-22-28_R10",
+    "type": "article-journal",
+    "title": "First evidence of protective effects on stroke recovery and post-stroke depression induced by sortilin-derived peptides",
+    "author": [
+      {
+        "family": "Pietri",
+        "given": "M."
+      },
+      {
+        "family": "Djillani",
+        "given": "A."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      }
+    ],
+    "container-title": "Neuropharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "158",
+    "page": "107715",
+    "DOI": "10.1016/j.neuropharm.2019.107715",
+    "PMID": "31325429",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31325429/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "pe-22-28_R11",
+    "type": "article-journal",
+    "title": "Potentiation of Calcium Influx and Insulin Secretion in Pancreatic Beta Cell by the Specific TREK-1 Blocker Spadin",
+    "author": [
+      {
+        "family": "Hivelin",
+        "given": "C."
+      },
+      {
+        "family": "Beraud-Dufour",
+        "given": "S."
+      },
+      {
+        "family": "Devader",
+        "given": "C."
+      },
+      {
+        "family": "Abderrahmani",
+        "given": "A."
+      },
+      {
+        "family": "Moreno",
+        "given": "S."
+      },
+      {
+        "family": "Moha Ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Djillani",
+        "given": "A."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Coppola",
+        "given": "T."
+      }
+    ],
+    "container-title": "Journal of Diabetes Research",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "2016",
+    "page": "3142175",
+    "DOI": "10.1155/2016/3142175",
+    "PMID": "28105440",
+    "PMCID": "PMC5220496",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28105440/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "pe-22-28_R12",
+    "type": "article-journal",
+    "title": "Sortilin derived propeptide regulation during adipocyte differentiation and inflammation",
+    "author": [
+      {
+        "family": "Hivelin",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Coppola",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "482",
+    "page": "87-92",
+    "DOI": "10.1016/j.bbrc.2016.10.139",
+    "PMID": "27816451",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27816451/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "pe-22-28_R13",
+    "type": "article-journal",
+    "title": "Sortilin-derived peptides promote pancreatic beta-cell survival through CREB signaling pathway",
+    "author": [
+      {
+        "family": "Daziano",
+        "given": "G."
+      },
+      {
+        "family": "Blondeau",
+        "given": "N."
+      },
+      {
+        "family": "Beraud-Dufour",
+        "given": "S."
+      },
+      {
+        "family": "Abderrahmani",
+        "given": "A."
+      },
+      {
+        "family": "Rovere",
+        "given": "C."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Lebrun",
+        "given": "P."
+      },
+      {
+        "family": "Coppola",
+        "given": "T."
+      }
+    ],
+    "container-title": "Pharmacological Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "167",
+    "page": "105539",
+    "DOI": "10.1016/j.phrs.2021.105539",
+    "PMID": "33737242",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33737242/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "pe-22-28_R14",
+    "type": "article-journal",
+    "title": "Identification and characterization of two zebrafish Twik related potassium channels, Kcnk2a and Kcnk2b",
+    "author": [
+      {
+        "family": "Nasr",
+        "given": "N."
+      },
+      {
+        "family": "Faucherre",
+        "given": "A."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Jopling",
+        "given": "C."
+      },
+      {
+        "family": "Moha Ou Maati",
+        "given": "H."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "15311",
+    "DOI": "10.1038/s41598-018-33664-9",
+    "PMID": "30333618",
+    "PMCID": "PMC6192994",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30333618/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "pe-22-28_R15",
+    "type": "article-journal",
+    "title": "Quercetin relieves D-amphetamine-induced manic-like behaviour through activating TREK-1 potassium channels in mice",
+    "author": [
+      {
+        "family": "Ren",
+        "given": "K."
+      },
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "Guo",
+        "given": "B."
+      },
+      {
+        "family": "Li",
+        "given": "R."
+      },
+      {
+        "family": "Mao",
+        "given": "H."
+      },
+      {
+        "family": "Xue",
+        "given": "Q."
+      },
+      {
+        "family": "Yao",
+        "given": "H."
+      },
+      {
+        "family": "Wu",
+        "given": "S."
+      },
+      {
+        "family": "Bai",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "W."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "178",
+    "page": "3682-3695",
+    "DOI": "10.1111/bph.15510",
+    "PMID": "33908633",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33908633/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "pe-22-28_R16",
+    "type": "article-journal",
+    "title": "Controlled Decompression Attenuates Compressive Injury following Traumatic Brain Injury via TREK-1-Mediated Inhibition of Necroptosis and Neuroinflammation",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "T."
+      },
+      {
+        "family": "Qian",
+        "given": "X."
+      },
+      {
+        "family": "Zhu",
+        "given": "J."
+      },
+      {
+        "family": "Yang",
+        "given": "L. K."
+      },
+      {
+        "family": "Wang",
+        "given": "Y. H."
+      }
+    ],
+    "container-title": "Oxidative Medicine and Cellular Longevity",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "2021",
+    "page": "4280951",
+    "DOI": "10.1155/2021/4280951",
+    "PMID": "34790287",
+    "PMCID": "PMC8592713",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34790287/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "pe-22-28_R17",
+    "type": "article-journal",
+    "title": "Blocking Two-Pore Domain Potassium Channel TREK-1 Inhibits the Activation of A1-Like Reactive Astrocyte Through the NF-kappaB Signaling Pathway in a Rat Model of Major Depressive Disorder",
+    "author": [
+      {
+        "family": "Cong",
+        "given": "T."
+      },
+      {
+        "family": "Sun",
+        "given": "Y."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Chu",
+        "given": "Z."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Zhao",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Yin",
+        "given": "S."
+      },
+      {
+        "family": "Xiao",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Neurochemical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "1737-1754",
+    "DOI": "10.1007/s11064-023-03857-4",
+    "PMID": "36670238",
+    "PMCID": "PMC10119044",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36670238/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "pe-22-28_R18",
+    "type": "article-journal",
+    "title": "Serum sortilin-derived propeptides concentrations are decreased in major depressive disorder patients",
+    "author": [
+      {
+        "family": "Devader",
+        "given": "C."
+      },
+      {
+        "family": "Roulot",
+        "given": "M."
+      },
+      {
+        "family": "Moreno",
+        "given": "S."
+      },
+      {
+        "family": "Minelli",
+        "given": "A."
+      },
+      {
+        "family": "Bortolomasi",
+        "given": "M."
+      },
+      {
+        "family": "Congiu",
+        "given": "C."
+      },
+      {
+        "family": "Gennarelli",
+        "given": "M."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Affective Disorders",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "208",
+    "page": "443-447",
+    "DOI": "10.1016/j.jad.2016.10.049",
+    "PMID": "27838145",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27838145/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "pe-22-28_R19",
+    "type": "article-journal",
+    "title": "Increased serum levels of sortilin-derived propeptide after electroconvulsive therapy in treatment-resistant depressed patients",
+    "author": [
+      {
+        "family": "Roulot",
+        "given": "M."
+      },
+      {
+        "family": "Minelli",
+        "given": "A."
+      },
+      {
+        "family": "Bortolomasi",
+        "given": "M."
+      },
+      {
+        "family": "Maffioletti",
+        "given": "E."
+      },
+      {
+        "family": "Gennarelli",
+        "given": "M."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      }
+    ],
+    "container-title": "Neuropsychiatric Disease and Treatment",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "2307-2312",
+    "DOI": "10.2147/NDT.S170165",
+    "PMID": "30233189",
+    "PMCID": "PMC6132490",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30233189/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "pe-22-28_R20",
+    "type": "article-journal",
+    "title": "K2P2.1 (TREK-1)-activator complexes reveal a cryptic selectivity filter binding site",
+    "author": [
+      {
+        "family": "Lolicato",
+        "given": "M."
+      },
+      {
+        "family": "Arrigoni",
+        "given": "C."
+      },
+      {
+        "family": "Mori",
+        "given": "T."
+      },
+      {
+        "family": "Sekioka",
+        "given": "Y."
+      },
+      {
+        "family": "Bryant",
+        "given": "C."
+      },
+      {
+        "family": "Clark",
+        "given": "K. A."
+      },
+      {
+        "family": "Minor DL",
+        "given": "J. r."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "547",
+    "page": "364-368",
+    "DOI": "10.1038/nature22988",
+    "PMID": "28693035",
+    "PMCID": "PMC5778891",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28693035/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "pe-22-28_R21",
+    "type": "article-journal",
+    "title": "Fighting against depression with TREK-1 blockers: Past and future. A focus on spadin",
+    "author": [
+      {
+        "family": "Djillani",
+        "given": "A."
+      },
+      {
+        "family": "Pietri",
+        "given": "M."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "Pharmacology and Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "194",
+    "page": "185-198",
+    "DOI": "10.1016/j.pharmthera.2018.10.003",
+    "PMID": "30291907",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30291907/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "pe-22-28_R22",
+    "type": "article-journal",
+    "title": "Role of TREK-1 in Health and Disease, Focus on the Central Nervous System",
+    "author": [
+      {
+        "family": "Djillani",
+        "given": "A."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "379",
+    "DOI": "10.3389/fphar.2019.00379",
+    "PMID": "31031627",
+    "PMCID": "PMC6470294",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6470294/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "pe-22-28_R23",
+    "type": "article-journal",
+    "title": "Targeting two-pore domain K+ channels TREK-1 and TASK-3 for the treatment of depression: a new therapeutic concept",
+    "author": [
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Veyssiere",
+        "given": "J."
+      },
+      {
+        "family": "Moha Ou Maati",
+        "given": "H."
+      },
+      {
+        "family": "Devader",
+        "given": "C."
+      },
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "172",
+    "page": "771-784",
+    "DOI": "10.1111/bph.12953",
+    "PMID": "25263033",
+    "PMCID": "PMC4301688",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25263033/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pe-22-28",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "pe-22-28_R24",
+    "type": "article-journal",
+    "title": "The Involvement of Sortilin/NTSR3 in Depression as the Progenitor of Spadin and Its Role in the Membrane Expression of TREK-1",
+    "author": [
+      {
+        "family": "Mazella",
+        "given": "J."
+      },
+      {
+        "family": "Borsotto",
+        "given": "M."
+      },
+      {
+        "family": "Heurteaux",
+        "given": "C."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1541",
+    "DOI": "10.3389/fphar.2018.01541",
+    "PMID": "30670975",
+    "PMCID": "PMC6331531",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6331531/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "pe-22-28_R25",
+    "type": "dataset",
+    "title": "PE 22-28, Compound Summary CID 165437303",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/165437303",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "pe-22-28_R26",
+    "type": "dataset",
+    "title": "Spadin, Compound Summary CID 91826106",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/91826106",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "pe-22-28_R27",
+    "type": "dataset",
+    "title": "sortilin isoform 1 preproprotein [Homo sapiens], RefSeq NP_002950.3",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "NCBI Protein",
+    "URL": "https://www.ncbi.nlm.nih.gov/protein/NP_002950.3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "pe-22-28_R28",
+    "type": "dataset",
+    "title": "K2P2.1(TREK-1) apo structure, PDB entry 6CQ6",
+    "author": [
+      {
+        "family": "Lolicato",
+        "given": "M."
+      },
+      {
+        "family": "Arrigoni",
+        "given": "C."
+      },
+      {
+        "family": "Mori",
+        "given": "T."
+      },
+      {
+        "family": "Sekioka",
+        "given": "Y."
+      },
+      {
+        "family": "Bryant",
+        "given": "C."
+      },
+      {
+        "family": "Clark",
+        "given": "K. A."
+      },
+      {
+        "family": "Minor DL",
+        "given": "J. r."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb6CQ6/pdb",
+    "URL": "https://www.rcsb.org/structure/6CQ6",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "pe-22-28_R29",
+    "type": "dataset",
+    "title": "Sortilin depositions whose construct sequence contains GVSWGLR: 5NMR, 5NMT, 5NNI, 5NNJ, 6EHO, 6X3L, 9I0N, 9I0O, 9R18",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "URL": "https://www.rcsb.org/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "pe-22-28_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "pe-22-28_R31",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "pe-22-28_R32",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "pe-22-28_R33",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov study search",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "pe-22-28_R34",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "pe-22-28_R35",
+    "type": "dataset",
+    "title": "PE 22-28, ChemSpider record 128942433",
+    "author": [
+      {
+        "literal": "ChemSpider"
+      }
+    ],
+    "container-title": "ChemSpider, Royal Society of Chemistry",
+    "URL": "https://www.chemspider.com/Chemical-Structure.128942433.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "pe-22-28_R36",
+    "type": "document",
+    "title": "PE 22-28",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://en.wikipedia.org/wiki/PE_22-28",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "pe-22-28_R37",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "pe-22-28_R38",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pe-22-28",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "pe-22-28_cs-128942433",
+    "type": "dataset",
+    "title": "ChemSpider record 128942433: Glycyl-L-valyl-L-seryl-L-tryptophylglycyl-L-leucyl-L-arginine, C35H55N11O9",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.128942433.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pe-22-28",
+      "referenceId": "cs-128942433"
+    }
+  }
+]

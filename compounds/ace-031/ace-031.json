@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "ace-031_R01",
+    "type": "article-journal",
+    "title": "Gel Electrophoretic Detection of Black Market ACE-031.",
+    "author": [
+      {
+        "family": "Reichel",
+        "given": "C."
+      },
+      {
+        "family": "Filip",
+        "given": "T."
+      },
+      {
+        "family": "Gmeiner",
+        "given": "G."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1934-1946",
+    "DOI": "10.1002/dta.3898",
+    "PMID": "40312924",
+    "PMCID": "PMC12489275",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40312924/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ace-031",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "ace-031_R02",
+    "type": "dataset",
+    "title": "RAMATERCEPT, UNII 42HQC6QLEK: substance record with complete subunit sequences.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://precision.fda.gov/uniisearch/srs/unii/42HQC6QLEK",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "ace-031_R03",
+    "type": "dataset",
+    "title": "UniProtKB Q13705 (AVR2B_HUMAN): activin receptor type-2B.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/Q13705/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "ace-031_R04",
+    "type": "article-journal",
+    "title": "Structures of activin ligand traps using natural sets of type I and type II TGFβ receptors.",
+    "author": [
+      {
+        "family": "Goebel",
+        "given": "E. J."
+      },
+      {
+        "family": "Kattamuri",
+        "given": "C."
+      },
+      {
+        "family": "Gipson",
+        "given": "G. R."
+      },
+      {
+        "family": "Krishnan",
+        "given": "L."
+      },
+      {
+        "family": "Chavez",
+        "given": "M."
+      },
+      {
+        "family": "Czepnik",
+        "given": "M."
+      },
+      {
+        "family": "Maguire",
+        "given": "M. C."
+      },
+      {
+        "family": "Grenha",
+        "given": "R."
+      },
+      {
+        "family": "Håkansson",
+        "given": "M."
+      },
+      {
+        "family": "Logan",
+        "given": "D. T."
+      },
+      {
+        "family": "Grinberg",
+        "given": "A. V."
+      },
+      {
+        "family": "Sako",
+        "given": "D."
+      },
+      {
+        "family": "Castonguay",
+        "given": "R."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      },
+      {
+        "family": "Thompson",
+        "given": "T. B."
+      }
+    ],
+    "container-title": "iScience",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "103590",
+    "DOI": "10.1016/j.isci.2021.103590",
+    "PMID": "35005539",
+    "PMCID": "PMC8718839",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35005539/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ace-031",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "ace-031_R05",
+    "type": "dataset",
+    "title": "PDB 7MRZ: Structure of GDF11 bound to fused ActRIIB-ECD and Alk4-ECD with Anti-ActRIIB Fab fragment.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7MRZ/pdb",
+    "URL": "https://www.rcsb.org/structure/7MRZ",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "ace-031_R06",
+    "type": "dataset",
+    "title": "PDB 7OLY: Structure of activin A in complex with an ActRIIB-Alk4 fusion reveal insight into activin receptor interactions.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7OLY/pdb",
+    "URL": "https://www.rcsb.org/structure/7OLY",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "ace-031_R07",
+    "type": "article-journal",
+    "title": "Characterization of the ligand binding functionality of the extracellular domain of activin receptor type IIb.",
+    "author": [
+      {
+        "family": "Sako",
+        "given": "D."
+      },
+      {
+        "family": "Grinberg",
+        "given": "A. V."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Davies",
+        "given": "M. V."
+      },
+      {
+        "family": "Castonguay",
+        "given": "R."
+      },
+      {
+        "family": "Maniatis",
+        "given": "S."
+      },
+      {
+        "family": "Andreucci",
+        "given": "A. J."
+      },
+      {
+        "family": "Pobre",
+        "given": "E. G."
+      },
+      {
+        "family": "Tomkinson",
+        "given": "K. N."
+      },
+      {
+        "family": "Monnell",
+        "given": "T. E."
+      },
+      {
+        "family": "Ucran",
+        "given": "J. A."
+      },
+      {
+        "family": "Martinez-Hackert",
+        "given": "E."
+      },
+      {
+        "family": "Pearsall",
+        "given": "R. S."
+      },
+      {
+        "family": "Underwood",
+        "given": "K. W."
+      },
+      {
+        "family": "Seehra",
+        "given": "J."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "21037-21048",
+    "DOI": "10.1074/jbc.M110.114959",
+    "PMID": "20385559",
+    "PMCID": "PMC2898293",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20385559/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "ace-031_R08",
+    "type": "article-journal",
+    "title": "Proteomic identification and functional validation of activins and bone morphogenetic protein 11 as candidate novel muscle mass regulators.",
+    "author": [
+      {
+        "family": "Souza",
+        "given": "T. A."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Guo",
+        "given": "Y."
+      },
+      {
+        "family": "Sava",
+        "given": "P."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Hill",
+        "given": "J. J."
+      },
+      {
+        "family": "Yaworsky",
+        "given": "P. J."
+      },
+      {
+        "family": "Qiu",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "2689-2702",
+    "DOI": "10.1210/me.2008-0290",
+    "PMID": "18927237",
+    "PMCID": "PMC5419403",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18927237/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "ace-031_R09",
+    "type": "article-journal",
+    "title": "Regulation of muscle growth by multiple ligands signaling through activin type II receptors.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "S. J."
+      },
+      {
+        "family": "Reed",
+        "given": "L. A."
+      },
+      {
+        "family": "Davies",
+        "given": "M. V."
+      },
+      {
+        "family": "Girgenrath",
+        "given": "S."
+      },
+      {
+        "family": "Goad",
+        "given": "M. E."
+      },
+      {
+        "family": "Tomkinson",
+        "given": "K. N."
+      },
+      {
+        "family": "Wright",
+        "given": "J. F."
+      },
+      {
+        "family": "Barker",
+        "given": "C."
+      },
+      {
+        "family": "Ehrmantraut",
+        "given": "G."
+      },
+      {
+        "family": "Holmstrom",
+        "given": "J."
+      },
+      {
+        "family": "Trowell",
+        "given": "B."
+      },
+      {
+        "family": "Gertz",
+        "given": "B."
+      },
+      {
+        "family": "Jiang",
+        "given": "M. S."
+      },
+      {
+        "family": "Sebald",
+        "given": "S. M."
+      },
+      {
+        "family": "Matzuk",
+        "given": "M."
+      },
+      {
+        "family": "Li",
+        "given": "E."
+      },
+      {
+        "family": "Liang",
+        "given": "L. F."
+      },
+      {
+        "family": "Quattlebaum",
+        "given": "E."
+      },
+      {
+        "family": "Stotish",
+        "given": "R. L."
+      },
+      {
+        "family": "Wolfman",
+        "given": "N. M."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "18117-18122",
+    "DOI": "10.1073/pnas.0505996102",
+    "PMID": "16330774",
+    "PMCID": "PMC1306793",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16330774/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "ace-031_R10",
+    "type": "article-journal",
+    "title": "Regulation of myostatin activity and muscle growth.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "S. J."
+      },
+      {
+        "family": "McPherron",
+        "given": "A. C."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "98",
+    "page": "9306-9311",
+    "DOI": "10.1073/pnas.151270098",
+    "PMID": "11459935",
+    "PMCID": "PMC55416",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11459935/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "ace-031_R11",
+    "type": "article-journal",
+    "title": "Administration of a soluble activin type IIB receptor promotes skeletal muscle growth independent of fiber type.",
+    "author": [
+      {
+        "family": "Cadena",
+        "given": "S. M."
+      },
+      {
+        "family": "Tomkinson",
+        "given": "K. N."
+      },
+      {
+        "family": "Monnell",
+        "given": "T. E."
+      },
+      {
+        "family": "Spaits",
+        "given": "M. S."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      },
+      {
+        "family": "Underwood",
+        "given": "K. W."
+      },
+      {
+        "family": "Pearsall",
+        "given": "R. S."
+      },
+      {
+        "family": "Lachey",
+        "given": "J. L."
+      }
+    ],
+    "container-title": "Journal of Applied Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "635-642",
+    "DOI": "10.1152/japplphysiol.00866.2009",
+    "PMID": "20466801",
+    "PMCID": "PMC2944638",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20466801/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "ace-031_R12",
+    "type": "article-journal",
+    "title": "ACE-031, a soluble activin type IIB receptor, increases muscle mass and strength in the common marmoset (Callithrix jacchus).",
+    "author": [
+      {
+        "family": "Cadena",
+        "given": "S. M."
+      },
+      {
+        "family": "Bogdanovich",
+        "given": "S."
+      },
+      {
+        "family": "Khurana",
+        "given": "T. S."
+      },
+      {
+        "family": "Pullen",
+        "given": "A."
+      },
+      {
+        "family": "Pearsall",
+        "given": "R. S."
+      },
+      {
+        "family": "Curran",
+        "given": "E."
+      },
+      {
+        "family": "Faucette",
+        "given": "R."
+      },
+      {
+        "family": "Lane",
+        "given": "J."
+      },
+      {
+        "family": "Seehra",
+        "given": "J."
+      },
+      {
+        "family": "Lachey",
+        "given": "J. L."
+      },
+      {
+        "family": "Mizener",
+        "given": "A. D."
+      },
+      {
+        "family": "Pistilli",
+        "given": "E. E."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "e0342666",
+    "DOI": "10.1371/journal.pone.0342666",
+    "PMID": "41686840",
+    "PMCID": "PMC12904423",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41686840/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "ace-031_R13",
+    "type": "article-journal",
+    "title": "A single ascending-dose study of muscle regulator ACE-031 in healthy volunteers.",
+    "author": [
+      {
+        "family": "Attie",
+        "given": "K. M."
+      },
+      {
+        "family": "Borgstein",
+        "given": "N. G."
+      },
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Condon",
+        "given": "C. H."
+      },
+      {
+        "family": "Wilson",
+        "given": "D. M."
+      },
+      {
+        "family": "Pearsall",
+        "given": "A. E."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      },
+      {
+        "family": "Willins",
+        "given": "D. A."
+      },
+      {
+        "family": "Seehra",
+        "given": "J. S."
+      },
+      {
+        "family": "Sherman",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Muscle & Nerve",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "416-423",
+    "DOI": "10.1002/mus.23539",
+    "PMID": "23169607",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23169607/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "ace-031_R14",
+    "type": "article-journal",
+    "title": "Myostatin inhibitor ACE-031 treatment of ambulatory boys with Duchenne muscular dystrophy: Results of a randomized, placebo-controlled clinical trial.",
+    "author": [
+      {
+        "family": "Campbell",
+        "given": "C."
+      },
+      {
+        "family": "McMillan",
+        "given": "H. J."
+      },
+      {
+        "family": "Mah",
+        "given": "J. K."
+      },
+      {
+        "family": "Tarnopolsky",
+        "given": "M."
+      },
+      {
+        "family": "Selby",
+        "given": "K."
+      },
+      {
+        "family": "McClure",
+        "given": "T."
+      },
+      {
+        "family": "Wilson",
+        "given": "D. M."
+      },
+      {
+        "family": "Sherman",
+        "given": "M. L."
+      },
+      {
+        "family": "Escolar",
+        "given": "D."
+      },
+      {
+        "family": "Attie",
+        "given": "K. M."
+      }
+    ],
+    "container-title": "Muscle & Nerve",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "458-464",
+    "DOI": "10.1002/mus.25268",
+    "PMID": "27462804",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27462804/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "ace-031_R15",
+    "type": "article-journal",
+    "title": "A soluble activin receptor type IIb prevents the effects of androgen deprivation on body composition and bone health.",
+    "author": [
+      {
+        "family": "Koncarevic",
+        "given": "A."
+      },
+      {
+        "family": "Cornwall-Brady",
+        "given": "M."
+      },
+      {
+        "family": "Pullen",
+        "given": "A."
+      },
+      {
+        "family": "Davies",
+        "given": "M."
+      },
+      {
+        "family": "Sako",
+        "given": "D."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      },
+      {
+        "family": "Tomkinson",
+        "given": "K."
+      },
+      {
+        "family": "Baker",
+        "given": "T."
+      },
+      {
+        "family": "Umiker",
+        "given": "B."
+      },
+      {
+        "family": "Monnell",
+        "given": "T."
+      },
+      {
+        "family": "Grinberg",
+        "given": "A. V."
+      },
+      {
+        "family": "Liharska",
+        "given": "K."
+      },
+      {
+        "family": "Underwood",
+        "given": "K. W."
+      },
+      {
+        "family": "Ucran",
+        "given": "J. A."
+      },
+      {
+        "family": "Howard",
+        "given": "E."
+      },
+      {
+        "family": "Barberio",
+        "given": "J."
+      },
+      {
+        "family": "Spaits",
+        "given": "M."
+      },
+      {
+        "family": "Pearsall",
+        "given": "S."
+      },
+      {
+        "family": "Seehra",
+        "given": "J."
+      },
+      {
+        "family": "Lachey",
+        "given": "J."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "4289-4300",
+    "DOI": "10.1210/en.2010-0134",
+    "PMID": "20573726",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20573726/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "ace-031_R16",
+    "type": "article-journal",
+    "title": "Increased muscle force production and bone mineral density in ActRIIB-Fc-treated mature rodents.",
+    "author": [
+      {
+        "family": "Chiu",
+        "given": "C. S."
+      },
+      {
+        "family": "Peekhaus",
+        "given": "N."
+      },
+      {
+        "family": "Weber",
+        "given": "H."
+      },
+      {
+        "family": "Adamski",
+        "given": "S."
+      },
+      {
+        "family": "Murray",
+        "given": "E. M."
+      },
+      {
+        "family": "Zhang",
+        "given": "H. Z."
+      },
+      {
+        "family": "Zhao",
+        "given": "J. Z."
+      },
+      {
+        "family": "Ernst",
+        "given": "R."
+      },
+      {
+        "family": "Lineberger",
+        "given": "J."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Hampton",
+        "given": "R."
+      },
+      {
+        "family": "Arnold",
+        "given": "B. A."
+      },
+      {
+        "family": "Vitelli",
+        "given": "S."
+      },
+      {
+        "family": "Hamuro",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "W. R."
+      },
+      {
+        "family": "Wei",
+        "given": "N."
+      },
+      {
+        "family": "Dillon",
+        "given": "G. M."
+      },
+      {
+        "family": "Miao",
+        "given": "J."
+      },
+      {
+        "family": "Alves",
+        "given": "S. E."
+      },
+      {
+        "family": "Glantschnig",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "F."
+      },
+      {
+        "family": "Wilkinson",
+        "given": "H. A."
+      }
+    ],
+    "container-title": "The Journals of Gerontology, Series A",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "1181-1192",
+    "DOI": "10.1093/gerona/glt030",
+    "PMID": "23525481",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23525481/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "ace-031_R17",
+    "type": "article-journal",
+    "title": "Blockade of activin type II receptors with a dual anti-ActRIIA/IIB antibody is critical to promote maximal skeletal muscle hypertrophy.",
+    "author": [
+      {
+        "family": "Morvan",
+        "given": "F."
+      },
+      {
+        "family": "Rondeau",
+        "given": "J. M."
+      },
+      {
+        "family": "Zou",
+        "given": "C."
+      },
+      {
+        "family": "Minetti",
+        "given": "G."
+      },
+      {
+        "family": "Scheufler",
+        "given": "C."
+      },
+      {
+        "family": "Scharenberg",
+        "given": "M."
+      },
+      {
+        "family": "Jacobi",
+        "given": "C."
+      },
+      {
+        "family": "Brebbia",
+        "given": "P."
+      },
+      {
+        "family": "Ritter",
+        "given": "V."
+      },
+      {
+        "family": "Toussaint",
+        "given": "G."
+      },
+      {
+        "family": "Koelbing",
+        "given": "C."
+      },
+      {
+        "family": "Leber",
+        "given": "X."
+      },
+      {
+        "family": "Schilb",
+        "given": "A."
+      },
+      {
+        "family": "Witte",
+        "given": "F."
+      },
+      {
+        "family": "Lehmann",
+        "given": "S."
+      },
+      {
+        "family": "Koch",
+        "given": "E."
+      },
+      {
+        "family": "Geisse",
+        "given": "S."
+      },
+      {
+        "family": "Glass",
+        "given": "D. J."
+      },
+      {
+        "family": "Lach-Trifilieff",
+        "given": "E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "114",
+    "page": "12448-12453",
+    "DOI": "10.1073/pnas.1707925114",
+    "PMID": "29109273",
+    "PMCID": "PMC5703284",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29109273/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "ace-031_R18",
+    "type": "dataset",
+    "title": "PDB 5NGV: Crystal structure of the activin receptor type-2B ligand binding domain in complex with bimagrumab Fv, orthorhombic crystal form.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5NGV/pdb",
+    "URL": "https://www.rcsb.org/structure/5NGV",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "ace-031_R19",
+    "type": "dataset",
+    "title": "PDB 9D20: Crystal structure of DLK1 in complex with ACVR2B.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9D20/pdb",
+    "URL": "https://www.rcsb.org/structure/9D20",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "ace-031_R20",
+    "type": "article-journal",
+    "title": "Molecular mechanism of Activin receptor inhibition by DLK1.",
+    "author": [
+      {
+        "family": "Antfolk",
+        "given": "D."
+      },
+      {
+        "family": "Ming",
+        "given": "Q."
+      },
+      {
+        "family": "Manturova",
+        "given": "A."
+      },
+      {
+        "family": "Goebel",
+        "given": "E. J."
+      },
+      {
+        "family": "Thompson",
+        "given": "T. B."
+      },
+      {
+        "family": "Luca",
+        "given": "V. C."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "5976",
+    "DOI": "10.1038/s41467-025-60634-3",
+    "PMID": "40593645",
+    "PMCID": "PMC12216052",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40593645/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "ace-031_R21",
+    "type": "article-journal",
+    "title": "Structural characterization of an activin class ternary receptor complex reveals a third paradigm for receptor specificity.",
+    "author": [
+      {
+        "family": "Goebel",
+        "given": "E. J."
+      },
+      {
+        "family": "Corpina",
+        "given": "R. A."
+      },
+      {
+        "family": "Hinck",
+        "given": "C. S."
+      },
+      {
+        "family": "Czepnik",
+        "given": "M."
+      },
+      {
+        "family": "Castonguay",
+        "given": "R."
+      },
+      {
+        "family": "Grenha",
+        "given": "R."
+      },
+      {
+        "family": "Boisvert",
+        "given": "A."
+      },
+      {
+        "family": "Miklossy",
+        "given": "G."
+      },
+      {
+        "family": "Fullerton",
+        "given": "P. T."
+      },
+      {
+        "family": "Matzuk",
+        "given": "M. M."
+      },
+      {
+        "family": "Idone",
+        "given": "V. J."
+      },
+      {
+        "family": "Economides",
+        "given": "A. N."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      },
+      {
+        "family": "Hinck",
+        "given": "A. P."
+      },
+      {
+        "family": "Thompson",
+        "given": "T. B."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "116",
+    "page": "15505-15513",
+    "DOI": "10.1073/pnas.1906253116",
+    "PMID": "31315975",
+    "PMCID": "PMC6681762",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31315975/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "ace-031_R22",
+    "type": "dataset",
+    "title": "PDB 6MAC: Ternary structure of GDF11 bound to ActRIIB-ECD and Alk5-ECD.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb6MAC/pdb",
+    "URL": "https://www.rcsb.org/structure/6MAC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "ace-031_R23",
+    "type": "dataset",
+    "title": "PDB 1NYU: Crystal Structure of Activin A Bound to the ECD of ActRIIB.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1NYU/pdb",
+    "URL": "https://www.rcsb.org/structure/1NYU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "ace-031_R24",
+    "type": "article-journal",
+    "title": "A silent H-bond can be mutationally activated for high-affinity interaction of BMP-2 and activin type IIB receptor.",
+    "author": [
+      {
+        "family": "Weber",
+        "given": "D."
+      },
+      {
+        "family": "Kotzsch",
+        "given": "A."
+      },
+      {
+        "family": "Nickel",
+        "given": "J."
+      },
+      {
+        "family": "Harth",
+        "given": "S."
+      },
+      {
+        "family": "Seher",
+        "given": "A."
+      },
+      {
+        "family": "Mueller",
+        "given": "U."
+      },
+      {
+        "family": "Sebald",
+        "given": "W."
+      },
+      {
+        "family": "Mueller",
+        "given": "T. D."
+      }
+    ],
+    "container-title": "BMC Structural Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "6",
+    "DOI": "10.1186/1472-6807-7-6",
+    "PMID": "17295905",
+    "PMCID": "PMC1802081",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17295905/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "ace-031_R25",
+    "type": "article-journal",
+    "title": "Specificity and structure of a high affinity activin receptor-like kinase 1 (ALK1) signaling complex.",
+    "author": [
+      {
+        "family": "Townson",
+        "given": "S. A."
+      },
+      {
+        "family": "Martinez-Hackert",
+        "given": "E."
+      },
+      {
+        "family": "Greppi",
+        "given": "C."
+      },
+      {
+        "family": "Lowden",
+        "given": "P."
+      },
+      {
+        "family": "Sako",
+        "given": "D."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Ucran",
+        "given": "J. A."
+      },
+      {
+        "family": "Liharska",
+        "given": "K."
+      },
+      {
+        "family": "Underwood",
+        "given": "K. W."
+      },
+      {
+        "family": "Seehra",
+        "given": "J."
+      },
+      {
+        "family": "Kumar",
+        "given": "R."
+      },
+      {
+        "family": "Grinberg",
+        "given": "A. V."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "287",
+    "page": "27313-27325",
+    "DOI": "10.1074/jbc.M112.377960",
+    "PMID": "22718755",
+    "PMCID": "PMC3431715",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22718755/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "ace-031_R26",
+    "type": "article-journal",
+    "title": "Crystal structure of activin receptor type IIB kinase domain from human at 2.0 Angstrom resolution.",
+    "author": [
+      {
+        "family": "Han",
+        "given": "S."
+      },
+      {
+        "family": "Loulakis",
+        "given": "P."
+      },
+      {
+        "family": "Griffor",
+        "given": "M."
+      },
+      {
+        "family": "Xie",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Protein Science",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "2272-2277",
+    "DOI": "10.1110/ps.073068407",
+    "PMID": "17893364",
+    "PMCID": "PMC2204126",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17893364/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "ace-031_R27",
+    "type": "dataset",
+    "title": "LUSPATERCEPT, UNII AQK7UBA1LS: substance record with complete subunit sequences.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://precision.fda.gov/uniisearch/srs/unii/AQK7UBA1LS",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "ace-031_R28",
+    "type": "dataset",
+    "title": "SOTATERCEPT, UNII 0QI90BTJ37: substance record with complete subunit sequences.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://precision.fda.gov/uniisearch/srs/unii/0QI90BTJ37",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "ace-031_R29",
+    "type": "article-journal",
+    "title": "Emerging drugs affecting skeletal muscle function and mitochondrial biogenesis - Potential implications for sports drug testing programs.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Rapid Communications in Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "635-651",
+    "DOI": "10.1002/rcm.7470",
+    "PMID": "26842585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26842585/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "ace-031_R31",
+    "type": "article-journal",
+    "title": "The relationship between myodural bridges, hyperplasia of the suboccipital musculature, and intracranial pressure.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "C."
+      },
+      {
+        "family": "Yue",
+        "given": "C."
+      },
+      {
+        "family": "Liu",
+        "given": "Z. C."
+      },
+      {
+        "family": "Gong",
+        "given": "J."
+      },
+      {
+        "family": "Wei",
+        "given": "X. S."
+      },
+      {
+        "family": "Yang",
+        "given": "H."
+      },
+      {
+        "family": "Gilmore",
+        "given": "C."
+      },
+      {
+        "family": "Yu",
+        "given": "S. B."
+      },
+      {
+        "family": "Hack",
+        "given": "G. D."
+      },
+      {
+        "family": "Sui",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "e0273193",
+    "DOI": "10.1371/journal.pone.0273193",
+    "PMID": "36054096",
+    "PMCID": "PMC9439232",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36054096/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "ace-031_R33",
+    "type": "article-journal",
+    "title": "CryoEM structure of ALK2:BMP6 reveals distinct mechanism that allow ALK2 to interact with both BMP and activin ligands.",
+    "author": [
+      {
+        "family": "Goebel",
+        "given": "E. J."
+      },
+      {
+        "family": "Aykul",
+        "given": "S."
+      },
+      {
+        "family": "Hom",
+        "given": "W. W."
+      },
+      {
+        "family": "Saotome",
+        "given": "K."
+      },
+      {
+        "family": "Economides",
+        "given": "A. N."
+      },
+      {
+        "family": "Franklin",
+        "given": "M. C."
+      },
+      {
+        "family": "Idone",
+        "given": "V. J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "e2502788122",
+    "DOI": "10.1073/pnas.2502788122",
+    "PMID": "40854140",
+    "PMCID": "PMC12415261",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40854140/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ace-031",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "ace-031_R34",
+    "type": "dataset",
+    "title": "UniProtKB O14793 (GDF8_HUMAN): growth/differentiation factor 8.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/O14793/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "ace-031_R35",
+    "type": "dataset",
+    "title": "UniProtKB O95390 (GDF11_HUMAN): growth/differentiation factor 11.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/O95390/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "ace-031_R36",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "ace-031_R37",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "ace-031_R38",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "ace-031_R39",
+    "type": "dataset",
+    "title": "Study of ACE-031 in Subjects With Duchenne Muscular Dystrophy (NCT01099761)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT01099761",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "ace-031_R40",
+    "type": "dataset",
+    "title": "Extension Study of ACE-031 in Subjects With Duchenne Muscular Dystrophy (NCT01239758)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT01239758",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ace-031",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "ace-031_R41",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ace-031",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "ace-031_R42",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ace-031",
+      "referenceId": "R42"
+    }
+  }
+]

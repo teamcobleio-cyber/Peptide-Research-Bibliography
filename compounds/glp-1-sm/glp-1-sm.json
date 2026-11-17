@@ -1,0 +1,2060 @@
+[
+  {
+    "id": "glp-1-sm_R01",
+    "type": "article-journal",
+    "title": "Discovery of the Once-Weekly Glucagon-Like Peptide-1 (GLP-1) Analogue [GLP-1 SM].",
+    "author": [
+      {
+        "family": "Lau",
+        "given": "J."
+      },
+      {
+        "family": "Bloch",
+        "given": "P."
+      },
+      {
+        "family": "Schäffer",
+        "given": "L."
+      },
+      {
+        "family": "Pettersson",
+        "given": "I."
+      },
+      {
+        "family": "Spetzler",
+        "given": "J."
+      },
+      {
+        "family": "Kofoed",
+        "given": "J."
+      },
+      {
+        "family": "Madsen",
+        "given": "K."
+      },
+      {
+        "family": "Knudsen",
+        "given": "L. B."
+      },
+      {
+        "family": "McGuire",
+        "given": "J."
+      },
+      {
+        "family": "Steensgaard",
+        "given": "D. B."
+      },
+      {
+        "family": "Strauss",
+        "given": "H. M."
+      },
+      {
+        "family": "Gram",
+        "given": "D. X."
+      },
+      {
+        "family": "Knudsen",
+        "given": "S. M."
+      },
+      {
+        "family": "Nielsen",
+        "given": "F. S."
+      },
+      {
+        "family": "Thygesen",
+        "given": "P."
+      },
+      {
+        "family": "Reedtz-Runge",
+        "given": "S."
+      },
+      {
+        "family": "Kruse",
+        "given": "T."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "7370-7380",
+    "DOI": "10.1021/acs.jmedchem.5b00726",
+    "PMID": "26308095",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26308095/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "glp-1-sm_R02",
+    "type": "article-journal",
+    "title": "Structure and dynamics of [GLP-1 SM]- and taspoglutide-bound GLP-1R-Gs complexes.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Liang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Danev",
+        "given": "R."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      }
+    ],
+    "container-title": "Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "109374",
+    "DOI": "10.1016/j.celrep.2021.109374",
+    "PMID": "34260945",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34260945/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "glp-1-sm_R03",
+    "type": "article-journal",
+    "title": "The Discovery and Development of [GLP-1 LR] and [GLP-1 SM].",
+    "author": [
+      {
+        "family": "Knudsen",
+        "given": "L. B."
+      },
+      {
+        "family": "Lau",
+        "given": "J."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "155",
+    "DOI": "10.3389/fendo.2019.00155",
+    "PMID": "31031702",
+    "PMCID": "PMC6474072",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31031702/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "glp-1-sm_R04",
+    "type": "article-journal",
+    "title": "Spatiotemporal GLP-1 and GIP receptor signaling and trafficking/recycling dynamics induced by selected receptor mono- and dual-agonists.",
+    "author": [
+      {
+        "family": "Novikoff",
+        "given": "A."
+      },
+      {
+        "family": "O'Brien",
+        "given": "S. L."
+      },
+      {
+        "family": "Bernecker",
+        "given": "M."
+      },
+      {
+        "family": "Grandl",
+        "given": "G."
+      },
+      {
+        "family": "Kleinert",
+        "given": "M."
+      },
+      {
+        "family": "Knerr",
+        "given": "P. J."
+      },
+      {
+        "family": "Stemmer",
+        "given": "K."
+      },
+      {
+        "family": "Klingenspor",
+        "given": "M."
+      },
+      {
+        "family": "Zeigerer",
+        "given": "A."
+      },
+      {
+        "family": "DiMarchi",
+        "given": "R."
+      },
+      {
+        "family": "Tschöp",
+        "given": "M. H."
+      },
+      {
+        "family": "Finan",
+        "given": "B."
+      },
+      {
+        "family": "Calebiro",
+        "given": "D."
+      },
+      {
+        "family": "Müller",
+        "given": "T. D."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "49",
+    "page": "101181",
+    "DOI": "10.1016/j.molmet.2021.101181",
+    "PMID": "33556643",
+    "PMCID": "PMC7921015",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33556643/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "glp-1-sm_R05",
+    "type": "article-journal",
+    "title": "[GLP-1 SM] lowers body weight in rodents via distributed neural pathways.",
+    "author": [
+      {
+        "family": "Gabery",
+        "given": "S."
+      },
+      {
+        "family": "Salinas",
+        "given": "C. G."
+      },
+      {
+        "family": "Paulsen",
+        "given": "S. J."
+      },
+      {
+        "family": "Ahnfelt-Rønne",
+        "given": "J."
+      },
+      {
+        "family": "Alanentalo",
+        "given": "T."
+      },
+      {
+        "family": "Baquero",
+        "given": "A. F."
+      },
+      {
+        "family": "Buckley",
+        "given": "S. T."
+      },
+      {
+        "family": "Farkas",
+        "given": "E."
+      },
+      {
+        "family": "Fekete",
+        "given": "C."
+      },
+      {
+        "family": "Frederiksen",
+        "given": "K. S."
+      },
+      {
+        "family": "Helms",
+        "given": "H. C. C."
+      },
+      {
+        "family": "Jeppesen",
+        "given": "J. F."
+      },
+      {
+        "family": "John",
+        "given": "L. M."
+      },
+      {
+        "family": "Pyke",
+        "given": "C."
+      },
+      {
+        "family": "Nøhr",
+        "given": "J."
+      },
+      {
+        "family": "Lu",
+        "given": "T. T."
+      },
+      {
+        "family": "Polex-Wolf",
+        "given": "J."
+      },
+      {
+        "family": "Prevot",
+        "given": "V."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Simonsen",
+        "given": "L."
+      },
+      {
+        "family": "Sun",
+        "given": "G."
+      },
+      {
+        "family": "Szilvásy-Szabó",
+        "given": "A."
+      },
+      {
+        "family": "Willenbrock",
+        "given": "H."
+      },
+      {
+        "family": "Secher",
+        "given": "A."
+      },
+      {
+        "family": "Knudsen",
+        "given": "L. B."
+      },
+      {
+        "family": "Hogendorf",
+        "given": "W. F. J."
+      }
+    ],
+    "container-title": "JCI Insight",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "e133429",
+    "DOI": "10.1172/jci.insight.133429",
+    "PMID": "32213703",
+    "PMCID": "PMC7213778",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32213703/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "glp-1-sm_R06",
+    "type": "article-journal",
+    "title": "Transcellular stomach absorption of a derivatized glucagon-like peptide-1 receptor agonist.",
+    "author": [
+      {
+        "family": "Buckley",
+        "given": "S. T."
+      },
+      {
+        "family": "Bækdal",
+        "given": "T. A."
+      },
+      {
+        "family": "Vegge",
+        "given": "A."
+      },
+      {
+        "family": "Maarbjerg",
+        "given": "S. J."
+      },
+      {
+        "family": "Pyke",
+        "given": "C."
+      },
+      {
+        "family": "Ahnfelt-Rønne",
+        "given": "J."
+      },
+      {
+        "family": "Madsen",
+        "given": "K. G."
+      },
+      {
+        "family": "Schéele",
+        "given": "S. G."
+      },
+      {
+        "family": "Alanentalo",
+        "given": "T."
+      },
+      {
+        "family": "Kirk",
+        "given": "R. K."
+      },
+      {
+        "family": "Pedersen",
+        "given": "B. L."
+      },
+      {
+        "family": "Skyggebjerg",
+        "given": "R. B."
+      },
+      {
+        "family": "Benie",
+        "given": "A. J."
+      },
+      {
+        "family": "Strauss",
+        "given": "H. M."
+      },
+      {
+        "family": "Wahlund",
+        "given": "P. O."
+      },
+      {
+        "family": "Bjerregaard",
+        "given": "S."
+      },
+      {
+        "family": "Farkas",
+        "given": "E."
+      },
+      {
+        "family": "Fekete",
+        "given": "C."
+      },
+      {
+        "family": "Søndergaard",
+        "given": "F. L."
+      },
+      {
+        "family": "Borregaard",
+        "given": "J."
+      },
+      {
+        "family": "Hartoft-Nielsen",
+        "given": "M. L."
+      },
+      {
+        "family": "Knudsen",
+        "given": "L. B."
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "eaar7047",
+    "DOI": "10.1126/scitranslmed.aar7047",
+    "PMID": "30429357",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30429357/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "glp-1-sm_R07",
+    "type": "article-journal",
+    "title": "Absorption, metabolism and excretion of the GLP-1 analogue [GLP-1 SM] in humans and nonclinical species.",
+    "author": [
+      {
+        "family": "Jensen",
+        "given": "L."
+      },
+      {
+        "family": "Helleberg",
+        "given": "H."
+      },
+      {
+        "family": "Roffel",
+        "given": "A."
+      },
+      {
+        "family": "van Lier",
+        "given": "J. J."
+      },
+      {
+        "family": "Bjørnsdottir",
+        "given": "I."
+      },
+      {
+        "family": "Pedersen",
+        "given": "P. J."
+      },
+      {
+        "family": "Rowe",
+        "given": "E."
+      },
+      {
+        "family": "Derving Karsbøl",
+        "given": "J."
+      },
+      {
+        "family": "Pedersen",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "European Journal of Pharmaceutical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "31-41",
+    "DOI": "10.1016/j.ejps.2017.03.020",
+    "PMID": "28323117",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28323117/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "glp-1-sm_R08",
+    "type": "article-journal",
+    "title": "Oligomerization, albumin binding and catabolism of therapeutic peptides in the subcutaneous compartment: An investigation on lipidated GLP-1 analogs.",
+    "author": [
+      {
+        "family": "Gallo",
+        "given": "M."
+      },
+      {
+        "family": "Vanni",
+        "given": "D."
+      },
+      {
+        "family": "Esposito",
+        "given": "S."
+      },
+      {
+        "family": "Alaimo",
+        "given": "N."
+      },
+      {
+        "family": "Orvieto",
+        "given": "F."
+      },
+      {
+        "family": "Rulli",
+        "given": "F."
+      },
+      {
+        "family": "Missineo",
+        "given": "A."
+      },
+      {
+        "family": "Caretti",
+        "given": "F."
+      },
+      {
+        "family": "Bonelli",
+        "given": "F."
+      },
+      {
+        "family": "Veneziano",
+        "given": "M."
+      },
+      {
+        "family": "Orsatti",
+        "given": "L."
+      },
+      {
+        "family": "Monteagudo",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "210",
+    "page": "114566",
+    "DOI": "10.1016/j.jpba.2021.114566",
+    "PMID": "35042144",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35042144/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "glp-1-sm_R09",
+    "type": "article-journal",
+    "title": "Molecular dynamics insights into the binding interactions of [GLP-1 SM] with human serum albumin.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Wen",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "B."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Biomolecular Structure and Dynamics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "3361-3378",
+    "DOI": "10.1080/07391102.2025.2532848",
+    "PMID": "40720332",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40720332/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "glp-1-sm_R10",
+    "type": "article-journal",
+    "title": "Structural Mass Spectrometry Resolves the Conformational Dynamics of [GLP-1 SM] Oligomerization.",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "S."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Lui",
+        "given": "T. Y."
+      },
+      {
+        "family": "R Benzenberg",
+        "given": "L."
+      },
+      {
+        "family": "Zenobi",
+        "given": "R."
+      },
+      {
+        "family": "Wu",
+        "given": "R."
+      }
+    ],
+    "container-title": "Journal of the American Chemical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "148",
+    "page": "41169-41183",
+    "DOI": "10.1021/jacs.6c12077",
+    "PMID": "42937873",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42937873/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "glp-1-sm_R11",
+    "type": "article-journal",
+    "title": "Fibrillar and Micellar Aggregation of [GLP-1 SM] and Formation of a Chiral-Imprinted Glass.",
+    "author": [
+      {
+        "family": "Castelletto",
+        "given": "V."
+      },
+      {
+        "family": "de Mello",
+        "given": "L. R."
+      },
+      {
+        "family": "Seitsonen",
+        "given": "J."
+      },
+      {
+        "family": "Hamley",
+        "given": "I. W."
+      }
+    ],
+    "container-title": "Biomacromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "2818-2827",
+    "DOI": "10.1021/acs.biomac.5c02669",
+    "PMID": "41917693",
+    "PMCID": "PMC13080979",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41917693/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "glp-1-sm_R12",
+    "type": "article-journal",
+    "title": "A spectroscopic and molecular dynamics study on the aggregation process of a long-acting lipidated therapeutic peptide: the case of [GLP-1 SM].",
+    "author": [
+      {
+        "family": "Venanzi",
+        "given": "M."
+      },
+      {
+        "family": "Savioli",
+        "given": "M."
+      },
+      {
+        "family": "Cimino",
+        "given": "R."
+      },
+      {
+        "family": "Gatto",
+        "given": "E."
+      },
+      {
+        "family": "Palleschi",
+        "given": "A."
+      },
+      {
+        "family": "Ripani",
+        "given": "G."
+      },
+      {
+        "family": "Cicero",
+        "given": "D."
+      },
+      {
+        "family": "Placidi",
+        "given": "E."
+      },
+      {
+        "family": "Orvieto",
+        "given": "F."
+      },
+      {
+        "family": "Bianchi",
+        "given": "E."
+      }
+    ],
+    "container-title": "Soft Matter",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "10122-10131",
+    "DOI": "10.1039/d0sm01011a",
+    "PMID": "32780784",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32780784/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "glp-1-sm_R13",
+    "type": "article-journal",
+    "title": "[GLP-1 SM] Aggregates into Oligomeric Micelles and Short Fibrils in Aqueous Solution.",
+    "author": [
+      {
+        "family": "Hamley",
+        "given": "I. W."
+      },
+      {
+        "family": "de Mello",
+        "given": "L. R."
+      },
+      {
+        "family": "Castelletto",
+        "given": "V."
+      },
+      {
+        "family": "Zinn",
+        "given": "T."
+      },
+      {
+        "family": "Cowieson",
+        "given": "N."
+      },
+      {
+        "family": "Seitsonen",
+        "given": "J."
+      },
+      {
+        "family": "Bizien",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biomacromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "3786-3794",
+    "DOI": "10.1021/acs.biomac.5c00342",
+    "PMID": "40355389",
+    "PMCID": "PMC12152837",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40355389/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "glp-1-sm_R14",
+    "type": "article-journal",
+    "title": "Surface-mediated spontaneous emulsification of the acylated peptide, [GLP-1 SM].",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Q."
+      },
+      {
+        "family": "Tangry",
+        "given": "V."
+      },
+      {
+        "family": "Allen",
+        "given": "D. P."
+      },
+      {
+        "family": "Seibert",
+        "given": "K. D."
+      },
+      {
+        "family": "Qian",
+        "given": "K. K."
+      },
+      {
+        "family": "Wagner",
+        "given": "N. J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "121",
+    "page": "e2305770121",
+    "DOI": "10.1073/pnas.2305770121",
+    "PMID": "38227645",
+    "PMCID": "PMC10835113",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38227645/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "glp-1-sm_R15",
+    "type": "article-journal",
+    "title": "Effect of pH, buffers, molarity, and temperature on solution state degradation of [GLP-1 SM] using LC-HRMS: A preformulation protocol for peptide drug delivery.",
+    "author": [
+      {
+        "family": "Malgave",
+        "given": "A."
+      },
+      {
+        "family": "Akbar",
+        "given": "S."
+      },
+      {
+        "family": "Joseph",
+        "given": "A."
+      },
+      {
+        "literal": "Dande Aishwarya"
+      },
+      {
+        "family": "Peraman",
+        "given": "R."
+      },
+      {
+        "family": "Malayandi",
+        "given": "R."
+      }
+    ],
+    "container-title": "European Journal of Pharmaceutics and Biopharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "214",
+    "page": "114780",
+    "DOI": "10.1016/j.ejpb.2025.114780",
+    "PMID": "40490042",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40490042/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "glp-1-sm_R16",
+    "type": "article-journal",
+    "title": "Impact of Manufacturing Process and Compounding on Properties and Quality of Follow-On GLP-1 Polypeptide Drugs.",
+    "author": [
+      {
+        "family": "Hach",
+        "given": "M."
+      },
+      {
+        "family": "Engelund",
+        "given": "D. K."
+      },
+      {
+        "family": "Mysling",
+        "given": "S."
+      },
+      {
+        "family": "Mogensen",
+        "given": "J. E."
+      },
+      {
+        "family": "Schelde",
+        "given": "O."
+      },
+      {
+        "family": "Haselmann",
+        "given": "K. F."
+      },
+      {
+        "family": "Lamberth",
+        "given": "K."
+      },
+      {
+        "family": "Vilhelmsen",
+        "given": "T. K."
+      },
+      {
+        "family": "Malmstrøm",
+        "given": "J."
+      },
+      {
+        "family": "Højlys-Larsen",
+        "given": "K. B."
+      },
+      {
+        "family": "Rasmussen",
+        "given": "T. S."
+      },
+      {
+        "family": "Borch-Jensen",
+        "given": "J."
+      },
+      {
+        "family": "Mortensen",
+        "given": "R. W."
+      },
+      {
+        "family": "Jensen",
+        "given": "T. M. T."
+      },
+      {
+        "family": "Kesting",
+        "given": "J. R."
+      },
+      {
+        "family": "Catarig",
+        "given": "A. M."
+      },
+      {
+        "family": "Asgreen",
+        "given": "D. J."
+      },
+      {
+        "family": "Christensen",
+        "given": "L."
+      },
+      {
+        "family": "Staby",
+        "given": "A."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "1991-2014",
+    "DOI": "10.1007/s11095-024-03771-6",
+    "PMID": "39379664",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39379664/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "glp-1-sm_R17",
+    "type": "article-journal",
+    "title": "Impurities and Potential Immunogenicity Associated With Follow-on and Compounded Glucagon-like Peptide-1 Receptor Agonists.",
+    "author": [
+      {
+        "family": "Kopp",
+        "given": "K. L."
+      },
+      {
+        "family": "Lamberth",
+        "given": "K."
+      },
+      {
+        "family": "Schelde",
+        "given": "O."
+      },
+      {
+        "family": "Øgendahl",
+        "given": "A. K."
+      },
+      {
+        "family": "Wojcieszek",
+        "given": "M."
+      },
+      {
+        "family": "Mogensen",
+        "given": "J. E."
+      },
+      {
+        "family": "Ramírez-Andersen",
+        "given": "H. S."
+      },
+      {
+        "family": "Schneider",
+        "given": "C. L."
+      },
+      {
+        "family": "Staby",
+        "given": "A."
+      },
+      {
+        "family": "Hach",
+        "given": "M."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "2861-2886",
+    "DOI": "10.1007/s11095-026-04146-9",
+    "PMID": "42533250",
+    "PMCID": "PMC13593678",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42533250/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "glp-1-sm_R18",
+    "type": "article-journal",
+    "title": "Metabolite Profiling and Identification of [GLP-1 SM] in Liver S9 Across Species and Rat Plasma.",
+    "author": [
+      {
+        "family": "Cong",
+        "given": "Y."
+      },
+      {
+        "family": "Tang",
+        "given": "C."
+      },
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "L."
+      },
+      {
+        "family": "Xu",
+        "given": "H."
+      },
+      {
+        "family": "Diao",
+        "given": "X."
+      }
+    ],
+    "container-title": "Biomedical Chromatography",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "e70415",
+    "DOI": "10.1002/bmc.70415",
+    "PMID": "41787929",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41787929/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "glp-1-sm_R19",
+    "type": "article-journal",
+    "title": "Identification of [GLP-1 SM] use through detection of U6 and U7 metabolites in human urine.",
+    "author": [
+      {
+        "family": "Timms",
+        "given": "M."
+      },
+      {
+        "family": "Bowen",
+        "given": "C."
+      },
+      {
+        "family": "Steel",
+        "given": "R."
+      }
+    ],
+    "container-title": "Analytical and Bioanalytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "418",
+    "page": "1115-1124",
+    "DOI": "10.1007/s00216-025-06263-7",
+    "PMID": "41364333",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41364333/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "glp-1-sm_R20",
+    "type": "article-journal",
+    "title": "Development and validation of qualitative methods for the detection of GLP-1 receptor agonists in serum and dried blood spots by LC-HRMS/MS for doping control purposes.",
+    "author": [
+      {
+        "family": "Borschel",
+        "given": "L."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Studer",
+        "given": "D."
+      },
+      {
+        "family": "Penlioglou",
+        "given": "T."
+      },
+      {
+        "family": "Efthymiou",
+        "given": "V."
+      },
+      {
+        "family": "Bally",
+        "given": "L."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Chromatography B",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1285",
+    "page": "125326",
+    "DOI": "10.1016/j.jchromb.2026.125326",
+    "PMID": "42874322",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42874322/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "glp-1-sm_R21",
+    "type": "article-journal",
+    "title": "Detection and Excretion Profiling of [GLP-1 SM] Use in Human Urine by UHPLC-HRMS for Anti-Doping Purpose.",
+    "author": [
+      {
+        "family": "Tian",
+        "given": "T."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Deng",
+        "given": "X."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1002/dta.70160",
+    "PMID": "42823892",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42823892/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "glp-1-sm_R22",
+    "type": "article-journal",
+    "title": "Novel LC-MS/MS analysis of the GLP-1 analog [GLP-1 SM] with its application to pharmacokinetics and brain distribution studies in rats.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "T. S."
+      },
+      {
+        "family": "Park",
+        "given": "E. J."
+      },
+      {
+        "family": "Choi",
+        "given": "M."
+      },
+      {
+        "family": "Oh",
+        "given": "H. S."
+      },
+      {
+        "family": "An",
+        "given": "Y."
+      },
+      {
+        "family": "Kim",
+        "given": "T."
+      },
+      {
+        "family": "Kim",
+        "given": "T. H."
+      },
+      {
+        "family": "Shin",
+        "given": "B. S."
+      },
+      {
+        "family": "Shin",
+        "given": "S."
+      }
+    ],
+    "container-title": "Journal of Chromatography B",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "1221",
+    "page": "123688",
+    "DOI": "10.1016/j.jchromb.2023.123688",
+    "PMID": "36989942",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36989942/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "glp-1-sm_R23",
+    "type": "article-journal",
+    "title": "Permeation enhancer-induced membrane defects assist the oral absorption of peptide drugs.",
+    "author": [
+      {
+        "family": "Colston",
+        "given": "K. J."
+      },
+      {
+        "family": "Faivre",
+        "given": "K. T."
+      },
+      {
+        "family": "Schneebeli",
+        "given": "S. T."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "9512",
+    "DOI": "10.1038/s41467-025-64891-0",
+    "PMID": "41152279",
+    "PMCID": "PMC12568990",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41152279/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "glp-1-sm_R24",
+    "type": "article-journal",
+    "title": "Structural pharmacology and mechanisms of GLP-1R signaling.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Trends in Pharmacological Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "422-436",
+    "DOI": "10.1016/j.tips.2025.03.003",
+    "PMID": "40221226",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40221226/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "glp-1-sm_R25",
+    "type": "article-journal",
+    "title": "Structural Overview of GLP-1 Analogs.",
+    "author": [
+      {
+        "family": "van der Velden",
+        "given": "W. J. C."
+      },
+      {
+        "family": "Andresen",
+        "given": "A. F."
+      },
+      {
+        "family": "Rosenkilde",
+        "given": "M. M."
+      }
+    ],
+    "container-title": "Biomedical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "101037",
+    "DOI": "10.1016/j.bj.2026.101037",
+    "PMID": "42727920",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42727920/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glp-1-sm",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "glp-1-sm_R30",
+    "type": "dataset",
+    "title": "[GLP-1 SM], compound summary CID 56843331.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/56843331",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "glp-1-sm_R31",
+    "type": "report",
+    "title": "[GLP-1 SM], substance record, UNII 53AXN4NNHX.",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/53AXN4NNHX",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "glp-1-sm_R32",
+    "type": "dataset",
+    "title": "[GLP-1 SM], CHEBI:167574.",
+    "author": [
+      {
+        "literal": "ChEBI"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest, EMBL-EBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:167574",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "glp-1-sm_R33",
+    "type": "dataset",
+    "title": "Glucagon-like peptide 1 receptor, Homo sapiens, UniProtKB P43220.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P43220.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "glp-1-sm_R34",
+    "type": "dataset",
+    "title": "PDB 7KI0: [GLP-1 SM]-bound Glucagon-Like Peptide-1 (GLP-1) Receptor in Complex with Gs protein.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Liang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Danev",
+        "given": "R."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7KI0/pdb",
+    "URL": "https://www.rcsb.org/structure/7KI0",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "glp-1-sm_R35",
+    "type": "dataset",
+    "title": "PDB 7KI1: Taspoglutide-bound Glucagon-Like Peptide-1 (GLP-1) Receptor in Complex with Gs Protein.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Liang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Danev",
+        "given": "R."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7KI1/pdb",
+    "URL": "https://www.rcsb.org/structure/7KI1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "glp-1-sm_R36",
+    "type": "dataset",
+    "title": "PDB 4ZGM: Crystal structure of [GLP-1 SM] peptide backbone in complex with the GLP-1 receptor extracellular domain.",
+    "author": [
+      {
+        "family": "Lau",
+        "given": "J."
+      },
+      {
+        "family": "Bloch",
+        "given": "P."
+      },
+      {
+        "family": "Schäffer",
+        "given": "L."
+      },
+      {
+        "family": "Pettersson",
+        "given": "I."
+      },
+      {
+        "family": "Spetzler",
+        "given": "J."
+      },
+      {
+        "family": "Kofoed",
+        "given": "J."
+      },
+      {
+        "family": "Madsen",
+        "given": "K."
+      },
+      {
+        "family": "Knudsen",
+        "given": "L. B."
+      },
+      {
+        "family": "McGuire",
+        "given": "J."
+      },
+      {
+        "family": "Steensgaard",
+        "given": "D. B."
+      },
+      {
+        "family": "Strauss",
+        "given": "H. M."
+      },
+      {
+        "family": "Gram",
+        "given": "D. X."
+      },
+      {
+        "family": "Knudsen",
+        "given": "S. M."
+      },
+      {
+        "family": "Nielsen",
+        "given": "F. S."
+      },
+      {
+        "family": "Thygesen",
+        "given": "P."
+      },
+      {
+        "family": "Reedtz-Runge",
+        "given": "S."
+      },
+      {
+        "family": "Kruse",
+        "given": "T."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb4ZGM/pdb",
+    "URL": "https://www.rcsb.org/structure/4ZGM",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "glp-1-sm_R37",
+    "type": "report",
+    "title": "Prescribing information, section 1, Indications and Usage: [GLP-1 SM type 2 diabetes medicine], NDA 209637 (label effective 2026-07-30).",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug label database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=set_id:42bdd912-2393-44c4-b7e0-47672ca28991",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "glp-1-sm_R38",
+    "type": "report",
+    "title": "Prescribing information, section 1, Indications and Usage: [GLP-1 SM chronic weight management medicine], NDA 215256 (revised June 2026).",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; DailyMed, U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "glp-1-sm_R39",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports data set, entries for the authorised [GLP-1 SM] medicines (type 2 diabetes, weight management, MASH).",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency, medicines data (download)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "glp-1-sm_R40",
+    "type": "report",
+    "title": "Product monograph: [GLP-1 SM type 2 diabetes medicine], DIN 02471469, section 1, Indications.",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pdf.hres.ca/dpd_pm/00085314.PDF",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "glp-1-sm_R41",
+    "type": "report",
+    "title": "Product monograph: [GLP-1 SM chronic weight management medicine], DIN 02522578, section 1, Indications.",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pdf.hres.ca/dpd_pm/00086293.PDF",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "glp-1-sm_R42",
+    "type": "report",
+    "title": "WADA publishes Prohibited List 2026 (including changes to the 2026 Monitoring Program).",
+    "author": [
+      {
+        "literal": "Nationale Anti Doping Agentur Deutschland"
+      }
+    ],
+    "container-title": "NADA Germany, news",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.nada.de/en/service/news/news-detail/wada-publishes-prohibited-list-2026",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "glp-1-sm_R43",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): submission records for applications NDA 209637, NDA 213051 and NDA 215256, original approval dates and approved efficacy supplements",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA209637%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "glp-1-sm_R44",
+    "type": "dataset",
+    "title": "KEGG DRUG entry D10025: [GLP-1 SM]",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG, Kyoto Encyclopedia of Genes and Genomes",
+    "URL": "https://www.kegg.jp/entry/D10025",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-1-sm",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "glp-1-sm_R45",
+    "type": "report",
+    "title": "Prescribing information, boxed warning and section 6, Adverse Reactions: [GLP-1 SM], risk of thyroid C-cell tumours, serious adverse reactions and reactions at an incidence of 5 per cent or more (label set id 27f15fac-7d98-4114-a2ec-92494a91da98, effective 2026-01-30)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug label database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=set_id:27f15fac-7d98-4114-a2ec-92494a91da98",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-1-sm",
+      "referenceId": "R45"
+    }
+  }
+]

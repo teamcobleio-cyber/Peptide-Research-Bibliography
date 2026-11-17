@@ -1,0 +1,1793 @@
+[
+  {
+    "id": "cagrilintide_R01",
+    "type": "article-journal",
+    "title": "Structural and dynamic features of cagrilintide binding to calcitonin and amylin receptors.",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "J."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Johnson",
+        "given": "R. M."
+      },
+      {
+        "family": "Keov",
+        "given": "P."
+      },
+      {
+        "family": "Mariam",
+        "given": "Z."
+      },
+      {
+        "family": "Deganutti",
+        "given": "G."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "G."
+      },
+      {
+        "family": "Hick",
+        "given": "C. A."
+      },
+      {
+        "family": "Reedtz-Runge",
+        "given": "S."
+      },
+      {
+        "family": "Glendorf",
+        "given": "T."
+      },
+      {
+        "family": "Ballarin-Gonzalez",
+        "given": "B."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Bayly-Jones",
+        "given": "C."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "3389",
+    "DOI": "10.1038/s41467-025-58680-y",
+    "PMID": "40204768",
+    "PMCID": "PMC11982234",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40204768/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "cagrilintide",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "cagrilintide_R02",
+    "type": "article-journal",
+    "title": "Structural and mechanistic insights into dual activation of cagrilintide in amylin and calcitonin receptors.",
+    "author": [
+      {
+        "family": "Gu",
+        "given": "Y. M."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q. N."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "He",
+        "given": "Q."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      }
+    ],
+    "container-title": "Acta Pharmacologica Sinica",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "162-172",
+    "DOI": "10.1038/s41401-025-01635-2",
+    "PMID": "40847076",
+    "PMCID": "PMC12764919",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40847076/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "cagrilintide_R03",
+    "type": "article-journal",
+    "title": "Development of Cagrilintide, a Long-Acting Amylin Analogue.",
+    "author": [
+      {
+        "family": "Kruse",
+        "given": "T."
+      },
+      {
+        "family": "Hansen",
+        "given": "J. L."
+      },
+      {
+        "family": "Dahl",
+        "given": "K."
+      },
+      {
+        "family": "Schaffer",
+        "given": "L."
+      },
+      {
+        "family": "Sensfuss",
+        "given": "U."
+      },
+      {
+        "family": "Poulsen",
+        "given": "C."
+      },
+      {
+        "family": "Schlein",
+        "given": "M."
+      },
+      {
+        "family": "Hansen",
+        "given": "A. M. K."
+      },
+      {
+        "family": "Jeppesen",
+        "given": "C. B."
+      },
+      {
+        "family": "Dornonville de la Cour",
+        "given": "C."
+      },
+      {
+        "family": "Clausen",
+        "given": "T. R."
+      },
+      {
+        "family": "Johansson",
+        "given": "E."
+      },
+      {
+        "family": "Fulle",
+        "given": "S."
+      },
+      {
+        "family": "Skyggebjerg",
+        "given": "R. B."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "64",
+    "page": "11183-11194",
+    "DOI": "10.1021/acs.jmedchem.1c00565",
+    "PMID": "34288673",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34288673/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "cagrilintide_R04",
+    "type": "article-journal",
+    "title": "AM833 Is a Novel Agonist of Calcitonin Family G Protein-Coupled Receptors: Pharmacological Comparison with Six Selective and Nonselective Agonists.",
+    "author": [
+      {
+        "family": "Fletcher",
+        "given": "M. M."
+      },
+      {
+        "family": "Keov",
+        "given": "P."
+      },
+      {
+        "family": "Truong",
+        "given": "T. T."
+      },
+      {
+        "family": "Mennen",
+        "given": "G."
+      },
+      {
+        "family": "Hick",
+        "given": "C. A."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Furness",
+        "given": "S. G. B."
+      },
+      {
+        "family": "Kruse",
+        "given": "T."
+      },
+      {
+        "family": "Clausen",
+        "given": "T. R."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "377",
+    "page": "417-440",
+    "DOI": "10.1124/jpet.121.000567",
+    "PMID": "33727283",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33727283/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "cagrilintide_R05",
+    "type": "article-journal",
+    "title": "Cagrilintide lowers bodyweight through brain amylin receptors 1 and 3.",
+    "author": [
+      {
+        "family": "Carvas",
+        "given": "A. O."
+      },
+      {
+        "family": "Leuthardt",
+        "given": "A."
+      },
+      {
+        "family": "Kulka",
+        "given": "P."
+      },
+      {
+        "family": "Lommi",
+        "given": "G."
+      },
+      {
+        "family": "Hassan",
+        "given": "S."
+      },
+      {
+        "family": "Coester",
+        "given": "B."
+      },
+      {
+        "family": "Lundh",
+        "given": "S."
+      },
+      {
+        "family": "Pers",
+        "given": "T."
+      },
+      {
+        "family": "Secher",
+        "given": "A."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Lutz",
+        "given": "T. A."
+      },
+      {
+        "family": "Le Foll",
+        "given": "C."
+      }
+    ],
+    "container-title": "EBioMedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "118",
+    "page": "105836",
+    "DOI": "10.1016/j.ebiom.2025.105836",
+    "PMID": "40609154",
+    "PMCID": "PMC12270663",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40609154/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "cagrilintide_R06",
+    "type": "article-journal",
+    "title": "Does receptor balance matter? - Comparing the efficacies of the dual amylin and calcitonin receptor agonists cagrilintide and KBP-336 on metabolic parameters in preclinical models.",
+    "author": [
+      {
+        "family": "Larsen",
+        "given": "A. T."
+      },
+      {
+        "family": "Mohamed",
+        "given": "K. E."
+      },
+      {
+        "family": "Sonne",
+        "given": "N."
+      },
+      {
+        "family": "Bredtoft",
+        "given": "E."
+      },
+      {
+        "family": "Andersen",
+        "given": "F."
+      },
+      {
+        "family": "Karsdal",
+        "given": "M. A."
+      },
+      {
+        "family": "Henriksen",
+        "given": "K."
+      }
+    ],
+    "container-title": "Biomedicine & Pharmacotherapy",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "156",
+    "page": "113842",
+    "DOI": "10.1016/j.biopha.2022.113842",
+    "PMID": "36242844",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36242844/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "cagrilintide_R07",
+    "type": "article-journal",
+    "title": "Characterization of 0839 - A tool compound for pre-clinical mode-of-action studies of amylin analogues such as cagrilintide.",
+    "author": [
+      {
+        "family": "Gabery",
+        "given": "S."
+      },
+      {
+        "family": "Glendorf",
+        "given": "T."
+      },
+      {
+        "family": "Ballarin-Gonzalez",
+        "given": "B."
+      },
+      {
+        "family": "Pedersen",
+        "given": "K."
+      },
+      {
+        "family": "Kruse",
+        "given": "T."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Kuhre",
+        "given": "R. E."
+      }
+    ],
+    "container-title": "Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "378",
+    "page": "123845",
+    "DOI": "10.1016/j.lfs.2025.123845",
+    "PMID": "40628316",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40628316/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "cagrilintide_R08",
+    "type": "article-journal",
+    "title": "In vitro metabolic profiling of weight-loss-inducing amylin receptor agonists in the context of preventive doping research.",
+    "author": [
+      {
+        "family": "Alhalabi",
+        "given": "H."
+      },
+      {
+        "family": "Borschel",
+        "given": "L."
+      },
+      {
+        "family": "Le Foll",
+        "given": "C."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Bally",
+        "given": "L."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "273",
+    "page": "117418",
+    "DOI": "10.1016/j.jpba.2026.117418",
+    "PMID": "41702251",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41702251/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "cagrilintide_R09",
+    "type": "article-journal",
+    "title": "A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.",
+    "author": [
+      {
+        "family": "Ludwig",
+        "given": "M. Q."
+      },
+      {
+        "family": "Coester",
+        "given": "B."
+      },
+      {
+        "family": "Gordian",
+        "given": "D."
+      },
+      {
+        "family": "Hassan",
+        "given": "S."
+      },
+      {
+        "family": "Tomlinson",
+        "given": "A. J."
+      },
+      {
+        "family": "Toure",
+        "given": "M. H."
+      },
+      {
+        "family": "Christensen",
+        "given": "O. P."
+      },
+      {
+        "family": "Lommi",
+        "given": "G."
+      },
+      {
+        "family": "Moltke-Prehn",
+        "given": "A."
+      },
+      {
+        "family": "Brown",
+        "given": "J. M."
+      },
+      {
+        "family": "Belmont-Rausch",
+        "given": "D. M."
+      },
+      {
+        "family": "Bau",
+        "given": "S."
+      },
+      {
+        "family": "Bodur",
+        "given": "C."
+      },
+      {
+        "family": "Gowda",
+        "given": "A."
+      },
+      {
+        "family": "Wu",
+        "given": "I."
+      },
+      {
+        "family": "Kernodle",
+        "given": "S."
+      },
+      {
+        "family": "Dong",
+        "given": "V."
+      },
+      {
+        "family": "Ayensu-Mensah",
+        "given": "M."
+      },
+      {
+        "family": "Sabatini",
+        "given": "P. V."
+      },
+      {
+        "family": "Shin",
+        "given": "J. H."
+      },
+      {
+        "family": "Kirigiti",
+        "given": "M."
+      },
+      {
+        "family": "Egerod",
+        "given": "K. L."
+      },
+      {
+        "family": "Le Foll",
+        "given": "C."
+      },
+      {
+        "family": "Lundh",
+        "given": "S."
+      },
+      {
+        "family": "Gerstenberg",
+        "given": "M. K."
+      },
+      {
+        "family": "Lutz",
+        "given": "T. A."
+      },
+      {
+        "family": "Kievit",
+        "given": "P."
+      },
+      {
+        "family": "Secher",
+        "given": "A."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Myers MG",
+        "given": "J. r."
+      },
+      {
+        "family": "Pers",
+        "given": "T. H."
+      }
+    ],
+    "container-title": "Nature Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "1350-1367",
+    "DOI": "10.1038/s42255-026-01539-3",
+    "PMID": "42260119",
+    "PMCID": "PMC13303089",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42260119/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "cagrilintide_R10",
+    "type": "article-journal",
+    "title": "Cagrilintide and [GLP-3 RT] combination therapy enhances weight loss and metabolic outcomes in obese male rats.",
+    "author": [
+      {
+        "family": "Petersen",
+        "given": "J."
+      },
+      {
+        "family": "Merrild",
+        "given": "C."
+      },
+      {
+        "family": "Holm",
+        "given": "S. K."
+      },
+      {
+        "family": "Kurgan",
+        "given": "N."
+      },
+      {
+        "family": "Hassan",
+        "given": "S."
+      },
+      {
+        "family": "Mathiesen",
+        "given": "C. V."
+      },
+      {
+        "family": "Borchers",
+        "given": "S."
+      },
+      {
+        "family": "Svendsen",
+        "given": "C."
+      },
+      {
+        "family": "D'Anna",
+        "given": "S."
+      },
+      {
+        "family": "Andersen",
+        "given": "N. R."
+      },
+      {
+        "family": "Klein",
+        "given": "A. B."
+      },
+      {
+        "family": "Fritzen",
+        "given": "A. M."
+      },
+      {
+        "family": "Deshmukh",
+        "given": "A. S."
+      },
+      {
+        "family": "Pers",
+        "given": "T. H."
+      },
+      {
+        "family": "Clemmensen",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "2069-2083",
+    "DOI": "10.1038/s42255-026-01603-y",
+    "PMID": "42744908",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42744908/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "cagrilintide_R11",
+    "type": "article-journal",
+    "title": "Eloralintide (LY3841136), a novel amylin receptor agonist for the treatment of obesity: From discovery to clinical proof of concept.",
+    "author": [
+      {
+        "family": "Briere",
+        "given": "D. A."
+      },
+      {
+        "family": "Qu",
+        "given": "H."
+      },
+      {
+        "family": "Lansu",
+        "given": "K."
+      },
+      {
+        "family": "He",
+        "given": "M. M."
+      },
+      {
+        "family": "Moyers",
+        "given": "J. S."
+      },
+      {
+        "family": "Coskun",
+        "given": "T."
+      },
+      {
+        "family": "Long",
+        "given": "A."
+      },
+      {
+        "family": "Allen",
+        "given": "D."
+      },
+      {
+        "family": "O'Farrell",
+        "given": "L."
+      },
+      {
+        "family": "Bowen",
+        "given": "B."
+      },
+      {
+        "family": "Pratt",
+        "given": "E."
+      },
+      {
+        "family": "Tidemann-Miller",
+        "given": "B."
+      },
+      {
+        "family": "Tham",
+        "given": "L. S."
+      },
+      {
+        "family": "Ibriga",
+        "given": "H."
+      },
+      {
+        "family": "Alsina-Fernandez",
+        "given": "J."
+      },
+      {
+        "family": "Mather",
+        "given": "K. J."
+      },
+      {
+        "family": "Haupt",
+        "given": "A."
+      },
+      {
+        "family": "Bhattachar",
+        "given": "S. N."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "102271",
+    "DOI": "10.1016/j.molmet.2025.102271",
+    "PMID": "41109426",
+    "PMCID": "PMC12640043",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41109426/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "cagrilintide_R12",
+    "type": "article-journal",
+    "title": "Once-weekly cagrilintide for weight management in people with overweight and obesity: a multicentre, randomised, double-blind, placebo-controlled and active-controlled, dose-finding phase 2 trial.",
+    "author": [
+      {
+        "family": "Lau",
+        "given": "D. C. W."
+      },
+      {
+        "family": "Erichsen",
+        "given": "L."
+      },
+      {
+        "family": "Francisco",
+        "given": "A. M."
+      },
+      {
+        "family": "Satylganova",
+        "given": "A."
+      },
+      {
+        "family": "le Roux",
+        "given": "C. W."
+      },
+      {
+        "family": "McGowan",
+        "given": "B."
+      },
+      {
+        "family": "Pedersen",
+        "given": "S. D."
+      },
+      {
+        "family": "Pietilainen",
+        "given": "K. H."
+      },
+      {
+        "family": "Rubino",
+        "given": "D."
+      },
+      {
+        "family": "Batterham",
+        "given": "R. L."
+      }
+    ],
+    "container-title": "The Lancet",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "398",
+    "page": "2160-2172",
+    "DOI": "10.1016/S0140-6736(21)01751-7",
+    "PMID": "34798060",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34798060/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "cagrilintide_R13",
+    "type": "article-journal",
+    "title": "Safety, tolerability, pharmacokinetics, and pharmacodynamics of concomitant administration of multiple doses of cagrilintide with [GLP-1 SM] 2.4 mg for weight management: a randomised, controlled, phase 1b trial.",
+    "author": [
+      {
+        "family": "Enebo",
+        "given": "L. B."
+      },
+      {
+        "family": "Berthelsen",
+        "given": "K. K."
+      },
+      {
+        "family": "Kankam",
+        "given": "M."
+      },
+      {
+        "family": "Lund",
+        "given": "M. T."
+      },
+      {
+        "family": "Rubino",
+        "given": "D. M."
+      },
+      {
+        "family": "Satylganova",
+        "given": "A."
+      },
+      {
+        "family": "Lau",
+        "given": "D. C. W."
+      }
+    ],
+    "container-title": "The Lancet",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "397",
+    "page": "1736-1748",
+    "DOI": "10.1016/S0140-6736(21)00845-X",
+    "PMID": "33894838",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33894838/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "cagrilintide_R14",
+    "type": "article-journal",
+    "title": "Cagrilintide is not associated with clinically relevant QTc prolongation: A thorough QT study in healthy participants.",
+    "author": [
+      {
+        "family": "Gabe",
+        "given": "M. B. N."
+      },
+      {
+        "family": "Fuhr",
+        "given": "R."
+      },
+      {
+        "family": "Sinn",
+        "given": "A."
+      },
+      {
+        "family": "Eliasen",
+        "given": "A."
+      },
+      {
+        "family": "Berthelsen",
+        "given": "K. K."
+      },
+      {
+        "family": "Kuhlman",
+        "given": "A. B."
+      },
+      {
+        "family": "Baekdal",
+        "given": "T. A."
+      },
+      {
+        "family": "Nejad",
+        "given": "A. B."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "5805-5811",
+    "DOI": "10.1111/dom.15951",
+    "PMID": "39279639",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39279639/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "cagrilintide_R15",
+    "type": "article-journal",
+    "title": "Renal or Hepatic Impairment Does Not Affect Pharmacokinetics, Safety, or Tolerability of Subcutaneous Cagrilintide.",
+    "author": [
+      {
+        "family": "Nielsen",
+        "given": "M. J. F."
+      },
+      {
+        "family": "Becker",
+        "given": "N. P."
+      },
+      {
+        "family": "Duus",
+        "given": "H. H. H."
+      },
+      {
+        "family": "Kirkeby",
+        "given": "K."
+      },
+      {
+        "family": "Kupcova",
+        "given": "V."
+      },
+      {
+        "family": "Lauenborg",
+        "given": "B. W."
+      },
+      {
+        "family": "Low",
+        "given": "B."
+      },
+      {
+        "family": "Svolgaard",
+        "given": "O."
+      },
+      {
+        "family": "Witten",
+        "given": "L."
+      }
+    ],
+    "container-title": "Clinical Pharmacokinetics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "65",
+    "page": "1087-1099",
+    "DOI": "10.1007/s40262-026-01654-0",
+    "PMID": "42228334",
+    "PMCID": "PMC13356073",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42228334/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "cagrilintide_R16",
+    "type": "article-journal",
+    "title": "[cagrilintide + GLP-1 SM] drives weight loss in rats by reducing energy intake and preserving energy expenditure.",
+    "author": [
+      {
+        "family": "Jacobsen",
+        "given": "J. M."
+      },
+      {
+        "family": "Halling",
+        "given": "J. F."
+      },
+      {
+        "family": "Blom",
+        "given": "I."
+      },
+      {
+        "family": "Moreno Martinez",
+        "given": "J."
+      },
+      {
+        "family": "Hald",
+        "given": "B."
+      },
+      {
+        "family": "Pedersen",
+        "given": "K."
+      },
+      {
+        "family": "Fels",
+        "given": "J. J."
+      },
+      {
+        "family": "Snitker",
+        "given": "S."
+      },
+      {
+        "family": "Secher",
+        "given": "A."
+      },
+      {
+        "family": "Lundh",
+        "given": "S."
+      },
+      {
+        "family": "le Roux",
+        "given": "C. W."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Reitman",
+        "given": "M. L."
+      },
+      {
+        "family": "Kuhre",
+        "given": "R. E."
+      }
+    ],
+    "container-title": "Nature Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "1322-1329",
+    "DOI": "10.1038/s42255-025-01324-8",
+    "PMID": "40629149",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40629149/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "cagrilintide_R17",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 171397054, Cagrilintide.",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/171397054",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "cagrilintide_R18",
+    "type": "report",
+    "title": "Substance record for cagrilintide, UNII AO43BIF1U8.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/524748b5-2a42-4b81-822e-35062e471925",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "cagrilintide_R19",
+    "type": "dataset",
+    "title": "Human Amylin1 Receptor in complex with Gs and cagrilintide.",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "J."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Johnson",
+        "given": "R. M."
+      },
+      {
+        "family": "Keov",
+        "given": "P."
+      },
+      {
+        "family": "Bayly-Jones",
+        "given": "C."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Protein Data Bank, entry 9BP3",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9BP3/pdb",
+    "URL": "https://www.rcsb.org/structure/9BP3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "cagrilintide_R20",
+    "type": "dataset",
+    "title": "Human calcitonin Receptor in complex with Gs and cagrilintide in the bypass conformation.",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "J."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Johnson",
+        "given": "R. M."
+      },
+      {
+        "family": "Keov",
+        "given": "P."
+      },
+      {
+        "family": "Bayly-Jones",
+        "given": "C."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Protein Data Bank, entry 9BUB",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9BUB/pdb",
+    "URL": "https://www.rcsb.org/structure/9BUB",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "cagrilintide_R21",
+    "type": "dataset",
+    "title": "Fusion of MBP and the backbone of the long-acting amylin analog AM833.",
+    "author": [
+      {
+        "family": "Johansson",
+        "given": "E."
+      },
+      {
+        "family": "Kruse",
+        "given": "T."
+      }
+    ],
+    "container-title": "Protein Data Bank, entry 7BG0",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7BG0/pdb",
+    "URL": "https://www.rcsb.org/structure/7BG0",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "cagrilintide_R22",
+    "type": "dataset",
+    "title": "A combined cryo_EM structure of Cagrilintide-CTR-Gs complex.",
+    "author": [
+      {
+        "family": "Gu",
+        "given": "Y. M."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q. N."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "He",
+        "given": "Q."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      }
+    ],
+    "container-title": "Protein Data Bank, entry 9UWM",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9UWM/pdb",
+    "URL": "https://www.rcsb.org/structure/9UWM",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "cagrilintide_R23",
+    "type": "dataset",
+    "title": "UniProtKB P10997, Islet amyloid polypeptide, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P10997/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "cagrilintide_R24",
+    "type": "dataset",
+    "title": "UniProtKB P30988, Calcitonin receptor, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P30988/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "cagrilintide_R25",
+    "type": "article-journal",
+    "title": "Long-acting amylin-related peptides as therapies for obesity and type 2 diabetes.",
+    "author": [
+      {
+        "family": "Bailey",
+        "given": "C. J."
+      },
+      {
+        "family": "Flatt",
+        "given": "P. R."
+      },
+      {
+        "family": "Conlon",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "196",
+    "page": "171480",
+    "DOI": "10.1016/j.peptides.2026.171480",
+    "PMID": "41747885",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41747885/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "cagrilintide_R26",
+    "type": "article-journal",
+    "title": "Amylin Analogs: The Next Major Class of Weight Loss Therapy: A Review of Experimental Data and Early-Phase Clinical Trials.",
+    "author": [
+      {
+        "family": "Alhazmi",
+        "given": "A."
+      },
+      {
+        "family": "le Roux",
+        "given": "C. W."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "28 Suppl 5",
+    "page": "42-50",
+    "DOI": "10.1111/dom.71074",
+    "PMID": "42452898",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42452898/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "cagrilintide_R27",
+    "type": "article-journal",
+    "title": "Amyloidogenicity of peptides targeting diabetes and obesity.",
+    "author": [
+      {
+        "family": "Lima",
+        "given": "L. M. T. R."
+      },
+      {
+        "family": "Icart",
+        "given": "L. P."
+      }
+    ],
+    "container-title": "Colloids and Surfaces B: Biointerfaces",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "209",
+    "page": "112157",
+    "DOI": "10.1016/j.colsurfb.2021.112157",
+    "PMID": "34715595",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34715595/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cagrilintide",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "cagrilintide_R28",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "cagrilintide_R29",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "cagrilintide_R30",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "cagrilintide_R31",
+    "type": "dataset",
+    "title": "Weight Loss in People Living With Overweight or Obesity Following Treatment With Cagrilintide (NCT07220642)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT07220642",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "cagrilintide_R32",
+    "type": "dataset",
+    "title": "Weight Loss in People Living With Overweight or Obesity and Type 2 Diabetes Following Treatment With Cagrilintide (NCT07220759)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT07220759",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "cagrilintide_R33",
+    "type": "dataset",
+    "title": "A Research Study to See How Well [cagrilintide + GLP-1 SM] Compared to [GLP-1 SM], Cagrilintide and Placebo Lowers Blood Sugar and Body Weight in People With Type 2 Diabetes Treated With Metformin With or Without an SGLT2 Inhibitor (NCT06065540)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT06065540",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "cagrilintide_R34",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cagrilintide",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "cagrilintide_R35",
+    "type": "dataset",
+    "title": "ChemSpider record 129424923: Cagrilintide",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.129424923.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "cagrilintide_R36",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 167312356.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/167312356",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cagrilintide",
+      "referenceId": "R36"
+    }
+  }
+]

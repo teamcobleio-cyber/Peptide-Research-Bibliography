@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "somatropin_R01",
+    "type": "article-journal",
+    "title": "Human growth hormone and extracellular domain of its receptor: crystal structure of the complex.",
+    "author": [
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "255",
+    "page": "306-12",
+    "DOI": "10.1126/science.1549776",
+    "PMID": "1549776",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1549776/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "somatropin_R02",
+    "type": "article-journal",
+    "title": "Direct expression in Escherichia coli of a DNA sequence coding for human growth hormone.",
+    "author": [
+      {
+        "family": "Goeddel",
+        "given": "D. V."
+      },
+      {
+        "family": "Heyneker",
+        "given": "H. L."
+      },
+      {
+        "family": "Hozumi",
+        "given": "T."
+      },
+      {
+        "family": "Arentzen",
+        "given": "R."
+      },
+      {
+        "family": "Itakura",
+        "given": "K."
+      },
+      {
+        "family": "Yansura",
+        "given": "D. G."
+      },
+      {
+        "family": "Ross",
+        "given": "M. J."
+      },
+      {
+        "family": "Miozzari",
+        "given": "G."
+      },
+      {
+        "family": "Crea",
+        "given": "R."
+      },
+      {
+        "family": "Seeburg",
+        "given": "P. H."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "volume": "281",
+    "page": "544-8",
+    "DOI": "10.1038/281544a0",
+    "PMID": "386136",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/386136/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "somatropin_R03",
+    "type": "article-journal",
+    "title": "High-resolution epitope mapping of hGH-receptor interactions by alanine-scanning mutagenesis.",
+    "author": [
+      {
+        "family": "Cunningham",
+        "given": "B. C."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "244",
+    "page": "1081-5",
+    "DOI": "10.1126/science.2471267",
+    "PMID": "2471267",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2471267/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "somatropin_R04",
+    "type": "article-journal",
+    "title": "Dimerization of the extracellular domain of the human growth hormone receptor by a single hormone molecule.",
+    "author": [
+      {
+        "family": "Cunningham",
+        "given": "B. C."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M."
+      },
+      {
+        "family": "De Vos",
+        "given": "A. M."
+      },
+      {
+        "family": "Mulkerrin",
+        "given": "M. G."
+      },
+      {
+        "family": "Clauser",
+        "given": "K. R."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "254",
+    "page": "821-5",
+    "DOI": "10.1126/science.1948064",
+    "PMID": "1948064",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1948064/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "somatropin_R05",
+    "type": "article-journal",
+    "title": "Dimerization of human growth hormone by zinc.",
+    "author": [
+      {
+        "family": "Cunningham",
+        "given": "B. C."
+      },
+      {
+        "family": "Mulkerrin",
+        "given": "M. G."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "253",
+    "page": "545-8",
+    "DOI": "10.1126/science.1907025",
+    "PMID": "1907025",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1907025/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "somatropin_R06",
+    "type": "article-journal",
+    "title": "Zinc mediation of the binding of human growth hormone to the human prolactin receptor.",
+    "author": [
+      {
+        "family": "Cunningham",
+        "given": "B. C."
+      },
+      {
+        "family": "Bass",
+        "given": "S."
+      },
+      {
+        "family": "Fuh",
+        "given": "G."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "250",
+    "page": "1709-12",
+    "DOI": "10.1126/science.2270485",
+    "PMID": "2270485",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2270485/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "somatropin_R07",
+    "type": "article-journal",
+    "title": "A hot spot of binding energy in a hormone-receptor interface.",
+    "author": [
+      {
+        "family": "Clackson",
+        "given": "T."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "267",
+    "page": "383-6",
+    "DOI": "10.1126/science.7529940",
+    "PMID": "7529940",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7529940/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "somatropin_R08",
+    "type": "article-journal",
+    "title": "Structural and functional analysis of the 1:1 growth hormone:receptor complex reveals the molecular basis for receptor affinity.",
+    "author": [
+      {
+        "family": "Clackson",
+        "given": "T."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M. H."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "1111-28",
+    "DOI": "10.1006/jmbi.1998.1669",
+    "PMID": "9571026",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9571026/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "somatropin_R09",
+    "type": "article-journal",
+    "title": "The X-ray structure of a growth hormone-prolactin receptor complex.",
+    "author": [
+      {
+        "family": "Somers",
+        "given": "W."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M."
+      },
+      {
+        "family": "De Vos",
+        "given": "A. M."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "372",
+    "page": "478-81",
+    "DOI": "10.1038/372478a0",
+    "PMID": "7984244",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7984244/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "somatropin_R10",
+    "type": "article-journal",
+    "title": "The crystal structure of affinity-matured human growth hormone at 2 A resolution.",
+    "author": [
+      {
+        "family": "Ultsch",
+        "given": "M. H."
+      },
+      {
+        "family": "Somers",
+        "given": "W."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A. A."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "236",
+    "page": "286-99",
+    "DOI": "10.1006/jmbi.1994.1135",
+    "PMID": "8107110",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8107110/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "somatropin_R11",
+    "type": "article-journal",
+    "title": "Structural plasticity in a remodeled protein-protein interface.",
+    "author": [
+      {
+        "family": "Atwell",
+        "given": "S."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M."
+      },
+      {
+        "family": "De Vos",
+        "given": "A. M."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "1125-8",
+    "DOI": "10.1126/science.278.5340.1125",
+    "PMID": "9353194",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9353194/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "somatropin_R12",
+    "type": "article-journal",
+    "title": "Site2 binding energetics of the regulatory step of growth hormone-induced receptor homodimerization.",
+    "author": [
+      {
+        "family": "Walsh",
+        "given": "S. T."
+      },
+      {
+        "family": "Jevitts",
+        "given": "L. M."
+      },
+      {
+        "family": "Sylvester",
+        "given": "J. E."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Protein Science",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1960-70",
+    "DOI": "10.1110/ps.03133903",
+    "PMID": "12930995",
+    "PMCID": "PMC2323993",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12930995/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "somatropin_R13",
+    "type": "article-journal",
+    "title": "The high- and low-affinity receptor binding sites of growth hormone are allosterically coupled.",
+    "author": [
+      {
+        "family": "Walsh",
+        "given": "S. T."
+      },
+      {
+        "family": "Sylvester",
+        "given": "J. E."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "17078-83",
+    "DOI": "10.1073/pnas.0403336101",
+    "PMID": "15563602",
+    "PMCID": "PMC535364",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15563602/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "somatropin_R14",
+    "type": "article-journal",
+    "title": "Structure of a phage display-derived variant of human growth hormone complexed to two copies of the extracellular domain of its receptor: evidence for strong structural coupling between receptor binding sites.",
+    "author": [
+      {
+        "family": "Schiffer",
+        "given": "C."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M."
+      },
+      {
+        "family": "Walsh",
+        "given": "S."
+      },
+      {
+        "family": "Somers",
+        "given": "W."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "316",
+    "page": "277-89",
+    "DOI": "10.1006/jmbi.2001.5348",
+    "PMID": "11851338",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11851338/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "somatropin_R15",
+    "type": "article-journal",
+    "title": "Model for growth hormone receptor activation based on subunit rotation within a receptor dimer.",
+    "author": [
+      {
+        "family": "Brown",
+        "given": "R. J."
+      },
+      {
+        "family": "Adams",
+        "given": "J. J."
+      },
+      {
+        "family": "Pelekanos",
+        "given": "R. A."
+      },
+      {
+        "family": "Wan",
+        "given": "Y."
+      },
+      {
+        "family": "McKinstry",
+        "given": "W. J."
+      },
+      {
+        "family": "Palethorpe",
+        "given": "K."
+      },
+      {
+        "family": "Seeber",
+        "given": "R. M."
+      },
+      {
+        "family": "Monks",
+        "given": "T. A."
+      },
+      {
+        "family": "Eidne",
+        "given": "K. A."
+      },
+      {
+        "family": "Parker",
+        "given": "M. W."
+      },
+      {
+        "family": "Waters",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "Nature Structural and Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "814-21",
+    "DOI": "10.1038/nsmb977",
+    "PMID": "16116438",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16116438/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "somatropin_R16",
+    "type": "article-journal",
+    "title": "Mechanism of activation of protein kinase JAK2 by the growth hormone receptor.",
+    "author": [
+      {
+        "family": "Brooks",
+        "given": "A. J."
+      },
+      {
+        "family": "Dai",
+        "given": "W."
+      },
+      {
+        "family": "O'Mara",
+        "given": "M. L."
+      },
+      {
+        "family": "Abankwa",
+        "given": "D."
+      },
+      {
+        "family": "Chhabra",
+        "given": "Y."
+      },
+      {
+        "family": "Pelekanos",
+        "given": "R. A."
+      },
+      {
+        "family": "Gardon",
+        "given": "O."
+      },
+      {
+        "family": "Tunny",
+        "given": "K. A."
+      },
+      {
+        "family": "Blucher",
+        "given": "K. M."
+      },
+      {
+        "family": "Morton",
+        "given": "C. J."
+      },
+      {
+        "family": "Parker",
+        "given": "M. W."
+      },
+      {
+        "family": "Sierecki",
+        "given": "E."
+      },
+      {
+        "family": "Gambin",
+        "given": "Y."
+      },
+      {
+        "family": "Gomez",
+        "given": "G. A."
+      },
+      {
+        "family": "Alexandrov",
+        "given": "K."
+      },
+      {
+        "family": "Wilson",
+        "given": "I. A."
+      },
+      {
+        "family": "Doxastakis",
+        "given": "M."
+      },
+      {
+        "family": "Mark",
+        "given": "A. E."
+      },
+      {
+        "family": "Waters",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "344",
+    "page": "1249783",
+    "DOI": "10.1126/science.1249783",
+    "PMID": "24833397",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24833397/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "somatropin_R17",
+    "type": "article-journal",
+    "title": "Mass spectrometric analysis of innovator, counterfeit, and follow-on recombinant human growth hormone.",
+    "author": [
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Wu",
+        "given": "S. L."
+      },
+      {
+        "family": "Karger",
+        "given": "B. L."
+      },
+      {
+        "family": "Hancock",
+        "given": "W. S."
+      }
+    ],
+    "container-title": "Biotechnology Progress",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "207-18",
+    "DOI": "10.1002/btpr.72",
+    "PMID": "19224592",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19224592/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "somatropin_R18",
+    "type": "article-journal",
+    "title": "Mass spectrometric determination of disulfide linkages in recombinant therapeutic proteins using online LC-MS with electron-transfer dissociation.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "S. L."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Lu",
+        "given": "Q."
+      },
+      {
+        "family": "Dai",
+        "given": "S."
+      },
+      {
+        "family": "Hancock",
+        "given": "W. S."
+      },
+      {
+        "family": "Karger",
+        "given": "B. L."
+      }
+    ],
+    "container-title": "Analytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "112-22",
+    "DOI": "10.1021/ac801560k",
+    "PMID": "19117448",
+    "PMCID": "PMC2645030",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19117448/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "somatropin_R19",
+    "type": "article-journal",
+    "title": "Characterisation of a novel growth hormone variant comprising a thioether link between Cys182 and Cys189.",
+    "author": [
+      {
+        "family": "Datola",
+        "given": "A."
+      },
+      {
+        "family": "Richert",
+        "given": "S."
+      },
+      {
+        "family": "Bierau",
+        "given": "H."
+      },
+      {
+        "family": "Agugiaro",
+        "given": "D."
+      },
+      {
+        "family": "Izzo",
+        "given": "A."
+      },
+      {
+        "family": "Rossi",
+        "given": "M."
+      },
+      {
+        "family": "Cregut",
+        "given": "D."
+      },
+      {
+        "family": "Diemer",
+        "given": "H."
+      },
+      {
+        "family": "Schaeffer",
+        "given": "C."
+      },
+      {
+        "family": "Van Dorsselaer",
+        "given": "A."
+      },
+      {
+        "family": "Giartosio",
+        "given": "C. E."
+      },
+      {
+        "family": "Jone",
+        "given": "C."
+      }
+    ],
+    "container-title": "ChemMedChem",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "1181-9",
+    "DOI": "10.1002/cmdc.200700042",
+    "PMID": "17576647",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17576647/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "somatropin_R20",
+    "type": "article-journal",
+    "title": "Somatropin and its variants: structural characterization and methods of analysis.",
+    "author": [
+      {
+        "family": "Bayol",
+        "given": "A."
+      },
+      {
+        "family": "Bristow",
+        "given": "A."
+      },
+      {
+        "family": "Charton",
+        "given": "E."
+      },
+      {
+        "family": "Girard",
+        "given": "M."
+      },
+      {
+        "family": "Jongen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Pharmeuropa Bio",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "2004",
+    "page": "35-45",
+    "PMID": "15659284",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15659284/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "somatropin_R21",
+    "type": "article-journal",
+    "title": "Growth hormone isoform-differential mass spectrometry for doping control purposes.",
+    "author": [
+      {
+        "family": "Arsene",
+        "given": "C."
+      },
+      {
+        "family": "Schulze",
+        "given": "D."
+      },
+      {
+        "family": "Röthke",
+        "given": "A."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Henrion",
+        "given": "A."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "938-946",
+    "DOI": "10.1002/dta.2350",
+    "PMID": "29278456",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29278456/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "somatropin_R22",
+    "type": "article-journal",
+    "title": "20-kDa placental hGH-V has diminished diabetogenic and lactogenic activities compared with 22-kDa hGH-N while retaining antilipogenic activity.",
+    "author": [
+      {
+        "family": "Vickers",
+        "given": "M. H."
+      },
+      {
+        "family": "Gilmour",
+        "given": "S."
+      },
+      {
+        "family": "Gertler",
+        "given": "A."
+      },
+      {
+        "family": "Breier",
+        "given": "B. H."
+      },
+      {
+        "family": "Tunny",
+        "given": "K."
+      },
+      {
+        "family": "Waters",
+        "given": "M. J."
+      },
+      {
+        "family": "Gluckman",
+        "given": "P. D."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "297",
+    "page": "E629-37",
+    "DOI": "10.1152/ajpendo.00221.2009",
+    "PMID": "19509186",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19509186/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "somatropin_R23",
+    "type": "article-journal",
+    "title": "The kinetics of binding human prolactin, but not growth hormone, to the prolactin receptor vary over a physiologic pH range.",
+    "author": [
+      {
+        "family": "Keeler",
+        "given": "C."
+      },
+      {
+        "family": "Jablonski",
+        "given": "E. M."
+      },
+      {
+        "family": "Albert",
+        "given": "Y. B."
+      },
+      {
+        "family": "Taylor",
+        "given": "B. D."
+      },
+      {
+        "family": "Myszka",
+        "given": "D. G."
+      },
+      {
+        "family": "Clevenger",
+        "given": "C. V."
+      },
+      {
+        "family": "Hodsdon",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "2398-410",
+    "DOI": "10.1021/bi061958v",
+    "PMID": "17279774",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17279774/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "somatropin_R24",
+    "type": "article-journal",
+    "title": "Sequences of pituitary and placental lactogenic and growth hormones: evolution from a primordial peptide by gene reduplication.",
+    "author": [
+      {
+        "family": "Niall",
+        "given": "H. D."
+      },
+      {
+        "family": "Hogan",
+        "given": "M. L."
+      },
+      {
+        "family": "Sauer",
+        "given": "R."
+      },
+      {
+        "family": "Rosenblum",
+        "given": "I. Y."
+      },
+      {
+        "family": "Greenwood",
+        "given": "F. C."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "866-70",
+    "DOI": "10.1073/pnas.68.4.866",
+    "PMID": "5279528",
+    "PMCID": "PMC389061",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/5279528/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "somatropin_R25",
+    "type": "article-journal",
+    "title": "Human pituitary growth hormone. 32. The primary structure of the hormone: revision.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "C. H."
+      },
+      {
+        "family": "Dixon",
+        "given": "J. S."
+      }
+    ],
+    "container-title": "Archives of Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "volume": "146",
+    "page": "233-6",
+    "DOI": "10.1016/s0003-9861(71)80060-7",
+    "PMID": "5144027",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/5144027/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "somatropin_R26",
+    "type": "dataset",
+    "title": "UniProtKB entry P01241 (SOMA_HUMAN), Somatotropin, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P01241.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "somatropin_R27",
+    "type": "report",
+    "title": "Global Substance Registration System record for SOMATROPIN, UNII NQX9KB6PCL.",
+    "author": [
+      {
+        "literal": "National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/NQX9KB6PCL",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "somatropin_R28",
+    "type": "dataset",
+    "title": "PDB 3HHR: human growth hormone and extracellular domain of its receptor, crystal structure of the complex.",
+    "author": [
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M."
+      },
+      {
+        "family": "Kossiakoff",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb3hhr/pdb",
+    "URL": "https://www.rcsb.org/structure/3HHR",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "somatropin_R29",
+    "type": "dataset",
+    "title": "PDB 1HWG: 1:2 complex of human growth hormone with its soluble binding protein, and PDB 1HWH, the 1:1 complex of the G120R mutant.",
+    "author": [
+      {
+        "family": "Sundström",
+        "given": "M."
+      },
+      {
+        "family": "Lundqvist",
+        "given": "T."
+      },
+      {
+        "family": "Rödin",
+        "given": "J."
+      },
+      {
+        "family": "Giebel",
+        "given": "L. B."
+      },
+      {
+        "family": "Milligan",
+        "given": "D."
+      },
+      {
+        "family": "Norstedt",
+        "given": "G."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1hwg/pdb",
+    "URL": "https://www.rcsb.org/structure/1HWG",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "somatropin_R30",
+    "type": "dataset",
+    "title": "PDB 1HGU: the crystal structure of wild-type growth hormone at 2.5 angstrom resolution.",
+    "author": [
+      {
+        "family": "Chantalat",
+        "given": "L."
+      },
+      {
+        "family": "Jones",
+        "given": "N. D."
+      },
+      {
+        "family": "Korber",
+        "given": "F."
+      },
+      {
+        "family": "Navaza",
+        "given": "J."
+      },
+      {
+        "family": "Pavlovsky",
+        "given": "A. G."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1hgu/pdb",
+    "URL": "https://www.rcsb.org/structure/1HGU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "somatropin_R31",
+    "type": "dataset",
+    "title": "UniProtKB entry P10912 (GHR_HUMAN), Growth hormone receptor, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P10912.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "somatropin_R32",
+    "type": "dataset",
+    "title": "ChEBI:37845, growth hormone.",
+    "author": [
+      {
+        "literal": "ChEBI curators"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest, read through the EBI Ontology Lookup Service",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:37845",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "somatropin_R33",
+    "type": "dataset",
+    "title": "ChEMBL molecule record CHEMBL1201621, SOMATROPIN.",
+    "author": [
+      {
+        "literal": "ChEMBL curators"
+      }
+    ],
+    "container-title": "ChEMBL, European Bioinformatics Institute",
+    "URL": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1201621.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "somatropin_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "somatropin_R35",
+    "type": "report",
+    "title": "DailyMed: somatropin (Sandoz Inc.) prescribing information, Indications and Usage",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58d84ffa-4056-4e36-ad67-7bd4aef444a5",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "somatropin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "somatropin_R36",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "somatropin_R37",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "somatropin_R38",
+    "type": "report",
+    "title": "21 U.S. Code § 333: Penalties, subsection (e), Prohibited distribution of human growth hormone",
+    "author": [
+      {
+        "literal": "United States Congress"
+      }
+    ],
+    "container-title": "United States Code",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.law.cornell.edu/uscode/text/21/333",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "somatropin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "somatropin_R39",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "somatropin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "somatropin_R40",
+    "type": "article-journal",
+    "title": "Hypothalamic GHRH.",
+    "author": [
+      {
+        "family": "Dieguez",
+        "given": "C."
+      },
+      {
+        "family": "López",
+        "given": "M."
+      },
+      {
+        "family": "Casanueva",
+        "given": "F."
+      }
+    ],
+    "container-title": "Reviews in Endocrine and Metabolic Disorders",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "297-303",
+    "DOI": "10.1007/s11154-025-09951-y",
+    "PMID": "39913072",
+    "PMCID": "PMC12137398",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39913072/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "somatropin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "somatropin_R41",
+    "type": "dataset",
+    "title": "HGNC:4261, GH1, growth hormone 1.",
+    "author": [
+      {
+        "literal": "HUGO Gene Nomenclature Committee"
+      }
+    ],
+    "container-title": "HGNC",
+    "URL": "https://rest.genenames.org/fetch/symbol/GH1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "somatropin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "somatropin_R42",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA human drug compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "somatropin",
+      "referenceId": "R42"
+    }
+  }
+]

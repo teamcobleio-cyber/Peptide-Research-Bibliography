@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "cerebrolysin_R01",
+    "type": "article-journal",
+    "title": "Peptide profiling of Internet-obtained Cerebrolysin using high performance liquid chromatography - electrospray ionization ion trap and ultra high performance liquid chromatography - ion mobility - quadrupole time of flight mass spectrometry.",
+    "author": [
+      {
+        "family": "Gevaert",
+        "given": "B."
+      },
+      {
+        "family": "D'Hondt",
+        "given": "M."
+      },
+      {
+        "family": "Bracke",
+        "given": "N."
+      },
+      {
+        "family": "Yao",
+        "given": "H."
+      },
+      {
+        "family": "Wynendaele",
+        "given": "E."
+      },
+      {
+        "family": "Vissers",
+        "given": "J. P."
+      },
+      {
+        "family": "De Cecco",
+        "given": "M."
+      },
+      {
+        "family": "Claereboudt",
+        "given": "J."
+      },
+      {
+        "family": "De Spiegeleer",
+        "given": "B."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "835-842",
+    "DOI": "10.1002/dta.1817",
+    "PMID": "26017115",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26017115/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "cerebrolysin_R02",
+    "type": "article-journal",
+    "title": "Comparing the biological activity and composition of Cerebrolysin with other peptide preparations.",
+    "author": [
+      {
+        "family": "Seidl",
+        "given": "L. F."
+      },
+      {
+        "family": "Aigner",
+        "given": "L."
+      }
+    ],
+    "container-title": "Journal of Medicine and Life",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "24-27",
+    "DOI": "10.25122/jml-2024-0129",
+    "PMID": "38737662",
+    "PMCID": "PMC11080511",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38737662/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cerebrolysin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "cerebrolysin_R03",
+    "type": "article-journal",
+    "title": "[An analysis of the peptide composition of a 'light' peptide fraction of cerebrolysin].",
+    "author": [
+      {
+        "family": "Gromova",
+        "given": "O. A."
+      },
+      {
+        "family": "Torshin",
+        "given": "I. Y."
+      },
+      {
+        "family": "Zgoda",
+        "given": "V. G."
+      },
+      {
+        "family": "Tikhonova",
+        "given": "O. V."
+      }
+    ],
+    "container-title": "Zhurnal Nevrologii i Psikhiatrii imeni S.S. Korsakova",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "119",
+    "page": "75-83",
+    "DOI": "10.17116/jnevro201911908175",
+    "PMID": "31626174",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31626174/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "cerebrolysin_R04",
+    "type": "article-journal",
+    "title": "Antiapoptotic effects of the peptidergic drug cerebrolysin on primary cultures of embryonic chick cortical neurons.",
+    "author": [
+      {
+        "family": "Hartbauer",
+        "given": "M."
+      },
+      {
+        "family": "Hutter-Paier",
+        "given": "B."
+      },
+      {
+        "family": "Skofitsch",
+        "given": "G."
+      },
+      {
+        "family": "Windisch",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Neural Transmission",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "459-473",
+    "DOI": "10.1007/s007020170067",
+    "PMID": "11475013",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11475013/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "cerebrolysin_R05",
+    "type": "article-journal",
+    "title": "Effects of Cerebrolysin on the outgrowth and protection of processes of cultured brain neurons.",
+    "author": [
+      {
+        "family": "Hartbauer",
+        "given": "M."
+      },
+      {
+        "family": "Hutter-Paier",
+        "given": "B."
+      },
+      {
+        "family": "Windisch",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Neural Transmission",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "581-592",
+    "DOI": "10.1007/s007020170058",
+    "PMID": "11459078",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11459078/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "cerebrolysin_R06",
+    "type": "article-journal",
+    "title": "Neurotrophic effects of FPF-1070 (Cerebrolysin) on cultured neurons from chicken embryo dorsal root ganglia, ciliary ganglia, and sympathetic trunks.",
+    "author": [
+      {
+        "family": "Satou",
+        "given": "T."
+      },
+      {
+        "family": "Itoh",
+        "given": "T."
+      },
+      {
+        "family": "Tamai",
+        "given": "Y."
+      },
+      {
+        "family": "Ohde",
+        "given": "H."
+      },
+      {
+        "family": "Anderson",
+        "given": "A. J."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "S."
+      }
+    ],
+    "container-title": "Journal of Neural Transmission",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "107",
+    "page": "1253-1262",
+    "DOI": "10.1007/s007020070015",
+    "PMID": "11145001",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11145001/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "cerebrolysin_R07",
+    "type": "article-journal",
+    "title": "A Neurofilament-L reporter cell line for the quantification of early neuronal differentiation: A Bioassay for neurotrophic activities.",
+    "author": [
+      {
+        "family": "Seidl",
+        "given": "L. F."
+      },
+      {
+        "family": "Winter",
+        "given": "S."
+      },
+      {
+        "family": "Aigner",
+        "given": "L."
+      },
+      {
+        "family": "Schartner",
+        "given": "J."
+      }
+    ],
+    "container-title": "Heliyon",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "e24753",
+    "DOI": "10.1016/j.heliyon.2024.e24753",
+    "PMID": "38304771",
+    "PMCID": "PMC10831791",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38304771/",
+    "note": "Source type: methods. Access: full-text.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "full-text",
+      "compound": "cerebrolysin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "cerebrolysin_R08",
+    "type": "article-journal",
+    "title": "Trophic effects of nootropic peptide preparations cerebrolysin and semax on cultured rat pheochromocytoma.",
+    "author": [
+      {
+        "family": "Safarova",
+        "given": "E. R."
+      },
+      {
+        "family": "Shram",
+        "given": "S. I."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "133",
+    "page": "401-403",
+    "DOI": "10.1023/a:1016270626439",
+    "PMID": "12124658",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12124658/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "cerebrolysin_R09",
+    "type": "article-journal",
+    "title": "Cerebrolysin protects PC12 cells from CoCl2-induced hypoxia employing GSK3β signaling.",
+    "author": [
+      {
+        "family": "Hartwig",
+        "given": "K."
+      },
+      {
+        "family": "Fackler",
+        "given": "V."
+      },
+      {
+        "family": "Jaksch-Bogensperger",
+        "given": "H."
+      },
+      {
+        "family": "Winter",
+        "given": "S."
+      },
+      {
+        "family": "Furtner",
+        "given": "T."
+      },
+      {
+        "family": "Couillard-Despres",
+        "given": "S."
+      },
+      {
+        "family": "Meier",
+        "given": "D."
+      },
+      {
+        "family": "Moessler",
+        "given": "H."
+      },
+      {
+        "family": "Aigner",
+        "given": "L."
+      }
+    ],
+    "container-title": "International Journal of Developmental Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "52-58",
+    "DOI": "10.1016/j.ijdevneu.2014.07.005",
+    "PMID": "25093704",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25093704/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "cerebrolysin_R10",
+    "type": "article-journal",
+    "title": "Cerebrolysin enhances neurogenesis in the ischemic brain and improves functional outcome after stroke.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Chopp",
+        "given": "M."
+      },
+      {
+        "family": "Cui",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Zhang",
+        "given": "R."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Lu",
+        "given": "M."
+      },
+      {
+        "family": "Szalad",
+        "given": "A."
+      },
+      {
+        "family": "Doppler",
+        "given": "E."
+      },
+      {
+        "family": "Hitzl",
+        "given": "M."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z. G."
+      }
+    ],
+    "container-title": "Journal of Neuroscience Research",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "88",
+    "page": "3275-3281",
+    "DOI": "10.1002/jnr.22495",
+    "PMID": "20857512",
+    "PMCID": "PMC3073377",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20857512/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cerebrolysin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "cerebrolysin_R12",
+    "type": "article-journal",
+    "title": "Cerebrolysin lowers kynurenic acid formation--an in vitro study.",
+    "author": [
+      {
+        "family": "Baran",
+        "given": "H."
+      },
+      {
+        "family": "Kepplinger",
+        "given": "B."
+      }
+    ],
+    "container-title": "European Neuropsychopharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "161-168",
+    "DOI": "10.1016/j.euroneuro.2008.09.003",
+    "PMID": "19008081",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19008081/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "cerebrolysin_R13",
+    "type": "article-journal",
+    "title": "Effects of cerebrolysin on nerve growth factor system in the aging rat brain.",
+    "author": [
+      {
+        "family": "Stepanichev",
+        "given": "M."
+      },
+      {
+        "family": "Onufriev",
+        "given": "M."
+      },
+      {
+        "family": "Aniol",
+        "given": "V."
+      },
+      {
+        "family": "Freiman",
+        "given": "S."
+      },
+      {
+        "family": "Brandstaetter",
+        "given": "H."
+      },
+      {
+        "family": "Winter",
+        "given": "S."
+      },
+      {
+        "family": "Lazareva",
+        "given": "N."
+      },
+      {
+        "family": "Guekht",
+        "given": "A."
+      },
+      {
+        "family": "Gulyaeva",
+        "given": "N."
+      }
+    ],
+    "container-title": "Restorative Neurology and Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "571-581",
+    "DOI": "10.3233/RNN-170724",
+    "PMID": "29172008",
+    "PMCID": "PMC5701766",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29172008/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cerebrolysin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "cerebrolysin_R14",
+    "type": "article-journal",
+    "title": "Therapeutic effect of Cerebrolysin on reducing impaired cerebral endothelial cell permeability.",
+    "author": [
+      {
+        "family": "Teng",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "C."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Lu",
+        "given": "M."
+      },
+      {
+        "family": "Chopp",
+        "given": "M."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z. G."
+      },
+      {
+        "family": "Melcher-Mourgas",
+        "given": "M."
+      },
+      {
+        "family": "Fleckenstein",
+        "given": "B."
+      }
+    ],
+    "container-title": "Neuroreport",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "359-366",
+    "DOI": "10.1097/WNR.0000000000001598",
+    "PMID": "33661804",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33661804/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "cerebrolysin_R15",
+    "type": "article-journal",
+    "title": "Prospective, double blinded, comparative assessment of the pharmacological activity of Cerebrolysin and distinct peptide preparations for the treatment of embolic stroke.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Chopp",
+        "given": "M."
+      },
+      {
+        "family": "Wang",
+        "given": "C."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Lu",
+        "given": "M."
+      },
+      {
+        "family": "Zhang",
+        "given": "T."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z. G."
+      }
+    ],
+    "container-title": "Journal of the Neurological Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "398",
+    "page": "22-26",
+    "DOI": "10.1016/j.jns.2019.01.017",
+    "PMID": "30665068",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30665068/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "cerebrolysin_R16",
+    "type": "article-journal",
+    "title": "Neuroprotection of cerebrolysin in tissue culture models of brain ischemia: post lesion application indicates a wide therapeutic window.",
+    "author": [
+      {
+        "family": "Schauer",
+        "given": "E."
+      },
+      {
+        "family": "Wronski",
+        "given": "R."
+      },
+      {
+        "family": "Patockova",
+        "given": "J."
+      },
+      {
+        "family": "Moessler",
+        "given": "H."
+      },
+      {
+        "family": "Doppler",
+        "given": "E."
+      },
+      {
+        "family": "Hutter-Paier",
+        "given": "B."
+      },
+      {
+        "family": "Windisch",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Neural Transmission",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "113",
+    "page": "855-868",
+    "DOI": "10.1007/s00702-005-0384-3",
+    "PMID": "16362636",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16362636/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "cerebrolysin_R17",
+    "type": "article-journal",
+    "title": "In vitro models of brain ischemia: the peptidergic drug cerebrolysin protects cultured chick cortical neurons from cell death.",
+    "author": [
+      {
+        "family": "Gutmann",
+        "given": "B."
+      },
+      {
+        "family": "Hutter-Paier",
+        "given": "B."
+      },
+      {
+        "family": "Skofitsch",
+        "given": "G."
+      },
+      {
+        "family": "Windisch",
+        "given": "M."
+      },
+      {
+        "family": "Gmeinbauer",
+        "given": "R."
+      }
+    ],
+    "container-title": "Neurotoxicity Research",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "59-65",
+    "DOI": "10.1080/10298420290007637",
+    "PMID": "12826494",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12826494/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "cerebrolysin_R18",
+    "type": "article-journal",
+    "title": "Cerebrolysin decreases amyloid-beta production by regulating amyloid protein precursor maturation in a transgenic model of Alzheimer's disease.",
+    "author": [
+      {
+        "family": "Rockenstein",
+        "given": "E."
+      },
+      {
+        "family": "Torrance",
+        "given": "M."
+      },
+      {
+        "family": "Mante",
+        "given": "M."
+      },
+      {
+        "family": "Adame",
+        "given": "A."
+      },
+      {
+        "family": "Paulino",
+        "given": "A."
+      },
+      {
+        "family": "Rose",
+        "given": "J. B."
+      },
+      {
+        "family": "Crews",
+        "given": "L."
+      },
+      {
+        "family": "Moessler",
+        "given": "H."
+      },
+      {
+        "family": "Masliah",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Neuroscience Research",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "1252-1261",
+    "DOI": "10.1002/jnr.20818",
+    "PMID": "16511867",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16511867/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "cerebrolysin_R19",
+    "type": "article-journal",
+    "title": "Cerebrolysin modulates pronerve growth factor/nerve growth factor ratio and ameliorates the cholinergic deficit in a transgenic model of Alzheimer's disease.",
+    "author": [
+      {
+        "family": "Ubhi",
+        "given": "K."
+      },
+      {
+        "family": "Rockenstein",
+        "given": "E."
+      },
+      {
+        "family": "Vazquez-Roque",
+        "given": "R."
+      },
+      {
+        "family": "Mante",
+        "given": "M."
+      },
+      {
+        "family": "Inglis",
+        "given": "C."
+      },
+      {
+        "family": "Patrick",
+        "given": "C."
+      },
+      {
+        "family": "Adame",
+        "given": "A."
+      },
+      {
+        "family": "Fahnestock",
+        "given": "M."
+      },
+      {
+        "family": "Doppler",
+        "given": "E."
+      },
+      {
+        "family": "Novak",
+        "given": "P."
+      },
+      {
+        "family": "Moessler",
+        "given": "H."
+      },
+      {
+        "family": "Masliah",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Neuroscience Research",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "91",
+    "page": "167-177",
+    "DOI": "10.1002/jnr.23142",
+    "PMID": "23152192",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23152192/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "cerebrolysin_R24",
+    "type": "article-journal",
+    "title": "In vitro synaptotrophic effects of Cerebrolysin in NT2N cells.",
+    "author": [
+      {
+        "family": "Mallory",
+        "given": "M."
+      },
+      {
+        "family": "Honer",
+        "given": "W."
+      },
+      {
+        "family": "Hsu",
+        "given": "L."
+      },
+      {
+        "family": "Johnson",
+        "given": "R."
+      },
+      {
+        "family": "Rockenstein",
+        "given": "E."
+      },
+      {
+        "family": "Masliah",
+        "given": "E."
+      }
+    ],
+    "container-title": "Acta Neuropathologica",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "437-446",
+    "DOI": "10.1007/s004010051012",
+    "PMID": "10334480",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10334480/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "cerebrolysin_R25",
+    "type": "article-journal",
+    "title": "The drug cerebrolysin and its peptide fraction E021 increase the abundance of the blood-brain barrier GLUT1 glucose transporter in brains of young and old rats.",
+    "author": [
+      {
+        "family": "Gschanes",
+        "given": "A."
+      },
+      {
+        "family": "Boado",
+        "given": "R."
+      },
+      {
+        "family": "Sametz",
+        "given": "W."
+      },
+      {
+        "family": "Windisch",
+        "given": "M."
+      }
+    ],
+    "container-title": "Histochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "71-77",
+    "DOI": "10.1023/a:1004003008683",
+    "PMID": "10816070",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10816070/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "cerebrolysin_R26",
+    "type": "article-journal",
+    "title": "The pharmacology of neurotrophic treatment with Cerebrolysin: brain protection and repair to counteract pathologies of acute and chronic neurological disorders.",
+    "author": [
+      {
+        "family": "Masliah",
+        "given": "E."
+      },
+      {
+        "family": "Díez-Tejedor",
+        "given": "E."
+      }
+    ],
+    "container-title": "Drugs of Today",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "48 Suppl A",
+    "page": "3-24",
+    "DOI": "10.1358/dot.2012.48(Suppl.A).1739716",
+    "PMID": "22514792",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22514792/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "cerebrolysin_R27",
+    "type": "article-journal",
+    "title": "Cerebrolysin for acute ischaemic stroke.",
+    "author": [
+      {
+        "family": "Ziganshina",
+        "given": "L. E."
+      },
+      {
+        "family": "Abakumova",
+        "given": "T."
+      },
+      {
+        "family": "Nurkhametova",
+        "given": "D."
+      },
+      {
+        "family": "Ivanchenko",
+        "given": "K."
+      }
+    ],
+    "container-title": "Cochrane Database of Systematic Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "CD007026",
+    "DOI": "10.1002/14651858.CD007026.pub7",
+    "PMID": "37818733",
+    "PMCID": "PMC10565895",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37818733/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "cerebrolysin_R28",
+    "type": "article-journal",
+    "title": "[Comparative studies of neurotrophic drugs based on brain hydrolysates].",
+    "author": [
+      {
+        "family": "Gromova",
+        "given": "O. A."
+      },
+      {
+        "family": "Torshin",
+        "given": "I. Y."
+      },
+      {
+        "family": "Stakhovskaia",
+        "given": "L. V."
+      },
+      {
+        "family": "Maiorova",
+        "given": "L. A."
+      },
+      {
+        "family": "Ostrenko",
+        "given": "K. S."
+      }
+    ],
+    "container-title": "Zhurnal Nevrologii i Psikhiatrii imeni S.S. Korsakova",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "119",
+    "page": "134-140",
+    "DOI": "10.17116/jnevro2019119101134",
+    "PMID": "31793555",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31793555/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "cerebrolysin_R29",
+    "type": "dataset",
+    "title": "CEREBROLYSIN (UNII 37KZM6S21G), Global Substance Registration System record",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration / NCATS"
+      }
+    ],
+    "container-title": "GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/8880c9ea-4705-45eb-b514-40316e135bdd",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cerebrolysin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "cerebrolysin_R30",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cerebrolysin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "cerebrolysin_R31",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cerebrolysin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "cerebrolysin_R32",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cerebrolysin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "cerebrolysin_R33",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cerebrolysin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "cerebrolysin_R34",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cerebrolysin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "cerebrolysin_R35",
+    "type": "dataset",
+    "title": "PubChem compound name lookup for Cerebrolysin (PUG REST).",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cerebrolysin/cids/JSON",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cerebrolysin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "cerebrolysin_R36",
+    "type": "dataset",
+    "title": "ChEBI ontology search for cerebrolysin (OLS4).",
+    "author": [
+      {
+        "literal": "European Molecular Biology Laboratory, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI via EMBL-EBI Ontology Lookup Service",
+    "URL": "https://www.ebi.ac.uk/ols4/api/search?q=cerebrolysin&ontology=chebi",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cerebrolysin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "cerebrolysin_R37",
+    "type": "article-journal",
+    "title": "Cerebrolysin for vascular dementia.",
+    "author": [
+      {
+        "family": "Cui",
+        "given": "S."
+      },
+      {
+        "family": "Chen",
+        "given": "N."
+      },
+      {
+        "family": "Yang",
+        "given": "M."
+      },
+      {
+        "family": "Guo",
+        "given": "J."
+      },
+      {
+        "family": "Zhou",
+        "given": "M."
+      },
+      {
+        "family": "Zhu",
+        "given": "C."
+      },
+      {
+        "family": "He",
+        "given": "L."
+      }
+    ],
+    "container-title": "Cochrane Database of Systematic Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "2019",
+    "page": "CD008900",
+    "DOI": "10.1002/14651858.CD008900.pub3",
+    "PMID": "31710397",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31710397/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cerebrolysin",
+      "referenceId": "R37"
+    }
+  }
+]

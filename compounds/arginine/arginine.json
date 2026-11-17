@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "arginine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6322, L-arginine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6322",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "arginine_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:16467, L-arginine",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16467",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "arginine_R03",
+    "type": "dataset",
+    "title": "Chemical component ARG (arginine)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/ARG",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "arginine_R04",
+    "type": "dataset",
+    "title": "PDB 5I2C: Arginine-bound CASTOR1 from Homo sapiens",
+    "author": [
+      {
+        "family": "Saxton",
+        "given": "R. A."
+      },
+      {
+        "family": "Chantranupong",
+        "given": "L."
+      },
+      {
+        "family": "Knockenhauer",
+        "given": "K. E."
+      },
+      {
+        "family": "Schwartz",
+        "given": "T. U."
+      },
+      {
+        "literal": "Sabatini DM (depositors)"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/5I2C",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "arginine_R05",
+    "type": "article-journal",
+    "title": "Mechanism of arginine sensing by CASTOR1 upstream of mTORC1.",
+    "author": [
+      {
+        "family": "Saxton",
+        "given": "R. A."
+      },
+      {
+        "family": "Chantranupong",
+        "given": "L."
+      },
+      {
+        "family": "Knockenhauer",
+        "given": "K. E."
+      },
+      {
+        "family": "Schwartz",
+        "given": "T. U."
+      },
+      {
+        "family": "Sabatini",
+        "given": "D. M."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "536",
+    "page": "229-33",
+    "DOI": "10.1038/nature19079",
+    "PMID": "27487210",
+    "PMCID": "PMC4988899",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27487210/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "arginine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "arginine_R06",
+    "type": "article-journal",
+    "title": "The CASTOR Proteins Are Arginine Sensors for the mTORC1 Pathway.",
+    "author": [
+      {
+        "family": "Chantranupong",
+        "given": "L."
+      },
+      {
+        "family": "Scaria",
+        "given": "S. M."
+      },
+      {
+        "family": "Saxton",
+        "given": "R. A."
+      },
+      {
+        "family": "Gygi",
+        "given": "M. P."
+      },
+      {
+        "family": "Shen",
+        "given": "K."
+      },
+      {
+        "family": "Wyant",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "165",
+    "page": "153-164",
+    "DOI": "10.1016/j.cell.2016.02.035",
+    "PMID": "26972053",
+    "PMCID": "PMC4808398",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26972053/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "arginine_R07",
+    "type": "article-journal",
+    "title": "Structural insight into the arginine-binding specificity of CASTOR1 in amino acid-dependent mTORC1 signaling.",
+    "author": [
+      {
+        "family": "Xia",
+        "given": "J."
+      },
+      {
+        "family": "Wang",
+        "given": "R."
+      },
+      {
+        "family": "Zhang",
+        "given": "T."
+      },
+      {
+        "family": "Ding",
+        "given": "J."
+      }
+    ],
+    "container-title": "Cell Discov",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "16035",
+    "DOI": "10.1038/celldisc.2016.35",
+    "PMID": "27648300",
+    "PMCID": "PMC5020642",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27648300/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "arginine_R08",
+    "type": "article-journal",
+    "title": "Structural mechanism for the arginine sensing and regulation of CASTOR1 in the mTORC1 signaling pathway.",
+    "author": [
+      {
+        "family": "Gai",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Q."
+      },
+      {
+        "family": "Yang",
+        "given": "C."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Deng",
+        "given": "W."
+      },
+      {
+        "family": "Wu",
+        "given": "G."
+      }
+    ],
+    "container-title": "Cell Discov",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "16051",
+    "DOI": "10.1038/celldisc.2016.51",
+    "PMID": "28066558",
+    "PMCID": "PMC5187391",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28066558/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "arginine_R09",
+    "type": "article-journal",
+    "title": "Metabolism. Lysosomal amino acid transporter SLC38A9 signals arginine sufficiency to mTORC1.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "S."
+      },
+      {
+        "family": "Tsun",
+        "given": "Z. Y."
+      },
+      {
+        "family": "Wolfson",
+        "given": "R. L."
+      },
+      {
+        "family": "Shen",
+        "given": "K."
+      },
+      {
+        "family": "Wyant",
+        "given": "G. A."
+      },
+      {
+        "family": "Plovanich",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "347",
+    "page": "188-94",
+    "DOI": "10.1126/science.1257132",
+    "PMID": "25567906",
+    "PMCID": "PMC4295826",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25567906/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "arginine_R10",
+    "type": "article-journal",
+    "title": "SLC38A9 is a component of the lysosomal amino acid sensing machinery that controls mTORC1.",
+    "author": [
+      {
+        "family": "Rebsamen",
+        "given": "M."
+      },
+      {
+        "family": "Pochini",
+        "given": "L."
+      },
+      {
+        "family": "Stasyk",
+        "given": "T."
+      },
+      {
+        "family": "de Araújo",
+        "given": "M. E."
+      },
+      {
+        "family": "Galluccio",
+        "given": "M."
+      },
+      {
+        "family": "Kandasamy",
+        "given": "R. K."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "519",
+    "page": "477-81",
+    "DOI": "10.1038/nature14107",
+    "PMID": "25561175",
+    "PMCID": "PMC4376665",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25561175/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "arginine_R11",
+    "type": "article-journal",
+    "title": "mTORC1 Activator SLC38A9 Is Required to Efflux Essential Amino Acids from Lysosomes and Use Protein as a Nutrient.",
+    "author": [
+      {
+        "family": "Wyant",
+        "given": "G. A."
+      },
+      {
+        "family": "Abu-Remaileh",
+        "given": "M."
+      },
+      {
+        "family": "Wolfson",
+        "given": "R. L."
+      },
+      {
+        "family": "Chen",
+        "given": "W. W."
+      },
+      {
+        "family": "Freinkman",
+        "given": "E."
+      },
+      {
+        "family": "Danai",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "171",
+    "page": "642-654.e12",
+    "DOI": "10.1016/j.cell.2017.09.046",
+    "PMID": "29053970",
+    "PMCID": "PMC5704964",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29053970/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "arginine_R12",
+    "type": "article-journal",
+    "title": "Crystal structure of arginine-bound lysosomal transporter SLC38A9 in the cytosol-open state.",
+    "author": [
+      {
+        "family": "Lei",
+        "given": "H. T."
+      },
+      {
+        "family": "Ma",
+        "given": "J."
+      },
+      {
+        "family": "Sanchez Martinez",
+        "given": "S."
+      },
+      {
+        "family": "Gonen",
+        "given": "T."
+      }
+    ],
+    "container-title": "Nat Struct Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "522-527",
+    "DOI": "10.1038/s41594-018-0072-2",
+    "PMID": "29872228",
+    "PMCID": "PMC7346717",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29872228/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "arginine_R13",
+    "type": "article-journal",
+    "title": "Vascular endothelial cells synthesize nitric oxide from L-arginine.",
+    "author": [
+      {
+        "family": "Palmer",
+        "given": "R. M."
+      },
+      {
+        "family": "Ashton",
+        "given": "D. S."
+      },
+      {
+        "family": "Moncada",
+        "given": "S."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "333",
+    "page": "664-6",
+    "DOI": "10.1038/333664a0",
+    "PMID": "3131684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3131684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "arginine_R14",
+    "type": "article-journal",
+    "title": "L-arginine is the physiological precursor for the formation of nitric oxide in endothelium-dependent relaxation.",
+    "author": [
+      {
+        "family": "Palmer",
+        "given": "R. M."
+      },
+      {
+        "family": "Rees",
+        "given": "D. D."
+      },
+      {
+        "family": "Ashton",
+        "given": "D. S."
+      },
+      {
+        "family": "Moncada",
+        "given": "S."
+      }
+    ],
+    "container-title": "Biochem Biophys Res Commun",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "153",
+    "page": "1251-6",
+    "DOI": "10.1016/s0006-291x(88)81362-7",
+    "PMID": "3390182",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3390182/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "arginine_R15",
+    "type": "article-journal",
+    "title": "The discovery of nitric oxide as the endogenous nitrovasodilator.",
+    "author": [
+      {
+        "family": "Moncada",
+        "given": "S."
+      },
+      {
+        "family": "Palmer",
+        "given": "R. M."
+      },
+      {
+        "family": "Higgs",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Hypertension",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "365-72",
+    "DOI": "10.1161/01.hyp.12.4.365",
+    "PMID": "3049340",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3049340/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "arginine_R16",
+    "type": "article-journal",
+    "title": "N omega-hydroxy-L-arginine is an intermediate in the biosynthesis of nitric oxide from L-arginine.",
+    "author": [
+      {
+        "family": "Stuehr",
+        "given": "D. J."
+      },
+      {
+        "family": "Kwon",
+        "given": "N. S."
+      },
+      {
+        "family": "Nathan",
+        "given": "C. F."
+      },
+      {
+        "family": "Griffith",
+        "given": "O. W."
+      },
+      {
+        "family": "Feldman",
+        "given": "P. L."
+      },
+      {
+        "family": "Wiseman",
+        "given": "J."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "266",
+    "page": "6259-63",
+    "PMID": "1706713",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1706713/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "arginine_R17",
+    "type": "article-journal",
+    "title": "Isolation of nitric oxide synthetase, a calmodulin-requiring enzyme.",
+    "author": [
+      {
+        "family": "Bredt",
+        "given": "D. S."
+      },
+      {
+        "family": "Snyder",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "682-5",
+    "DOI": "10.1073/pnas.87.2.682",
+    "PMID": "1689048",
+    "PMCID": "PMC53329",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1689048/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "arginine_R18",
+    "type": "article-journal",
+    "title": "Structure of nitric oxide synthase oxygenase dimer with pterin and substrate.",
+    "author": [
+      {
+        "family": "Crane",
+        "given": "B. R."
+      },
+      {
+        "family": "Arvai",
+        "given": "A. S."
+      },
+      {
+        "family": "Ghosh",
+        "given": "D. K."
+      },
+      {
+        "family": "Wu",
+        "given": "C."
+      },
+      {
+        "family": "Getzoff",
+        "given": "E. D."
+      },
+      {
+        "family": "Stuehr",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "2121-6",
+    "DOI": "10.1126/science.279.5359.2121",
+    "PMID": "9516116",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9516116/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "arginine_R19",
+    "type": "article-journal",
+    "title": "Structural characterization of nitric oxide synthase isoforms reveals striking active-site conservation.",
+    "author": [
+      {
+        "family": "Fischmann",
+        "given": "T. O."
+      },
+      {
+        "family": "Hruza",
+        "given": "A."
+      },
+      {
+        "family": "Niu",
+        "given": "X. D."
+      },
+      {
+        "family": "Fossetta",
+        "given": "J. D."
+      },
+      {
+        "family": "Lunn",
+        "given": "C. A."
+      },
+      {
+        "family": "Dolphin",
+        "given": "E."
+      }
+    ],
+    "container-title": "Nat Struct Biol",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "233-42",
+    "DOI": "10.1038/6675",
+    "PMID": "10074942",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10074942/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "arginine_R20",
+    "type": "article-journal",
+    "title": "Structure of a unique binuclear manganese cluster in arginase.",
+    "author": [
+      {
+        "family": "Kanyo",
+        "given": "Z. F."
+      },
+      {
+        "family": "Scolnick",
+        "given": "L. R."
+      },
+      {
+        "family": "Ash",
+        "given": "D. E."
+      },
+      {
+        "family": "Christianson",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "383",
+    "page": "554-7",
+    "DOI": "10.1038/383554a0",
+    "PMID": "8849731",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8849731/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "arginine_R21",
+    "type": "article-journal",
+    "title": "Crystal structure of human arginase I at 1.29-A resolution and exploration of inhibition in the immune response.",
+    "author": [
+      {
+        "family": "Di Costanzo",
+        "given": "L."
+      },
+      {
+        "family": "Sabio",
+        "given": "G."
+      },
+      {
+        "family": "Mora",
+        "given": "A."
+      },
+      {
+        "family": "Rodriguez",
+        "given": "P. C."
+      },
+      {
+        "family": "Ochoa",
+        "given": "A. C."
+      },
+      {
+        "family": "Centeno",
+        "given": "F."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "13058-63",
+    "DOI": "10.1073/pnas.0504027102",
+    "PMID": "16141327",
+    "PMCID": "PMC1201588",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16141327/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "arginine_R22",
+    "type": "article-journal",
+    "title": "Mechanism of substrate recognition and transport by an amino acid antiporter.",
+    "author": [
+      {
+        "family": "Gao",
+        "given": "X."
+      },
+      {
+        "family": "Zhou",
+        "given": "L."
+      },
+      {
+        "family": "Jiao",
+        "given": "X."
+      },
+      {
+        "family": "Lu",
+        "given": "F."
+      },
+      {
+        "family": "Yan",
+        "given": "C."
+      },
+      {
+        "family": "Zeng",
+        "given": "X."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "463",
+    "page": "828-32",
+    "DOI": "10.1038/nature08741",
+    "PMID": "20090677",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20090677/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "arginine_R23",
+    "type": "article-journal",
+    "title": "Arginine: Its pKa value revisited.",
+    "author": [
+      {
+        "family": "Fitch",
+        "given": "C. A."
+      },
+      {
+        "family": "Platzer",
+        "given": "G."
+      },
+      {
+        "family": "Okon",
+        "given": "M."
+      },
+      {
+        "family": "Garcia-Moreno",
+        "given": "B. E."
+      },
+      {
+        "family": "McIntosh",
+        "given": "L. P."
+      }
+    ],
+    "container-title": "Protein Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "752-61",
+    "DOI": "10.1002/pro.2647",
+    "PMID": "25808204",
+    "PMCID": "PMC4420524",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25808204/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "arginine_R24",
+    "type": "article-journal",
+    "title": "Transition state structure of arginine kinase: implications for catalysis of bimolecular reactions.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "G."
+      },
+      {
+        "family": "Somasundaram",
+        "given": "T."
+      },
+      {
+        "family": "Blanc",
+        "given": "E."
+      },
+      {
+        "family": "Parthasarathy",
+        "given": "G."
+      },
+      {
+        "family": "Ellington",
+        "given": "W. R."
+      },
+      {
+        "family": "Chapman",
+        "given": "M. S."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "95",
+    "page": "8449-54",
+    "DOI": "10.1073/pnas.95.15.8449",
+    "PMID": "9671698",
+    "PMCID": "PMC21096",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9671698/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "arginine_R25",
+    "type": "article-journal",
+    "title": "Structure of the oligomerization and L-arginine binding domain of the arginine repressor of Escherichia coli.",
+    "author": [
+      {
+        "family": "Van Duyne",
+        "given": "G. D."
+      },
+      {
+        "family": "Ghosh",
+        "given": "G."
+      },
+      {
+        "family": "Maas",
+        "given": "W. K."
+      },
+      {
+        "family": "Sigler",
+        "given": "P. B."
+      }
+    ],
+    "container-title": "J Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "256",
+    "page": "377-91",
+    "DOI": "10.1006/jmbi.1996.0093",
+    "PMID": "8594204",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8594204/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "arginine_R26",
+    "type": "article-journal",
+    "title": "Crystal structure and mechanism of human L-arginine:glycine amidinotransferase: a mitochondrial enzyme involved in creatine biosynthesis.",
+    "author": [
+      {
+        "family": "Humm",
+        "given": "A."
+      },
+      {
+        "family": "Fritsche",
+        "given": "E."
+      },
+      {
+        "family": "Steinbacher",
+        "given": "S."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      }
+    ],
+    "container-title": "EMBO J",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "3373-85",
+    "DOI": "10.1093/emboj/16.12.3373",
+    "PMID": "9218780",
+    "PMCID": "PMC1169963",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9218780/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "arginine_R27",
+    "type": "article-journal",
+    "title": "Transport of cationic amino acids by the mouse ecotropic retrovirus receptor.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "J. W."
+      },
+      {
+        "family": "Closs",
+        "given": "E. I."
+      },
+      {
+        "family": "Albritton",
+        "given": "L. M."
+      },
+      {
+        "family": "Cunningham",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "352",
+    "page": "725-8",
+    "DOI": "10.1038/352725a0",
+    "PMID": "1652100",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1652100/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "arginine_R28",
+    "type": "article-journal",
+    "title": "Arginine metabolism: nitric oxide and beyond.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "G."
+      },
+      {
+        "family": "Morris SM",
+        "given": "J. r."
+      }
+    ],
+    "container-title": "Biochem J",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "336 ( Pt 1)",
+    "page": "1-17",
+    "DOI": "10.1042/bj3360001",
+    "PMID": "9806879",
+    "PMCID": "PMC1219836",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9806879/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "arginine_R29",
+    "type": "article-journal",
+    "title": "Arginine Metabolism Revisited.",
+    "author": [
+      {
+        "family": "Morris SM",
+        "given": "J. r."
+      }
+    ],
+    "container-title": "J Nutr",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "146",
+    "page": "2579S-2586S",
+    "DOI": "10.3945/jn.115.226621",
+    "PMID": "27934648",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27934648/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "arginine_R30",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "arginine_R31",
+    "type": "report",
+    "title": "Drugs@FDA application overview, NDA 016931: arginine hydrochloride",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=016931",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "arginine_R32",
+    "type": "report",
+    "title": "LysaKare: European public assessment report",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/lysakare",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "arginine_R33",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "arginine_R34",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "arginine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "arginine_R35",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6322, L-arginine: Experimental Properties and GHS Classification sections, quoting The Merck Index (12th edition, p. 817), the CRC Handbook of Chemistry and Physics (81st edition, p. 3-14), the AQUASOL aqueous solubility database and the ECHA Classification and Labelling Inventory",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6322/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "arginine_R36",
+    "type": "article-journal",
+    "title": "Ueber einen neuen stickstoffhaltigen Bestandtheil der Keimlinge von Lupinus luteus",
+    "author": [
+      {
+        "family": "Schulze",
+        "given": "E."
+      },
+      {
+        "family": "Steiger",
+        "given": "E."
+      }
+    ],
+    "container-title": "Berichte der deutschen chemischen Gesellschaft",
+    "issued": {
+      "date-parts": [
+        [
+          1886
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "1177-1180",
+    "DOI": "10.1002/cber.188601901266",
+    "URL": "https://doi.org/10.1002/cber.188601901266",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "arginine_R37",
+    "type": "article-journal",
+    "title": "Ueber das Arginin",
+    "author": [
+      {
+        "family": "Schulze",
+        "given": "E."
+      },
+      {
+        "family": "Steiger",
+        "given": "E."
+      }
+    ],
+    "container-title": "Zeitschrift für physiologische Chemie",
+    "issued": {
+      "date-parts": [
+        [
+          1887
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "43-65",
+    "DOI": "10.1515/bchm1.1887.11.1-2.43",
+    "URL": "https://doi.org/10.1515/bchm1.1887.11.1-2.43",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "arginine_R38",
+    "type": "article-journal",
+    "title": "Arginine metabolism and nutrition in growth, health and disease.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "G."
+      },
+      {
+        "family": "Bazer",
+        "given": "F. W."
+      },
+      {
+        "family": "Davis",
+        "given": "T. A."
+      },
+      {
+        "family": "Kim",
+        "given": "S. W."
+      },
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Marc Rhoads",
+        "given": "J."
+      },
+      {
+        "family": "Carey Satterfield",
+        "given": "M."
+      },
+      {
+        "family": "Smith",
+        "given": "S. B."
+      },
+      {
+        "family": "Spencer",
+        "given": "T. E."
+      },
+      {
+        "family": "Yin",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "37",
+    "page": "153-168",
+    "DOI": "10.1007/s00726-008-0210-y",
+    "PMID": "19030957",
+    "PMCID": "PMC2677116",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19030957/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "arginine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "arginine_R39",
+    "type": "dataset",
+    "title": "ChemSpider record 6082, L-arginine",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.6082.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "arginine_R40",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C00062 (L-Arginine) and KEGG DRUG entries D02982 (Arginine, USP/INN) and D01126 (Arginine hydrochloride, USP)",
+    "author": [
+      {
+        "literal": "Kyoto Encyclopedia of Genes and Genomes"
+      }
+    ],
+    "container-title": "KEGG",
+    "URL": "https://www.kegg.jp/entry/C00062",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "arginine_R41",
+    "type": "report",
+    "title": "ATC/DDD Index: B05XB01 arginine hydrochloride, under B05XB amino acids, B05X intravenous solution additives, B05 blood substitutes and perfusion solutions",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "ATC/DDD Index",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=B05XB01",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "arginine",
+      "referenceId": "R41"
+    }
+  }
+]

@@ -1,0 +1,1819 @@
+[
+  {
+    "id": "bpc-157_R01",
+    "type": "article-journal",
+    "title": "A new gastric juice peptide, BPC. An overview of the stomach-stress-organoprotection hypothesis and beneficial effects of BPC.",
+    "author": [
+      {
+        "family": "Sikirić",
+        "given": "P."
+      },
+      {
+        "family": "Petek",
+        "given": "M."
+      },
+      {
+        "family": "Rucman",
+        "given": "R."
+      },
+      {
+        "family": "Seiwerth",
+        "given": "S."
+      },
+      {
+        "family": "Grabarević",
+        "given": "Z."
+      },
+      {
+        "family": "Rotkvić",
+        "given": "I."
+      },
+      {
+        "family": "Turković",
+        "given": "B."
+      },
+      {
+        "family": "Jagić",
+        "given": "V."
+      },
+      {
+        "family": "Mildner",
+        "given": "B."
+      },
+      {
+        "family": "Duvnjak",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal de Physiologie (Paris)",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "313-327",
+    "DOI": "10.1016/0928-4257(93)90038-u",
+    "PMID": "8298609",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8298609/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "bpc-157_R02",
+    "type": "article-journal",
+    "title": "The pharmacological properties of the novel peptide BPC 157 (PL-10).",
+    "author": [
+      {
+        "family": "Sikiric",
+        "given": "P."
+      }
+    ],
+    "container-title": "Inflammopharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "1-14",
+    "DOI": "10.1007/s10787-999-0022-z",
+    "PMID": "17657443",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17657443/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "bpc-157_R03",
+    "type": "article-journal",
+    "title": "Stable gastric pentadecapeptide BPC 157 in trials for inflammatory bowel disease (PL-10, PLD-116, PL 14736, Pliva, Croatia). Full and distended stomach, and vascular response.",
+    "author": [
+      {
+        "family": "Sikiric",
+        "given": "P."
+      },
+      {
+        "family": "Seiwerth",
+        "given": "S."
+      },
+      {
+        "family": "Brcic",
+        "given": "L."
+      },
+      {
+        "family": "Blagaic",
+        "given": "A. B."
+      },
+      {
+        "family": "Zoricic",
+        "given": "I."
+      },
+      {
+        "family": "Sever",
+        "given": "M."
+      },
+      {
+        "family": "Klicek",
+        "given": "R."
+      },
+      {
+        "family": "Radic",
+        "given": "B."
+      },
+      {
+        "family": "Keller",
+        "given": "N."
+      },
+      {
+        "family": "Sipos",
+        "given": "K."
+      },
+      {
+        "family": "Jakir",
+        "given": "A."
+      },
+      {
+        "family": "Udovicic",
+        "given": "M."
+      },
+      {
+        "family": "Tonkic",
+        "given": "A."
+      },
+      {
+        "family": "Kokic",
+        "given": "N."
+      },
+      {
+        "family": "Turkovic",
+        "given": "B."
+      },
+      {
+        "family": "Mise",
+        "given": "S."
+      },
+      {
+        "family": "Anic",
+        "given": "T."
+      }
+    ],
+    "container-title": "Inflammopharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "214-221",
+    "DOI": "10.1007/s10787-006-1531-7",
+    "PMID": "17186181",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17186181/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "bpc-157_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9941957, BPC-157.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9941957",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "bpc-157_R05",
+    "type": "dataset",
+    "title": "Substance record 8ED8NXK95P (BPC-157 / BEPECIN).",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/8ED8NXK95P",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "bpc-157_R06",
+    "type": "article-journal",
+    "title": "Gastric pentadecapeptide BPC 157 accelerates healing of transected rat Achilles tendon and in vitro stimulates tendocytes growth.",
+    "author": [
+      {
+        "family": "Staresinic",
+        "given": "M."
+      },
+      {
+        "family": "Sebecic",
+        "given": "B."
+      },
+      {
+        "family": "Patrlj",
+        "given": "L."
+      },
+      {
+        "family": "Jadrijevic",
+        "given": "S."
+      },
+      {
+        "family": "Suknaic",
+        "given": "S."
+      },
+      {
+        "family": "Perovic",
+        "given": "D."
+      },
+      {
+        "family": "Aralica",
+        "given": "G."
+      },
+      {
+        "family": "Zarkovic",
+        "given": "N."
+      },
+      {
+        "family": "Borovic",
+        "given": "S."
+      },
+      {
+        "family": "Srdjak",
+        "given": "M."
+      },
+      {
+        "family": "Hajdarevic",
+        "given": "K."
+      },
+      {
+        "family": "Kopljar",
+        "given": "M."
+      },
+      {
+        "family": "Batelja",
+        "given": "L."
+      },
+      {
+        "family": "Boban-Blagaic",
+        "given": "A."
+      },
+      {
+        "family": "Turcic",
+        "given": "I."
+      },
+      {
+        "family": "Anic",
+        "given": "T."
+      },
+      {
+        "family": "Seiwerth",
+        "given": "S."
+      },
+      {
+        "family": "Sikiric",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Orthopaedic Research",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "976-983",
+    "DOI": "10.1016/S0736-0266(03)00110-4",
+    "PMID": "14554208",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14554208/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "bpc-157_R07",
+    "type": "article-journal",
+    "title": "The promoting effect of pentadecapeptide BPC 157 on tendon healing involves tendon outgrowth, cell survival, and cell migration.",
+    "author": [
+      {
+        "family": "Chang",
+        "given": "C. H."
+      },
+      {
+        "family": "Tsai",
+        "given": "W. C."
+      },
+      {
+        "family": "Lin",
+        "given": "M. S."
+      },
+      {
+        "family": "Hsu",
+        "given": "Y. H."
+      },
+      {
+        "family": "Pang",
+        "given": "J. H."
+      }
+    ],
+    "container-title": "Journal of Applied Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "110",
+    "page": "774-780",
+    "DOI": "10.1152/japplphysiol.00945.2010",
+    "PMID": "21030672",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21030672/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "bpc-157_R08",
+    "type": "article-journal",
+    "title": "Pentadecapeptide BPC 157 enhances the growth hormone receptor expression in tendon fibroblasts.",
+    "author": [
+      {
+        "family": "Chang",
+        "given": "C. H."
+      },
+      {
+        "family": "Tsai",
+        "given": "W. C."
+      },
+      {
+        "family": "Hsu",
+        "given": "Y. H."
+      },
+      {
+        "family": "Pang",
+        "given": "J. H."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "19066-19077",
+    "DOI": "10.3390/molecules191119066",
+    "PMID": "25415472",
+    "PMCID": "PMC6271067",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25415472/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "bpc-157_R09",
+    "type": "article-journal",
+    "title": "Body protective compound-157 enhances alkali-burn wound healing in vivo and promotes proliferation, migration, and angiogenesis in vitro.",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "T."
+      },
+      {
+        "family": "Zhang",
+        "given": "K."
+      },
+      {
+        "family": "Sun",
+        "given": "L."
+      },
+      {
+        "family": "Xue",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Shu",
+        "given": "Z."
+      },
+      {
+        "family": "Mu",
+        "given": "N."
+      },
+      {
+        "family": "Gu",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      }
+    ],
+    "container-title": "Drug Design, Development and Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "2485-2499",
+    "DOI": "10.2147/DDDT.S82030",
+    "PMID": "25995620",
+    "PMCID": "PMC4425239",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25995620/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "bpc-157_R10",
+    "type": "article-journal",
+    "title": "Therapeutic potential of pro-angiogenic BPC157 is associated with VEGFR2 activation and up-regulation.",
+    "author": [
+      {
+        "family": "Hsieh",
+        "given": "M. J."
+      },
+      {
+        "family": "Liu",
+        "given": "H. T."
+      },
+      {
+        "family": "Wang",
+        "given": "C. N."
+      },
+      {
+        "family": "Huang",
+        "given": "H. Y."
+      },
+      {
+        "family": "Lin",
+        "given": "Y."
+      },
+      {
+        "family": "Ko",
+        "given": "Y. S."
+      },
+      {
+        "family": "Wang",
+        "given": "J. S."
+      },
+      {
+        "family": "Chang",
+        "given": "V. H."
+      },
+      {
+        "family": "Pang",
+        "given": "J. S."
+      }
+    ],
+    "container-title": "Journal of Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "95",
+    "page": "323-333",
+    "DOI": "10.1007/s00109-016-1488-y",
+    "PMID": "27847966",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27847966/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "bpc-157_R11",
+    "type": "article-journal",
+    "title": "Modulatory effects of BPC 157 on vasomotor tone and the activation of Src-Caveolin-1-endothelial nitric oxide synthase pathway.",
+    "author": [
+      {
+        "family": "Hsieh",
+        "given": "M. J."
+      },
+      {
+        "family": "Lee",
+        "given": "C. H."
+      },
+      {
+        "family": "Chueh",
+        "given": "H. Y."
+      },
+      {
+        "family": "Chang",
+        "given": "G. J."
+      },
+      {
+        "family": "Huang",
+        "given": "H. Y."
+      },
+      {
+        "family": "Lin",
+        "given": "Y."
+      },
+      {
+        "family": "Pang",
+        "given": "J. S."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "17078",
+    "DOI": "10.1038/s41598-020-74022-y",
+    "PMID": "33051481",
+    "PMCID": "PMC7555539",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33051481/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "bpc-157_R12",
+    "type": "article-journal",
+    "title": "Endothelium-Dependent Nitric Oxide-Mediated Vasorelaxant Effects of BPC 157 in Human Internal Mammary Artery.",
+    "author": [
+      {
+        "family": "Yildirim",
+        "given": "A. K."
+      },
+      {
+        "family": "Dastan",
+        "given": "A. O."
+      },
+      {
+        "family": "Demeli Ertus",
+        "given": "M."
+      },
+      {
+        "family": "Ensarioglu",
+        "given": "M."
+      },
+      {
+        "family": "Karabacak",
+        "given": "K."
+      },
+      {
+        "family": "Pehlivanoglu",
+        "given": "B."
+      }
+    ],
+    "container-title": "Journal of Clinical Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "3488",
+    "DOI": "10.3390/jcm15093488",
+    "PMID": "42123221",
+    "PMCID": "PMC13163310",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42123221/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "bpc-157_R13",
+    "type": "article-journal",
+    "title": "Pharmacokinetics, distribution, metabolism, and excretion of body-protective compound 157, a potential drug for treating various wounds, in rats and dogs.",
+    "author": [
+      {
+        "family": "He",
+        "given": "L."
+      },
+      {
+        "family": "Feng",
+        "given": "D."
+      },
+      {
+        "family": "Guo",
+        "given": "H."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Zhang",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "Z."
+      },
+      {
+        "family": "Hao",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Gu",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "W."
+      },
+      {
+        "family": "Li",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1026182",
+    "DOI": "10.3389/fphar.2022.1026182",
+    "PMID": "36588717",
+    "PMCID": "PMC9794587",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36588717/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "bpc-157_R14",
+    "type": "article-journal",
+    "title": "Stable Isotope Labeling-Based Nontargeted Strategy for Characterization of the In Vitro Metabolic Profile of a Novel Doping BPC-157 in Doping Control by UHPLC-HRMS.",
+    "author": [
+      {
+        "family": "Tian",
+        "given": "T."
+      },
+      {
+        "family": "Jing",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Deng",
+        "given": "X."
+      },
+      {
+        "family": "Shan",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "7345",
+    "DOI": "10.3390/molecules28217345",
+    "PMID": "37959764",
+    "PMCID": "PMC10650108",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37959764/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "bpc-157_R15",
+    "type": "article-journal",
+    "title": "Detection and in vitro metabolism of the confiscated peptides BPC 157 and MGF R23H.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "H. D."
+      },
+      {
+        "family": "Miller",
+        "given": "G. D."
+      },
+      {
+        "family": "Eichner",
+        "given": "D."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1490-1498",
+    "DOI": "10.1002/dta.2152",
+    "PMID": "28035768",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28035768/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "bpc-157_R16",
+    "type": "article-journal",
+    "title": "Rapid and harmonized analytical workflow for the determination of peptidic and non-peptidic doping agents in dried and liquid blood matrices.",
+    "author": [
+      {
+        "family": "Mazzarino",
+        "given": "M."
+      },
+      {
+        "family": "Colpaert",
+        "given": "T."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      }
+    ],
+    "container-title": "Analyst",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "4398-4413",
+    "DOI": "10.1039/d6an00455e",
+    "PMID": "42328738",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42328738/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "bpc-157_R17",
+    "type": "article-journal",
+    "title": "Engineering recombinant Lactococcus lactis as a delivery vehicle for BPC-157 peptide with antioxidant activities.",
+    "author": [
+      {
+        "family": "Škrlec",
+        "given": "K."
+      },
+      {
+        "family": "Ručman",
+        "given": "R."
+      },
+      {
+        "family": "Jarc",
+        "given": "E."
+      },
+      {
+        "family": "Sikirić",
+        "given": "P."
+      },
+      {
+        "family": "Švajger",
+        "given": "U."
+      },
+      {
+        "family": "Petan",
+        "given": "T."
+      },
+      {
+        "family": "Perišić Nanut",
+        "given": "M."
+      },
+      {
+        "family": "Štrukelj",
+        "given": "B."
+      },
+      {
+        "family": "Berlec",
+        "given": "A."
+      }
+    ],
+    "container-title": "Applied Microbiology and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "10103-10117",
+    "DOI": "10.1007/s00253-018-9333-6",
+    "PMID": "30191288",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30191288/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "bpc-157_R18",
+    "type": "article-journal",
+    "title": "Efficient Expression of Small Molecule Bioactive Peptides in Bacillus licheniformis.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Shao",
+        "given": "L."
+      },
+      {
+        "family": "Feng",
+        "given": "Q."
+      },
+      {
+        "family": "Guo",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      }
+    ],
+    "container-title": "Applied Biochemistry and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "198",
+    "page": "8312-8331",
+    "DOI": "10.1007/s12010-026-05885-6",
+    "PMID": "42667535",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42667535/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "bpc-157_R19",
+    "type": "article-journal",
+    "title": "Fourier Transform Infrared Spectroscopy Reveals Molecular Changes in Blood Vessels of Rats Treated with Pentadecapeptide BPC 157.",
+    "author": [
+      {
+        "family": "Gamulin",
+        "given": "O."
+      },
+      {
+        "family": "Oroz",
+        "given": "K."
+      },
+      {
+        "family": "Coric",
+        "given": "L."
+      },
+      {
+        "family": "Krajacic",
+        "given": "M."
+      },
+      {
+        "family": "Skrabic",
+        "given": "M."
+      },
+      {
+        "family": "Dretar",
+        "given": "V."
+      },
+      {
+        "family": "Strbe",
+        "given": "S."
+      },
+      {
+        "family": "Talapko",
+        "given": "J."
+      },
+      {
+        "family": "Juzbasic",
+        "given": "M."
+      },
+      {
+        "family": "Krezic",
+        "given": "I."
+      },
+      {
+        "family": "Lozic",
+        "given": "M."
+      },
+      {
+        "family": "Stambolija",
+        "given": "V."
+      },
+      {
+        "family": "Zizek",
+        "given": "H."
+      },
+      {
+        "family": "Jurca",
+        "given": "I."
+      },
+      {
+        "family": "Jurjevic",
+        "given": "I."
+      },
+      {
+        "family": "Blagaic",
+        "given": "A. B."
+      },
+      {
+        "family": "Skrtic",
+        "given": "A."
+      },
+      {
+        "family": "Seiwerth",
+        "given": "S."
+      },
+      {
+        "family": "Sikiric",
+        "given": "P."
+      }
+    ],
+    "container-title": "Biomedicines",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "3130",
+    "DOI": "10.3390/biomedicines10123130",
+    "PMID": "36551886",
+    "PMCID": "PMC9775416",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36551886/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "bpc-157_R20",
+    "type": "article-journal",
+    "title": "Fourier Transform Infrared Spectroscopic Characterization of Aortic Wall Remodeling by Stable Gastric Pentadecapeptide BPC 157 After Unilateral Adrenalectomy in Rats.",
+    "author": [
+      {
+        "family": "Smoday",
+        "given": "I. M."
+      },
+      {
+        "family": "Vukovic",
+        "given": "V."
+      },
+      {
+        "family": "Oroz",
+        "given": "K."
+      },
+      {
+        "family": "Vranes",
+        "given": "H."
+      },
+      {
+        "family": "Kalogjera",
+        "given": "L."
+      },
+      {
+        "family": "Gamulin",
+        "given": "O."
+      },
+      {
+        "family": "Vlainic",
+        "given": "J."
+      },
+      {
+        "family": "Milavic",
+        "given": "M."
+      },
+      {
+        "family": "Sikiric",
+        "given": "S."
+      },
+      {
+        "family": "Nikolac Gabaj",
+        "given": "N."
+      },
+      {
+        "family": "Marijancevic",
+        "given": "D."
+      },
+      {
+        "family": "Koprivanac",
+        "given": "A."
+      },
+      {
+        "family": "Beketic Oreskovic",
+        "given": "L."
+      },
+      {
+        "family": "Oreskovic",
+        "given": "I."
+      },
+      {
+        "family": "Strbe",
+        "given": "S."
+      },
+      {
+        "family": "Barisic",
+        "given": "I."
+      },
+      {
+        "family": "Kordic",
+        "given": "M."
+      },
+      {
+        "family": "Tvrdeic",
+        "given": "A."
+      },
+      {
+        "family": "Seiwerth",
+        "given": "S."
+      },
+      {
+        "family": "Sikiric",
+        "given": "P."
+      },
+      {
+        "family": "Boban Blagaic",
+        "given": "A."
+      },
+      {
+        "family": "Skrtic",
+        "given": "A."
+      }
+    ],
+    "container-title": "Pharmaceuticals",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "191",
+    "DOI": "10.3390/ph19010191",
+    "PMID": "41599787",
+    "PMCID": "PMC12845017",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41599787/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "bpc-157_R21",
+    "type": "article-journal",
+    "title": "Protective effects of BPC 157 in rats with experimentally induced lower extremity ischemia-reperfusion injury.",
+    "author": [
+      {
+        "family": "Yıldırım",
+        "given": "A. K."
+      },
+      {
+        "family": "Demirtaş",
+        "given": "H."
+      },
+      {
+        "family": "Özer",
+        "given": "A."
+      },
+      {
+        "family": "Arslan",
+        "given": "M."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "24375",
+    "DOI": "10.1038/s41598-026-55449-1",
+    "PMID": "42204242",
+    "PMCID": "PMC13448812",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42204242/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "bpc-157_R22",
+    "type": "article-journal",
+    "title": "BPC 157 in Rodent Ischemia-Reperfusion Injury: A Critical Review of Preclinical Evidence.",
+    "author": [
+      {
+        "family": "Demirtaş",
+        "given": "H."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "8344",
+    "DOI": "10.3390/ijms27188344",
+    "PMID": "42794771",
+    "PMCID": "PMC13607336",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42794771/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "bpc-157_R23",
+    "type": "article-journal",
+    "title": "Emerging Use of BPC-157 in Orthopaedic Sports Medicine: A Systematic Review.",
+    "author": [
+      {
+        "family": "Vasireddi",
+        "given": "N."
+      },
+      {
+        "family": "Hahamyan",
+        "given": "H."
+      },
+      {
+        "family": "Salata",
+        "given": "M. J."
+      },
+      {
+        "family": "Karns",
+        "given": "M."
+      },
+      {
+        "family": "Calcei",
+        "given": "J. G."
+      },
+      {
+        "family": "Voos",
+        "given": "J. E."
+      },
+      {
+        "family": "Apostolakos",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "HSS Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "485-495",
+    "DOI": "10.1177/15563316251355551",
+    "PMID": "40756949",
+    "PMCID": "PMC12313605",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40756949/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "bpc-157_R24",
+    "type": "article-journal",
+    "title": "BPC-157 as an Investigational Peptide Therapeutic: Biopharmaceutical Challenges, Formulation Strategies, and Translational Development Barriers.",
+    "author": [
+      {
+        "family": "Mateescu",
+        "given": "D. M."
+      },
+      {
+        "family": "Gavrilescu",
+        "given": "D. M."
+      },
+      {
+        "family": "Constantinescu",
+        "given": "F. E."
+      },
+      {
+        "family": "Oancea",
+        "given": "C."
+      },
+      {
+        "family": "Ilie",
+        "given": "A. C."
+      },
+      {
+        "family": "Folescu",
+        "given": "R."
+      },
+      {
+        "family": "Popa",
+        "given": "M. D."
+      },
+      {
+        "family": "Iurciuc",
+        "given": "S."
+      },
+      {
+        "family": "Muresan",
+        "given": "C. O."
+      },
+      {
+        "family": "Enache",
+        "given": "A."
+      }
+    ],
+    "container-title": "Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "625",
+    "DOI": "10.3390/pharmaceutics18050625",
+    "PMID": "42198317",
+    "PMCID": "PMC13210877",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42198317/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "bpc-157_R25",
+    "type": "article-journal",
+    "title": "Multifunctionality and Possible Medical Application of the BPC 157 Peptide-Literature and Patent Review.",
+    "author": [
+      {
+        "family": "Józwiak",
+        "given": "M."
+      },
+      {
+        "family": "Bauer",
+        "given": "M."
+      },
+      {
+        "family": "Kamysz",
+        "given": "W."
+      },
+      {
+        "family": "Kleczkowska",
+        "given": "P."
+      }
+    ],
+    "container-title": "Pharmaceuticals",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "185",
+    "DOI": "10.3390/ph18020185",
+    "PMID": "40005999",
+    "PMCID": "PMC11859134",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40005999/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "bpc-157_R27",
+    "type": "document",
+    "title": "Intra-Articular Injection of BPC 157 for Multiple Types of Knee Pain.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "E."
+      },
+      {
+        "family": "Padgett",
+        "given": "B."
+      }
+    ],
+    "container-title": "Alternative Therapies in Health and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "8-13",
+    "PMID": "34324435",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34324435/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "bpc-157_R28",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "bpc-157_R29",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "bpc-157_R30",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "bpc-157_R31",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "bpc-157",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "bpc-157_R32",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "bpc-157",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "bpc-157_R33",
+    "type": "dataset",
+    "title": "BPC 157 for Acute Hamstring Muscle Strain Repair (NCT07437547)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT07437547",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "bpc-157_R34",
+    "type": "dataset",
+    "title": "PCO-02 - Safety and Pharmacokinetics Trial (NCT02637284)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT02637284",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "bpc-157_R35",
+    "type": "dataset",
+    "title": "ChEMBL compound record CHEMBL4297358 (BPC-157)",
+    "author": [
+      {
+        "literal": "European Molecular Biology Laboratory, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL4297358/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "bpc-157",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "bpc-157_R36",
+    "type": "article-journal",
+    "title": "Human evidence for BPC-157 in orthopaedic and regenerative medicine: a systematic review of efficacy and safety.",
+    "author": [
+      {
+        "family": "Poolton",
+        "given": "J. T."
+      },
+      {
+        "family": "Minett",
+        "given": "J."
+      },
+      {
+        "family": "Kazmi",
+        "given": "A."
+      }
+    ],
+    "container-title": "Acta Orthopaedica Belgica",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "92",
+    "DOI": "10.52628/92.3.15837",
+    "PMID": "42885452",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42885452/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "bpc-157_R37",
+    "type": "document",
+    "title": "Effect of BPC-157 on Symptoms in Patients with Interstitial Cystitis: A Pilot Study.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "E."
+      },
+      {
+        "family": "Walker",
+        "given": "C."
+      },
+      {
+        "family": "Ayadi",
+        "given": "B."
+      }
+    ],
+    "container-title": "Alternative Therapies in Health and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "12-17",
+    "PMID": "39325560",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39325560/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "bpc-157_R38",
+    "type": "document",
+    "title": "Safety of Intravenous Infusion of BPC157 in Humans: A Pilot Study.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "E."
+      },
+      {
+        "family": "Burgess",
+        "given": "K."
+      }
+    ],
+    "container-title": "Alternative Therapies in Health and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "20-24",
+    "PMID": "40131143",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40131143/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "bpc-157",
+      "referenceId": "R38"
+    }
+  }
+]

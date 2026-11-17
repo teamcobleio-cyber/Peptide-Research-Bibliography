@@ -1,0 +1,2129 @@
+[
+  {
+    "id": "tesamorelin_R01",
+    "type": "article-journal",
+    "title": "Structural basis for activation of the growth hormone-releasing hormone receptor.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Cai",
+        "given": "X."
+      },
+      {
+        "family": "Ma",
+        "given": "C."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Sun",
+        "given": "W."
+      },
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Zhao",
+        "given": "S."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "5205",
+    "DOI": "10.1038/s41467-020-18945-0",
+    "PMID": "33060564",
+    "PMCID": "PMC7567103",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33060564/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "tesamorelin_R02",
+    "type": "article-journal",
+    "title": "Non-clinical pharmacology and safety evaluation of TH9507, a human growth hormone-releasing factor analogue.",
+    "author": [
+      {
+        "family": "Ferdinandi",
+        "given": "E. S."
+      },
+      {
+        "family": "Brazeau",
+        "given": "P."
+      },
+      {
+        "family": "High",
+        "given": "K."
+      },
+      {
+        "family": "Procter",
+        "given": "B."
+      },
+      {
+        "family": "Fennell",
+        "given": "S."
+      },
+      {
+        "family": "Dubreuil",
+        "given": "P."
+      }
+    ],
+    "container-title": "Basic & Clinical Pharmacology & Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "49-58",
+    "DOI": "10.1111/j.1742-7843.2007.00008.x",
+    "PMID": "17214611",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17214611/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "tesamorelin_R03",
+    "type": "article-journal",
+    "title": "Dipeptidylpeptidase IV and trypsin-like enzymatic degradation of human growth hormone-releasing hormone in plasma.",
+    "author": [
+      {
+        "family": "Frohman",
+        "given": "L. A."
+      },
+      {
+        "family": "Downs",
+        "given": "T. R."
+      },
+      {
+        "family": "Heimer",
+        "given": "E. P."
+      },
+      {
+        "family": "Felix",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "The Journal of Clinical Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "1533-1540",
+    "DOI": "10.1172/JCI114049",
+    "PMID": "2565342",
+    "PMCID": "PMC303858",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2565342/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "tesamorelin_R04",
+    "type": "article-journal",
+    "title": "Kinetics of dipeptidyl peptidase IV proteolysis of growth hormone-releasing factor and analogs.",
+    "author": [
+      {
+        "family": "Bongers",
+        "given": "J."
+      },
+      {
+        "family": "Lambros",
+        "given": "T."
+      },
+      {
+        "family": "Ahmad",
+        "given": "M."
+      },
+      {
+        "family": "Heimer",
+        "given": "E. P."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "1122",
+    "page": "147-153",
+    "DOI": "10.1016/0167-4838(92)90317-7",
+    "PMID": "1353684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1353684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "tesamorelin_R05",
+    "type": "article-journal",
+    "title": "The involvement of dipeptidyl peptidase IV in brush-border degradation of GRF(1-29)NH2 by intestinal mucosal cells.",
+    "author": [
+      {
+        "family": "Bai",
+        "given": "J. P."
+      },
+      {
+        "family": "Chang",
+        "given": "L. L."
+      }
+    ],
+    "container-title": "The Journal of Pharmacy and Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "698-701",
+    "DOI": "10.1111/j.2042-7158.1995.tb05863.x",
+    "PMID": "8583376",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8583376/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "tesamorelin_R06",
+    "type": "article-journal",
+    "title": "Pulmonary delivery of TH9507, a growth hormone releasing factor analogue, in the dog.",
+    "author": [
+      {
+        "family": "Jansen",
+        "given": "M."
+      },
+      {
+        "family": "Darby",
+        "given": "I."
+      },
+      {
+        "family": "Abribat",
+        "given": "T."
+      },
+      {
+        "family": "Dubreuil",
+        "given": "P."
+      },
+      {
+        "family": "Ferdinandi",
+        "given": "E. S."
+      },
+      {
+        "family": "Hardy",
+        "given": "J. G."
+      }
+    ],
+    "container-title": "International Journal of Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "276",
+    "page": "75-81",
+    "DOI": "10.1016/j.ijpharm.2004.02.012",
+    "PMID": "15113616",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15113616/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "tesamorelin_R07",
+    "type": "article-journal",
+    "title": "Advances in the detection of growth hormone releasing hormone synthetic analogs.",
+    "author": [
+      {
+        "family": "Memdouh",
+        "given": "S."
+      },
+      {
+        "family": "Gavrilović",
+        "given": "I."
+      },
+      {
+        "family": "Ng",
+        "given": "K."
+      },
+      {
+        "family": "Cowan",
+        "given": "D."
+      },
+      {
+        "family": "Abbate",
+        "given": "V."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1871-1887",
+    "DOI": "10.1002/dta.3183",
+    "PMID": "34665524",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34665524/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "tesamorelin_R08",
+    "type": "article-journal",
+    "title": "An antibody-free, ultrafiltration-based assay for the detection of growth hormone-releasing hormones in urine at low pg/mL concentrations using nanoLC-HRMS/MS.",
+    "author": [
+      {
+        "family": "Coppieters",
+        "given": "G."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Polet",
+        "given": "M."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      },
+      {
+        "family": "Judák",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "214",
+    "page": "114726",
+    "DOI": "10.1016/j.jpba.2022.114726",
+    "PMID": "35298973",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35298973/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "tesamorelin_R09",
+    "type": "article-journal",
+    "title": "Analysis of growth hormone releasing hormone and its analogs in urine using nano liquid chromatography coupled with quadrupole/orbitrap mass spectrometry.",
+    "author": [
+      {
+        "family": "Uçaktürk",
+        "given": "E."
+      },
+      {
+        "family": "Nemutlu",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "268",
+    "page": "117207",
+    "DOI": "10.1016/j.jpba.2025.117207",
+    "PMID": "41138283",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41138283/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "tesamorelin_R10",
+    "type": "article-journal",
+    "title": "Cationic exchange SPE combined with triple quadrupole UHPLC-MS/MS for detection of GHRHs in urine samples.",
+    "author": [
+      {
+        "family": "Cristea",
+        "given": "C. D."
+      },
+      {
+        "family": "Radu",
+        "given": "M."
+      },
+      {
+        "family": "Toboc",
+        "given": "A."
+      },
+      {
+        "family": "Stan",
+        "given": "C."
+      },
+      {
+        "family": "David",
+        "given": "V."
+      }
+    ],
+    "container-title": "Analytical Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "682",
+    "page": "115336",
+    "DOI": "10.1016/j.ab.2023.115336",
+    "PMID": "37806509",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37806509/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "tesamorelin_R11",
+    "type": "article-journal",
+    "title": "Qualitative identification of growth hormone-releasing hormones in human plasma by means of immunoaffinity purification and LC-HRMS/MS.",
+    "author": [
+      {
+        "family": "Knoop",
+        "given": "A."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Fichant",
+        "given": "E."
+      },
+      {
+        "family": "Delahaut",
+        "given": "P."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Analytical and Bioanalytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "408",
+    "page": "3145-3153",
+    "DOI": "10.1007/s00216-016-9377-3",
+    "PMID": "26879649",
+    "PMCID": "PMC4830873",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26879649/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "tesamorelin_R12",
+    "type": "article-journal",
+    "title": "Constitutive signal bias mediated by the human GHRHR splice variant 1.",
+    "author": [
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Zou",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Cai",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Shao",
+        "given": "L."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Wu",
+        "given": "J."
+      },
+      {
+        "family": "Xia",
+        "given": "T."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "118",
+    "page": "e2106606118",
+    "DOI": "10.1073/pnas.2106606118",
+    "PMID": "34599099",
+    "PMCID": "PMC8501799",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34599099/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "tesamorelin_R13",
+    "type": "article-journal",
+    "title": "Population pharmacokinetic analysis of tesamorelin in HIV-infected patients and healthy subjects.",
+    "author": [
+      {
+        "family": "González-Sales",
+        "given": "M."
+      },
+      {
+        "family": "Barrière",
+        "given": "O."
+      },
+      {
+        "family": "Tremblay",
+        "given": "P. O."
+      },
+      {
+        "family": "Nekka",
+        "given": "F."
+      },
+      {
+        "family": "Mamputu",
+        "given": "J. C."
+      },
+      {
+        "family": "Boudreault",
+        "given": "S."
+      },
+      {
+        "family": "Tanguay",
+        "given": "M."
+      }
+    ],
+    "container-title": "Clinical Pharmacokinetics",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "285-294",
+    "DOI": "10.1007/s40262-014-0202-x",
+    "PMID": "25358450",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25358450/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "tesamorelin_R14",
+    "type": "article-journal",
+    "title": "Population pharmacokinetic and pharmacodynamic analysis of tesamorelin in HIV-infected patients and healthy subjects.",
+    "author": [
+      {
+        "family": "González-Sales",
+        "given": "M."
+      },
+      {
+        "family": "Barrière",
+        "given": "O."
+      },
+      {
+        "family": "Tremblay",
+        "given": "P. O."
+      },
+      {
+        "family": "Nekka",
+        "given": "F."
+      },
+      {
+        "family": "Mamputu",
+        "given": "J. C."
+      },
+      {
+        "family": "Boudreault",
+        "given": "S."
+      },
+      {
+        "family": "Tanguay",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Pharmacokinetics and Pharmacodynamics",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "287-299",
+    "DOI": "10.1007/s10928-015-9416-2",
+    "PMID": "25895899",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25895899/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "tesamorelin_R15",
+    "type": "article-journal",
+    "title": "Metabolic effects of a growth hormone-releasing factor in patients with HIV.",
+    "author": [
+      {
+        "family": "Falutz",
+        "given": "J."
+      },
+      {
+        "family": "Allas",
+        "given": "S."
+      },
+      {
+        "family": "Blot",
+        "given": "K."
+      },
+      {
+        "family": "Potvin",
+        "given": "D."
+      },
+      {
+        "family": "Kotler",
+        "given": "D."
+      },
+      {
+        "family": "Somero",
+        "given": "M."
+      },
+      {
+        "family": "Berger",
+        "given": "D."
+      },
+      {
+        "family": "Brown",
+        "given": "S."
+      },
+      {
+        "family": "Richmond",
+        "given": "G."
+      },
+      {
+        "family": "Fessel",
+        "given": "J."
+      },
+      {
+        "family": "Turner",
+        "given": "R."
+      },
+      {
+        "family": "Grinspoon",
+        "given": "S."
+      }
+    ],
+    "container-title": "The New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "357",
+    "page": "2359-2370",
+    "DOI": "10.1056/NEJMoa072375",
+    "PMID": "18057338",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "tesamorelin_R16",
+    "type": "article-journal",
+    "title": "Effects of tesamorelin on non-alcoholic fatty liver disease in HIV: a randomised, double-blind, multicentre trial.",
+    "author": [
+      {
+        "family": "Stanley",
+        "given": "T. L."
+      },
+      {
+        "family": "Fourman",
+        "given": "L. T."
+      },
+      {
+        "family": "Feldpausch",
+        "given": "M. N."
+      },
+      {
+        "family": "Purdy",
+        "given": "J."
+      },
+      {
+        "family": "Zheng",
+        "given": "I."
+      },
+      {
+        "family": "Pan",
+        "given": "C. S."
+      },
+      {
+        "family": "Aepfelbacher",
+        "given": "J."
+      },
+      {
+        "family": "Buckless",
+        "given": "C."
+      },
+      {
+        "family": "Tsao",
+        "given": "A."
+      },
+      {
+        "family": "Kellogg",
+        "given": "A."
+      },
+      {
+        "family": "Branch",
+        "given": "K."
+      },
+      {
+        "family": "Lee",
+        "given": "H."
+      },
+      {
+        "family": "Liu",
+        "given": "C. Y."
+      },
+      {
+        "family": "Corey",
+        "given": "K. E."
+      },
+      {
+        "family": "Chung",
+        "given": "R. T."
+      },
+      {
+        "family": "Torriani",
+        "given": "M."
+      },
+      {
+        "family": "Kleiner",
+        "given": "D. E."
+      },
+      {
+        "family": "Hadigan",
+        "given": "C. M."
+      },
+      {
+        "family": "Grinspoon",
+        "given": "S. K."
+      }
+    ],
+    "container-title": "The Lancet HIV",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "e821-e830",
+    "DOI": "10.1016/S2352-3018(19)30338-8",
+    "PMID": "31611038",
+    "PMCID": "PMC6981288",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31611038/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "tesamorelin_R17",
+    "type": "article-journal",
+    "title": "Effects of tesamorelin on hepatic transcriptomic signatures in HIV-associated NAFLD.",
+    "author": [
+      {
+        "family": "Fourman",
+        "given": "L. T."
+      },
+      {
+        "family": "Billingsley",
+        "given": "J. M."
+      },
+      {
+        "family": "Agyapong",
+        "given": "G."
+      },
+      {
+        "family": "Ho Sui",
+        "given": "S. J."
+      },
+      {
+        "family": "Feldpausch",
+        "given": "M. N."
+      },
+      {
+        "family": "Purdy",
+        "given": "J."
+      },
+      {
+        "family": "Zheng",
+        "given": "I."
+      },
+      {
+        "family": "Pan",
+        "given": "C. S."
+      },
+      {
+        "family": "Corey",
+        "given": "K. E."
+      },
+      {
+        "family": "Torriani",
+        "given": "M."
+      },
+      {
+        "family": "Kleiner",
+        "given": "D. E."
+      },
+      {
+        "family": "Hadigan",
+        "given": "C. M."
+      },
+      {
+        "family": "Stanley",
+        "given": "T. L."
+      },
+      {
+        "family": "Chung",
+        "given": "R. T."
+      },
+      {
+        "family": "Grinspoon",
+        "given": "S. K."
+      }
+    ],
+    "container-title": "JCI Insight",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "e140134",
+    "DOI": "10.1172/jci.insight.140134",
+    "PMID": "32701508",
+    "PMCID": "PMC7455119",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32701508/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "tesamorelin_R18",
+    "type": "article-journal",
+    "title": "Delineating tesamorelin response pathways in HIV-associated NAFLD using a targeted proteomic and transcriptomic approach.",
+    "author": [
+      {
+        "family": "Fourman",
+        "given": "L. T."
+      },
+      {
+        "family": "Stanley",
+        "given": "T. L."
+      },
+      {
+        "family": "Billingsley",
+        "given": "J. M."
+      },
+      {
+        "family": "Sui",
+        "given": "S. J. H."
+      },
+      {
+        "family": "Feldpausch",
+        "given": "M. N."
+      },
+      {
+        "family": "Boutin",
+        "given": "A."
+      },
+      {
+        "family": "Zheng",
+        "given": "I."
+      },
+      {
+        "family": "McClure",
+        "given": "C. M."
+      },
+      {
+        "family": "Corey",
+        "given": "K. E."
+      },
+      {
+        "family": "Torriani",
+        "given": "M."
+      },
+      {
+        "family": "Kleiner",
+        "given": "D. E."
+      },
+      {
+        "family": "Hadigan",
+        "given": "C. M."
+      },
+      {
+        "family": "Chung",
+        "given": "R. T."
+      },
+      {
+        "family": "Grinspoon",
+        "given": "S. K."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "10485",
+    "DOI": "10.1038/s41598-021-89966-y",
+    "PMID": "34006921",
+    "PMCID": "PMC8131688",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34006921/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "tesamorelin_R19",
+    "type": "article-journal",
+    "title": "Tesamorelin improves fat quality independent of changes in fat quantity.",
+    "author": [
+      {
+        "family": "Lake",
+        "given": "J. E."
+      },
+      {
+        "family": "La",
+        "given": "K."
+      },
+      {
+        "family": "Erlandson",
+        "given": "K. M."
+      },
+      {
+        "family": "Adrian",
+        "given": "S."
+      },
+      {
+        "family": "Yenokyan",
+        "given": "G."
+      },
+      {
+        "family": "Scherzinger",
+        "given": "A."
+      },
+      {
+        "family": "Dubé",
+        "given": "M. P."
+      },
+      {
+        "family": "Stanley",
+        "given": "T."
+      },
+      {
+        "family": "Grinspoon",
+        "given": "S."
+      },
+      {
+        "family": "Falutz",
+        "given": "J."
+      },
+      {
+        "family": "Mamputu",
+        "given": "J. C."
+      },
+      {
+        "family": "Marsolais",
+        "given": "C."
+      },
+      {
+        "family": "McComsey",
+        "given": "G. A."
+      },
+      {
+        "family": "Brown",
+        "given": "T. T."
+      }
+    ],
+    "container-title": "AIDS",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "1395-1402",
+    "DOI": "10.1097/QAD.0000000000002897",
+    "PMID": "33756511",
+    "PMCID": "PMC8243807",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33756511/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "tesamorelin_R20",
+    "type": "article-journal",
+    "title": "Effects of growth hormone-releasing hormone on cognitive function in adults with mild cognitive impairment and healthy older adults: results of a controlled trial.",
+    "author": [
+      {
+        "family": "Baker",
+        "given": "L. D."
+      },
+      {
+        "family": "Barsness",
+        "given": "S. M."
+      },
+      {
+        "family": "Borson",
+        "given": "S."
+      },
+      {
+        "family": "Merriam",
+        "given": "G. R."
+      },
+      {
+        "family": "Friedman",
+        "given": "S. D."
+      },
+      {
+        "family": "Craft",
+        "given": "S."
+      },
+      {
+        "family": "Vitiello",
+        "given": "M. V."
+      }
+    ],
+    "container-title": "Archives of Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "69",
+    "page": "1420-1429",
+    "DOI": "10.1001/archneurol.2012.1970",
+    "PMID": "22869065",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22869065/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "tesamorelin_R21",
+    "type": "article-journal",
+    "title": "Safety and metabolic effects of tesamorelin, a growth hormone-releasing factor analogue, in patients with type 2 diabetes: A randomized, placebo-controlled trial.",
+    "author": [
+      {
+        "family": "Clemmons",
+        "given": "D. R."
+      },
+      {
+        "family": "Miller",
+        "given": "S."
+      },
+      {
+        "family": "Mamputu",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "e0179538",
+    "DOI": "10.1371/journal.pone.0179538",
+    "PMID": "28617838",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28617838/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "tesamorelin_R22",
+    "type": "article-journal",
+    "title": "The effects of tesamorelin on phosphocreatine recovery in obese subjects with reduced GH.",
+    "author": [
+      {
+        "family": "Makimura",
+        "given": "H."
+      },
+      {
+        "family": "Murphy",
+        "given": "C. A."
+      },
+      {
+        "family": "Feldpausch",
+        "given": "M. N."
+      },
+      {
+        "family": "Grinspoon",
+        "given": "S. K."
+      }
+    ],
+    "container-title": "The Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "99",
+    "page": "338-343",
+    "DOI": "10.1210/jc.2013-3436",
+    "PMID": "24178787",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24178787/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "tesamorelin_R23",
+    "type": "dataset",
+    "title": "TESAMORELIN, substance record (UNII MQG94M5EEO).",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/4d617865-aeea-4d37-bbbf-dfe0031b2c1b",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "tesamorelin_R24",
+    "type": "dataset",
+    "title": "TESAMORELIN ACETATE, substance record (UNII LGW5H38VE3).",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/0815de8e-8238-401d-a2f6-f88577ae1947",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "tesamorelin_R25",
+    "type": "dataset",
+    "title": "Compound Summary CID 16137828, Tesamorelin.",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16137828",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "tesamorelin_R26",
+    "type": "dataset",
+    "title": "tesamorelin (CHEBI:63626).",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:63626",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "tesamorelin_R27",
+    "type": "dataset",
+    "title": "P01286, Somatoliberin (Homo sapiens).",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P01286/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "tesamorelin_R28",
+    "type": "dataset",
+    "title": "Q02643, Growth hormone-releasing hormone receptor (Homo sapiens).",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/Q02643/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "tesamorelin_R29",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the human growth hormone-releasing hormone receptor-Gs protein complex.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Cai",
+        "given": "X."
+      },
+      {
+        "family": "Ma",
+        "given": "C."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Sun",
+        "given": "W."
+      },
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Zhao",
+        "given": "S."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 7CZ5",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7CZ5/pdb",
+    "URL": "https://www.rcsb.org/structure/7CZ5",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "tesamorelin_R30",
+    "type": "dataset",
+    "title": "Crystal Structure of the Extracellular Domain of Human Growth Hormone Releasing Hormone Receptor.",
+    "author": [
+      {
+        "family": "Pike",
+        "given": "A. C. W."
+      },
+      {
+        "family": "Quigley",
+        "given": "A."
+      },
+      {
+        "family": "Barr",
+        "given": "A. J."
+      },
+      {
+        "family": "Burgess Brown",
+        "given": "N."
+      },
+      {
+        "family": "Shrestha",
+        "given": "L."
+      },
+      {
+        "family": "Yang",
+        "given": "J."
+      },
+      {
+        "family": "Chaikuad",
+        "given": "A."
+      },
+      {
+        "family": "Vollmar",
+        "given": "M."
+      },
+      {
+        "family": "Muniz",
+        "given": "J. R. C."
+      },
+      {
+        "family": "von Delft",
+        "given": "F."
+      },
+      {
+        "family": "Edwards",
+        "given": "A."
+      },
+      {
+        "family": "Arrowsmith",
+        "given": "C. H."
+      },
+      {
+        "family": "Weigelt",
+        "given": "J."
+      },
+      {
+        "family": "Bountra",
+        "given": "C."
+      },
+      {
+        "family": "Carpenter",
+        "given": "E. P."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 2XDG",
+    "DOI": "10.2210/pdb2XDG/pdb",
+    "URL": "https://www.rcsb.org/structure/2XDG",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "tesamorelin_R31",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the PCO371-bound GHRHR-Gs complex.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Hang",
+        "given": "K."
+      },
+      {
+        "family": "Qiu",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "S."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 24TI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb24TI/pdb",
+    "URL": "https://www.rcsb.org/structure/24TI",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "tesamorelin_R33",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the ligand-free (Apo) GHRHR-Gs complex.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Hang",
+        "given": "K."
+      },
+      {
+        "family": "Qiu",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "S."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 24TB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb24TB/pdb",
+    "URL": "https://www.rcsb.org/structure/24TB",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "tesamorelin_R32",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the GHRH-bound human GHRHR splice variant 1 complex.",
+    "author": [
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Zou",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Cai",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Shao",
+        "given": "L."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Wu",
+        "given": "J."
+      },
+      {
+        "family": "Xia",
+        "given": "T."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 7V9M",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7V9M/pdb",
+    "URL": "https://www.rcsb.org/structure/7V9M",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "tesamorelin_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA application overview, BLA 022505 (active ingredient tesamorelin acetate).",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022505",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "tesamorelin_R35",
+    "type": "report",
+    "title": "Highlights of prescribing information, [tesamorelin], BLA 022505, revised 3/2025: indications and usage.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA label archive",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "tesamorelin_R36",
+    "type": "report",
+    "title": "[Tesamorelin]: withdrawn application, EMEA/H/C/002427.",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency, medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/egrifta",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "tesamorelin_R37",
+    "type": "dataset",
+    "title": "Drug Product Database product information, DIN 02438712 (tesamorelin, as tesamorelin acetate): status cancelled post market.",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=92311",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "tesamorelin_R38",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "tesamorelin_R39",
+    "type": "dataset",
+    "title": "PubChem Compound records for the three comparator growth hormone-releasing hormone analogues read for the comparison in this entry: CID 16132413 (sermorelin, C149H246N44O42S, 3357.9), CID 56841945 (CJC-1295 without DAC, C152H252N44O42, 3367.9) and CID 91971820 (CJC-1295 with DAC, C165H269N47O46, 3647.2). Read 3 November 2026.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16132413",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "tesamorelin_R40",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 91886675, C220H364N72O67S, 5122 g/mol: the record the InChIKey published in the encyclopedia infobox for this compound resolves to. Read 3 November 2026.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/91886675",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "tesamorelin_R41",
+    "type": "dataset",
+    "title": "KEGG DRUG entries D06655 (Tesamorelin, USAN) and D09015 (Tesamorelin acetate, USAN). Read 3 November 2026.",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D06655",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "tesamorelin_R42",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, and the table of nominations withdrawn by their nominators), content current as of 04/22/2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin",
+      "referenceId": "R42"
+    }
+  }
+]

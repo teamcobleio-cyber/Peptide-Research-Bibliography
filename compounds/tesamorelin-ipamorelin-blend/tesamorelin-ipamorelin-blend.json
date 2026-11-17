@@ -1,0 +1,1535 @@
+[
+  {
+    "id": "tesamorelin-ipamorelin-blend_R01",
+    "type": "article-journal",
+    "title": "Ipamorelin, the first selective growth hormone secretagogue.",
+    "author": [
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Hansen",
+        "given": "B. S."
+      },
+      {
+        "family": "Johansen",
+        "given": "N. L."
+      },
+      {
+        "family": "Thøgersen",
+        "given": "H."
+      },
+      {
+        "family": "Madsen",
+        "given": "K."
+      },
+      {
+        "family": "Ankersen",
+        "given": "M."
+      },
+      {
+        "family": "Andersen",
+        "given": "P. H."
+      }
+    ],
+    "container-title": "European Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "139",
+    "page": "552-561",
+    "DOI": "10.1530/eje.0.1390552",
+    "PMID": "9849822",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9849822/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R02",
+    "type": "article-journal",
+    "title": "Non-clinical pharmacology and safety evaluation of TH9507, a human growth hormone-releasing factor analogue.",
+    "author": [
+      {
+        "family": "Ferdinandi",
+        "given": "E. S."
+      },
+      {
+        "family": "Brazeau",
+        "given": "P."
+      },
+      {
+        "family": "High",
+        "given": "K."
+      },
+      {
+        "family": "Procter",
+        "given": "B."
+      },
+      {
+        "family": "Fennell",
+        "given": "S."
+      },
+      {
+        "family": "Dubreuil",
+        "given": "P."
+      }
+    ],
+    "container-title": "Basic & Clinical Pharmacology & Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "49-58",
+    "DOI": "10.1111/j.1742-7843.2007.00008.x",
+    "PMID": "17214611",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17214611/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R03",
+    "type": "article-journal",
+    "title": "Dipeptidylpeptidase IV and trypsin-like enzymatic degradation of human growth hormone-releasing hormone in plasma.",
+    "author": [
+      {
+        "family": "Frohman",
+        "given": "L. A."
+      },
+      {
+        "family": "Downs",
+        "given": "T. R."
+      },
+      {
+        "family": "Heimer",
+        "given": "E. P."
+      },
+      {
+        "family": "Felix",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "The Journal of Clinical Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "1533-1540",
+    "DOI": "10.1172/JCI114049",
+    "PMID": "2565342",
+    "PMCID": "PMC303858",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2565342/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R04",
+    "type": "article-journal",
+    "title": "Qualitative identification of growth hormone-releasing hormones in human plasma by means of immunoaffinity purification and LC-HRMS/MS.",
+    "author": [
+      {
+        "family": "Knoop",
+        "given": "A."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Fichant",
+        "given": "E."
+      },
+      {
+        "family": "Delahaut",
+        "given": "P."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Analytical and Bioanalytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "408",
+    "page": "3145-3153",
+    "DOI": "10.1007/s00216-016-9377-3",
+    "PMID": "26879649",
+    "PMCID": "PMC4830873",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26879649/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R05",
+    "type": "article-journal",
+    "title": "Advances in the detection of growth hormone releasing hormone synthetic analogs.",
+    "author": [
+      {
+        "family": "Memdouh",
+        "given": "S."
+      },
+      {
+        "family": "Gavrilović",
+        "given": "I."
+      },
+      {
+        "family": "Ng",
+        "given": "K."
+      },
+      {
+        "family": "Cowan",
+        "given": "D."
+      },
+      {
+        "family": "Abbate",
+        "given": "V."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1871-1887",
+    "DOI": "10.1002/dta.3183",
+    "PMID": "34665524",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34665524/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R06",
+    "type": "article-journal",
+    "title": "Analysis of growth hormone releasing hormone and its analogs in urine using nano liquid chromatography coupled with quadrupole/orbitrap mass spectrometry.",
+    "author": [
+      {
+        "family": "Uçaktürk",
+        "given": "E."
+      },
+      {
+        "family": "Nemutlu",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "268",
+    "page": "117207",
+    "DOI": "10.1016/j.jpba.2025.117207",
+    "PMID": "41138283",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41138283/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R07",
+    "type": "article-journal",
+    "title": "Cationic exchange SPE combined with triple quadrupole UHPLC-MS/MS for detection of GHRHs in urine samples.",
+    "author": [
+      {
+        "family": "Cristea",
+        "given": "C. D."
+      },
+      {
+        "family": "Radu",
+        "given": "M."
+      },
+      {
+        "family": "Toboc",
+        "given": "A."
+      },
+      {
+        "family": "Stan",
+        "given": "C."
+      },
+      {
+        "family": "David",
+        "given": "V."
+      }
+    ],
+    "container-title": "Analytical Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "682",
+    "page": "115336",
+    "DOI": "10.1016/j.ab.2023.115336",
+    "PMID": "37806509",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37806509/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R08",
+    "type": "article-journal",
+    "title": "Chromatographic-mass spectrometric analysis of peptidic analytes (2-10 kDa) in doping control urine samples.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Walpurgis",
+        "given": "K."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "e4996",
+    "DOI": "10.1002/jms.4996",
+    "PMID": "38197510",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38197510/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R09",
+    "type": "article-journal",
+    "title": "Expanded test method for peptides >2 kDa employing immunoaffinity purification and LC-HRMS/MS.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Walpurgis",
+        "given": "K."
+      },
+      {
+        "family": "Tretzel",
+        "given": "L."
+      },
+      {
+        "family": "Brinkkötter",
+        "given": "P."
+      },
+      {
+        "family": "Fichant",
+        "given": "E."
+      },
+      {
+        "family": "Delahaut",
+        "given": "P."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "990-998",
+    "DOI": "10.1002/dta.1868",
+    "PMID": "26382721",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26382721/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R10",
+    "type": "article-journal",
+    "title": "Determination of prohibited, small peptides in urine for sports drug testing by means of nano-liquid chromatography/benchtop quadrupole orbitrap tandem-mass spectrometry.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Walpurgis",
+        "given": "K."
+      },
+      {
+        "family": "Krug",
+        "given": "O."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "1259",
+    "page": "251-257",
+    "DOI": "10.1016/j.chroma.2012.07.022",
+    "PMID": "22901302",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22901302/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R11",
+    "type": "article-journal",
+    "title": "Glycine-modified growth hormone secretagogues identified in seized doping material.",
+    "author": [
+      {
+        "family": "Gajda",
+        "given": "P. M."
+      },
+      {
+        "family": "Holm",
+        "given": "N. B."
+      },
+      {
+        "family": "Hoej",
+        "given": "L. J."
+      },
+      {
+        "family": "Rasmussen",
+        "given": "B. S."
+      },
+      {
+        "family": "Dalsgaard",
+        "given": "P. W."
+      },
+      {
+        "family": "Reitzel",
+        "given": "L. A."
+      },
+      {
+        "family": "Linnet",
+        "given": "K."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "350-354",
+    "DOI": "10.1002/dta.2489",
+    "PMID": "30136411",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30136411/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R12",
+    "type": "article-journal",
+    "title": "Analysis of new growth promoting black market products.",
+    "author": [
+      {
+        "family": "Krug",
+        "given": "O."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Malerød-Fjeld",
+        "given": "H."
+      },
+      {
+        "family": "Dehnes",
+        "given": "Y."
+      },
+      {
+        "family": "Laussmann",
+        "given": "T."
+      },
+      {
+        "family": "Feldmann",
+        "given": "I."
+      },
+      {
+        "family": "Sickmann",
+        "given": "A."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Growth Hormone & IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "1-6",
+    "DOI": "10.1016/j.ghir.2018.05.001",
+    "PMID": "29864719",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29864719/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R13",
+    "type": "article-journal",
+    "title": "Regulational effect of ghrelin on growth hormone secretion from perifused rat anterior pituitary cells.",
+    "author": [
+      {
+        "family": "Yamazaki",
+        "given": "M."
+      },
+      {
+        "family": "Nakamura",
+        "given": "K."
+      },
+      {
+        "family": "Kobayashi",
+        "given": "H."
+      },
+      {
+        "family": "Matsubara",
+        "given": "M."
+      },
+      {
+        "family": "Hayashi",
+        "given": "Y."
+      },
+      {
+        "family": "Kangawa",
+        "given": "K."
+      },
+      {
+        "family": "Sakai",
+        "given": "T."
+      }
+    ],
+    "container-title": "Journal of Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "156-162",
+    "DOI": "10.1046/j.0007-1331.2001.00757.x",
+    "PMID": "11849375",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11849375/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R14",
+    "type": "article-journal",
+    "title": "Endocrine activities of ghrelin, a natural growth hormone secretagogue (GHS), in humans: comparison and interactions with hexarelin, a nonnatural peptidyl GHS, and GH-releasing hormone.",
+    "author": [
+      {
+        "family": "Arvat",
+        "given": "E."
+      },
+      {
+        "family": "Maccario",
+        "given": "M."
+      },
+      {
+        "family": "Di Vito",
+        "given": "L."
+      },
+      {
+        "family": "Broglio",
+        "given": "F."
+      },
+      {
+        "family": "Benso",
+        "given": "A."
+      },
+      {
+        "family": "Gottero",
+        "given": "C."
+      },
+      {
+        "family": "Papotti",
+        "given": "M."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      },
+      {
+        "family": "Dieguez",
+        "given": "C."
+      },
+      {
+        "family": "Casanueva",
+        "given": "F. F."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Camanni",
+        "given": "F."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      }
+    ],
+    "container-title": "The Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "1169-1174",
+    "DOI": "10.1210/jcem.86.3.7314",
+    "PMID": "11238504",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11238504/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R15",
+    "type": "article-journal",
+    "title": "Effects of combined long-term treatment with a growth hormone-releasing hormone analogue and a growth hormone secretagogue in the growth hormone-releasing hormone knock out mouse.",
+    "author": [
+      {
+        "family": "Fintini",
+        "given": "D."
+      },
+      {
+        "family": "Alba",
+        "given": "M."
+      },
+      {
+        "family": "Schally",
+        "given": "A. V."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      },
+      {
+        "family": "Parlow",
+        "given": "A. F."
+      },
+      {
+        "family": "Salvatori",
+        "given": "R."
+      }
+    ],
+    "container-title": "Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "82",
+    "page": "198-207",
+    "DOI": "10.1159/000092520",
+    "PMID": "16601359",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16601359/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R16",
+    "type": "article-journal",
+    "title": "Structural basis for activation of the growth hormone-releasing hormone receptor.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "5205",
+    "DOI": "10.1038/s41467-020-18945-0",
+    "PMID": "33060564",
+    "PMCID": "PMC7567103",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33060564/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R17",
+    "type": "article-journal",
+    "title": "Structural basis of human ghrelin receptor signaling by ghrelin and the synthetic agonist [an orally active, non-peptide ghrelin-receptor agonist].",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "Sun",
+        "given": "D."
+      },
+      {
+        "family": "Myasnikov",
+        "given": "A."
+      },
+      {
+        "family": "Damian",
+        "given": "M."
+      },
+      {
+        "family": "Baneres",
+        "given": "J. L."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "6410",
+    "DOI": "10.1038/s41467-021-26735-5",
+    "PMID": "34737341",
+    "PMCID": "PMC8568970",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34737341/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R18",
+    "type": "article-journal",
+    "title": "The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration.",
+    "author": [
+      {
+        "family": "Dominikowski",
+        "given": "A."
+      },
+      {
+        "family": "Rękoś",
+        "given": "Z."
+      },
+      {
+        "family": "Olejarz",
+        "given": "M."
+      },
+      {
+        "family": "Szczepanek-Parulska",
+        "given": "E."
+      },
+      {
+        "family": "Domin",
+        "given": "R."
+      },
+      {
+        "family": "Ruchała",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1822475",
+    "DOI": "10.3389/fendo.2026.1822475",
+    "PMID": "42395176",
+    "PMCID": "PMC13322892",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42395176/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R19",
+    "type": "article-journal",
+    "title": "Therapeutic Peptides in Aesthetic, Metabolic and Endocrine Conditions: Effects, Safety, Clinical Applications, and Future Perspectives.",
+    "author": [
+      {
+        "family": "Renke",
+        "given": "G."
+      },
+      {
+        "family": "Chinellato",
+        "given": "L."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "3890",
+    "DOI": "10.3390/ijms27093890",
+    "PMID": "42123471",
+    "PMCID": "PMC13164565",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42123471/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R20",
+    "type": "article-journal",
+    "title": "Injectable Peptide Therapy: A Primer for Orthopaedic and Sports Medicine Physicians.",
+    "author": [
+      {
+        "family": "Mayfield",
+        "given": "C. K."
+      },
+      {
+        "family": "Bolia",
+        "given": "I. K."
+      },
+      {
+        "family": "Feingold",
+        "given": "C. L."
+      },
+      {
+        "family": "Lin",
+        "given": "E. H."
+      },
+      {
+        "family": "Liu",
+        "given": "J. N."
+      },
+      {
+        "family": "Rick Hatch",
+        "given": "G. F."
+      },
+      {
+        "family": "Gamradt",
+        "given": "S. C."
+      },
+      {
+        "family": "Weber",
+        "given": "A. E."
+      }
+    ],
+    "container-title": "The American Journal of Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "223-229",
+    "DOI": "10.1177/03635465251357593",
+    "PMID": "41476424",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41476424/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R21",
+    "type": "article-journal",
+    "title": "Injectable Peptides in Sports Medicine: A Structured Narrative Review of Evidence, Safety, and Antidoping Implications.",
+    "author": [
+      {
+        "family": "Villegas Meza",
+        "given": "A. D."
+      },
+      {
+        "family": "Nocek",
+        "given": "M."
+      },
+      {
+        "family": "Mitchell",
+        "given": "B. C."
+      },
+      {
+        "family": "Lizarraga",
+        "given": "M."
+      },
+      {
+        "family": "DeFoor",
+        "given": "M. T."
+      },
+      {
+        "family": "Ruzbarsky",
+        "given": "J. J."
+      },
+      {
+        "family": "Huard",
+        "given": "J."
+      },
+      {
+        "family": "Philippon",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "JBJS Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "14",
+    "DOI": "10.2106/JBJS.RVW.26.00027",
+    "PMID": "42160466",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42160466/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R22",
+    "type": "article-journal",
+    "title": "A new era of doping? Use of peptide and peptide-analog drugs in recreational and professional sport and bodybuilding: a critical review.",
+    "author": [
+      {
+        "family": "Coutinho",
+        "given": "L. F. D."
+      },
+      {
+        "family": "de Oliveira Neves",
+        "given": "L. F."
+      },
+      {
+        "family": "Camilo",
+        "given": "R. P."
+      }
+    ],
+    "container-title": "The Journal of Sports Medicine and Physical Fitness",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "880-885",
+    "DOI": "10.23736/S0022-4707.26.17773-1",
+    "PMID": "41880199",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41880199/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R23",
+    "type": "article-journal",
+    "title": "Peptides in urology and sexual medicine: clinical effectiveness, dosing, indications, and safety: a narrative review.",
+    "author": [
+      {
+        "family": "Vasylieva",
+        "given": "V."
+      },
+      {
+        "family": "West",
+        "given": "A."
+      },
+      {
+        "family": "Karpman",
+        "given": "E."
+      }
+    ],
+    "container-title": "Sexual Medicine Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "qeag078",
+    "DOI": "10.1093/sxmrev/qeag078",
+    "PMID": "42862021",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42862021/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R24",
+    "type": "article-journal",
+    "title": "Safety and Efficacy of Approved and Unapproved Peptide Therapies for Musculoskeletal Injuries and Athletic Performance.",
+    "author": [
+      {
+        "family": "Mendias",
+        "given": "C. L."
+      },
+      {
+        "family": "Awan",
+        "given": "T. M."
+      }
+    ],
+    "container-title": "Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "1921-1935",
+    "DOI": "10.1007/s40279-026-02437-0",
+    "PMID": "41966639",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41966639/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R25",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 16137828, Tesamorelin.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16137828",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R26",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9831659, Ipamorelin.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9831659",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R27",
+    "type": "dataset",
+    "title": "P01286, Somatoliberin (Homo sapiens).",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P01286/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R28",
+    "type": "dataset",
+    "title": "PDB 7CZ5, polymer entity 3 (Somatoliberin), human growth hormone-releasing hormone receptor-Gs complex.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7CZ5",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA application overview, BLA 022505 (active ingredient tesamorelin acetate).",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022505",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R30",
+    "type": "report",
+    "title": "Highlights of prescribing information, [tesamorelin], BLA 022505, revised 3/2025: indications and usage.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA label archive",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R31",
+    "type": "report",
+    "title": "[Tesamorelin]: withdrawn application, EMEA/H/C/002427.",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency, medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/egrifta",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R32",
+    "type": "dataset",
+    "title": "Drug Product Database product information, DIN 02438712 (tesamorelin, as tesamorelin acetate): status cancelled post market.",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=92311",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R33",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R34",
+    "type": "dataset",
+    "title": "openFDA Drugs@FDA dataset query for active ingredient ipamorelin: no matching application.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:IPAMORELIN&limit=1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R35",
+    "type": "dataset",
+    "title": "Medicines output: human and veterinary medicines (JSON report), searched for tesamorelin and ipamorelin, 2 November 2026.",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R36",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for ipamorelin: no matching product.",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=ipamorelin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R37",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov record NCT01280344: phase II double-blind placebo-controlled dose-finding study of ipamorelin in patients following small or large bowel resection (completed 2014).",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT01280344",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "tesamorelin-ipamorelin-blend_R38",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "tesamorelin-ipamorelin-blend",
+      "referenceId": "R38"
+    }
+  }
+]

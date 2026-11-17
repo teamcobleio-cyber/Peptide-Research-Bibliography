@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "glow-blend_R01",
+    "type": "article-journal",
+    "title": "Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: A histopathological and biomechanical study.",
+    "author": [
+      {
+        "family": "Biçer",
+        "given": "O."
+      },
+      {
+        "family": "Adanir",
+        "given": "O."
+      },
+      {
+        "family": "Güleryüz",
+        "given": "Y."
+      },
+      {
+        "family": "Balci",
+        "given": "E. C."
+      },
+      {
+        "family": "Dinçel",
+        "given": "Y. M."
+      },
+      {
+        "family": "Yenigün",
+        "given": "M. Y."
+      },
+      {
+        "family": "Aydin",
+        "given": "C."
+      },
+      {
+        "family": "Bayrak",
+        "given": "B. Y."
+      }
+    ],
+    "container-title": "Joint Diseases and Related Surgery",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "37",
+    "page": "822-837",
+    "DOI": "10.52312/jdrs.2026.2951",
+    "PMID": "42542926",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42542926/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "glow-blend_R02",
+    "type": "article-journal",
+    "title": "Synthesis and characterization of the N-terminal acetylated 17-23 fragment of thymosin beta 4 identified in TB-500, a product suspected to possess doping potential.",
+    "author": [
+      {
+        "family": "Esposito",
+        "given": "S."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Goeman",
+        "given": "J."
+      },
+      {
+        "family": "Van der Eycken",
+        "given": "J."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "733-8",
+    "DOI": "10.1002/dta.1402",
+    "PMID": "22962027",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22962027/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "glow-blend_R03",
+    "type": "article-journal",
+    "title": "Doping control analysis of TB-500, a synthetic version of an active region of thymosin β₄, in equine urine and plasma by liquid chromatography-mass spectrometry.",
+    "author": [
+      {
+        "family": "Ho",
+        "given": "E. N."
+      },
+      {
+        "family": "Kwok",
+        "given": "W. H."
+      },
+      {
+        "family": "Lau",
+        "given": "M. Y."
+      },
+      {
+        "family": "Wong",
+        "given": "A. S."
+      },
+      {
+        "family": "Wan",
+        "given": "T. S."
+      },
+      {
+        "family": "Lam",
+        "given": "K. K."
+      },
+      {
+        "family": "Schiff",
+        "given": "P. J."
+      },
+      {
+        "family": "Stewart",
+        "given": "B. D."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "1265",
+    "page": "57-69",
+    "DOI": "10.1016/j.chroma.2012.09.043",
+    "PMID": "23084823",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23084823/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "glow-blend_R04",
+    "type": "article-journal",
+    "title": "Detection and in vitro metabolism of the confiscated peptides BPC 157 and MGF R23H.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "H. D."
+      },
+      {
+        "family": "Miller",
+        "given": "G. D."
+      },
+      {
+        "family": "Eichner",
+        "given": "D."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1490-1498",
+    "DOI": "10.1002/dta.2152",
+    "PMID": "28035768",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28035768/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "glow-blend_R05",
+    "type": "article-journal",
+    "title": "Stable Isotope Labeling-Based Nontargeted Strategy for Characterization of the In Vitro Metabolic Profile of a Novel Doping BPC-157 in Doping Control by UHPLC-HRMS.",
+    "author": [
+      {
+        "family": "Tian",
+        "given": "T."
+      },
+      {
+        "family": "Jing",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Deng",
+        "given": "X."
+      },
+      {
+        "family": "Shan",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "7345",
+    "DOI": "10.3390/molecules28217345",
+    "PMID": "37959764",
+    "PMCID": "PMC10650108",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37959764/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "glow-blend_R06",
+    "type": "article-journal",
+    "title": "Simultaneous quantification of TB-500 and its metabolites in in-vitro experiments and rats by UHPLC-Q-Exactive orbitrap MS/MS and their screening by wound healing activities in-vitro.",
+    "author": [
+      {
+        "family": "Rahaman",
+        "given": "K. A."
+      },
+      {
+        "family": "Muresan",
+        "given": "A. R."
+      },
+      {
+        "family": "Min",
+        "given": "H."
+      },
+      {
+        "family": "Son",
+        "given": "J."
+      },
+      {
+        "family": "Han",
+        "given": "H. S."
+      },
+      {
+        "family": "Kang",
+        "given": "M. J."
+      },
+      {
+        "family": "Kwon",
+        "given": "O. S."
+      }
+    ],
+    "container-title": "Journal of Chromatography B",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "1235",
+    "page": "124033",
+    "DOI": "10.1016/j.jchromb.2024.124033",
+    "PMID": "38382158",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38382158/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "glow-blend_R07",
+    "type": "article-journal",
+    "title": "X-ray and solution structures of Cu(II) GHK and Cu(II) DAHK complexes: influence on their redox properties.",
+    "author": [
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Eury",
+        "given": "H."
+      },
+      {
+        "family": "Guillot",
+        "given": "R."
+      },
+      {
+        "family": "Bijani",
+        "given": "C."
+      },
+      {
+        "family": "Sayen",
+        "given": "S."
+      },
+      {
+        "family": "Solari",
+        "given": "P. L."
+      },
+      {
+        "family": "Guillon",
+        "given": "E."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      },
+      {
+        "family": "Dorlet",
+        "given": "P."
+      }
+    ],
+    "container-title": "Chemistry - A European Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "10151-60",
+    "DOI": "10.1002/chem.201100751",
+    "PMID": "21780203",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21780203/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "glow-blend_R08",
+    "type": "article-journal",
+    "title": "N.m.r. and e.p.r. investigation of the interaction of copper(II) and glycyl-L-histidyl-L-lysine, a growth-modulating tripeptide from plasma.",
+    "author": [
+      {
+        "family": "Laussac",
+        "given": "J. P."
+      },
+      {
+        "family": "Haran",
+        "given": "R."
+      },
+      {
+        "family": "Sarkar",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "209",
+    "page": "533-9",
+    "DOI": "10.1042/bj2090533",
+    "PMID": "6303307",
+    "PMCID": "PMC1154122",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6303307/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "glow-blend_R09",
+    "type": "article-journal",
+    "title": "Thermodynamic study of Cu2+ binding to the DAHK and GHK peptides by isothermal titration calorimetry (ITC) with the weaker competitor glycine.",
+    "author": [
+      {
+        "family": "Trapaidze",
+        "given": "A."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Winterhalter",
+        "given": "M."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Biological Inorganic Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "37-47",
+    "DOI": "10.1007/s00775-011-0824-5",
+    "PMID": "21898044",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21898044/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "glow-blend_R10",
+    "type": "article-journal",
+    "title": "Copper complexes of glycyl-histidyl-lysine and two of its synthetic analogues: chemical behaviour and biological activity.",
+    "author": [
+      {
+        "family": "Conato",
+        "given": "C."
+      },
+      {
+        "family": "Gavioli",
+        "given": "R."
+      },
+      {
+        "family": "Guerrini",
+        "given": "R."
+      },
+      {
+        "family": "Kozlowski",
+        "given": "H."
+      },
+      {
+        "family": "Mlynarz",
+        "given": "P."
+      },
+      {
+        "family": "Pasti",
+        "given": "C."
+      },
+      {
+        "family": "Pulidori",
+        "given": "F."
+      },
+      {
+        "family": "Remelli",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "1526",
+    "page": "199-210",
+    "DOI": "10.1016/s0304-4165(01)00127-1",
+    "PMID": "11325542",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11325542/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "glow-blend_R11",
+    "type": "article-journal",
+    "title": "Ternary Cu(II) Complex with GHK Peptide and Cis-Urocanic Acid as a Potential Physiologically Functional Copper Chelate.",
+    "author": [
+      {
+        "family": "Bossak-Ahmad",
+        "given": "K."
+      },
+      {
+        "family": "Wiśniewska",
+        "given": "M. D."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Drew",
+        "given": "S. C."
+      },
+      {
+        "family": "Frączyk",
+        "given": "T."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "6190",
+    "DOI": "10.3390/ijms21176190",
+    "PMID": "32867146",
+    "PMCID": "PMC7503498",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32867146/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "glow-blend_R12",
+    "type": "article-journal",
+    "title": "Glycyl-l-histidyl-l-lysine prevents copper- and zinc-induced protein aggregation and central nervous system cell death in vitro.",
+    "author": [
+      {
+        "family": "Min",
+        "given": "J. H."
+      },
+      {
+        "family": "Sarlus",
+        "given": "H."
+      },
+      {
+        "family": "Harris",
+        "given": "R. A."
+      }
+    ],
+    "container-title": "Metallomics",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "mfae019",
+    "DOI": "10.1093/mtomcs/mfae019",
+    "PMID": "38599632",
+    "PMCID": "PMC11135135",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38599632/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "glow-blend_R13",
+    "type": "article-journal",
+    "title": "Characterization of copper tripeptide-loaded lipid carriers and their stability in complex cosmetic matrices.",
+    "author": [
+      {
+        "family": "Ogórek",
+        "given": "K."
+      },
+      {
+        "family": "Mierzwa",
+        "given": "M."
+      },
+      {
+        "family": "Drozd",
+        "given": "M."
+      },
+      {
+        "family": "Sobiepanek",
+        "given": "A."
+      },
+      {
+        "family": "Matczuk",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1789",
+    "page": "467540",
+    "DOI": "10.1016/j.chroma.2026.467540",
+    "PMID": "42887096",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42887096/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "glow-blend_R14",
+    "type": "article-journal",
+    "title": "Hepatoprotective effect of BPC 157, a 15-amino acid peptide, on liver lesions induced by either restraint stress or bile duct and hepatic artery ligation or CCl4 administration. A comparative study with dopamine agonists and somatostatin.",
+    "author": [
+      {
+        "family": "Sikiric",
+        "given": "P."
+      },
+      {
+        "family": "Seiwerth",
+        "given": "S."
+      },
+      {
+        "family": "Grabarevic",
+        "given": "Z."
+      },
+      {
+        "family": "Rucman",
+        "given": "R."
+      },
+      {
+        "family": "Petek",
+        "given": "M."
+      },
+      {
+        "family": "Rotkvic",
+        "given": "I."
+      },
+      {
+        "family": "Turkovic",
+        "given": "B."
+      },
+      {
+        "family": "Jagic",
+        "given": "V."
+      },
+      {
+        "family": "Mildner",
+        "given": "B."
+      },
+      {
+        "family": "Duvnjak",
+        "given": "M."
+      }
+    ],
+    "container-title": "Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "PL291-6",
+    "DOI": "10.1016/0024-3205(93)90589-u",
+    "PMID": "7901724",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7901724/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "glow-blend_R15",
+    "type": "article-journal",
+    "title": "Biological activities of thymosin beta4 defined by active sites in short peptide sequences.",
+    "author": [
+      {
+        "family": "Sosne",
+        "given": "G."
+      },
+      {
+        "family": "Qiu",
+        "given": "P."
+      },
+      {
+        "family": "Goldstein",
+        "given": "A. L."
+      },
+      {
+        "family": "Wheater",
+        "given": "M."
+      }
+    ],
+    "container-title": "FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "2144-51",
+    "DOI": "10.1096/fj.09-142307",
+    "PMID": "20179146",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20179146/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "glow-blend_R16",
+    "type": "article-journal",
+    "title": "Safety and Efficacy of Approved and Unapproved Peptide Therapies for Musculoskeletal Injuries and Athletic Performance.",
+    "author": [
+      {
+        "family": "Mendias",
+        "given": "C. L."
+      },
+      {
+        "family": "Awan",
+        "given": "T. M."
+      }
+    ],
+    "container-title": "Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "1921-1935",
+    "DOI": "10.1007/s40279-026-02437-0",
+    "PMID": "41966639",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41966639/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "glow-blend_R17",
+    "type": "article-journal",
+    "title": "Peptide Supplements and Their Therapeutic Applications in Sports Medicine.",
+    "author": [
+      {
+        "family": "Tewari",
+        "given": "K."
+      },
+      {
+        "family": "Liu",
+        "given": "T. P."
+      },
+      {
+        "family": "Im",
+        "given": "C."
+      },
+      {
+        "family": "Hamad",
+        "given": "C."
+      },
+      {
+        "family": "Petrigliano",
+        "given": "F."
+      },
+      {
+        "family": "Cheung",
+        "given": "E. C."
+      },
+      {
+        "family": "Kremen TJ",
+        "given": "J. r."
+      }
+    ],
+    "container-title": "American Journal of Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "3635465261464420",
+    "DOI": "10.1177/03635465261464420",
+    "PMID": "42578445",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42578445/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "glow-blend_R18",
+    "type": "article-journal",
+    "title": "Dangers of Injectable Peptides and Other Unregulated \"Biohacking\" Drugs.",
+    "author": [
+      {
+        "family": "Moiz",
+        "given": "A."
+      },
+      {
+        "family": "O'Keefe",
+        "given": "E. L."
+      },
+      {
+        "family": "O'Keefe",
+        "given": "J. H."
+      }
+    ],
+    "container-title": "Missouri Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "123",
+    "page": "337-343",
+    "PMID": "42757290",
+    "PMCID": "PMC13585006",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42757290/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "glow-blend_R19",
+    "type": "article-journal",
+    "title": "Multifunctionality and Possible Medical Application of the BPC 157 Peptide-Literature and Patent Review.",
+    "author": [
+      {
+        "family": "Józwiak",
+        "given": "M."
+      },
+      {
+        "family": "Bauer",
+        "given": "M."
+      },
+      {
+        "family": "Kamysz",
+        "given": "W."
+      },
+      {
+        "family": "Kleczkowska",
+        "given": "P."
+      }
+    ],
+    "container-title": "Pharmaceuticals",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "185",
+    "DOI": "10.3390/ph18020185",
+    "PMID": "40005999",
+    "PMCID": "PMC11859134",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40005999/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "glow-blend_R20",
+    "type": "article-journal",
+    "title": "Peptides in Regenerative Medicine: A Comprehensive Review of Clinical Applications in Tissue Repair and Chronic Pain Management.",
+    "author": [
+      {
+        "family": "Luansritisakul",
+        "given": "C."
+      },
+      {
+        "family": "Chiang",
+        "given": "M. C."
+      },
+      {
+        "family": "Burns",
+        "given": "S. L."
+      },
+      {
+        "family": "Fonseca",
+        "given": "A. C. G."
+      }
+    ],
+    "container-title": "Current Pain and Headache Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "109",
+    "DOI": "10.1007/s11916-026-01542-z",
+    "PMID": "42635865",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42635865/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "glow-blend_R21",
+    "type": "article-journal",
+    "title": "Therapeutic peptides in gerontology: mechanisms and applications for healthy aging.",
+    "author": [
+      {
+        "family": "Mavrych",
+        "given": "V."
+      },
+      {
+        "family": "Shypilova",
+        "given": "I."
+      },
+      {
+        "family": "Bolgova",
+        "given": "O."
+      }
+    ],
+    "container-title": "Frontiers in Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "1790247",
+    "DOI": "10.3389/fragi.2026.1790247",
+    "PMID": "42021992",
+    "PMCID": "PMC13095733",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42021992/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "glow-blend_R22",
+    "type": "article-journal",
+    "title": "Injectable Peptide Therapy: A Primer for Orthopaedic and Sports Medicine Physicians.",
+    "author": [
+      {
+        "family": "Mayfield",
+        "given": "C. K."
+      },
+      {
+        "family": "Bolia",
+        "given": "I. K."
+      },
+      {
+        "family": "Feingold",
+        "given": "C. L."
+      },
+      {
+        "family": "Lin",
+        "given": "E. H."
+      },
+      {
+        "family": "Liu",
+        "given": "J. N."
+      },
+      {
+        "family": "Rick Hatch",
+        "given": "G. F."
+      },
+      {
+        "family": "Gamradt",
+        "given": "S. C."
+      },
+      {
+        "family": "Weber",
+        "given": "A. E."
+      }
+    ],
+    "container-title": "American Journal of Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "223-229",
+    "DOI": "10.1177/03635465251357593",
+    "PMID": "41476424",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41476424/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "glow-blend_R24",
+    "type": "article-journal",
+    "title": "Intra-Articular Injection of BPC 157 for Multiple Types of Knee Pain.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "E."
+      },
+      {
+        "family": "Padgett",
+        "given": "B."
+      }
+    ],
+    "container-title": "Alternative Therapies in Health and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "8-13",
+    "PMID": "34324435",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34324435/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glow-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "glow-blend_R25",
+    "type": "dataset",
+    "title": "PubChem Compound Summary: CID 73587: glycyl-L-histidyl-L-lysine",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/73587",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "glow-blend_R26",
+    "type": "dataset",
+    "title": "PubChem Compound Summary: CID 71587328: copper tripeptide-1 (GHK-Cu), cationic depiction",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71587328",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "glow-blend_R27",
+    "type": "dataset",
+    "title": "PubChem Compound Summary: CID 10111685: neutral 1:1 Cu(II)-GHK complex",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10111685",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "glow-blend_R28",
+    "type": "dataset",
+    "title": "PubChem Compound Summary: CID 9941957: BPC-157",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9941957",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "glow-blend_R29",
+    "type": "dataset",
+    "title": "PubChem Compound Summary: CID 62707662: TB-500, Ac-Leu-Lys-Lys-Thr-Glu-Thr-Gln-OH",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/62707662",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "glow-blend_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): approved-product active ingredient search for BPC-157, thymosin, GHK or copper tripeptide, no matches",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:(%22BPC-157%22+%22BPC%22+%22thymosin%22+%22GHK%22+%22copper+tripeptide%22)",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "glow-blend_R31",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports for human and veterinary medicines (full list, JSON report), searched for the component substances",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "glow-blend_R32",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for BPC, no records",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=BPC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "glow-blend_R33",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for thymosin, no records",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=THYMOSIN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "glow-blend_R34",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for GHK, no records",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=GHK",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "glow-blend_R35",
+    "type": "report",
+    "title": "NCT07437547: BPC 157 for Acute Hamstring Muscle Strain Repair (phase 2)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT07437547",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "glow-blend_R36",
+    "type": "report",
+    "title": "NCT07487363: TB-500 (Thymosin Beta 4 17-23 Fragment) for Cardiovascular Biomarkers in Stable ASCVD (phase 1/phase 2)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT07487363",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glow-blend",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "glow-blend_R37",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026 (valid 1 January 2026); S0 Non-approved substances and S2.3 Growth factors and growth factor modulators (copy hosted by the Hellenic Amateur Athletic Association, SEGAS)",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.segas.gr/wp-content/uploads/2025/11/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glow-blend",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "glow-blend_R38",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glow-blend",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "glow-blend_R39",
+    "type": "report",
+    "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee (agenda of bulk drug substances considered for inclusion on the 503A Bulks List, with the uses evaluated)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Advisory Committee Calendar",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glow-blend",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "glow-blend_R40",
+    "type": "report",
+    "title": "FDA Briefing Document: Pharmacy Compounding Advisory Committee (PCAC) Meeting, July 23-24, 2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/193342/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glow-blend",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "glow-blend_R41",
+    "type": "document",
+    "title": "FDA Panel Backs 6 Peptides for Compounding",
+    "author": [
+      {
+        "family": "Steinzor",
+        "given": "P."
+      }
+    ],
+    "container-title": "The American Journal of Managed Care",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ajmc.com/view/fda-panel-backs-6-peptides-for-compounding",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "glow-blend",
+      "referenceId": "R41"
+    }
+  }
+]

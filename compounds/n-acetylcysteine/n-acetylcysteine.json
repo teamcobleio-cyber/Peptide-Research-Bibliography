@@ -1,0 +1,1499 @@
+[
+  {
+    "id": "n-acetylcysteine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 12035, Acetylcysteine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/12035",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:28939, N-acetyl-L-cysteine",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28939",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R03",
+    "type": "dataset",
+    "title": "Chemical component SC2, N-ACETYL-L-CYSTEINE",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/SC2",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R04",
+    "type": "dataset",
+    "title": "PDB 5NN4: Crystal structure of human lysosomal acid-alpha-glucosidase, GAA, in complex with N-acetyl-cysteine",
+    "author": [
+      {
+        "family": "Roig-Zamboni",
+        "given": "V."
+      },
+      {
+        "family": "Cobucci-Ponzano",
+        "given": "B."
+      },
+      {
+        "family": "Iacono",
+        "given": "R."
+      },
+      {
+        "family": "Ferrara",
+        "given": "M. C."
+      },
+      {
+        "family": "Germany",
+        "given": "S."
+      },
+      {
+        "family": "Bourne",
+        "given": "Y."
+      },
+      {
+        "family": "Parenti",
+        "given": "G."
+      },
+      {
+        "family": "Moracci",
+        "given": "M."
+      },
+      {
+        "family": "Sulzenbacher",
+        "given": "G."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/5NN4",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R05",
+    "type": "article-journal",
+    "title": "Structure of human lysosomal acid α-glucosidase-a guide for the treatment of Pompe disease.",
+    "author": [
+      {
+        "family": "Roig-Zamboni",
+        "given": "V."
+      },
+      {
+        "family": "Cobucci-Ponzano",
+        "given": "B."
+      },
+      {
+        "family": "Iacono",
+        "given": "R."
+      },
+      {
+        "family": "Ferrara",
+        "given": "M. C."
+      },
+      {
+        "family": "Germany",
+        "given": "S."
+      },
+      {
+        "family": "Bourne",
+        "given": "Y."
+      },
+      {
+        "family": "Parenti",
+        "given": "G."
+      },
+      {
+        "family": "Moracci",
+        "given": "M."
+      },
+      {
+        "family": "Sulzenbacher",
+        "given": "G."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "1111",
+    "DOI": "10.1038/s41467-017-01263-3",
+    "PMID": "29061980",
+    "PMCID": "PMC5653652",
+    "URL": "https://doi.org/10.1038/s41467-017-01263-3",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R06",
+    "type": "dataset",
+    "title": "PDB 2J1G: L-ficolin complexed to N-acetyl-cystein",
+    "author": [
+      {
+        "family": "Garlatti",
+        "given": "V."
+      },
+      {
+        "family": "Belloy",
+        "given": "N."
+      },
+      {
+        "family": "Martin",
+        "given": "L."
+      },
+      {
+        "family": "Lacroix",
+        "given": "M."
+      },
+      {
+        "family": "Matsushita",
+        "given": "M."
+      },
+      {
+        "family": "Endo",
+        "given": "Y."
+      },
+      {
+        "family": "Fujita",
+        "given": "T."
+      },
+      {
+        "family": "Fontecilla-Camps",
+        "given": "J. C."
+      },
+      {
+        "family": "Arlaud",
+        "given": "G. J."
+      },
+      {
+        "family": "Thielens",
+        "given": "N. M."
+      },
+      {
+        "family": "Gaboriaud",
+        "given": "C."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/2J1G",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R07",
+    "type": "article-journal",
+    "title": "Structural insights into the innate immune recognition specificities of L- and H-ficolins.",
+    "author": [
+      {
+        "family": "Garlatti",
+        "given": "V."
+      },
+      {
+        "family": "Belloy",
+        "given": "N."
+      },
+      {
+        "family": "Martin",
+        "given": "L."
+      },
+      {
+        "family": "Lacroix",
+        "given": "M."
+      },
+      {
+        "family": "Matsushita",
+        "given": "M."
+      },
+      {
+        "family": "Endo",
+        "given": "Y."
+      },
+      {
+        "family": "Fujita",
+        "given": "T."
+      },
+      {
+        "family": "Fontecilla-Camps",
+        "given": "J. C."
+      },
+      {
+        "family": "Arlaud",
+        "given": "G. J."
+      },
+      {
+        "family": "Thielens",
+        "given": "N. M."
+      },
+      {
+        "family": "Gaboriaud",
+        "given": "C."
+      }
+    ],
+    "container-title": "The EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "623-633",
+    "DOI": "10.1038/sj.emboj.7601500",
+    "PMID": "17215869",
+    "PMCID": "PMC1783469",
+    "URL": "https://doi.org/10.1038/sj.emboj.7601500",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R08",
+    "type": "article-journal",
+    "title": "Pharmacological enhancement of α-glucosidase by the allosteric chaperone N-acetylcysteine.",
+    "author": [
+      {
+        "family": "Porto",
+        "given": "C."
+      },
+      {
+        "family": "Ferrara",
+        "given": "M. C."
+      },
+      {
+        "family": "Meli",
+        "given": "M."
+      },
+      {
+        "family": "Acampora",
+        "given": "E."
+      },
+      {
+        "family": "Avolio",
+        "given": "V."
+      },
+      {
+        "family": "Rosa",
+        "given": "M."
+      },
+      {
+        "family": "Cobucci-Ponzano",
+        "given": "B."
+      },
+      {
+        "family": "Colombo",
+        "given": "G."
+      },
+      {
+        "family": "Moracci",
+        "given": "M."
+      },
+      {
+        "family": "Andria",
+        "given": "G."
+      },
+      {
+        "family": "Parenti",
+        "given": "G."
+      }
+    ],
+    "container-title": "Molecular Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "2201-2211",
+    "DOI": "10.1038/mt.2012.152",
+    "PMID": "22990675",
+    "PMCID": "PMC3519985",
+    "URL": "https://doi.org/10.1038/mt.2012.152",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R09",
+    "type": "article-journal",
+    "title": "The antioxidant action of N-acetylcysteine: its reaction with hydrogen peroxide, hydroxyl radical, superoxide, and hypochlorous acid.",
+    "author": [
+      {
+        "family": "Aruoma",
+        "given": "O. I."
+      },
+      {
+        "family": "Halliwell",
+        "given": "B."
+      },
+      {
+        "family": "Hoey",
+        "given": "B. M."
+      },
+      {
+        "family": "Butler",
+        "given": "J."
+      }
+    ],
+    "container-title": "Free Radical Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "593-597",
+    "DOI": "10.1016/0891-5849(89)90066-x",
+    "PMID": "2546864",
+    "URL": "https://doi.org/10.1016/0891-5849(89)90066-x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R10",
+    "type": "article-journal",
+    "title": "Reactivity of biologically important thiol compounds with superoxide and hydrogen peroxide.",
+    "author": [
+      {
+        "family": "Winterbourn",
+        "given": "C. C."
+      },
+      {
+        "family": "Metodiewa",
+        "given": "D."
+      }
+    ],
+    "container-title": "Free Radical Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "322-328",
+    "DOI": "10.1016/s0891-5849(99)00051-9",
+    "PMID": "10468205",
+    "URL": "https://doi.org/10.1016/s0891-5849(99)00051-9",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R11",
+    "type": "article-journal",
+    "title": "N-Acetyl Cysteine Functions as a Fast-Acting Antioxidant by Triggering Intracellular H(2)S and Sulfane Sulfur Production.",
+    "author": [
+      {
+        "family": "Ezeriņa",
+        "given": "D."
+      },
+      {
+        "family": "Takano",
+        "given": "Y."
+      },
+      {
+        "family": "Hanaoka",
+        "given": "K."
+      },
+      {
+        "family": "Urano",
+        "given": "Y."
+      },
+      {
+        "family": "Dick",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "Cell Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "447-459.e4",
+    "DOI": "10.1016/j.chembiol.2018.01.011",
+    "PMID": "29429900",
+    "PMCID": "PMC6455997",
+    "URL": "https://doi.org/10.1016/j.chembiol.2018.01.011",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R12",
+    "type": "article-journal",
+    "title": "The mechanism of action of N-acetylcysteine (NAC): The emerging role of H(2)S and sulfane sulfur species.",
+    "author": [
+      {
+        "family": "Pedre",
+        "given": "B."
+      },
+      {
+        "family": "Barayeu",
+        "given": "U."
+      },
+      {
+        "family": "Ezeriņa",
+        "given": "D."
+      },
+      {
+        "family": "Dick",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "Pharmacology & Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "228",
+    "page": "107916",
+    "DOI": "10.1016/j.pharmthera.2021.107916",
+    "PMID": "34171332",
+    "URL": "https://doi.org/10.1016/j.pharmthera.2021.107916",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R13",
+    "type": "article-journal",
+    "title": "N-Acetylcysteine as an antioxidant and disulphide breaking agent: the reasons why.",
+    "author": [
+      {
+        "family": "Aldini",
+        "given": "G."
+      },
+      {
+        "family": "Altomare",
+        "given": "A."
+      },
+      {
+        "family": "Baron",
+        "given": "G."
+      },
+      {
+        "family": "Vistoli",
+        "given": "G."
+      },
+      {
+        "family": "Carini",
+        "given": "M."
+      },
+      {
+        "family": "Borsani",
+        "given": "L."
+      },
+      {
+        "family": "Sergio",
+        "given": "F."
+      }
+    ],
+    "container-title": "Free Radical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "52",
+    "page": "751-762",
+    "DOI": "10.1080/10715762.2018.1468564",
+    "PMID": "29742938",
+    "URL": "https://doi.org/10.1080/10715762.2018.1468564",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R14",
+    "type": "article-journal",
+    "title": "The chemistry and biological activities of N-acetylcysteine.",
+    "author": [
+      {
+        "family": "Samuni",
+        "given": "Y."
+      },
+      {
+        "family": "Goldstein",
+        "given": "S."
+      },
+      {
+        "family": "Dean",
+        "given": "O. M."
+      },
+      {
+        "family": "Berk",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "1830",
+    "page": "4117-4129",
+    "DOI": "10.1016/j.bbagen.2013.04.016",
+    "PMID": "23618697",
+    "URL": "https://doi.org/10.1016/j.bbagen.2013.04.016",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R15",
+    "type": "article-journal",
+    "title": "Acylase I-catalyzed deacetylation of N-acetyl-L-cysteine and S-alkyl-N-acetyl-L-cysteines.",
+    "author": [
+      {
+        "family": "Uttamsingh",
+        "given": "V."
+      },
+      {
+        "family": "Keller",
+        "given": "D. A."
+      },
+      {
+        "family": "Anders",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Chemical Research in Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "800-809",
+    "DOI": "10.1021/tx980018b",
+    "PMID": "9671543",
+    "URL": "https://doi.org/10.1021/tx980018b",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R16",
+    "type": "article-journal",
+    "title": "Metabolism of N-acetyl-L-cysteine. Some structural requirements for the deacetylation and consequences for the oral bioavailability.",
+    "author": [
+      {
+        "family": "Sjödin",
+        "given": "K."
+      },
+      {
+        "family": "Nilsson",
+        "given": "E."
+      },
+      {
+        "family": "Hallberg",
+        "given": "A."
+      },
+      {
+        "family": "Tunek",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "3981-3985",
+    "DOI": "10.1016/0006-2952(89)90677-1",
+    "PMID": "2597179",
+    "URL": "https://doi.org/10.1016/0006-2952(89)90677-1",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R17",
+    "type": "article-journal",
+    "title": "Molecular identification of NAT8 as the enzyme that acetylates cysteine S-conjugates to mercapturic acids.",
+    "author": [
+      {
+        "family": "Veiga-da-Cunha",
+        "given": "M."
+      },
+      {
+        "family": "Tyteca",
+        "given": "D."
+      },
+      {
+        "family": "Stroobant",
+        "given": "V."
+      },
+      {
+        "family": "Courtoy",
+        "given": "P. J."
+      },
+      {
+        "family": "Opperdoes",
+        "given": "F. R."
+      },
+      {
+        "family": "Van Schaftingen",
+        "given": "E."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "18888-18898",
+    "DOI": "10.1074/jbc.M110.110924",
+    "PMID": "20392701",
+    "PMCID": "PMC2881811",
+    "URL": "https://doi.org/10.1074/jbc.M110.110924",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R18",
+    "type": "article-journal",
+    "title": "Mechanism of action of N-acetylcysteine in the protection against the hepatotoxicity of acetaminophen in rats in vivo.",
+    "author": [
+      {
+        "family": "Lauterburg",
+        "given": "B. H."
+      },
+      {
+        "family": "Corcoran",
+        "given": "G. B."
+      },
+      {
+        "family": "Mitchell",
+        "given": "J. R."
+      }
+    ],
+    "container-title": "The Journal of Clinical Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "980-991",
+    "DOI": "10.1172/jci110853",
+    "PMID": "6833497",
+    "PMCID": "PMC436956",
+    "URL": "https://doi.org/10.1172/jci110853",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R19",
+    "type": "article-journal",
+    "title": "The mercapturic acid pathway.",
+    "author": [
+      {
+        "family": "Hanna",
+        "given": "P. E."
+      },
+      {
+        "family": "Anders",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Critical Reviews in Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "49",
+    "page": "819-929",
+    "DOI": "10.1080/10408444.2019.1692191",
+    "PMID": "31944156",
+    "URL": "https://doi.org/10.1080/10408444.2019.1692191",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R20",
+    "type": "article-journal",
+    "title": "L-ficolin is a pattern recognition molecule specific for acetyl groups.",
+    "author": [
+      {
+        "family": "Krarup",
+        "given": "A."
+      },
+      {
+        "family": "Thiel",
+        "given": "S."
+      },
+      {
+        "family": "Hansen",
+        "given": "A."
+      },
+      {
+        "family": "Fujita",
+        "given": "T."
+      },
+      {
+        "family": "Jensenius",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "47513-47519",
+    "DOI": "10.1074/jbc.M407161200",
+    "PMID": "15331601",
+    "URL": "https://doi.org/10.1074/jbc.M407161200",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R21",
+    "type": "article-journal",
+    "title": "An Improved Inhaled Mucolytic to Treat Airway Muco-obstructive Diseases.",
+    "author": [
+      {
+        "family": "Ehre",
+        "given": "C."
+      },
+      {
+        "family": "Rushton",
+        "given": "Z. L."
+      },
+      {
+        "family": "Wang",
+        "given": "B."
+      },
+      {
+        "family": "Hothem",
+        "given": "L. N."
+      },
+      {
+        "family": "Morrison",
+        "given": "C. B."
+      },
+      {
+        "family": "Fontana",
+        "given": "N. C."
+      },
+      {
+        "family": "Markovetz",
+        "given": "M. R."
+      },
+      {
+        "family": "Delion",
+        "given": "M. F."
+      },
+      {
+        "family": "Kato",
+        "given": "T."
+      },
+      {
+        "family": "Villalon",
+        "given": "D."
+      },
+      {
+        "family": "Thelin",
+        "given": "W. R."
+      },
+      {
+        "family": "Esther CR",
+        "given": "J. r."
+      },
+      {
+        "family": "Hill",
+        "given": "D. B."
+      },
+      {
+        "family": "Grubb",
+        "given": "B. R."
+      },
+      {
+        "family": "Livraghi-Butrico",
+        "given": "A."
+      },
+      {
+        "family": "Donaldson",
+        "given": "S. H."
+      },
+      {
+        "family": "Boucher",
+        "given": "R. C."
+      }
+    ],
+    "container-title": "American Journal of Respiratory and Critical Care Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "199",
+    "page": "171-180",
+    "DOI": "10.1164/rccm.201802-0245OC",
+    "PMID": "30212240",
+    "PMCID": "PMC6353008",
+    "URL": "https://doi.org/10.1164/rccm.201802-0245OC",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R22",
+    "type": "article-journal",
+    "title": "ROS inhibitor N-acetyl-L-cysteine antagonizes the activity of proteasome inhibitors.",
+    "author": [
+      {
+        "family": "Halasi",
+        "given": "M."
+      },
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "Chavan",
+        "given": "T. S."
+      },
+      {
+        "family": "Gaponenko",
+        "given": "V."
+      },
+      {
+        "family": "Hay",
+        "given": "N."
+      },
+      {
+        "family": "Gartel",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "454",
+    "page": "201-208",
+    "DOI": "10.1042/BJ20130282",
+    "PMID": "23772801",
+    "PMCID": "PMC4322432",
+    "URL": "https://doi.org/10.1042/BJ20130282",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R23",
+    "type": "article-journal",
+    "title": "N-acetylcysteine amide, a novel cell-permeating thiol, restores cellular glutathione and protects human red blood cells from oxidative stress.",
+    "author": [
+      {
+        "family": "Grinberg",
+        "given": "L."
+      },
+      {
+        "family": "Fibach",
+        "given": "E."
+      },
+      {
+        "family": "Amer",
+        "given": "J."
+      },
+      {
+        "family": "Atlas",
+        "given": "D."
+      }
+    ],
+    "container-title": "Free Radical Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "136-145",
+    "DOI": "10.1016/j.freeradbiomed.2004.09.025",
+    "PMID": "15589382",
+    "URL": "https://doi.org/10.1016/j.freeradbiomed.2004.09.025",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R24",
+    "type": "article-journal",
+    "title": "Pharmacokinetics and bioavailability of reduced and oxidized N-acetylcysteine.",
+    "author": [
+      {
+        "family": "Olsson",
+        "given": "B."
+      },
+      {
+        "family": "Johansson",
+        "given": "M."
+      },
+      {
+        "family": "Gabrielsson",
+        "given": "J."
+      },
+      {
+        "family": "Bolme",
+        "given": "P."
+      }
+    ],
+    "container-title": "European Journal of Clinical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "77-82",
+    "DOI": "10.1007/BF01061422",
+    "PMID": "3360052",
+    "URL": "https://doi.org/10.1007/BF01061422",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R25",
+    "type": "article-journal",
+    "title": "Existing and potential therapeutic uses for N-acetylcysteine: the need for conversion to intracellular glutathione for antioxidant benefits.",
+    "author": [
+      {
+        "family": "Rushworth",
+        "given": "G. F."
+      },
+      {
+        "family": "Megson",
+        "given": "I. L."
+      }
+    ],
+    "container-title": "Pharmacology & Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "141",
+    "page": "150-159",
+    "DOI": "10.1016/j.pharmthera.2013.09.006",
+    "PMID": "24080471",
+    "URL": "https://doi.org/10.1016/j.pharmthera.2013.09.006",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R26",
+    "type": "report",
+    "title": "Indications and Usage section of the prescribing information indexed in openFDA for application NDA021539 (acetylcysteine)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA021539%22&limit=1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R27",
+    "type": "report",
+    "title": "Indications and Usage section of the prescribing information indexed in openFDA for application ANDA074037 (acetylcysteine)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22ANDA074037%22&limit=1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R28",
+    "type": "dataset",
+    "title": "Drug Product Database product information, drug code 66965 (acetylcysteine; current status Marketed; class Human)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=66965",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R29",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: applications whose active ingredient or generic name is \"acetylcysteine\" (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22acetylcysteine%22+openfda.generic_name:%22acetylcysteine%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R31",
+    "type": "report",
+    "title": "Acetylcysteine, monograph 01/2008:0967 corrected 6.0 (European Pharmacopoeia 6.0)",
+    "author": [
+      {
+        "literal": "European Directorate for the Quality of Medicines and HealthCare"
+      }
+    ],
+    "container-title": "European Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/EP6/data/acetylcysteine.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R32",
+    "type": "dataset",
+    "title": "PubChem experimental-properties record for CID 12035, N-acetyl-L-cysteine (handbook values compiled from the Merck Index, the CRC Handbook of Chemistry and Physics, Remington's Pharmaceutical Sciences, Ullmann's Encyclopedia of Industrial Chemistry and Serjeant and Dempsey's Ionisation Constants of Organic Acids in Aqueous Solution)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/12035/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R33",
+    "type": "dataset",
+    "title": "ATC/DDD Index entries for acetylcysteine: R05CB01, V03AB23 and S01XA08 (queried November 2026)",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "ATC/DDD Index",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=R05CB01&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R34",
+    "type": "article-journal",
+    "title": "Pharmacokinetics of N-acetylcysteine in man.",
+    "author": [
+      {
+        "family": "Borgström",
+        "given": "L."
+      },
+      {
+        "family": "Kågedal",
+        "given": "B."
+      },
+      {
+        "family": "Paulsen",
+        "given": "O."
+      }
+    ],
+    "container-title": "European Journal of Clinical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "217-222",
+    "DOI": "10.1007/BF00606662",
+    "PMID": "3803419",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3803419/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R35",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "n-acetylcysteine_R36",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "n-acetylcysteine",
+      "referenceId": "R36"
+    }
+  }
+]

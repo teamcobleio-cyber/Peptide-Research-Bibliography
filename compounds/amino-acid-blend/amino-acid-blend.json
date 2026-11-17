@@ -1,0 +1,945 @@
+[
+  {
+    "id": "amino-acid-blend_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 66250, L-Arginine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/66250",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 76654, L-Ornithine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/76654",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 69568, L-Lysine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/69568",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 57349413, L-Carnitine L-tartrate",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/57349413",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R05",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6995101, N,N'-Diacetyl-L-cystine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6995101",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R06",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 7405, L-Pyroglutamic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/7405",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R07",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 1123, Taurine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1123",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R08",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CIDs 6322 (L-arginine), 6262 (L-ornithine), 9750 (L-citrulline), 5962 (L-lysine), 5961 (L-glutamine), 145742 (L-proline), 10917 (levocarnitine) and 12035 (acetylcysteine)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6322",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R09",
+    "type": "report",
+    "title": "Drug enforcement reports for compounded amino acid blend injections (recall numbers D-995-2013, D-0308-2017, D-0321-2017, D-0341-2017, D-0444-2019, D-0116-2022, D-0949-2022, D-1204-2022, D-0039-2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement database",
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:ornithine",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R10",
+    "type": "report",
+    "title": "Drug enforcement report D-0674-2016: Citrulline (L) bulk powder, label mix-up",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement database",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:citrulline+AND+recalling_firm:medisca",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R11",
+    "type": "article-journal",
+    "title": "Factors affecting the stability of L-glutamine in solution.",
+    "author": [
+      {
+        "family": "Khan",
+        "given": "K."
+      },
+      {
+        "family": "Elia",
+        "given": "M."
+      }
+    ],
+    "container-title": "Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "186-192",
+    "DOI": "10.1016/0261-5614(91)90037-d",
+    "PMID": "16839917",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16839917/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R12",
+    "type": "article-journal",
+    "title": "The stability of L-glutamine in total parenteral nutrition solutions.",
+    "author": [
+      {
+        "family": "Khan",
+        "given": "K."
+      },
+      {
+        "family": "Hardy",
+        "given": "G."
+      },
+      {
+        "family": "McElroy",
+        "given": "B."
+      },
+      {
+        "family": "Elia",
+        "given": "M."
+      }
+    ],
+    "container-title": "Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "193-198",
+    "DOI": "10.1016/0261-5614(91)90038-e",
+    "PMID": "16839918",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16839918/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R13",
+    "type": "article-journal",
+    "title": "L-glutamine supplementation in home total parenteral nutrition patients: stability, safety, and effects on intestinal absorption.",
+    "author": [
+      {
+        "family": "Hornsby-Lewis",
+        "given": "L."
+      },
+      {
+        "family": "Shike",
+        "given": "M."
+      },
+      {
+        "family": "Brown",
+        "given": "P."
+      },
+      {
+        "family": "Klang",
+        "given": "M."
+      },
+      {
+        "family": "Pearlstone",
+        "given": "D."
+      },
+      {
+        "family": "Brennan",
+        "given": "M. F."
+      }
+    ],
+    "container-title": "JPEN Journal of Parenteral and Enteral Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "268-273",
+    "DOI": "10.1177/0148607194018003268",
+    "PMID": "8065004",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8065004/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R14",
+    "type": "article-journal",
+    "title": "Degradation kinetics of L-glutamine in aqueous solution.",
+    "author": [
+      {
+        "family": "Arii",
+        "given": "K."
+      },
+      {
+        "family": "Kobayashi",
+        "given": "H."
+      },
+      {
+        "family": "Kai",
+        "given": "T."
+      },
+      {
+        "family": "Kokuba",
+        "given": "Y."
+      }
+    ],
+    "container-title": "European Journal of Pharmaceutical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "75-78",
+    "DOI": "10.1016/s0928-0987(99)00047-0",
+    "PMID": "10493999",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10493999/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R15",
+    "type": "article-journal",
+    "title": "Quantitative high-performance liquid chromatography-tandem mass spectrometry impurity profiling methods for the analysis of parenteral infusion solutions for amino acid supplementation containing L-alanyl-L-glutamine.",
+    "author": [
+      {
+        "family": "Schiesel",
+        "given": "S."
+      },
+      {
+        "family": "Lämmerhofer",
+        "given": "M."
+      },
+      {
+        "family": "Leitner",
+        "given": "A."
+      },
+      {
+        "family": "Lindner",
+        "given": "W."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "1259",
+    "page": "111-120",
+    "DOI": "10.1016/j.chroma.2012.01.020",
+    "PMID": "22305362",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22305362/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R16",
+    "type": "article-journal",
+    "title": "Comprehensive impurity profiling of nutritional infusion solutions by multidimensional off-line reversed-phase liquid chromatography × hydrophilic interaction chromatography-ion trap mass-spectrometry and charged aerosol detection with universal calibration.",
+    "author": [
+      {
+        "family": "Schiesel",
+        "given": "S."
+      },
+      {
+        "family": "Lämmerhofer",
+        "given": "M."
+      },
+      {
+        "family": "Lindner",
+        "given": "W."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "1259",
+    "page": "100-110",
+    "DOI": "10.1016/j.chroma.2012.01.009",
+    "PMID": "22284534",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22284534/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R17",
+    "type": "article-journal",
+    "title": "Stability of N-Acetylcysteine (NAC) in Standardized Pediatric Parenteral Nutrition and Evaluation of N,N-Diacetylcystine (DAC) Formation.",
+    "author": [
+      {
+        "family": "Sommer",
+        "given": "I."
+      },
+      {
+        "family": "Schwebel",
+        "given": "H."
+      },
+      {
+        "family": "Adamo",
+        "given": "V."
+      },
+      {
+        "family": "Bonnabry",
+        "given": "P."
+      },
+      {
+        "family": "Bouchoud",
+        "given": "L."
+      },
+      {
+        "family": "Sadeghipour",
+        "given": "F."
+      }
+    ],
+    "container-title": "Nutrients",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1849",
+    "DOI": "10.3390/nu12061849",
+    "PMID": "32575864",
+    "PMCID": "PMC7353375",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32575864/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "amino-acid-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R18",
+    "type": "article-journal",
+    "title": "Stability Study of Parenteral N-Acetylcysteine, and Chemical Inhibition of Its Dimerization.",
+    "author": [
+      {
+        "family": "Primas",
+        "given": "N."
+      },
+      {
+        "family": "Lano",
+        "given": "G."
+      },
+      {
+        "family": "Brun",
+        "given": "D."
+      },
+      {
+        "family": "Curti",
+        "given": "C."
+      },
+      {
+        "family": "Sallée",
+        "given": "M."
+      },
+      {
+        "family": "Sampol-Manos",
+        "given": "E."
+      },
+      {
+        "family": "Lamy",
+        "given": "E."
+      },
+      {
+        "family": "Bornet",
+        "given": "C."
+      },
+      {
+        "family": "Burtey",
+        "given": "S."
+      },
+      {
+        "family": "Vanelle",
+        "given": "P."
+      }
+    ],
+    "container-title": "Pharmaceuticals (Basel)",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "72",
+    "DOI": "10.3390/ph16010072",
+    "PMID": "36678569",
+    "PMCID": "PMC9860916",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36678569/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "amino-acid-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R19",
+    "type": "article-journal",
+    "title": "Stability of N-Acetylcysteine 60 mg/mL in Extemporaneously Compounded Injectable Solutions.",
+    "author": [
+      {
+        "family": "Friciu",
+        "given": "M. M."
+      },
+      {
+        "family": "Monfort",
+        "given": "A."
+      },
+      {
+        "family": "Dubé",
+        "given": "P. A."
+      },
+      {
+        "family": "Leclair",
+        "given": "G."
+      }
+    ],
+    "container-title": "Canadian Journal of Hospital Pharmacy",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "74",
+    "page": "344-349",
+    "DOI": "10.4212/cjhp.v74i4.3082",
+    "PMID": "34602622",
+    "PMCID": "PMC8463017",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34602622/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R20",
+    "type": "article-journal",
+    "title": "Do carnitine and extra trace elements change stability of paediatric parenteral nutrition admixtures?",
+    "author": [
+      {
+        "family": "Forchielli",
+        "given": "M. L."
+      },
+      {
+        "family": "Bonoli",
+        "given": "A."
+      },
+      {
+        "family": "Stancari",
+        "given": "A."
+      },
+      {
+        "family": "Bruno",
+        "given": "L. L."
+      },
+      {
+        "family": "Piro",
+        "given": "F."
+      },
+      {
+        "family": "Piazza",
+        "given": "G."
+      },
+      {
+        "family": "Albertini",
+        "given": "C."
+      },
+      {
+        "family": "Pession",
+        "given": "A."
+      },
+      {
+        "family": "Puggioli",
+        "given": "C."
+      },
+      {
+        "family": "Bersani",
+        "given": "G."
+      }
+    ],
+    "container-title": "Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "2369-2374",
+    "DOI": "10.1016/j.clnu.2018.10.016",
+    "PMID": "30442387",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30442387/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R21",
+    "type": "article-journal",
+    "title": "Chemical decomposition of glutamine in cell culture media: effect of media type, pH, and serum concentration.",
+    "author": [
+      {
+        "family": "Ozturk",
+        "given": "S. S."
+      },
+      {
+        "family": "Palsson",
+        "given": "B. O."
+      }
+    ],
+    "container-title": "Biotechnology Progress",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "121-128",
+    "DOI": "10.1021/bp00002a005",
+    "PMID": "1366484",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1366484/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R22",
+    "type": "article-journal",
+    "title": "The concentrations of glutamine and ammonia in commercially available cell culture media.",
+    "author": [
+      {
+        "family": "Heeneman",
+        "given": "S."
+      },
+      {
+        "family": "Deutz",
+        "given": "N. E."
+      },
+      {
+        "family": "Buurman",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "Journal of Immunological Methods",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "166",
+    "page": "85-91",
+    "DOI": "10.1016/0022-1759(93)90331-z",
+    "PMID": "8228290",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8228290/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R23",
+    "type": "article-journal",
+    "title": "New developments in glutamine delivery.",
+    "author": [
+      {
+        "family": "Fürst",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "131",
+    "page": "2562S-2568S",
+    "DOI": "10.1093/jn/131.9.2562S",
+    "PMID": "11533314",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11533314/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "amino-acid-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R24",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R25",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R26",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "amino-acid-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R27",
+    "type": "document",
+    "title": "Bi-Amino Injection (L-arginine hydrochloride and L-citrulline, 100/100 mg/mL)",
+    "author": [
+      {
+        "literal": "Empower Pharmacy"
+      }
+    ],
+    "container-title": "Empower Pharmacy product monograph",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.empowerpharmacy.com/compounding-pharmacy/bi-amino-injection",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "amino-acid-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R28",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "amino-acid-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "amino-acid-blend_R29",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "amino-acid-blend",
+      "referenceId": "R29"
+    }
+  }
+]

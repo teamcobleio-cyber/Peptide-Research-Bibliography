@@ -1,0 +1,1664 @@
+[
+  {
+    "id": "niacin_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 938, Nicotinic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/938",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "niacin_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:15940, nicotinic acid",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15940",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "niacin_R03",
+    "type": "dataset",
+    "title": "Chemical component NIO (nicotinic acid)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/NIO",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "niacin_R04",
+    "type": "dataset",
+    "title": "Cryo-EM structure of human HCAR2-Gi complex with niacin (PDB 8IJA)",
+    "author": [
+      {
+        "family": "Pan",
+        "given": "X."
+      },
+      {
+        "family": "Ye",
+        "given": "F."
+      },
+      {
+        "family": "Ning",
+        "given": "P."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb8IJA/pdb",
+    "URL": "https://www.rcsb.org/structure/8IJA",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "niacin_R05",
+    "type": "dataset",
+    "title": "UniProtKB Q8TDS4, Hydroxycarboxylic acid receptor 2 (HCAR2)",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.uniprot.org/uniprotkb/Q8TDS4",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "niacin_R06",
+    "type": "dataset",
+    "title": "Crystallography Open Database entry 8000566, nicotinic acid (C6H5NO2)",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Xie",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Crystallography Open Database",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.crystallography.net/cod/8000566.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "niacin_R07",
+    "type": "article-journal",
+    "title": "Structural insights into ligand recognition and selectivity of the human hydroxycarboxylic acid receptor HCAR2.",
+    "author": [
+      {
+        "family": "Pan",
+        "given": "X."
+      },
+      {
+        "family": "Ye",
+        "given": "F."
+      },
+      {
+        "family": "Ning",
+        "given": "P."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "B."
+      }
+    ],
+    "container-title": "Cell Discov",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "118",
+    "DOI": "10.1038/s41421-023-00610-7",
+    "PMID": "38012147",
+    "PMCID": "PMC10682194",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38012147/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "niacin_R08",
+    "type": "article-journal",
+    "title": "Structural basis for ligand recognition and signaling of hydroxy-carboxylic acid receptor 2.",
+    "author": [
+      {
+        "family": "Park",
+        "given": "J. H."
+      },
+      {
+        "family": "Kawakami",
+        "given": "K."
+      },
+      {
+        "family": "Ishimoto",
+        "given": "N."
+      },
+      {
+        "family": "Ikuta",
+        "given": "T."
+      },
+      {
+        "family": "Ohki",
+        "given": "M."
+      },
+      {
+        "family": "Ekimoto",
+        "given": "T."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "7150",
+    "DOI": "10.1038/s41467-023-42764-8",
+    "PMID": "37932263",
+    "PMCID": "PMC10628104",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37932263/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "niacin_R09",
+    "type": "article-journal",
+    "title": "Molecular recognition of niacin and lipid-lowering drugs by the human hydroxycarboxylic acid receptor 2.",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "S."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Shen",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "D."
+      }
+    ],
+    "container-title": "Cell Rep",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "113406",
+    "DOI": "10.1016/j.celrep.2023.113406",
+    "PMID": "37952153",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37952153/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "niacin_R10",
+    "type": "article-journal",
+    "title": "Structure-guided engineering of biased-agonism in the human niacin receptor via single amino acid substitution.",
+    "author": [
+      {
+        "family": "Yadav",
+        "given": "M. K."
+      },
+      {
+        "family": "Sarma",
+        "given": "P."
+      },
+      {
+        "family": "Maharana",
+        "given": "J."
+      },
+      {
+        "family": "Ganguly",
+        "given": "M."
+      },
+      {
+        "family": "Mishra",
+        "given": "S."
+      },
+      {
+        "family": "Zaidi",
+        "given": "N."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "1939",
+    "DOI": "10.1038/s41467-024-46239-2",
+    "PMID": "38431681",
+    "PMCID": "PMC10908815",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38431681/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "niacin_R11",
+    "type": "article-journal",
+    "title": "Biased allosteric activation of ketone body receptor HCAR2 suppresses inflammation.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "C."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Cheng",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "B."
+      },
+      {
+        "family": "Tian",
+        "given": "X."
+      }
+    ],
+    "container-title": "Mol Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "3171-3187.e7",
+    "DOI": "10.1016/j.molcel.2023.07.030",
+    "PMID": "37597514",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37597514/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "niacin_R12",
+    "type": "article-journal",
+    "title": "Structural basis for ligand recognition of the human hydroxycarboxylic acid receptor HCAR3.",
+    "author": [
+      {
+        "family": "Ye",
+        "given": "F."
+      },
+      {
+        "family": "Pan",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Xiang",
+        "given": "X."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "B."
+      }
+    ],
+    "container-title": "Cell Rep",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "114895",
+    "DOI": "10.1016/j.celrep.2024.114895",
+    "PMID": "39427321",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39427321/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "niacin_R13",
+    "type": "article-journal",
+    "title": "Molecular identification of high and low affinity receptors for nicotinic acid.",
+    "author": [
+      {
+        "family": "Wise",
+        "given": "A."
+      },
+      {
+        "family": "Foord",
+        "given": "S. M."
+      },
+      {
+        "family": "Fraser",
+        "given": "N. J."
+      },
+      {
+        "family": "Barnes",
+        "given": "A. A."
+      },
+      {
+        "family": "Elshourbagy",
+        "given": "N."
+      },
+      {
+        "family": "Eilert",
+        "given": "M."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "9869-74",
+    "DOI": "10.1074/jbc.M210695200",
+    "PMID": "12522134",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12522134/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "niacin_R14",
+    "type": "article-journal",
+    "title": "PUMA-G and HM74 are receptors for nicotinic acid and mediate its anti-lipolytic effect.",
+    "author": [
+      {
+        "family": "Tunaru",
+        "given": "S."
+      },
+      {
+        "family": "Kero",
+        "given": "J."
+      },
+      {
+        "family": "Schaub",
+        "given": "A."
+      },
+      {
+        "family": "Wufka",
+        "given": "C."
+      },
+      {
+        "family": "Blaukat",
+        "given": "A."
+      },
+      {
+        "family": "Pfeffer",
+        "given": "K."
+      }
+    ],
+    "container-title": "Nat Med",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "352-5",
+    "DOI": "10.1038/nm824",
+    "PMID": "12563315",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12563315/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "niacin_R15",
+    "type": "article-journal",
+    "title": "Molecular identification of nicotinic acid receptor.",
+    "author": [
+      {
+        "family": "Soga",
+        "given": "T."
+      },
+      {
+        "family": "Kamohara",
+        "given": "M."
+      },
+      {
+        "family": "Takasaki",
+        "given": "J."
+      },
+      {
+        "family": "Matsumoto",
+        "given": "S."
+      },
+      {
+        "family": "Saito",
+        "given": "T."
+      },
+      {
+        "family": "Ohishi",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biochem Biophys Res Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "303",
+    "page": "364-9",
+    "DOI": "10.1016/s0006-291x(03)00342-5",
+    "PMID": "12646212",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12646212/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "niacin_R16",
+    "type": "article-journal",
+    "title": "Characterization of a G protein-coupled receptor for nicotinic acid.",
+    "author": [
+      {
+        "family": "Lorenzen",
+        "given": "A."
+      },
+      {
+        "family": "Stannek",
+        "given": "C."
+      },
+      {
+        "family": "Lang",
+        "given": "H."
+      },
+      {
+        "family": "Andrianov",
+        "given": "V."
+      },
+      {
+        "family": "Kalvinsh",
+        "given": "I."
+      },
+      {
+        "family": "Schwabe",
+        "given": "U."
+      }
+    ],
+    "container-title": "Mol Pharmacol",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "349-57",
+    "DOI": "10.1124/mol.59.2.349",
+    "PMID": "11160872",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11160872/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "niacin_R17",
+    "type": "article-journal",
+    "title": "Characterization of determinants of ligand binding to the nicotinic acid receptor GPR109A (HM74A/PUMA-G).",
+    "author": [
+      {
+        "family": "Tunaru",
+        "given": "S."
+      },
+      {
+        "family": "Lättig",
+        "given": "J."
+      },
+      {
+        "family": "Kero",
+        "given": "J."
+      },
+      {
+        "family": "Krause",
+        "given": "G."
+      },
+      {
+        "family": "Offermanns",
+        "given": "S."
+      }
+    ],
+    "container-title": "Mol Pharmacol",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "1271-80",
+    "DOI": "10.1124/mol.105.015750",
+    "PMID": "16099840",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16099840/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "niacin_R18",
+    "type": "article-journal",
+    "title": "(D)-beta-Hydroxybutyrate inhibits adipocyte lipolysis via the nicotinic acid receptor PUMA-G.",
+    "author": [
+      {
+        "family": "Taggart",
+        "given": "A. K."
+      },
+      {
+        "family": "Kero",
+        "given": "J."
+      },
+      {
+        "family": "Gan",
+        "given": "X."
+      },
+      {
+        "family": "Cai",
+        "given": "T. Q."
+      },
+      {
+        "family": "Cheng",
+        "given": "K."
+      },
+      {
+        "family": "Ippolito",
+        "given": "M."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "26649-52",
+    "DOI": "10.1074/jbc.C500213200",
+    "PMID": "15929991",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15929991/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "niacin_R19",
+    "type": "article-journal",
+    "title": "GPR109A (PUMA-G/HM74A) mediates nicotinic acid-induced flushing.",
+    "author": [
+      {
+        "family": "Benyó",
+        "given": "Z."
+      },
+      {
+        "family": "Gille",
+        "given": "A."
+      },
+      {
+        "family": "Kero",
+        "given": "J."
+      },
+      {
+        "family": "Csiky",
+        "given": "M."
+      },
+      {
+        "family": "Suchánková",
+        "given": "M. C."
+      },
+      {
+        "family": "Nüsing",
+        "given": "R. M."
+      }
+    ],
+    "container-title": "J Clin Invest",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "115",
+    "page": "3634-40",
+    "DOI": "10.1172/JCI23626",
+    "PMID": "16322797",
+    "PMCID": "PMC1297235",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16322797/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "niacin_R20",
+    "type": "article-journal",
+    "title": "Nicotinic acid-induced flushing is mediated by activation of epidermal langerhans cells.",
+    "author": [
+      {
+        "family": "Benyó",
+        "given": "Z."
+      },
+      {
+        "family": "Gille",
+        "given": "A."
+      },
+      {
+        "family": "Bennett",
+        "given": "C. L."
+      },
+      {
+        "family": "Clausen",
+        "given": "B. E."
+      },
+      {
+        "family": "Offermanns",
+        "given": "S."
+      }
+    ],
+    "container-title": "Mol Pharmacol",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "1844-9",
+    "DOI": "10.1124/mol.106.030833",
+    "PMID": "17008386",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17008386/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "niacin_R21",
+    "type": "article-journal",
+    "title": "beta-Arrestin1 mediates nicotinic acid-induced flushing, but not its antilipolytic effect, in mice.",
+    "author": [
+      {
+        "family": "Walters",
+        "given": "R. W."
+      },
+      {
+        "family": "Shukla",
+        "given": "A. K."
+      },
+      {
+        "family": "Kovacs",
+        "given": "J. J."
+      },
+      {
+        "family": "Violin",
+        "given": "J. D."
+      },
+      {
+        "family": "DeWire",
+        "given": "S. M."
+      },
+      {
+        "family": "Lam",
+        "given": "C. M."
+      }
+    ],
+    "container-title": "J Clin Invest",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "119",
+    "page": "1312-21",
+    "DOI": "10.1172/JCI36806",
+    "PMID": "19349687",
+    "PMCID": "PMC2673863",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19349687/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "niacin_R22",
+    "type": "article-journal",
+    "title": "Elevation of cellular NAD levels by nicotinic acid and involvement of nicotinic acid phosphoribosyltransferase in human cells.",
+    "author": [
+      {
+        "family": "Hara",
+        "given": "N."
+      },
+      {
+        "family": "Yamada",
+        "given": "K."
+      },
+      {
+        "family": "Shibata",
+        "given": "T."
+      },
+      {
+        "family": "Osago",
+        "given": "H."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "T."
+      },
+      {
+        "family": "Tsuchiya",
+        "given": "M."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "282",
+    "page": "24574-82",
+    "DOI": "10.1074/jbc.M610357200",
+    "PMID": "17604275",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17604275/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "niacin_R23",
+    "type": "article-journal",
+    "title": "Crystal structure of human nicotinic acid phosphoribosyltransferase.",
+    "author": [
+      {
+        "family": "Marletta",
+        "given": "A. S."
+      },
+      {
+        "family": "Massarotti",
+        "given": "A."
+      },
+      {
+        "family": "Orsomando",
+        "given": "G."
+      },
+      {
+        "family": "Magni",
+        "given": "G."
+      },
+      {
+        "family": "Rizzi",
+        "given": "M."
+      },
+      {
+        "family": "Garavaglia",
+        "given": "S."
+      }
+    ],
+    "container-title": "FEBS Open Bio",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "419-28",
+    "DOI": "10.1016/j.fob.2015.05.002",
+    "PMID": "26042198",
+    "PMCID": "PMC4442680",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26042198/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "niacin_R24",
+    "type": "article-journal",
+    "title": "Energy coupling in Salmonella typhimurium nicotinic acid phosphoribosyltransferase: identification of His-219 as site of phosphorylation.",
+    "author": [
+      {
+        "family": "Gross",
+        "given": "J."
+      },
+      {
+        "family": "Rajavel",
+        "given": "M."
+      },
+      {
+        "family": "Segura",
+        "given": "E."
+      },
+      {
+        "family": "Grubmeyer",
+        "given": "C."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "3917-24",
+    "DOI": "10.1021/bi9517906",
+    "PMID": "8672422",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8672422/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "niacin_R25",
+    "type": "article-journal",
+    "title": "Structural and kinetic isotope effect studies of nicotinamidase (Pnc1) from Saccharomyces cerevisiae.",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "B. C."
+      },
+      {
+        "family": "Anderson",
+        "given": "M. A."
+      },
+      {
+        "family": "Hoadley",
+        "given": "K. A."
+      },
+      {
+        "family": "Keck",
+        "given": "J. L."
+      },
+      {
+        "family": "Cleland",
+        "given": "W. W."
+      },
+      {
+        "family": "Denu",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "51",
+    "page": "243-56",
+    "DOI": "10.1021/bi2015508",
+    "PMID": "22229411",
+    "PMCID": "PMC3257521",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22229411/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "niacin_R26",
+    "type": "article-journal",
+    "title": "Aromatic D-amino acids act as chemoattractant factors for human leukocytes through a G protein-coupled receptor, GPR109B.",
+    "author": [
+      {
+        "family": "Irukayama-Tomobe",
+        "given": "Y."
+      },
+      {
+        "family": "Tanaka",
+        "given": "H."
+      },
+      {
+        "family": "Yokomizo",
+        "given": "T."
+      },
+      {
+        "family": "Hashidate-Yoshida",
+        "given": "T."
+      },
+      {
+        "family": "Yanagisawa",
+        "given": "M."
+      },
+      {
+        "family": "Sakurai",
+        "given": "T."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "106",
+    "page": "3930-4",
+    "DOI": "10.1073/pnas.0811844106",
+    "PMID": "19237584",
+    "PMCID": "PMC2656182",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19237584/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "niacin_R27",
+    "type": "article-journal",
+    "title": "Neutrophil apoptosis mediated by nicotinic acid receptors (GPR109A).",
+    "author": [
+      {
+        "family": "Kostylina",
+        "given": "G."
+      },
+      {
+        "family": "Simon",
+        "given": "D."
+      },
+      {
+        "family": "Fey",
+        "given": "M. F."
+      },
+      {
+        "family": "Yousefi",
+        "given": "S."
+      },
+      {
+        "family": "Simon",
+        "given": "H. U."
+      }
+    ],
+    "container-title": "Cell Death Differ",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "134-42",
+    "DOI": "10.1038/sj.cdd.4402238",
+    "PMID": "17932499",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17932499/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "niacin_R28",
+    "type": "report",
+    "title": "openFDA drug label record for niacin extended-release tablets, application ANDA209236: Indications and Usage, including Limitations of Use",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22ANDA209236%22&limit=1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "niacin_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: generic-name search for niacin (eight prescription applications)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22niacin%22&limit=50",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "niacin_R30",
+    "type": "report",
+    "title": "21 CFR 184.1530, Niacin (direct food substances affirmed as generally recognized as safe)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184/subpart-B/section-184.1530",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "niacin_R31",
+    "type": "report",
+    "title": "Tredaptive (laropiprant / nicotinic acid): withdrawn medicine page, European public assessment report",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/tredaptive",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "niacin_R32",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for nicotinic acid",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nicotinic%20acid",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "niacin_R33",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "niacin_R34",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 938, Nicotinic acid: Experimental Properties, UV Spectra and GHS Classification sections",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/938/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "niacin_R35",
+    "type": "report",
+    "title": "European Medicines Agency confirms recommendation to suspend Tredaptive, Pelzont and Trevaclyn (news, 18 January 2013)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/news/european-medicines-agency-confirms-recommendation-suspend-tredaptive-pelzont-trevaclyn",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "niacin_R36",
+    "type": "dataset",
+    "title": "ATC/DDD Index 2026: groups C10AD (nicotinic acid and derivatives) and C04AC (nicotinic acid and derivatives, peripheral vasodilators)",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=C10AD&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "niacin_R37",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "niacin_R38",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, with the withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "niacin_R39",
+    "type": "article-journal",
+    "title": "Quantitative Analysis of NAD Synthesis-Breakdown Fluxes.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "L."
+      },
+      {
+        "family": "Su",
+        "given": "X."
+      },
+      {
+        "literal": "Quinn WJ 3rd"
+      },
+      {
+        "family": "Hui",
+        "given": "S."
+      },
+      {
+        "family": "Krukenberg",
+        "given": "K."
+      },
+      {
+        "family": "Frederick",
+        "given": "D. W."
+      }
+    ],
+    "container-title": "Cell Metab",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "1067-1080.e5",
+    "DOI": "10.1016/j.cmet.2018.03.018",
+    "PMID": "29685734",
+    "PMCID": "PMC5932087",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29685734/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "niacin_R40",
+    "type": "article-journal",
+    "title": "Kynurenine Pathway of Tryptophan Metabolism: Regulatory and Functional Aspects.",
+    "author": [
+      {
+        "family": "Badawy",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Int J Tryptophan Res",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "1178646917691938",
+    "DOI": "10.1177/1178646917691938",
+    "PMID": "28469468",
+    "PMCID": "PMC5398323",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28469468/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "niacin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "niacin_R41",
+    "type": "dataset",
+    "title": "KEGG pathway map00760, Nicotinate and nicotinamide metabolism, with modules M00912 (NAD biosynthesis, tryptophan to quinolinate to NAD) and M00115",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "Kyoto Encyclopedia of Genes and Genomes",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.kegg.jp/get/map00760",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "niacin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "niacin_R42",
+    "type": "report",
+    "title": "The Japanese Pharmacopoeia, Eighteenth Edition: Official Monographs, Nicotinic Acid (pp. 1418-1419)",
+    "author": [
+      {
+        "literal": "Ministry of Health, Labour and Welfare, Japan"
+      }
+    ],
+    "container-title": "Japanese Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18th edition",
+    "page": "1418-1419",
+    "URL": "https://jpdb.nihs.go.jp/kyokuhou/files/000904449.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "niacin",
+      "referenceId": "R42"
+    }
+  }
+]

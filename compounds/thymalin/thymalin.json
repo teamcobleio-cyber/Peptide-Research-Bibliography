@@ -1,0 +1,1769 @@
+[
+  {
+    "id": "thymalin_R01",
+    "type": "article-journal",
+    "title": "Identification of short peptides: optimization of target therapeutic properties of the thymus medicine",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Zhurkovich",
+        "given": "I. K."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Kovrov",
+        "given": "N. G."
+      }
+    ],
+    "container-title": "Molekulyarnaya Meditsina (Molecular Medicine)",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "32-37",
+    "DOI": "10.29296/24999490-2021-03-05",
+    "URL": "https://khavinson.info/assets/files/russ/2021-khavinson_zhurkovich.pdf",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "thymalin_R02",
+    "type": "article-journal",
+    "title": "The Use of Thymalin for Immunocorrection and Molecular Aspects of Biological Activity",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Ivko",
+        "given": "O. M."
+      }
+    ],
+    "container-title": "Biology Bulletin Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "377-382",
+    "DOI": "10.1134/S2079086421040046",
+    "PMCID": "PMC8365293",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8365293/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "thymalin_R03",
+    "type": "article-journal",
+    "title": "Natural and synthetic thymic peptides as therapeutics for immune dysfunction.",
+    "author": [
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "International Journal of Immunopharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "501-505",
+    "DOI": "10.1016/s0192-0561(97)00058-1",
+    "PMID": "9637345",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9637345/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "thymalin_R04",
+    "type": "article-journal",
+    "title": "[Isolation, purification and identification of an immunomodulating polypeptide from human and calf thymus].",
+    "author": [
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Biokhimiia",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "1652-1659",
+    "PMID": "7295826",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7295826/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "thymalin_R05",
+    "type": "article-journal",
+    "title": "[Low-molecular homogeneous thymus fraction stimulating immunogenesis].",
+    "author": [
+      {
+        "family": "Belokrylov",
+        "given": "G. A."
+      },
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Sofronov",
+        "given": "B. N."
+      }
+    ],
+    "container-title": "Biulleten' Eksperimental'noi Biologii i Meditsiny",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "56-58",
+    "PMID": "560891",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/560891/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "thymalin_R06",
+    "type": "article-journal",
+    "title": "Immunomodulatory synthetic dipeptide L-Glu-L-Trp slows down aging and inhibits spontaneous carcinogenesis in rats.",
+    "author": [
+      {
+        "family": "Anisimov",
+        "given": "V. N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Biogerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "1",
+    "page": "55-59",
+    "DOI": "10.1023/a:1010042008969",
+    "PMID": "11707921",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11707921/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "thymalin_R07",
+    "type": "article-journal",
+    "title": "The Influence of KE and EW Dipeptides in the Composition of the Thymalin Drug on Gene Expression and Protein Synthesis Involved in the Pathogenesis of COVID-19.",
+    "author": [
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M."
+      },
+      {
+        "family": "Vladimirova",
+        "given": "E."
+      },
+      {
+        "family": "Sukhareva",
+        "given": "M."
+      },
+      {
+        "family": "Ilina",
+        "given": "A."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "13377",
+    "DOI": "10.3390/ijms241713377",
+    "PMID": "37686182",
+    "PMCID": "PMC10488166",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37686182/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "thymalin_R08",
+    "type": "article-journal",
+    "title": "Peptides Regulating Proliferative Activity and Inflammatory Pathways in the Monocyte/Macrophage THP-1 Cell Line.",
+    "author": [
+      {
+        "family": "Avolio",
+        "given": "F."
+      },
+      {
+        "family": "Martinotti",
+        "given": "S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Esposito",
+        "given": "J. E."
+      },
+      {
+        "family": "Giambuzzi",
+        "given": "G."
+      },
+      {
+        "family": "Marino",
+        "given": "A."
+      },
+      {
+        "family": "Mironova",
+        "given": "E."
+      },
+      {
+        "family": "Pulcini",
+        "given": "R."
+      },
+      {
+        "family": "Robuffo",
+        "given": "I."
+      },
+      {
+        "family": "Bologna",
+        "given": "G."
+      },
+      {
+        "family": "Simeone",
+        "given": "P."
+      },
+      {
+        "family": "Lanuti",
+        "given": "P."
+      },
+      {
+        "family": "Guarnieri",
+        "given": "S."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Procopio",
+        "given": "A. D."
+      },
+      {
+        "family": "Toniato",
+        "given": "E."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "3607",
+    "DOI": "10.3390/ijms23073607",
+    "PMID": "35408963",
+    "PMCID": "PMC8999041",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35408963/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "thymalin_R09",
+    "type": "article-journal",
+    "title": "Thymalin: Activation of Differentiation of Human Hematopoietic Stem Cells.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kvetnoy",
+        "given": "I. M."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Drobintseva",
+        "given": "A. O."
+      },
+      {
+        "family": "Kvetnaia",
+        "given": "T. V."
+      },
+      {
+        "family": "Ivko",
+        "given": "O. M."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "170",
+    "page": "118-122",
+    "DOI": "10.1007/s10517-020-05016-z",
+    "PMID": "33237528",
+    "PMCID": "PMC7686446",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33237528/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "thymalin_R10",
+    "type": "article-journal",
+    "title": "Contemporary Views on the Nature and Clinical Application of Thymus Preparations.",
+    "author": [
+      {
+        "family": "Arion",
+        "given": "V. Y."
+      },
+      {
+        "family": "Zimina",
+        "given": "I. V."
+      },
+      {
+        "family": "Lopuchin",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "Russian Journal of Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "157-166",
+    "PMID": "12687070",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12687070/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "thymalin_R11",
+    "type": "article-journal",
+    "title": "Peptides of pineal gland and thymus prolong human life.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Neuro Endocrinology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "233-240",
+    "PMID": "14523363",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14523363/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "thymalin_R12",
+    "type": "article-journal",
+    "title": "[Immunoenzyme method of determining thymus polypeptide factor].",
+    "author": [
+      {
+        "family": "Moskvicheva",
+        "given": "I. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Zhurnal Mikrobiologii, Epidemiologii i Immunobiologii",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "page": "49-51",
+    "PMID": "3318242",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3318242/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "thymalin_R13",
+    "type": "article-journal",
+    "title": "Age-related changes of thymalin content in human epidermis.",
+    "author": [
+      {
+        "family": "Khlystova",
+        "given": "Z. S."
+      },
+      {
+        "family": "Kalinina",
+        "given": "I. I."
+      },
+      {
+        "family": "Shmeleva",
+        "given": "S. P."
+      },
+      {
+        "family": "Ryabchikov",
+        "given": "O. P."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "133",
+    "page": "620-622",
+    "DOI": "10.1023/a:1020214816056",
+    "PMID": "12447484",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12447484/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "thymalin_R14",
+    "type": "article-journal",
+    "title": "[Effect of thymus polypeptide fractions on the development of rat thymus and spleen in organ culture].",
+    "author": [
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Penniiaĭnen",
+        "given": "V. A."
+      },
+      {
+        "family": "Grigor'ev",
+        "given": "E. I."
+      }
+    ],
+    "container-title": "Tsitologiia",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "889-894",
+    "PMID": "10591126",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10591126/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "thymalin_R15",
+    "type": "article-journal",
+    "title": "[Effect of cytomedins on development of organotypic culture of various tissues from the internal organs of rats].",
+    "author": [
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Davydenko",
+        "given": "V. V."
+      },
+      {
+        "family": "Dorovskiĭ",
+        "given": "A. A."
+      },
+      {
+        "family": "Verbovaia",
+        "given": "T. A."
+      },
+      {
+        "family": "Penniiaĭnen",
+        "given": "V. A."
+      }
+    ],
+    "container-title": "Tsitologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "1144-1147",
+    "PMID": "11213728",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11213728/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "thymalin_R16",
+    "type": "article-journal",
+    "title": "[POLYPEPTIDES INFLUENCE ON TISSUE CELL CULTURES REGENERATION OF VARIOUS AGE RATS].",
+    "author": [
+      {
+        "family": "Ryzhak",
+        "given": "A. P."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Khalimov",
+        "given": "R. I."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Zhekalov",
+        "given": "A. N."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "97-103",
+    "PMID": "26390619",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26390619/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "thymalin_R17",
+    "type": "article-journal",
+    "title": "Immuno-, phagocytosis-modulating, and antitoxic properties of amino acids and peptide preparations.",
+    "author": [
+      {
+        "family": "Belokrylov",
+        "given": "G. A."
+      },
+      {
+        "family": "Derevnina",
+        "given": "O. Y."
+      },
+      {
+        "family": "Molchanova",
+        "given": "I. V."
+      },
+      {
+        "family": "Sorochinskaya",
+        "given": "E. I."
+      }
+    ],
+    "container-title": "Drug Development and Industrial Pharmacy",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "115-127",
+    "DOI": "10.3109/03639049809085596",
+    "PMID": "15605441",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15605441/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "thymalin_R18",
+    "type": "article-journal",
+    "title": "[Comparative study of immunomodulatory activity of peptides, tinrostim and thymalin].",
+    "author": [
+      {
+        "family": "Kuznetsova",
+        "given": "T. A."
+      },
+      {
+        "family": "Besednova",
+        "given": "N. N."
+      },
+      {
+        "family": "Zaporozhets",
+        "given": "T. S."
+      },
+      {
+        "family": "Smolina",
+        "given": "T. P."
+      },
+      {
+        "family": "Kazha",
+        "given": "A. K."
+      },
+      {
+        "family": "Ivanushko",
+        "given": "L. A."
+      }
+    ],
+    "container-title": "Antibiotiki i Khimioterapiia",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "8-12",
+    "PMID": "24734422",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24734422/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "thymalin_R19",
+    "type": "article-journal",
+    "title": "[Effect of substances of a polypeptide nature isolated from the thymus and cerebral cortex on the primary immune response of mice to thymus-dependent and thymus-independent antigen].",
+    "author": [
+      {
+        "family": "Belokrylov",
+        "given": "G. A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Zhurnal Mikrobiologii, Epidemiologii i Immunobiologii",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "page": "97-100",
+    "PMID": "7191185",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7191185/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "thymalin_R20",
+    "type": "article-journal",
+    "title": "[Effect of thymagen, thymalin and vilosen on the cAMP and cGMP levels and phosphodiesterase activity in spleen lymphocytes during sensitization and anaphylactic shock].",
+    "author": [
+      {
+        "family": "Demidov",
+        "given": "S. V."
+      },
+      {
+        "family": "Kostromin",
+        "given": "A. N."
+      },
+      {
+        "family": "Kuĭbeda",
+        "given": "V. V."
+      },
+      {
+        "family": "Chernaia",
+        "given": "I. V."
+      },
+      {
+        "family": "Borovok",
+        "given": "M. I."
+      }
+    ],
+    "container-title": "Ukrainskii Biokhimicheskii Zhurnal",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "63",
+    "page": "104-106",
+    "PMID": "1659006",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1659006/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "thymalin_R21",
+    "type": "article-journal",
+    "title": "[Effect of thymic polypeptide factor on the cyclic nucleotide system of immunocompetent cells].",
+    "author": [
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Kozhemiakin",
+        "given": "A. L."
+      },
+      {
+        "family": "Kozhemiakin",
+        "given": "L. A."
+      }
+    ],
+    "container-title": "Voprosy Meditsinskoi Khimii",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "114-118",
+    "PMID": "6981253",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6981253/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "thymalin_R22",
+    "type": "article-journal",
+    "title": "Effect of Thymalin on the Tumor and Thymus under Conditions of Activation Therapy In Vivo.",
+    "author": [
+      {
+        "family": "Zhukova",
+        "given": "G. V."
+      },
+      {
+        "family": "Schikhlyarova",
+        "given": "A. I."
+      },
+      {
+        "family": "Barteneva",
+        "given": "T. A."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "A. N."
+      },
+      {
+        "family": "Zakharyuta",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "165",
+    "page": "80-83",
+    "DOI": "10.1007/s10517-018-4104-z",
+    "PMID": "29797130",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29797130/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "thymalin_R23",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Gene Expression: A Systematic Review.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Ilina",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7053",
+    "DOI": "10.3390/molecules26227053",
+    "PMID": "34834147",
+    "PMCID": "PMC8619776",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34834147/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "thymalin_R24",
+    "type": "article-journal",
+    "title": "The First Reciprocal Activities of Chiral Peptide Pharmaceuticals: Thymogen and Thymodepressin, as Examples.",
+    "author": [
+      {
+        "family": "Deigin",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Vinogradova",
+        "given": "J."
+      },
+      {
+        "family": "Vinogradov",
+        "given": "D."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V."
+      },
+      {
+        "family": "Medvedev",
+        "given": "D."
+      },
+      {
+        "family": "Krasichkov",
+        "given": "A."
+      },
+      {
+        "family": "Volpina",
+        "given": "O."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "5042",
+    "DOI": "10.3390/ijms25095042",
+    "PMID": "38732260",
+    "PMCID": "PMC11084461",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38732260/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "thymalin_R25",
+    "type": "article-journal",
+    "title": "Effects of short peptides on thymocyte blast transformation and signal transduction along the sphingomyelin pathway.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Rybakina",
+        "given": "E. G."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Pivanovich",
+        "given": "I. Y."
+      },
+      {
+        "family": "Shanin",
+        "given": "S. N."
+      },
+      {
+        "family": "Korneva",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "133",
+    "page": "497-499",
+    "DOI": "10.1023/a:1019830308824",
+    "PMID": "12420072",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12420072/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "thymalin_R26",
+    "type": "article-journal",
+    "title": "[Tissue-specific action of peptides in tissue culture of rats of various ages].",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Grigor'ev",
+        "given": "E. I."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "95-100",
+    "PMID": "12096446",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12096446/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "thymalin_R27",
+    "type": "article-journal",
+    "title": "Structural study of circulating thymic factor: a peptide isolated from pig serum. I. Isolation and purification.",
+    "author": [
+      {
+        "family": "Dardenne",
+        "given": "M."
+      },
+      {
+        "family": "Pleau",
+        "given": "J. M."
+      },
+      {
+        "family": "Man",
+        "given": "N. K."
+      },
+      {
+        "family": "Bach",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "252",
+    "page": "8040-8044",
+    "PMID": "303241",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/303241/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "thymalin_R28",
+    "type": "article-journal",
+    "title": "Structural study of circulating thymic factor: a peptide isolated from pig serum. II. Amino acid sequence.",
+    "author": [
+      {
+        "family": "Pleau",
+        "given": "J. M."
+      },
+      {
+        "family": "Dardenne",
+        "given": "M."
+      },
+      {
+        "family": "Blouquit",
+        "given": "Y."
+      },
+      {
+        "family": "Bach",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "252",
+    "page": "8045-8047",
+    "PMID": "914862",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/914862/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "thymalin_R29",
+    "type": "article-journal",
+    "title": "Contribution of zinc and other metals to the biological activity of the serum thymic factor.",
+    "author": [
+      {
+        "family": "Dardenne",
+        "given": "M."
+      },
+      {
+        "family": "Pleau",
+        "given": "J. M."
+      },
+      {
+        "family": "Nabarra",
+        "given": "B."
+      },
+      {
+        "family": "Lefrancier",
+        "given": "P."
+      },
+      {
+        "family": "Derrien",
+        "given": "M."
+      },
+      {
+        "family": "Choay",
+        "given": "J."
+      },
+      {
+        "family": "Bach",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "79",
+    "page": "5370-5373",
+    "DOI": "10.1073/pnas.79.17.5370",
+    "PMID": "6957870",
+    "PMCID": "PMC346898",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6957870/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "thymalin_R30",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 3085284, Nonathymulin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/3085284",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "thymalin_R31",
+    "type": "dataset",
+    "title": "PubChem Substance records for Thymalin (SID 135339424, ChemIDplus; SID 472219468, EPA DSSTox DTXSID501052972)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information; U.S. Environmental Protection Agency"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/substance/135339424",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "thymalin_R32",
+    "type": "dataset",
+    "title": "thymalin, MeSH Supplementary Concept Record C032805",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "Medical Subject Headings",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "URL": "https://id.nlm.nih.gov/mesh/C032805.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "thymalin_R33",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 100094, Thymogen (synonyms include Oglufanide [INN])",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/100094",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "thymalin_R34",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 7010502, Lysylglutamic acid (Lys-Glu)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/7010502",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "thymalin_R35",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for thymalin (no matches)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:thymalin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "thymalin_R36",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "thymalin_R37",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for thymalin (no records)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=thymalin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "thymalin_R38",
+    "type": "dataset",
+    "title": "Timalin: registration certificate LP-No(005867)-(RG-RU), status current, holder Samson-Med, state registration 2024-06-21, active substance thymus extract",
+    "author": [
+      {
+        "literal": "RLS (Register of Medicinal Products of Russia)"
+      }
+    ],
+    "container-title": "RLS Encyclopedia of Medicines",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rlsnet.ru/regdoc/timalin-lp-005867-rg-ru-91710",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "thymalin_R39",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "thymalin_R40",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for \"thymalin\" and for \"timalin\"",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=thymalin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "thymalin_R41",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks, content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "thymalin_R42",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 16130571 (thymalfasin, thymosin alpha-1) and CID 451417 (thymopentin)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16130571",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymalin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "thymalin_R43",
+    "type": "article-journal",
+    "title": "Results and Prospects of Using Activator of Hematopoietic Stem Cell Differentiation in Complex Therapy for Patients with COVID-19.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Kuznik",
+        "given": "B. I."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S. V."
+      },
+      {
+        "family": "Volchkov",
+        "given": "V. A."
+      },
+      {
+        "family": "Rukavishnikova",
+        "given": "S. A."
+      },
+      {
+        "family": "Titova",
+        "given": "O. N."
+      },
+      {
+        "family": "Akhmedov",
+        "given": "T. A."
+      },
+      {
+        "family": "Trofimov",
+        "given": "A. V."
+      },
+      {
+        "family": "Potemkin",
+        "given": "V. V."
+      },
+      {
+        "family": "Magen",
+        "given": "E."
+      }
+    ],
+    "container-title": "Stem cell reviews and reports",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "285-290",
+    "DOI": "10.1007/s12015-020-10087-6",
+    "PMID": "33575961",
+    "PMCID": "PMC7877506",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33575961/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "thymalin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "thymalin_R44",
+    "type": "article-journal",
+    "title": "[Peptide bioregulators: the new class of geroprotectors. Message 2. Clinical studies results].",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Kuznik",
+        "given": "B. I."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "20-37",
+    "PMID": "24003726",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24003726/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymalin",
+      "referenceId": "R44"
+    }
+  }
+]

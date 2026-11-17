@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 119, gamma-Aminobutyric acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/119",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 896, Melatonin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/896",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6322, L-Arginine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6322",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 5961, L-Glutamine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5961",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R05",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 66250, L-Arginine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/66250",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R06",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 7405, L-Pyroglutamic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/7405",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R07",
+    "type": "article-journal",
+    "title": "Stability of melatonin in aqueous solution.",
+    "author": [
+      {
+        "family": "Cavallo",
+        "given": "A."
+      },
+      {
+        "family": "Hassan",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Pineal Research",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "90-92",
+    "DOI": "10.1111/j.1600-079x.1995.tb00145.x",
+    "PMID": "7629696",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7629696/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R08",
+    "type": "article-journal",
+    "title": "The effect of variations in pH and temperature on stability of melatonin in aqueous solution.",
+    "author": [
+      {
+        "family": "Daya",
+        "given": "S."
+      },
+      {
+        "family": "Walker",
+        "given": "R. B."
+      },
+      {
+        "family": "Glass",
+        "given": "B. D."
+      },
+      {
+        "family": "Anoopkumar-Dukie",
+        "given": "S."
+      }
+    ],
+    "container-title": "Journal of Pineal Research",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "155-158",
+    "DOI": "10.1034/j.1600-079x.2001.310209.x",
+    "PMID": "11555171",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11555171/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R09",
+    "type": "article-journal",
+    "title": "Influence of pH, temperature, and light on the stability of melatonin in aqueous solutions and fruit juices.",
+    "author": [
+      {
+        "family": "Pranil",
+        "given": "T."
+      },
+      {
+        "family": "Moongngarm",
+        "given": "A."
+      },
+      {
+        "family": "Loypimai",
+        "given": "P."
+      }
+    ],
+    "container-title": "Heliyon",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "e03648",
+    "DOI": "10.1016/j.heliyon.2020.e03648",
+    "PMID": "32258489",
+    "PMCID": "PMC7109460",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7109460/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R10",
+    "type": "article-journal",
+    "title": "High melatonin solubility in aqueous medium.",
+    "author": [
+      {
+        "family": "Shida",
+        "given": "C. S."
+      },
+      {
+        "family": "Castrucci",
+        "given": "A. M."
+      },
+      {
+        "family": "Lamy-Freund",
+        "given": "M. T."
+      }
+    ],
+    "container-title": "Journal of Pineal Research",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "198-201",
+    "DOI": "10.1111/j.1600-079x.1994.tb00102.x",
+    "PMID": "7807375",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7807375/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R11",
+    "type": "article-journal",
+    "title": "Solubility and stability of melatonin in propylene glycol and 2-hydroxypropyl-beta-cyclodextrin vehicles.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "B. J."
+      },
+      {
+        "family": "Choi",
+        "given": "H. G."
+      },
+      {
+        "family": "Kim",
+        "given": "C. K."
+      },
+      {
+        "family": "Parrott",
+        "given": "K. A."
+      },
+      {
+        "family": "Ayres",
+        "given": "J. W."
+      },
+      {
+        "family": "Sack",
+        "given": "R. L."
+      }
+    ],
+    "container-title": "Archives of Pharmacal Research",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "560-565",
+    "DOI": "10.1007/BF02975212",
+    "PMID": "18982260",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18982260/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R12",
+    "type": "article-journal",
+    "title": "Stability of melatonin in an extemporaneously compounded sublingual solution and hard gelatin capsule.",
+    "author": [
+      {
+        "family": "Haywood",
+        "given": "A."
+      },
+      {
+        "family": "Burrell",
+        "given": "A."
+      },
+      {
+        "family": "van Breda",
+        "given": "K."
+      },
+      {
+        "family": "George",
+        "given": "R."
+      },
+      {
+        "family": "Testa",
+        "given": "C."
+      },
+      {
+        "family": "Norris",
+        "given": "R."
+      }
+    ],
+    "container-title": "International Journal of Pharmaceutical Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "170-174",
+    "PMID": "23970011",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23970011/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R13",
+    "type": "article-journal",
+    "title": "Degradation kinetics of L-glutamine in aqueous solution.",
+    "author": [
+      {
+        "family": "Arii",
+        "given": "K."
+      },
+      {
+        "family": "Kobayashi",
+        "given": "H."
+      },
+      {
+        "family": "Kai",
+        "given": "T."
+      },
+      {
+        "family": "Kokuba",
+        "given": "Y."
+      }
+    ],
+    "container-title": "European Journal of Pharmaceutical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "75-78",
+    "DOI": "10.1016/s0928-0987(99)00047-0",
+    "PMID": "10493999",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10493999/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R14",
+    "type": "article-journal",
+    "title": "The stability of L-glutamine in total parenteral nutrition solutions.",
+    "author": [
+      {
+        "family": "Khan",
+        "given": "K."
+      },
+      {
+        "family": "Hardy",
+        "given": "G."
+      },
+      {
+        "family": "McElroy",
+        "given": "B."
+      },
+      {
+        "family": "Elia",
+        "given": "M."
+      }
+    ],
+    "container-title": "Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "193-198",
+    "DOI": "10.1016/0261-5614(91)90038-e",
+    "PMID": "16839918",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16839918/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R15",
+    "type": "article-journal",
+    "title": "Massive glutamine cyclization to pyroglutamic acid in human serum discovered using NMR spectroscopy.",
+    "author": [
+      {
+        "family": "Nagana Gowda",
+        "given": "G. A."
+      },
+      {
+        "family": "Gowda",
+        "given": "Y. N."
+      },
+      {
+        "family": "Raftery",
+        "given": "D."
+      }
+    ],
+    "container-title": "Analytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "3800-3805",
+    "DOI": "10.1021/ac504435b",
+    "PMID": "25746059",
+    "PMCID": "PMC4479397",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25746059/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R16",
+    "type": "article-journal",
+    "title": "Melatonin Natural Health Products and Supplements: Presence of Serotonin and Significant Variability of Melatonin Content.",
+    "author": [
+      {
+        "family": "Erland",
+        "given": "L. A."
+      },
+      {
+        "family": "Saxena",
+        "given": "P. K."
+      }
+    ],
+    "container-title": "Journal of Clinical Sleep Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "275-281",
+    "DOI": "10.5664/jcsm.6462",
+    "PMID": "27855744",
+    "PMCID": "PMC5263083",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27855744/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R17",
+    "type": "article-journal",
+    "title": "Melatonin potentiates the GABA(A) receptor-mediated current in cultured chick spinal cord neurons.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "F. S."
+      },
+      {
+        "family": "Yang",
+        "given": "Y. C."
+      },
+      {
+        "family": "Tsai",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Neuroscience Letters",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "260",
+    "page": "177-180",
+    "DOI": "10.1016/s0304-3940(98)00983-5",
+    "PMID": "10076896",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10076896/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R18",
+    "type": "article-journal",
+    "title": "Melatonin enhancement of [3H]-gamma-aminobutyric acid and [3H]muscimol binding in rat brain.",
+    "author": [
+      {
+        "family": "Coloma",
+        "given": "F. M."
+      },
+      {
+        "family": "Niles",
+        "given": "L. P."
+      }
+    ],
+    "container-title": "Biochemical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "37",
+    "page": "1271-1274",
+    "DOI": "10.1016/0006-2952(88)90781-2",
+    "PMID": "2833276",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2833276/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R19",
+    "type": "article-journal",
+    "title": "Allosteric modulation of t-[35S]butylbicyclophosphorothionate binding in rat brain by melatonin.",
+    "author": [
+      {
+        "family": "Niles",
+        "given": "L. P."
+      },
+      {
+        "family": "Peace",
+        "given": "C. H."
+      }
+    ],
+    "container-title": "Brain Research Bulletin",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "635-638",
+    "DOI": "10.1016/0361-9230(90)90171-u",
+    "PMID": "2162722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2162722/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R20",
+    "type": "article-journal",
+    "title": "Melatonin modulates gamma-aminobutyric acid(A) receptor-mediated currents on isolated carp retinal neurons.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "G. L."
+      },
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Yang",
+        "given": "X. L."
+      }
+    ],
+    "container-title": "Neuroscience Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "301",
+    "page": "49-53",
+    "DOI": "10.1016/s0304-3940(01)01558-0",
+    "PMID": "11239714",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11239714/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R21",
+    "type": "article-journal",
+    "title": "Release and effect of gamma-aminobutyric acid (GABA) on rat pineal melatonin production in vitro.",
+    "author": [
+      {
+        "family": "Rosenstein",
+        "given": "R. E."
+      },
+      {
+        "family": "Chuluyan",
+        "given": "H. E."
+      },
+      {
+        "family": "Pereyra",
+        "given": "E. N."
+      },
+      {
+        "family": "Cardinali",
+        "given": "D. P."
+      }
+    ],
+    "container-title": "Cellular and Molecular Neurobiology",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "207-219",
+    "DOI": "10.1007/BF00713029",
+    "PMID": "2472890",
+    "PMCID": "PMC11567302",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2472890/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R22",
+    "type": "article-journal",
+    "title": "Melatonin effects on behavior: possible mediation by the central GABAergic system.",
+    "author": [
+      {
+        "family": "Golombek",
+        "given": "D. A."
+      },
+      {
+        "family": "Pévet",
+        "given": "P."
+      },
+      {
+        "family": "Cardinali",
+        "given": "D. P."
+      }
+    ],
+    "container-title": "Neuroscience and Biobehavioral Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "403-412",
+    "DOI": "10.1016/0149-7634(95)00052-6",
+    "PMID": "8880732",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8880732/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R23",
+    "type": "article-journal",
+    "title": "Arginine increases the solubility of coumarin: comparison with salting-in and salting-out additives.",
+    "author": [
+      {
+        "family": "Hirano",
+        "given": "A."
+      },
+      {
+        "family": "Arakawa",
+        "given": "T."
+      },
+      {
+        "family": "Shiraki",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "144",
+    "page": "363-369",
+    "DOI": "10.1093/jb/mvn078",
+    "PMID": "18583357",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18583357/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R24",
+    "type": "article-journal",
+    "title": "Arginine-assisted solubilization system for drug substances: solubility experiment and simulation.",
+    "author": [
+      {
+        "family": "Hirano",
+        "given": "A."
+      },
+      {
+        "family": "Kameda",
+        "given": "T."
+      },
+      {
+        "family": "Arakawa",
+        "given": "T."
+      },
+      {
+        "family": "Shiraki",
+        "given": "K."
+      }
+    ],
+    "container-title": "The Journal of Physical Chemistry B",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "114",
+    "page": "13455-13462",
+    "DOI": "10.1021/jp101909a",
+    "PMID": "20925397",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20925397/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R25",
+    "type": "article-journal",
+    "title": "Modulation of small molecule solubility and protein binding by arginine.",
+    "author": [
+      {
+        "family": "Arakawa",
+        "given": "T."
+      },
+      {
+        "family": "Uozaki",
+        "given": "M."
+      },
+      {
+        "family": "Koyama",
+        "given": "A. H."
+      }
+    ],
+    "container-title": "Molecular Medicine Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "833-836",
+    "DOI": "10.3892/mmr.2010.331",
+    "PMID": "21472322",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21472322/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R26",
+    "type": "article-journal",
+    "title": "Melatonin and GABA monotherapies are as efficacious as combination therapy in managing T1D and T2D: In-vivo studies on experimental diabetic models",
+    "author": [
+      {
+        "family": "Parmar",
+        "given": "N."
+      },
+      {
+        "family": "Patel",
+        "given": "R."
+      },
+      {
+        "family": "Rathwa",
+        "given": "N."
+      },
+      {
+        "family": "Dwivedi",
+        "given": "M."
+      },
+      {
+        "family": "Begum",
+        "given": "R."
+      },
+      {
+        "family": "Ramachandran",
+        "given": "A."
+      }
+    ],
+    "container-title": "bioRxiv (preprint, not peer reviewed)",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1101/2025.03.17.639558",
+    "URL": "https://doi.org/10.1101/2025.03.17.639558",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R27",
+    "type": "article-journal",
+    "title": "Photo-degradation of melatonin: influence of argon, hydrogenperoxide, and ethanol.",
+    "author": [
+      {
+        "family": "Brömme",
+        "given": "H. J."
+      },
+      {
+        "family": "Peschke",
+        "given": "E."
+      },
+      {
+        "family": "Israel",
+        "given": "G."
+      }
+    ],
+    "container-title": "Journal of Pineal Research",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "366-372",
+    "DOI": "10.1111/j.1600-079x.2007.00536.x",
+    "PMID": "18431830",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18431830/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R28",
+    "type": "article-journal",
+    "title": "Sexually dimorphic modulation of GABA(A) receptor currents by melatonin in rat gonadotropin-releasing hormone neurons.",
+    "author": [
+      {
+        "family": "Sato",
+        "given": "S."
+      },
+      {
+        "family": "Yin",
+        "given": "C."
+      },
+      {
+        "family": "Teramoto",
+        "given": "A."
+      },
+      {
+        "family": "Sakuma",
+        "given": "Y."
+      },
+      {
+        "family": "Kato",
+        "given": "M."
+      }
+    ],
+    "container-title": "The Journal of Physiological Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "317-322",
+    "DOI": "10.2170/physiolsci.RP006208",
+    "PMID": "18834560",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18834560/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R29",
+    "type": "article-journal",
+    "title": "In vitro effects of melatonin on [3H]muscimol binding in rat brain.",
+    "author": [
+      {
+        "family": "Coloma",
+        "given": "F. M."
+      },
+      {
+        "family": "Niles",
+        "given": "L. P."
+      }
+    ],
+    "container-title": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "669-672",
+    "DOI": "10.1016/0278-5846(84)90034-4",
+    "PMID": "6099590",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6099590/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for MELATONIN, GAMMA-AMINOBUTYRIC, ARGININE and GLUTAMINE (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:MELATONIN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R31",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for melatonin, gamma-aminobutyric acid, arginine and glutamine, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R32",
+    "type": "report",
+    "title": "Circadin (melatonin): European public assessment report, authorised, therapeutic indication",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/circadin",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R33",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for melatonin, aminobutyric, arginine and glutamine (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=melatonin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R34",
+    "type": "report",
+    "title": "L-glutamine prescribing information, NDA 208587, indications and usage (openFDA drug label record)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:NDA208587",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R35",
+    "type": "article-journal",
+    "title": "The combined use of gamma-aminobutyric acid and walnut peptide enhances sleep in mice.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Jia",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhao",
+        "given": "Z."
+      },
+      {
+        "family": "Hao",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Du",
+        "given": "J."
+      },
+      {
+        "family": "Zhuang",
+        "given": "W."
+      },
+      {
+        "family": "Szeto",
+        "given": "I."
+      },
+      {
+        "family": "Zhou",
+        "given": "W."
+      },
+      {
+        "family": "Chen",
+        "given": "Q."
+      },
+      {
+        "family": "Ma",
+        "given": "Y."
+      },
+      {
+        "family": "Feng",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Annals of Palliative Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "11074-11082",
+    "DOI": "10.21037/apm-21-2798",
+    "PMID": "34763469",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34763469/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R36",
+    "type": "article-journal",
+    "title": "Glutamine in the central nervous system: function and dysfunction.",
+    "author": [
+      {
+        "family": "Albrecht",
+        "given": "J."
+      },
+      {
+        "family": "Sonnewald",
+        "given": "U."
+      },
+      {
+        "family": "Waagepetersen",
+        "given": "H. S."
+      },
+      {
+        "family": "Schousboe",
+        "given": "A."
+      }
+    ],
+    "container-title": "Frontiers in Bioscience",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "332-43",
+    "DOI": "10.2741/2067",
+    "PMID": "17127302",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17127302/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R37",
+    "type": "patent",
+    "title": "GABA complex composition. United States patent US 12,514,835 B2, application 17/935,949, granted 6 January 2026.",
+    "author": [
+      {
+        "literal": "Amorepacific Corporation (inventors as listed on the grant)"
+      }
+    ],
+    "container-title": "United States Patent and Trademark Office",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/US12514835B2/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R38",
+    "type": "dataset",
+    "title": "Search for melatonin AND gamma-aminobutyric acid AND arginine AND glutamine, run 3 November 2026: three records returned, listed in the entry, none concerning a preparation of the four.",
+    "author": [
+      {
+        "literal": "PubMed (National Library of Medicine)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/?term=melatonin+AND+gamma-aminobutyric+acid+AND+arginine+AND+glutamine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "gaba-melatonin-arginine-glutamine-blend_R39",
+    "type": "dataset",
+    "title": "Full-text search for (melatonin AND \"gamma-aminobutyric acid\" AND arginine AND glutamine), run 3 November 2026: 269 records returned, the first 25 inspected, all incidental co-occurrences of the four names.",
+    "author": [
+      {
+        "literal": "Europe PMC (EMBL-EBI)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://europepmc.org/search?query=%28melatonin%20AND%20%22gamma-aminobutyric%20acid%22%20AND%20arginine%20AND%20glutamine%29",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gaba-melatonin-arginine-glutamine-blend",
+      "referenceId": "R39"
+    }
+  }
+]

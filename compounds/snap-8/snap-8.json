@@ -1,0 +1,1476 @@
+[
+  {
+    "id": "snap-8_R01",
+    "type": "dataset",
+    "title": "Acetyl octapeptide-3, compound summary CID 76283482",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/76283482",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "snap-8_R02",
+    "type": "dataset",
+    "title": "Acetyl Octapeptide-3 [INCI], compound summary CID 71587832",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71587832",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "snap-8_R03",
+    "type": "report",
+    "title": "Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH2, substance record UNII 8K14HJF88S",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/8K14HJF88S",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "snap-8_R04",
+    "type": "dataset",
+    "title": "P60880, Synaptosomal-associated protein 25, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P60880.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "snap-8_R05",
+    "type": "dataset",
+    "title": "Neuronal synaptic fusion complex, PDB entry 1SFC",
+    "author": [
+      {
+        "family": "Sutton",
+        "given": "R. B."
+      },
+      {
+        "family": "Fasshauer",
+        "given": "D."
+      },
+      {
+        "family": "Jahn",
+        "given": "R."
+      },
+      {
+        "family": "Brunger",
+        "given": "A. T."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1sfc/pdb",
+    "URL": "https://www.rcsb.org/structure/1SFC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "snap-8_R06",
+    "type": "article-journal",
+    "title": "Crystal structure of a SNARE complex involved in synaptic exocytosis at 2.4 A resolution",
+    "author": [
+      {
+        "family": "Sutton",
+        "given": "R. B."
+      },
+      {
+        "family": "Fasshauer",
+        "given": "D."
+      },
+      {
+        "family": "Jahn",
+        "given": "R."
+      },
+      {
+        "family": "Brunger",
+        "given": "A. T."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "395",
+    "page": "347-353",
+    "DOI": "10.1038/26412",
+    "PMID": "9759724",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9759724/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "snap-8_R07",
+    "type": "article-journal",
+    "title": "Method development for acetyl octapeptide-3 analysis by liquid chromatography-tandem mass spectrometry",
+    "author": [
+      {
+        "family": "Ji",
+        "given": "M."
+      },
+      {
+        "family": "Lee",
+        "given": "H. S."
+      },
+      {
+        "family": "Kim",
+        "given": "Y."
+      },
+      {
+        "family": "Seo",
+        "given": "C."
+      },
+      {
+        "family": "Choi",
+        "given": "S."
+      },
+      {
+        "family": "Oh",
+        "given": "S."
+      },
+      {
+        "family": "Min",
+        "given": "J."
+      },
+      {
+        "family": "Park",
+        "given": "H. J."
+      },
+      {
+        "family": "Kim",
+        "given": "J. D."
+      },
+      {
+        "family": "Jeong",
+        "given": "D. H."
+      },
+      {
+        "family": "Paik",
+        "given": "M. J."
+      }
+    ],
+    "container-title": "Journal of Analytical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "34",
+    "DOI": "10.1186/s40543-020-00232-8",
+    "URL": "https://doi.org/10.1186/s40543-020-00232-8",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "snap-8_R08",
+    "type": "article-journal",
+    "title": "A synthetic hexapeptide (Argireline) with antiwrinkle activity",
+    "author": [
+      {
+        "family": "Blanes-Mira",
+        "given": "C."
+      },
+      {
+        "family": "Clemente",
+        "given": "J."
+      },
+      {
+        "family": "Jodas",
+        "given": "G."
+      },
+      {
+        "family": "Gil",
+        "given": "A."
+      },
+      {
+        "family": "Fernandez-Ballester",
+        "given": "G."
+      },
+      {
+        "family": "Ponsati",
+        "given": "B."
+      },
+      {
+        "family": "Gutierrez",
+        "given": "L."
+      },
+      {
+        "family": "Perez-Paya",
+        "given": "E."
+      },
+      {
+        "family": "Ferrer-Montiel",
+        "given": "A."
+      }
+    ],
+    "container-title": "International Journal of Cosmetic Science",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "303-310",
+    "DOI": "10.1046/j.1467-2494.2002.00153.x",
+    "PMID": "18498523",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18498523/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "snap-8_R09",
+    "type": "article-journal",
+    "title": "Small peptides patterned after the N-terminus domain of SNAP25 inhibit SNARE complex assembly and regulated exocytosis",
+    "author": [
+      {
+        "family": "Blanes-Mira",
+        "given": "C."
+      },
+      {
+        "family": "Merino",
+        "given": "J. M."
+      },
+      {
+        "family": "Valera",
+        "given": "E."
+      },
+      {
+        "family": "Fernandez-Ballester",
+        "given": "G."
+      },
+      {
+        "family": "Gutierrez",
+        "given": "L. M."
+      },
+      {
+        "family": "Viniegra",
+        "given": "S."
+      },
+      {
+        "family": "Perez-Paya",
+        "given": "E."
+      },
+      {
+        "family": "Ferrer-Montiel",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Neurochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "88",
+    "page": "124-135",
+    "DOI": "10.1046/j.1471-4159.2003.02133.x",
+    "PMID": "14675156",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14675156/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "snap-8_R10",
+    "type": "article-journal",
+    "title": "Identification of SNARE complex modulators that inhibit exocytosis from an alpha-helix-constrained combinatorial library",
+    "author": [
+      {
+        "family": "Blanes-Mira",
+        "given": "C."
+      },
+      {
+        "family": "Pastor",
+        "given": "M. T."
+      },
+      {
+        "family": "Valera",
+        "given": "E."
+      },
+      {
+        "family": "Fernandez-Ballester",
+        "given": "G."
+      },
+      {
+        "family": "Merino",
+        "given": "J. M."
+      },
+      {
+        "family": "Gutierrez",
+        "given": "L. M."
+      },
+      {
+        "family": "Perez-Paya",
+        "given": "E."
+      },
+      {
+        "family": "Ferrer-Montiel",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "375",
+    "page": "159-166",
+    "DOI": "10.1042/BJ20030509",
+    "PMID": "12852787",
+    "PMCID": "PMC1223669",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12852787/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "snap-8_R11",
+    "type": "article-journal",
+    "title": "A peptide that mimics the C-terminal sequence of SNAP-25 inhibits secretory vesicle docking in chromaffin cells",
+    "author": [
+      {
+        "family": "Gutierrez",
+        "given": "L. M."
+      },
+      {
+        "family": "Viniegra",
+        "given": "S."
+      },
+      {
+        "family": "Rueda",
+        "given": "J."
+      },
+      {
+        "family": "Ferrer-Montiel",
+        "given": "A. V."
+      },
+      {
+        "family": "Canaves",
+        "given": "J. M."
+      },
+      {
+        "family": "Montal",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "272",
+    "page": "2634-2639",
+    "DOI": "10.1074/jbc.272.5.2634",
+    "PMID": "9006897",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9006897/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "snap-8_R12",
+    "type": "article-journal",
+    "title": "The 26-mer peptide released from SNAP-25 cleavage by botulinum neurotoxin E inhibits vesicle docking",
+    "author": [
+      {
+        "family": "Ferrer-Montiel",
+        "given": "A. V."
+      },
+      {
+        "family": "Gutierrez",
+        "given": "L. M."
+      },
+      {
+        "family": "Apland",
+        "given": "J. P."
+      },
+      {
+        "family": "Canaves",
+        "given": "J. M."
+      },
+      {
+        "family": "Gil",
+        "given": "A."
+      },
+      {
+        "family": "Viniegra",
+        "given": "S."
+      },
+      {
+        "family": "Biser",
+        "given": "J. A."
+      },
+      {
+        "family": "Adler",
+        "given": "M."
+      },
+      {
+        "family": "Montal",
+        "given": "M."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "435",
+    "page": "84-88",
+    "DOI": "10.1016/s0014-5793(98)01012-6",
+    "PMID": "9755864",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9755864/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "snap-8_R13",
+    "type": "article-journal",
+    "title": "Molecular modeling elucidates the cellular mechanism of synaptotagmin-SNARE inhibition: a novel plausible route to anti-wrinkle activity of botox-like cosmetic active molecules",
+    "author": [
+      {
+        "family": "Wongrattanakamon",
+        "given": "P."
+      },
+      {
+        "family": "Nimmanpipug",
+        "given": "P."
+      },
+      {
+        "family": "Sirithunyalug",
+        "given": "B."
+      },
+      {
+        "family": "Jiranusornkul",
+        "given": "S."
+      }
+    ],
+    "container-title": "Molecular and Cellular Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "442",
+    "page": "97-109",
+    "DOI": "10.1007/s11010-017-3196-5",
+    "PMID": "29019108",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29019108/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "snap-8_R14",
+    "type": "article-journal",
+    "title": "Argireline: Needle-Free Botox as Analytical Challenge",
+    "author": [
+      {
+        "family": "Kluczyk",
+        "given": "A."
+      },
+      {
+        "family": "Ludwiczak",
+        "given": "J."
+      },
+      {
+        "family": "Modzel",
+        "given": "M."
+      },
+      {
+        "family": "Kuczer",
+        "given": "M."
+      },
+      {
+        "family": "Cebrat",
+        "given": "M."
+      },
+      {
+        "family": "Biernat",
+        "given": "M."
+      },
+      {
+        "family": "Bachor",
+        "given": "R."
+      }
+    ],
+    "container-title": "Chemistry and Biodiversity",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "e2000992",
+    "DOI": "10.1002/cbdv.202000992",
+    "PMID": "33482052",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33482052/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "snap-8_R15",
+    "type": "article-journal",
+    "title": "Clinical Safety and Efficacy Evaluation of a Dissolving Microneedle Patch Having Dual Anti-Wrinkle Effects With Safe and Long-Term Activities",
+    "author": [
+      {
+        "family": "Shin",
+        "given": "J. Y."
+      },
+      {
+        "family": "Han",
+        "given": "D."
+      },
+      {
+        "family": "Yoon",
+        "given": "K. Y."
+      },
+      {
+        "family": "Jeong",
+        "given": "D. H."
+      },
+      {
+        "family": "Park",
+        "given": "Y. I."
+      }
+    ],
+    "container-title": "Annals of Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "215-224",
+    "DOI": "10.5021/ad.23.136",
+    "PMID": "39082657",
+    "PMCID": "PMC11291098",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11291098/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "snap-8_R16",
+    "type": "article-journal",
+    "title": "Efficacy of bioactive peptides loaded on hyaluronic acid microneedle patches: A monocentric clinical study",
+    "author": [
+      {
+        "family": "Avcil",
+        "given": "M."
+      },
+      {
+        "family": "Akman",
+        "given": "G."
+      },
+      {
+        "family": "Klokkers",
+        "given": "J."
+      },
+      {
+        "family": "Jeong",
+        "given": "D."
+      },
+      {
+        "family": "Celik",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Cosmetic Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "328-337",
+    "DOI": "10.1111/jocd.13009",
+    "PMID": "31134751",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31134751/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "snap-8_R17",
+    "type": "article-journal",
+    "title": "Potential role of the cell-penetrating peptide-conjugated soluble N-ethylmaleimide-sensitive factor attachment protein receptor motif of vesicle-associated membrane protein 2-patterned peptide in novel cosmeceutical skin product development",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "H. J."
+      },
+      {
+        "family": "Kim",
+        "given": "D."
+      },
+      {
+        "family": "Choi",
+        "given": "H. J."
+      },
+      {
+        "family": "Kim",
+        "given": "S."
+      },
+      {
+        "family": "Shin",
+        "given": "M."
+      },
+      {
+        "family": "Kwak",
+        "given": "S."
+      },
+      {
+        "family": "Lee",
+        "given": "D. K."
+      },
+      {
+        "family": "Kang",
+        "given": "W. H."
+      }
+    ],
+    "container-title": "Journal of Cosmetic Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "666-675",
+    "DOI": "10.1111/jocd.15984",
+    "PMID": "37698157",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37698157/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "snap-8_R18",
+    "type": "article-journal",
+    "title": "Design and validation of neuronal exocytosis blocking peptides as potential novel antiperspirants",
+    "author": [
+      {
+        "family": "Butron",
+        "given": "L."
+      },
+      {
+        "family": "Nikolaeva-Koleva",
+        "given": "M."
+      },
+      {
+        "family": "Sempere",
+        "given": "A."
+      },
+      {
+        "family": "Rivero",
+        "given": "V."
+      },
+      {
+        "family": "Fernandez-Ballester",
+        "given": "G."
+      },
+      {
+        "family": "Espinosa",
+        "given": "A."
+      },
+      {
+        "family": "Vergassola",
+        "given": "M."
+      },
+      {
+        "family": "Mastrocola",
+        "given": "E."
+      },
+      {
+        "family": "Zucchi",
+        "given": "S."
+      },
+      {
+        "family": "Ragni",
+        "given": "L."
+      },
+      {
+        "family": "Fernandez-Carvajal",
+        "given": "A."
+      },
+      {
+        "family": "Mangano",
+        "given": "G."
+      },
+      {
+        "family": "Ferrer-Montiel",
+        "given": "A."
+      },
+      {
+        "family": "Devesa",
+        "given": "I."
+      }
+    ],
+    "container-title": "Experimental Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "999-1006",
+    "DOI": "10.1111/exd.14804",
+    "PMID": "37009806",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37009806/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "snap-8_R19",
+    "type": "article-journal",
+    "title": "The study of cellular cytotoxicity of argireline - an anti-aging peptide",
+    "author": [
+      {
+        "family": "Grosicki",
+        "given": "M."
+      },
+      {
+        "family": "Latacz",
+        "given": "G."
+      },
+      {
+        "family": "Szopa",
+        "given": "A."
+      },
+      {
+        "family": "Cukier",
+        "given": "A."
+      },
+      {
+        "family": "Kiec-Kononowicz",
+        "given": "K."
+      }
+    ],
+    "container-title": "Acta Biochimica Polonica",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "29-32",
+    "PMID": "24644551",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24644551/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "snap-8_R20",
+    "type": "article-journal",
+    "title": "Topical delivery of acetyl hexapeptide-8 from different emulsions: influence of emulsion composition and internal structure",
+    "author": [
+      {
+        "family": "Hoppel",
+        "given": "M."
+      },
+      {
+        "family": "Reznicek",
+        "given": "G."
+      },
+      {
+        "family": "Kahlig",
+        "given": "H."
+      },
+      {
+        "family": "Kotisch",
+        "given": "H."
+      },
+      {
+        "family": "Resch",
+        "given": "G. P."
+      },
+      {
+        "family": "Valenta",
+        "given": "C."
+      }
+    ],
+    "container-title": "European Journal of Pharmaceutical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "27-35",
+    "DOI": "10.1016/j.ejps.2014.12.006",
+    "PMID": "25497319",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25497319/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "snap-8",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "snap-8_R21",
+    "type": "article-journal",
+    "title": "Soluble N-Ethylmaleimide-Sensitive Factor Attachment Protein Receptor-Derived Peptides for Regulation of Mast Cell Degranulation",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Kong",
+        "given": "B."
+      },
+      {
+        "family": "Jung",
+        "given": "Y."
+      },
+      {
+        "family": "Park",
+        "given": "J. B."
+      },
+      {
+        "family": "Oh",
+        "given": "J. M."
+      },
+      {
+        "family": "Hwang",
+        "given": "J."
+      },
+      {
+        "family": "Cho",
+        "given": "J. Y."
+      },
+      {
+        "family": "Kweon",
+        "given": "D. H."
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "725",
+    "DOI": "10.3389/fimmu.2018.00725",
+    "PMID": "29696021",
+    "PMCID": "PMC5904360",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5904360/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "snap-8_R22",
+    "type": "article-journal",
+    "title": "Cosmeceutical Peptides in the Framework of Sustainable Wellness Economy",
+    "author": [
+      {
+        "family": "Errante",
+        "given": "F."
+      },
+      {
+        "family": "Ledwon",
+        "given": "P."
+      },
+      {
+        "family": "Latajka",
+        "given": "R."
+      },
+      {
+        "family": "Rovero",
+        "given": "P."
+      },
+      {
+        "family": "Papini",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Frontiers in Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "572923",
+    "DOI": "10.3389/fchem.2020.572923",
+    "PMID": "33195061",
+    "PMCID": "PMC7662462",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7662462/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "snap-8_R23",
+    "type": "article-journal",
+    "title": "Peptides: Emerging Candidates for the Prevention and Treatment of Skin Senescence: A Review",
+    "author": [
+      {
+        "family": "Pintea",
+        "given": "A."
+      },
+      {
+        "family": "Manea",
+        "given": "A."
+      },
+      {
+        "family": "Pintea",
+        "given": "C."
+      },
+      {
+        "family": "Vlad",
+        "given": "R. A."
+      },
+      {
+        "family": "Birsan",
+        "given": "M."
+      },
+      {
+        "family": "Antonoaea",
+        "given": "P."
+      },
+      {
+        "family": "Redai",
+        "given": "E. M."
+      },
+      {
+        "family": "Ciurba",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "88",
+    "DOI": "10.3390/biom15010088",
+    "PMID": "39858482",
+    "PMCID": "PMC11762834",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11762834/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "snap-8_R24",
+    "type": "article-journal",
+    "title": "Current Approaches in Cosmeceuticals: Peptides, Biotics and Marine Biopolymers",
+    "author": [
+      {
+        "family": "Badilli",
+        "given": "U."
+      },
+      {
+        "family": "Inal",
+        "given": "O."
+      }
+    ],
+    "container-title": "Polymers",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "798",
+    "DOI": "10.3390/polym17060798",
+    "PMID": "40292641",
+    "PMCID": "PMC11946782",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11946782/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "snap-8_R25",
+    "type": "article-journal",
+    "title": "Peptides in Aesthetic Dermatology: Classification, Fibroblast-Centered Mechanisms, Delivery Technologies, and Clinical Evidence",
+    "author": [
+      {
+        "family": "Yi",
+        "given": "K. H."
+      },
+      {
+        "family": "Kim",
+        "given": "H. S."
+      },
+      {
+        "family": "Lee",
+        "given": "H. E."
+      },
+      {
+        "family": "Choi",
+        "given": "W. S."
+      },
+      {
+        "family": "Kim",
+        "given": "J. H."
+      }
+    ],
+    "container-title": "Life",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1660",
+    "DOI": "10.3390/life16101660",
+    "PMID": "42942246",
+    "PMCID": "PMC13705772",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13705772/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "snap-8_R26",
+    "type": "article-journal",
+    "title": "A framework for the safety evaluation of peptides in cosmetics",
+    "author": [
+      {
+        "family": "Bjerke",
+        "given": "D. L."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Hu",
+        "given": "P."
+      },
+      {
+        "family": "Lintner",
+        "given": "K."
+      },
+      {
+        "family": "Hakozaki",
+        "given": "T."
+      }
+    ],
+    "container-title": "Current Research in Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "100291",
+    "DOI": "10.1016/j.crtox.2026.100291",
+    "PMID": "41953401",
+    "PMCID": "PMC13054063",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13054063/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "snap-8_R27",
+    "type": "dataset",
+    "title": "Acetyl hexapeptide-3, compound summary CID 71587772",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71587772",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "snap-8_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "snap-8_R29",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "snap-8_R30",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "snap-8_R31",
+    "type": "report",
+    "title": "FDA Authority Over Cosmetics: How Cosmetics Are Not FDA-Approved, but Are FDA-Regulated",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/cosmetics/cosmetics-laws-regulations/fda-authority-over-cosmetics-how-cosmetics-are-not-fda-approved-are-fda-regulated",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "snap-8_R32",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "snap-8_R33",
+    "type": "report",
+    "title": "Substance record for ACETYL HEXAPEPTIDE-8, UNII L4EL31FWIL.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/L4EL31FWIL",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "snap-8_R34",
+    "type": "report",
+    "title": "Substance record for PENTAPEPTIDE-18, UNII PO4D55T1IG.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/PO4D55T1IG",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "snap-8",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "snap-8_R35",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA human drug compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "snap-8",
+      "referenceId": "R35"
+    }
+  }
+]

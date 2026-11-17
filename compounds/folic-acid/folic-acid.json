@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "folic-acid_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 135398658, Folic Acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/135398658",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "folic-acid_R02",
+    "type": "dataset",
+    "title": "PDB entry 4LRH, Crystal structure of human folate receptor alpha in complex with folic acid; chemical component FOL",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/4LRH",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "folic-acid_R03",
+    "type": "article-journal",
+    "title": "Structural basis for molecular recognition of folic acid by folate receptors.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "C."
+      },
+      {
+        "family": "Ke",
+        "given": "J."
+      },
+      {
+        "family": "Zhou",
+        "given": "X. E."
+      },
+      {
+        "family": "Yi",
+        "given": "W."
+      },
+      {
+        "family": "Brunzelle",
+        "given": "J. S."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Yong",
+        "given": "E. L."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Melcher",
+        "given": "K."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "500",
+    "page": "486-489",
+    "DOI": "10.1038/nature12327",
+    "PMID": "23851396",
+    "PMCID": "PMC5797940",
+    "URL": "https://doi.org/10.1038/nature12327",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "folic-acid_R04",
+    "type": "article-journal",
+    "title": "Structures of human folate receptors reveal biological trafficking states and diversity in folate and antifolate recognition.",
+    "author": [
+      {
+        "family": "Wibowo",
+        "given": "A. S."
+      },
+      {
+        "family": "Singh",
+        "given": "M."
+      },
+      {
+        "family": "Reeder",
+        "given": "K. M."
+      },
+      {
+        "family": "Carter",
+        "given": "J. J."
+      },
+      {
+        "family": "Kovach",
+        "given": "A. R."
+      },
+      {
+        "family": "Meng",
+        "given": "W."
+      },
+      {
+        "family": "Ratnam",
+        "given": "M."
+      },
+      {
+        "family": "Zhang",
+        "given": "F."
+      },
+      {
+        "literal": "Dann CE 3rd"
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "110",
+    "page": "15180-15188",
+    "DOI": "10.1073/pnas.1308827110",
+    "PMID": "23934049",
+    "PMCID": "PMC3780903",
+    "URL": "https://doi.org/10.1073/pnas.1308827110",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "folic-acid_R05",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:27470, folic acid",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27470",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "folic-acid_R06",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for related folates: CID 135398561 (L-methylfolate), CID 135403648 (leucovorin), CID 135398604 (dihydrofolic acid), CID 135444742 (tetrahydrofolic acid), CID 126941 (methotrexate), CID 135398749 (pteroic acid)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "folic-acid_R07",
+    "type": "article-journal",
+    "title": "The extremely slow and variable activity of dihydrofolate reductase in human liver and its implications for high folic acid intake.",
+    "author": [
+      {
+        "family": "Bailey",
+        "given": "S. W."
+      },
+      {
+        "family": "Ayling",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "106",
+    "page": "15424-15429",
+    "DOI": "10.1073/pnas.0902072106",
+    "PMID": "19706381",
+    "PMCID": "PMC2730961",
+    "URL": "https://doi.org/10.1073/pnas.0902072106",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "folic-acid_R08",
+    "type": "article-journal",
+    "title": "Folic acid handling by the human gut: implications for food fortification and supplementation.",
+    "author": [
+      {
+        "family": "Patanwala",
+        "given": "I."
+      },
+      {
+        "family": "King",
+        "given": "M. J."
+      },
+      {
+        "family": "Barrett",
+        "given": "D. A."
+      },
+      {
+        "family": "Rose",
+        "given": "J."
+      },
+      {
+        "family": "Jackson",
+        "given": "R."
+      },
+      {
+        "family": "Hudson",
+        "given": "M."
+      },
+      {
+        "family": "Philo",
+        "given": "M."
+      },
+      {
+        "family": "Dainty",
+        "given": "J. R."
+      },
+      {
+        "family": "Wright",
+        "given": "A. J."
+      },
+      {
+        "family": "Finglas",
+        "given": "P. M."
+      },
+      {
+        "family": "Jones",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "American Journal of Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "593-599",
+    "DOI": "10.3945/ajcn.113.080507",
+    "PMID": "24944062",
+    "PMCID": "PMC4095662",
+    "URL": "https://doi.org/10.3945/ajcn.113.080507",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "folic-acid_R09",
+    "type": "article-journal",
+    "title": "Identification of an intestinal folate transporter and the molecular basis for hereditary folate malabsorption.",
+    "author": [
+      {
+        "family": "Qiu",
+        "given": "A."
+      },
+      {
+        "family": "Jansen",
+        "given": "M."
+      },
+      {
+        "family": "Sakaris",
+        "given": "A."
+      },
+      {
+        "family": "Min",
+        "given": "S. H."
+      },
+      {
+        "family": "Chattopadhyay",
+        "given": "S."
+      },
+      {
+        "family": "Tsai",
+        "given": "E."
+      },
+      {
+        "family": "Sandoval",
+        "given": "C."
+      },
+      {
+        "family": "Zhao",
+        "given": "R."
+      },
+      {
+        "family": "Akabas",
+        "given": "M. H."
+      },
+      {
+        "family": "Goldman",
+        "given": "I. D."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "127",
+    "page": "917-928",
+    "DOI": "10.1016/j.cell.2006.09.041",
+    "PMID": "17129779",
+    "URL": "https://doi.org/10.1016/j.cell.2006.09.041",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "folic-acid_R10",
+    "type": "article-journal",
+    "title": "Structural basis of antifolate recognition and transport by PCFT.",
+    "author": [
+      {
+        "family": "Parker",
+        "given": "J. L."
+      },
+      {
+        "family": "Deme",
+        "given": "J. C."
+      },
+      {
+        "family": "Kuteyi",
+        "given": "G."
+      },
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Huo",
+        "given": "J."
+      },
+      {
+        "family": "Goldman",
+        "given": "I. D."
+      },
+      {
+        "family": "Owens",
+        "given": "R. J."
+      },
+      {
+        "family": "Biggin",
+        "given": "P. C."
+      },
+      {
+        "family": "Lea",
+        "given": "S. M."
+      },
+      {
+        "family": "Newstead",
+        "given": "S."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "595",
+    "page": "130-134",
+    "DOI": "10.1038/s41586-021-03579-z",
+    "PMID": "34040256",
+    "PMCID": "PMC9990147",
+    "URL": "https://doi.org/10.1038/s41586-021-03579-z",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "folic-acid_R11",
+    "type": "article-journal",
+    "title": "Methotrexate recognition by the human reduced folate carrier SLC19A1.",
+    "author": [
+      {
+        "family": "Wright",
+        "given": "N. J."
+      },
+      {
+        "family": "Fedor",
+        "given": "J. G."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Jeong",
+        "given": "P."
+      },
+      {
+        "family": "Suo",
+        "given": "Y."
+      },
+      {
+        "family": "Yoo",
+        "given": "J."
+      },
+      {
+        "family": "Hong",
+        "given": "J."
+      },
+      {
+        "family": "Im",
+        "given": "W."
+      },
+      {
+        "family": "Lee",
+        "given": "S. Y."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "609",
+    "page": "1056-1062",
+    "DOI": "10.1038/s41586-022-05168-0",
+    "PMID": "36071163",
+    "PMCID": "PMC9822521",
+    "URL": "https://doi.org/10.1038/s41586-022-05168-0",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "folic-acid_R12",
+    "type": "article-journal",
+    "title": "Unmetabolized folic acid in serum: acute studies in subjects consuming fortified food and supplements.",
+    "author": [
+      {
+        "family": "Kelly",
+        "given": "P."
+      },
+      {
+        "family": "McPartlin",
+        "given": "J."
+      },
+      {
+        "family": "Goggins",
+        "given": "M."
+      },
+      {
+        "family": "Weir",
+        "given": "D. G."
+      },
+      {
+        "family": "Scott",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "American Journal of Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "65",
+    "page": "1790-1795",
+    "DOI": "10.1093/ajcn/65.6.1790",
+    "PMID": "9174474",
+    "URL": "https://doi.org/10.1093/ajcn/65.6.1790",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "folic-acid_R13",
+    "type": "article-journal",
+    "title": "Unmetabolized folic acid is detected in nearly all serum samples from US children, adolescents, and adults.",
+    "author": [
+      {
+        "family": "Pfeiffer",
+        "given": "C. M."
+      },
+      {
+        "family": "Sternberg",
+        "given": "M. R."
+      },
+      {
+        "family": "Fazili",
+        "given": "Z."
+      },
+      {
+        "family": "Yetley",
+        "given": "E. A."
+      },
+      {
+        "family": "Lacher",
+        "given": "D. A."
+      },
+      {
+        "family": "Bailey",
+        "given": "R. L."
+      },
+      {
+        "family": "Johnson",
+        "given": "C. L."
+      }
+    ],
+    "container-title": "Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "145",
+    "page": "520-531",
+    "DOI": "10.3945/jn.114.201210",
+    "PMID": "25733468",
+    "PMCID": "PMC4336532",
+    "URL": "https://doi.org/10.3945/jn.114.201210",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "folic-acid_R14",
+    "type": "article-journal",
+    "title": "Crystal structure of human dihydrofolate reductase complexed with folate.",
+    "author": [
+      {
+        "family": "Oefner",
+        "given": "C."
+      },
+      {
+        "family": "D'Arcy",
+        "given": "A."
+      },
+      {
+        "family": "Winkler",
+        "given": "F. K."
+      }
+    ],
+    "container-title": "European Journal of Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "174",
+    "page": "377-385",
+    "DOI": "10.1111/j.1432-1033.1988.tb14108.x",
+    "PMID": "3383852",
+    "URL": "https://doi.org/10.1111/j.1432-1033.1988.tb14108.x",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "folic-acid_R15",
+    "type": "article-journal",
+    "title": "Crystal structures of Escherichia coli dihydrofolate reductase: the NADP+ holoenzyme and the folate.NADP+ ternary complex. Substrate binding and a model for the transition state.",
+    "author": [
+      {
+        "family": "Bystroff",
+        "given": "C."
+      },
+      {
+        "family": "Oatley",
+        "given": "S. J."
+      },
+      {
+        "family": "Kraut",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "3263-3277",
+    "DOI": "10.1021/bi00465a018",
+    "PMID": "2185835",
+    "URL": "https://doi.org/10.1021/bi00465a018",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "folic-acid_R16",
+    "type": "article-journal",
+    "title": "Acidic dissociation constants of folic acid, dihydrofolic acid, and methotrexate.",
+    "author": [
+      {
+        "family": "Poe",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "252",
+    "page": "3724-3728",
+    "PMID": "16913",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16913/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "folic-acid_R17",
+    "type": "article-journal",
+    "title": "Ultraviolet photodegradation of folic acid.",
+    "author": [
+      {
+        "family": "Off",
+        "given": "M. K."
+      },
+      {
+        "family": "Steindal",
+        "given": "A. E."
+      },
+      {
+        "family": "Porojnicu",
+        "given": "A. C."
+      },
+      {
+        "family": "Juzeniene",
+        "given": "A."
+      },
+      {
+        "family": "Vorobey",
+        "given": "A."
+      },
+      {
+        "family": "Johnsson",
+        "given": "A."
+      },
+      {
+        "family": "Moan",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Photochemistry and Photobiology B: Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "80",
+    "page": "47-55",
+    "DOI": "10.1016/j.jphotobiol.2005.03.001",
+    "PMID": "15963436",
+    "URL": "https://doi.org/10.1016/j.jphotobiol.2005.03.001",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "folic-acid_R18",
+    "type": "article-journal",
+    "title": "Influence of human serum albumin on photodegradation of folic acid in solution.",
+    "author": [
+      {
+        "family": "Vorobey",
+        "given": "P."
+      },
+      {
+        "family": "Steindal",
+        "given": "A. E."
+      },
+      {
+        "family": "Off",
+        "given": "M. K."
+      },
+      {
+        "family": "Vorobey",
+        "given": "A."
+      },
+      {
+        "family": "Moan",
+        "given": "J."
+      }
+    ],
+    "container-title": "Photochemistry and Photobiology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "82",
+    "page": "817-822",
+    "DOI": "10.1562/2005-11-23-RA-739",
+    "PMID": "16454580",
+    "URL": "https://doi.org/10.1562/2005-11-23-RA-739",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "folic-acid_R19",
+    "type": "article-journal",
+    "title": "The action spectrum for folic acid photodegradation in aqueous solutions.",
+    "author": [
+      {
+        "family": "Juzeniene",
+        "given": "A."
+      },
+      {
+        "family": "Thu Tam",
+        "given": "T. T."
+      },
+      {
+        "family": "Iani",
+        "given": "V."
+      },
+      {
+        "family": "Moan",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Photochemistry and Photobiology B: Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "126",
+    "page": "11-16",
+    "DOI": "10.1016/j.jphotobiol.2013.05.011",
+    "PMID": "23892004",
+    "URL": "https://doi.org/10.1016/j.jphotobiol.2013.05.011",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "folic-acid_R20",
+    "type": "article-journal",
+    "title": "Folic acid: crystal structure and implications for enzyme binding.",
+    "author": [
+      {
+        "family": "Mastropaolo",
+        "given": "D."
+      },
+      {
+        "family": "Camerman",
+        "given": "A."
+      },
+      {
+        "family": "Camerman",
+        "given": "N."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "210",
+    "page": "334-336",
+    "DOI": "10.1126/science.7423195",
+    "PMID": "7423195",
+    "URL": "https://doi.org/10.1126/science.7423195",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "folic-acid_R21",
+    "type": "article-journal",
+    "title": "Mammalian folylpoly-gamma-glutamate synthetase. 2. Substrate specificity and kinetic properties.",
+    "author": [
+      {
+        "family": "Cichowicz",
+        "given": "D. J."
+      },
+      {
+        "family": "Shane",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "513-521",
+    "DOI": "10.1021/bi00376a025",
+    "PMID": "3828321",
+    "URL": "https://doi.org/10.1021/bi00376a025",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "folic-acid_R22",
+    "type": "article-journal",
+    "title": "Properties influencing the relative binding affinity of pteroate derivatives and drug conjugates thereof to the folate receptor.",
+    "author": [
+      {
+        "family": "Leamon",
+        "given": "C. P."
+      },
+      {
+        "family": "You",
+        "given": "F."
+      },
+      {
+        "family": "Santhapuram",
+        "given": "H. K."
+      },
+      {
+        "family": "Fan",
+        "given": "M."
+      },
+      {
+        "family": "Vlahov",
+        "given": "I. R."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "1315-1323",
+    "DOI": "10.1007/s11095-009-9840-3",
+    "PMID": "19189203",
+    "URL": "https://doi.org/10.1007/s11095-009-9840-3",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "folic-acid_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6037, Folic Acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6037",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "folic-acid_R24",
+    "type": "dataset",
+    "title": "Global Substance Registration System record UNII 9P9W8GGU78, FOLATE SODIUM",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration / NCATS"
+      }
+    ],
+    "container-title": "Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/9P9W8GGU78",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "folic-acid_R25",
+    "type": "dataset",
+    "title": "KEGG DRUG D00070, Folic acid",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "URL": "https://www.kegg.jp/entry/D00070",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "folic-acid_R26",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for FOLIC* (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:FOLIC*",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "folic-acid_R27",
+    "type": "report",
+    "title": "Folic acid prescribing information, ANDA 089202, indications and usage (openFDA drug label record)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:ANDA089202",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "folic-acid_R28",
+    "type": "report",
+    "title": "21 CFR 172.345, Folic acid (folacin)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-172/subpart-D/section-172.345",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "folic-acid_R29",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for folic acid (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=folic%20acid",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "folic-acid_R30",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for folic acid, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "folic-acid_R31",
+    "type": "dataset",
+    "title": "Folic Acid monograph: properties, solubility, optical rotation, ultraviolet absorption and literature references",
+    "author": [
+      {
+        "literal": "DrugFuture chemical database, reproducing a Merck Index style monograph"
+      }
+    ],
+    "container-title": "DrugFuture",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/chemdata/Folic-Acid.html",
+    "note": "Source type: database-record. Access: full-text.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "folic-acid_R32",
+    "type": "dataset",
+    "title": "ChemSpider record 5815, folic acid",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.5815.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "folic-acid",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "folic-acid_R33",
+    "type": "report",
+    "title": "ATC/DDD Index, group B03BB (folic acid and derivatives)",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=B03BB",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "folic-acid_R34",
+    "type": "report",
+    "title": "21 CFR 137.165, Enriched flour",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-137/subpart-B/section-137.165",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "folic-acid",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "folic-acid_R35",
+    "type": "article-journal",
+    "title": "SYNTHESIS OF A COMPOUND IDENTICAL WITH THE L. CASEI FACTOR ISOLATED FROM LIVER.",
+    "author": [
+      {
+        "family": "Angier",
+        "given": "R. B."
+      },
+      {
+        "family": "Boothe",
+        "given": "J. H."
+      },
+      {
+        "family": "Hutchings",
+        "given": "B. L."
+      },
+      {
+        "family": "Mowat",
+        "given": "J. H."
+      },
+      {
+        "family": "Semb",
+        "given": "J."
+      },
+      {
+        "family": "Stokstad",
+        "given": "E. L."
+      },
+      {
+        "family": "Subbarow",
+        "given": "Y."
+      },
+      {
+        "family": "Waller",
+        "given": "C. W."
+      },
+      {
+        "family": "Cosulich",
+        "given": "D. B."
+      },
+      {
+        "family": "Fahrenbach",
+        "given": "M. J."
+      },
+      {
+        "family": "Hultquist",
+        "given": "M. E."
+      },
+      {
+        "family": "Kuh",
+        "given": "E."
+      },
+      {
+        "family": "Northey",
+        "given": "E. H."
+      },
+      {
+        "family": "Seeger",
+        "given": "D. R."
+      },
+      {
+        "family": "Sickels",
+        "given": "J. P."
+      },
+      {
+        "family": "Smith",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1945
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "227-228",
+    "DOI": "10.1126/science.102.2644.227",
+    "PMID": "17778509",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17778509/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "folic-acid_R36",
+    "type": "article-journal",
+    "title": "Synthesis and turnover of folates in plants.",
+    "author": [
+      {
+        "family": "Hanson",
+        "given": "A. D."
+      },
+      {
+        "family": "Gregory",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "Current Opinion in Plant Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "244-249",
+    "DOI": "10.1016/s1369-5266(02)00249-2",
+    "PMID": "11960743",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11960743/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "folic-acid",
+      "referenceId": "R36"
+    }
+  }
+]

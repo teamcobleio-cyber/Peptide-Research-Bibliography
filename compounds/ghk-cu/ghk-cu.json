@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "ghk-cu_pickart1980jcp",
+    "type": "article-journal",
+    "title": "Growth-modulating tripeptide (glycylhistidyllysine): association with copper and iron in plasma, and stimulation of adhesiveness and growth of hepatoma cells in culture by tripeptide-metal ion complexes.",
+    "author": [
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Thaler",
+        "given": "M. M."
+      }
+    ],
+    "container-title": "J Cell Physiol",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "129-139",
+    "DOI": "10.1002/jcp.1041020205",
+    "PMID": "6246126",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6246126/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "pickart1980jcp"
+    }
+  },
+  {
+    "id": "ghk-cu_pickart1980nat",
+    "type": "article-journal",
+    "title": "Growth-modulating plasma tripeptide may function by facilitating copper uptake into cells.",
+    "author": [
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Freedman",
+        "given": "J. H."
+      },
+      {
+        "family": "Loker",
+        "given": "W. J."
+      },
+      {
+        "family": "Peisach",
+        "given": "J."
+      },
+      {
+        "family": "Perkins",
+        "given": "C. M."
+      },
+      {
+        "family": "Stenkamp",
+        "given": "R. E."
+      },
+      {
+        "family": "Weinstein",
+        "given": "B."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "288",
+    "page": "715-717",
+    "DOI": "10.1038/288715a0",
+    "PMID": "7453802",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7453802/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "pickart1980nat"
+    }
+  },
+  {
+    "id": "ghk-cu_lau1981",
+    "type": "article-journal",
+    "title": "The interaction of copper(II) and glycyl-L-histidyl-L-lysine, a growth-modulating tripeptide from plasma.",
+    "author": [
+      {
+        "family": "Lau",
+        "given": "S. J."
+      },
+      {
+        "family": "Sarkar",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biochem J",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "199",
+    "page": "649-656",
+    "DOI": "10.1042/bj1990649",
+    "PMID": "7340824",
+    "PMCID": "PMC1163421",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7340824/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "lau1981"
+    }
+  },
+  {
+    "id": "ghk-cu_freedman1982",
+    "type": "article-journal",
+    "title": "Structure of the Glycyl-L-histidyl-L-lysine--copper(II) complex in solution.",
+    "author": [
+      {
+        "family": "Freedman",
+        "given": "J. H."
+      },
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Weinstein",
+        "given": "B."
+      },
+      {
+        "family": "Mims",
+        "given": "W. B."
+      },
+      {
+        "family": "Peisach",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "4540-4544",
+    "DOI": "10.1021/bi00262a004",
+    "PMID": "6291585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6291585/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "freedman1982"
+    }
+  },
+  {
+    "id": "ghk-cu_laussac1983",
+    "type": "article-journal",
+    "title": "N.m.r. and e.p.r. investigation of the interaction of copper(II) and glycyl-L-histidyl-L-lysine, a growth-modulating tripeptide from plasma.",
+    "author": [
+      {
+        "family": "Laussac",
+        "given": "J. P."
+      },
+      {
+        "family": "Haran",
+        "given": "R."
+      },
+      {
+        "family": "Sarkar",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biochem J",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "209",
+    "page": "533-539",
+    "DOI": "10.1042/bj2090533",
+    "PMID": "6303307",
+    "PMCID": "PMC1154122",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6303307/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "laussac1983"
+    }
+  },
+  {
+    "id": "ghk-cu_antholine1989",
+    "type": "article-journal",
+    "title": "ESR studies of the interaction of copper(II)GHK, histidine, and Ehrlich cells.",
+    "author": [
+      {
+        "family": "Antholine",
+        "given": "W. E."
+      },
+      {
+        "family": "Petering",
+        "given": "D. H."
+      },
+      {
+        "family": "Pickart",
+        "given": "L."
+      }
+    ],
+    "container-title": "J Inorg Biochem",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "215-224",
+    "DOI": "10.1016/0162-0134(89)84011-5",
+    "PMID": "2542448",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2542448/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "antholine1989"
+    }
+  },
+  {
+    "id": "ghk-cu_conato2001",
+    "type": "article-journal",
+    "title": "Copper complexes of glycyl-histidyl-lysine and two of its synthetic analogues: chemical behaviour and biological activity.",
+    "author": [
+      {
+        "family": "Conato",
+        "given": "C."
+      },
+      {
+        "family": "Gavioli",
+        "given": "R."
+      },
+      {
+        "family": "Guerrini",
+        "given": "R."
+      },
+      {
+        "family": "Kozlowski",
+        "given": "H."
+      },
+      {
+        "family": "Mlynarz",
+        "given": "P."
+      },
+      {
+        "family": "Pasti",
+        "given": "C."
+      },
+      {
+        "family": "Pulidori",
+        "given": "F."
+      },
+      {
+        "family": "Remelli",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochim Biophys Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "1526",
+    "page": "199-210",
+    "DOI": "10.1016/s0304-4165(01)00127-1",
+    "PMID": "11325542",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11325542/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "conato2001"
+    }
+  },
+  {
+    "id": "ghk-cu_hureau2011",
+    "type": "article-journal",
+    "title": "X-ray and solution structures of Cu(II) GHK and Cu(II) DAHK complexes: influence on their redox properties.",
+    "author": [
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Eury",
+        "given": "H."
+      },
+      {
+        "family": "Guillot",
+        "given": "R."
+      },
+      {
+        "family": "Bijani",
+        "given": "C."
+      },
+      {
+        "family": "Sayen",
+        "given": "S."
+      },
+      {
+        "family": "Solari",
+        "given": "P. L."
+      },
+      {
+        "family": "Guillon",
+        "given": "E."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      },
+      {
+        "family": "Dorlet",
+        "given": "P."
+      }
+    ],
+    "container-title": "Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "10151-10160",
+    "DOI": "10.1002/chem.201100751",
+    "PMID": "21780203",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21780203/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "hureau2011"
+    }
+  },
+  {
+    "id": "ghk-cu_trapaidze2012",
+    "type": "article-journal",
+    "title": "Thermodynamic study of Cu2+ binding to the DAHK and GHK peptides by isothermal titration calorimetry (ITC) with the weaker competitor glycine.",
+    "author": [
+      {
+        "family": "Trapaidze",
+        "given": "A."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Winterhalter",
+        "given": "M."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "J Biol Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "37-47",
+    "DOI": "10.1007/s00775-011-0824-5",
+    "PMID": "21898044",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21898044/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "trapaidze2012"
+    }
+  },
+  {
+    "id": "ghk-cu_gonzalez2017",
+    "type": "article-journal",
+    "title": "Cu(II) Binding to the Peptide Ala-His-His, a Chimera of the Canonical Cu(II)-Binding Motifs Xxx-His and Xxx-Zzz-His.",
+    "author": [
+      {
+        "family": "Gonzalez",
+        "given": "P."
+      },
+      {
+        "family": "Vileno",
+        "given": "B."
+      },
+      {
+        "family": "Bossak",
+        "given": "K."
+      },
+      {
+        "family": "El Khoury",
+        "given": "Y."
+      },
+      {
+        "family": "Hellwig",
+        "given": "P."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Hureau",
+        "given": "C."
+      },
+      {
+        "family": "Faller",
+        "given": "P."
+      }
+    ],
+    "container-title": "Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "14870-14879",
+    "DOI": "10.1021/acs.inorgchem.7b01996",
+    "PMID": "29190078",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29190078/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "gonzalez2017"
+    }
+  },
+  {
+    "id": "ghk-cu_bossak2020",
+    "type": "article-journal",
+    "title": "Ternary Cu(II) Complex with GHK Peptide and Cis-Urocanic Acid as a Potential Physiologically Functional Copper Chelate.",
+    "author": [
+      {
+        "family": "Bossak-Ahmad",
+        "given": "K."
+      },
+      {
+        "family": "Wiśniewska",
+        "given": "M. D."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Drew",
+        "given": "S. C."
+      },
+      {
+        "family": "Frączyk",
+        "given": "T."
+      }
+    ],
+    "container-title": "Int J Mol Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "6190",
+    "DOI": "10.3390/ijms21176190",
+    "PMID": "32867146",
+    "PMCID": "PMC7503498",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32867146/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "bossak2020"
+    }
+  },
+  {
+    "id": "ghk-cu_alshammari2020",
+    "type": "article-journal",
+    "title": "Theoretical study of copper binding to GHK peptide.",
+    "author": [
+      {
+        "family": "Alshammari",
+        "given": "N."
+      },
+      {
+        "family": "Platts",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Comput Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "107265",
+    "DOI": "10.1016/j.compbiolchem.2020.107265",
+    "PMID": "32371360",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32371360/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "alshammari2020"
+    }
+  },
+  {
+    "id": "ghk-cu_mehr2020",
+    "type": "article-journal",
+    "title": "The copper(II)-binding tripeptide GHK, a valuable crystallization and phasing tag for macromolecular crystallography.",
+    "author": [
+      {
+        "family": "Mehr",
+        "given": "A."
+      },
+      {
+        "family": "Henneberg",
+        "given": "F."
+      },
+      {
+        "family": "Chari",
+        "given": "A."
+      },
+      {
+        "family": "Görlich",
+        "given": "D."
+      },
+      {
+        "family": "Huyton",
+        "given": "T."
+      }
+    ],
+    "container-title": "Acta Crystallogr D Struct Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "1222-1232",
+    "DOI": "10.1107/S2059798320013741",
+    "PMID": "33263328",
+    "PMCID": "PMC7709198",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33263328/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "mehr2020"
+    }
+  },
+  {
+    "id": "ghk-cu_bossak2021",
+    "type": "article-journal",
+    "title": "Ternary Cu(2+) Complexes of Human Serum Albumin and Glycyl-l-histidyl-l-lysine.",
+    "author": [
+      {
+        "family": "Bossak-Ahmad",
+        "given": "K."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      },
+      {
+        "family": "Frączyk",
+        "given": "T."
+      },
+      {
+        "family": "Drew",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "16927-16931",
+    "DOI": "10.1021/acs.inorgchem.1c03084",
+    "PMID": "34730942",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34730942/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "bossak2021"
+    }
+  },
+  {
+    "id": "ghk-cu_ufnalska2021",
+    "type": "article-journal",
+    "title": "Intermediate Cu(II)-Thiolate Species in the Reduction of Cu(II)GHK by Glutathione: A Handy Chelate for Biological Cu(II) Reduction.",
+    "author": [
+      {
+        "family": "Ufnalska",
+        "given": "I."
+      },
+      {
+        "family": "Drew",
+        "given": "S. C."
+      },
+      {
+        "family": "Zhukov",
+        "given": "I."
+      },
+      {
+        "family": "Szutkowski",
+        "given": "K."
+      },
+      {
+        "family": "Wawrzyniak",
+        "given": "U. E."
+      },
+      {
+        "family": "Wróblewski",
+        "given": "W."
+      },
+      {
+        "family": "Frączyk",
+        "given": "T."
+      },
+      {
+        "family": "Bal",
+        "given": "W."
+      }
+    ],
+    "container-title": "Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "18048-18057",
+    "DOI": "10.1021/acs.inorgchem.1c02669",
+    "PMID": "34781677",
+    "PMCID": "PMC8653159",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34781677/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "ufnalska2021"
+    }
+  },
+  {
+    "id": "ghk-cu_badenhorst2016",
+    "type": "article-journal",
+    "title": "Physicochemical characterization of native glycyl-l-histidyl-l-lysine tripeptide for wound healing and anti-aging: a preformulation study for dermal delivery.",
+    "author": [
+      {
+        "family": "Badenhorst",
+        "given": "T."
+      },
+      {
+        "family": "Svirskis",
+        "given": "D."
+      },
+      {
+        "family": "Wu",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Pharm Dev Technol",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "152-160",
+    "DOI": "10.3109/10837450.2014.979944",
+    "PMID": "25384620",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25384620/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "badenhorst2016"
+    }
+  },
+  {
+    "id": "ghk-cu_maquart1988",
+    "type": "article-journal",
+    "title": "Stimulation of collagen synthesis in fibroblast cultures by the tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+.",
+    "author": [
+      {
+        "family": "Maquart",
+        "given": "F. X."
+      },
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Laurent",
+        "given": "M."
+      },
+      {
+        "family": "Gillery",
+        "given": "P."
+      },
+      {
+        "family": "Monboisse",
+        "given": "J. C."
+      },
+      {
+        "family": "Borel",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "FEBS Lett",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "238",
+    "page": "343-346",
+    "DOI": "10.1016/0014-5793(88)80509-x",
+    "PMID": "3169264",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3169264/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "maquart1988"
+    }
+  },
+  {
+    "id": "ghk-cu_wegrowski1992",
+    "type": "article-journal",
+    "title": "Stimulation of sulfated glycosaminoglycan synthesis by the tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+.",
+    "author": [
+      {
+        "family": "Wegrowski",
+        "given": "Y."
+      },
+      {
+        "family": "Maquart",
+        "given": "F. X."
+      },
+      {
+        "family": "Borel",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Life Sci",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "51",
+    "page": "1049-1056",
+    "DOI": "10.1016/0024-3205(92)90504-i",
+    "PMID": "1522753",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1522753/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "wegrowski1992"
+    }
+  },
+  {
+    "id": "ghk-cu_maquart1993",
+    "type": "article-journal",
+    "title": "In vivo stimulation of connective tissue accumulation by the tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+ in rat experimental wounds.",
+    "author": [
+      {
+        "family": "Maquart",
+        "given": "F. X."
+      },
+      {
+        "family": "Bellon",
+        "given": "G."
+      },
+      {
+        "family": "Chaqour",
+        "given": "B."
+      },
+      {
+        "family": "Wegrowski",
+        "given": "J."
+      },
+      {
+        "family": "Patt",
+        "given": "L. M."
+      },
+      {
+        "family": "Trachy",
+        "given": "R. E."
+      },
+      {
+        "family": "Monboisse",
+        "given": "J. C."
+      },
+      {
+        "family": "Chastang",
+        "given": "F."
+      },
+      {
+        "family": "Birembaut",
+        "given": "P."
+      },
+      {
+        "family": "Gillery",
+        "given": "P."
+      }
+    ],
+    "container-title": "J Clin Invest",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "2368-2376",
+    "DOI": "10.1172/JCI116842",
+    "PMID": "8227353",
+    "PMCID": "PMC288419",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8227353/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "maquart1993"
+    }
+  },
+  {
+    "id": "ghk-cu_lane1994",
+    "type": "article-journal",
+    "title": "SPARC is a source of copper-binding peptides that stimulate angiogenesis.",
+    "author": [
+      {
+        "family": "Lane",
+        "given": "T. F."
+      },
+      {
+        "family": "Iruela-Arispe",
+        "given": "M. L."
+      },
+      {
+        "family": "Johnson",
+        "given": "R. S."
+      },
+      {
+        "family": "Sage",
+        "given": "E. H."
+      }
+    ],
+    "container-title": "J Cell Biol",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "125",
+    "page": "929-943",
+    "DOI": "10.1083/jcb.125.4.929",
+    "PMID": "7514608",
+    "PMCID": "PMC2120067",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7514608/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "lane1994"
+    }
+  },
+  {
+    "id": "ghk-cu_simeon2000a",
+    "type": "article-journal",
+    "title": "The tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+ stimulates matrix metalloproteinase-2 expression by fibroblast cultures.",
+    "author": [
+      {
+        "family": "Siméon",
+        "given": "A."
+      },
+      {
+        "family": "Emonard",
+        "given": "H."
+      },
+      {
+        "family": "Hornebeck",
+        "given": "W."
+      },
+      {
+        "family": "Maquart",
+        "given": "F. X."
+      }
+    ],
+    "container-title": "Life Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "67",
+    "page": "2257-2265",
+    "DOI": "10.1016/s0024-3205(00)00803-1",
+    "PMID": "11045606",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11045606/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "simeon2000a"
+    }
+  },
+  {
+    "id": "ghk-cu_hong2010",
+    "type": "article-journal",
+    "title": "A 'metastasis-prone' signature for early-stage mismatch-repair proficient sporadic colorectal cancer patients and its implications for possible therapeutics.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "Y."
+      },
+      {
+        "family": "Downey",
+        "given": "T."
+      },
+      {
+        "family": "Eu",
+        "given": "K. W."
+      },
+      {
+        "family": "Koh",
+        "given": "P. K."
+      },
+      {
+        "family": "Cheah",
+        "given": "P. Y."
+      }
+    ],
+    "container-title": "Clin Exp Metastasis",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "83-90",
+    "DOI": "10.1007/s10585-010-9305-4",
+    "PMID": "20143136",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20143136/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "hong2010"
+    }
+  },
+  {
+    "id": "ghk-cu_campbell2012",
+    "type": "article-journal",
+    "title": "A gene expression signature of emphysema-related lung destruction and its reversal by the tripeptide GHK.",
+    "author": [
+      {
+        "family": "Campbell",
+        "given": "J. D."
+      },
+      {
+        "family": "McDonough",
+        "given": "J. E."
+      },
+      {
+        "family": "Zeskind",
+        "given": "J. E."
+      },
+      {
+        "family": "Hackett",
+        "given": "T. L."
+      }
+    ],
+    "container-title": "Genome Med",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "67",
+    "DOI": "10.1186/gm367",
+    "PMID": "22937864",
+    "PMCID": "PMC4064320",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22937864/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "campbell2012"
+    }
+  },
+  {
+    "id": "ghk-cu_choi2012",
+    "type": "article-journal",
+    "title": "Stem cell recovering effect of copper-free GHK in skin.",
+    "author": [
+      {
+        "family": "Choi",
+        "given": "H. R."
+      },
+      {
+        "family": "Kang",
+        "given": "Y. A."
+      },
+      {
+        "family": "Ryoo",
+        "given": "S. J."
+      },
+      {
+        "family": "Shin",
+        "given": "J. W."
+      },
+      {
+        "family": "Na",
+        "given": "J. I."
+      },
+      {
+        "family": "Huh",
+        "given": "C. H."
+      },
+      {
+        "family": "Park",
+        "given": "K. C."
+      }
+    ],
+    "container-title": "J Pept Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "685-690",
+    "DOI": "10.1002/psc.2455",
+    "PMID": "23019153",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23019153/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "choi2012"
+    }
+  },
+  {
+    "id": "ghk-cu_pickart2018",
+    "type": "article-journal",
+    "title": "Regenerative and Protective Actions of the GHK-Cu Peptide in the Light of the New Gene Data.",
+    "author": [
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Margolina",
+        "given": "A."
+      }
+    ],
+    "container-title": "Int J Mol Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "1987",
+    "DOI": "10.3390/ijms19071987",
+    "PMID": "29986520",
+    "PMCID": "PMC6073405",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29986520/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "pickart2018"
+    }
+  },
+  {
+    "id": "ghk-cu_db-gsrs-prezatide-copper",
+    "type": "dataset",
+    "title": "PREZATIDE COPPER (UNII 6BJQ43T1I9)",
+    "author": [
+      {
+        "literal": "U.S. FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/6BJQ43T1I9",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "db-gsrs-prezatide-copper"
+    }
+  },
+  {
+    "id": "ghk-cu_db-pubchem-ghk-cu",
+    "type": "dataset",
+    "title": "PubChem Compound records for copper(II) complexes of glycyl-L-histidyl-L-lysine (CID 71587328, Prezatide copper; CID 10111685; CID 165429100; CID 9831891, bis-prezatide copper)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71587328",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "db-pubchem-ghk-cu"
+    }
+  },
+  {
+    "id": "ghk-cu_db-pubchem-ghk",
+    "type": "dataset",
+    "title": "PubChem Compound record for glycyl-L-histidyl-L-lysine (CID 73587)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/73587",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "db-pubchem-ghk"
+    }
+  },
+  {
+    "id": "ghk-cu_db-rcsb-6quh",
+    "type": "dataset",
+    "title": "6QUH: GHK tagged GFP variant crystal form II at 1.34A wavelength",
+    "author": [
+      {
+        "family": "Mehr",
+        "given": "A."
+      },
+      {
+        "family": "Henneberg",
+        "given": "F."
+      },
+      {
+        "family": "Chari",
+        "given": "A."
+      },
+      {
+        "family": "Görlich",
+        "given": "D."
+      },
+      {
+        "family": "Huyton",
+        "given": "T."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/6QUH",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "db-rcsb-6quh"
+    }
+  },
+  {
+    "id": "ghk-cu_reg-fda-drugsfda-prezatide",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for PREZATIDE and COPPER* (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:PREZATIDE",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "reg-fda-drugsfda-prezatide"
+    }
+  },
+  {
+    "id": "ghk-cu_reg-ema-medicines",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for prezatide copper and glycyl-histidyl-lysine, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "reg-ema-medicines"
+    }
+  },
+  {
+    "id": "ghk-cu_reg-hc-dpd",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for glycyl and copper (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=glycyl",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "reg-hc-dpd"
+    }
+  },
+  {
+    "id": "ghk-cu_reg-ctgov-nct07437586",
+    "type": "dataset",
+    "title": "NCT07437586: A Phase 2, randomized, double-blind, vehicle-controlled, split-wound study of topical GHK-Cu (copper(II)-peptide complex) gel in healthy adults, recruiting",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT07437586",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "reg-ctgov-nct07437586"
+    }
+  },
+  {
+    "id": "ghk-cu_reg-fda-bulks-category2",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "reg-fda-bulks-category2"
+    }
+  },
+  {
+    "id": "ghk-cu_reg-wada-2026",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "reg-wada-2026"
+    }
+  },
+  {
+    "id": "ghk-cu_commons-ghk-copper",
+    "type": "document",
+    "title": "GHK Copper (chemical structure drawing)",
+    "author": [
+      {
+        "literal": "Ed (Edgar181)"
+      }
+    ],
+    "container-title": "Wikimedia Commons",
+    "URL": "https://commons.wikimedia.org/wiki/File:GHK_Copper.svg",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "commons-ghk-copper"
+    }
+  },
+  {
+    "id": "ghk-cu_pickart1973",
+    "type": "article-journal",
+    "title": "Tripeptide in human serum which prolongs survival of normal liver cells and stimulates growth in neoplastic liver.",
+    "author": [
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Thaler",
+        "given": "M. M."
+      }
+    ],
+    "container-title": "Nature New Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "volume": "243",
+    "page": "85-7",
+    "PMID": "4349963",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4349963/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "pickart1973"
+    }
+  },
+  {
+    "id": "ghk-cu_schlesinger1977",
+    "type": "article-journal",
+    "title": "Growth-modulating serum tripeptide is glycyl-histidyl-lysine.",
+    "author": [
+      {
+        "family": "Schlesinger",
+        "given": "D. H."
+      },
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Thaler",
+        "given": "M. M."
+      }
+    ],
+    "container-title": "Experientia",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "324-5",
+    "DOI": "10.1007/BF02002806",
+    "PMID": "858356",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/858356/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghk-cu",
+      "referenceId": "schlesinger1977"
+    }
+  },
+  {
+    "id": "ghk-cu_pickart2015",
+    "type": "article-journal",
+    "title": "GHK Peptide as a Natural Modulator of Multiple Cellular Pathways in Skin Regeneration.",
+    "author": [
+      {
+        "family": "Pickart",
+        "given": "L."
+      },
+      {
+        "family": "Vasquez-Soltero",
+        "given": "J. M."
+      },
+      {
+        "family": "Margolina",
+        "given": "A."
+      }
+    ],
+    "container-title": "BioMed Research International",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "2015",
+    "page": "648108",
+    "DOI": "10.1155/2015/648108",
+    "PMID": "26236730",
+    "PMCID": "PMC4508379",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26236730/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "pickart2015"
+    }
+  },
+  {
+    "id": "ghk-cu_enc-ghk-cu",
+    "type": "document",
+    "title": "Copper peptide GHK-Cu.",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "URL": "https://en.wikipedia.org/wiki/Copper_peptide_GHK-Cu",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "ghk-cu",
+      "referenceId": "enc-ghk-cu"
+    }
+  },
+  {
+    "id": "ghk-cu_cs-66263",
+    "type": "dataset",
+    "title": "ChemSpider record 66263: Glycyl-L-histidyl-L-lysine, C14H24N6O4",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.66263.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "cs-66263"
+    }
+  },
+  {
+    "id": "ghk-cu_cs-335491",
+    "type": "dataset",
+    "title": "ChemSpider record 335491: Glycylhistidyllysine - copper (1:1), C14H24CuN6O4",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.335491.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "cs-335491"
+    }
+  },
+  {
+    "id": "ghk-cu_chebi-95185",
+    "type": "dataset",
+    "title": "ChEBI 95185: 6-amino-2-[2-[(2-amino-1-oxoethyl)amino]-3-(1H-imidazol-5-yl)-1-oxopropyl]amino]hexanoic acid",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:95185",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghk-cu",
+      "referenceId": "chebi-95185"
+    }
+  }
+]

@@ -1,0 +1,1601 @@
+[
+  {
+    "id": "vitamin-b12_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for cyanocobalamin (CID 165339223, CID 5311498 and CID 166596686), hydroxocobalamin (CID 44475014), methylcobalamin (CID 10898559) and adenosylcobalamin (CID 6474320)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5311498",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "vitamin-b12_R02",
+    "type": "dataset",
+    "title": "ChEBI entries CHEBI:17439 (cyanocob(III)alamin), CHEBI:27786 (hydroxocobalamin), CHEBI:28115 (methylcobalamin), CHEBI:18408 (cobamamide) and CHEBI:30411 (cobalamin)",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17439",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "vitamin-b12_R03",
+    "type": "dataset",
+    "title": "Chemical component records CNC, B12, COB and B1Z, and entries 4KKI, 2BB5, 2PMV, 1BMT, 1REQ and 4GMA",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Data API",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/CNC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "vitamin-b12_R04",
+    "type": "article-journal",
+    "title": "Vitamin B12: unique metalorganic compounds and the most complex vitamins",
+    "author": [
+      {
+        "family": "Randaccio",
+        "given": "L."
+      },
+      {
+        "family": "Geremia",
+        "given": "S."
+      },
+      {
+        "family": "Demitri",
+        "given": "N."
+      },
+      {
+        "family": "Wuerges",
+        "given": "J."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "3228-59",
+    "DOI": "10.3390/molecules15053228",
+    "PMID": "20657474",
+    "PMCID": "PMC6257451",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20657474/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "vitamin-b12",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "vitamin-b12_R05",
+    "type": "article-journal",
+    "title": "Structural basis for mammalian vitamin B12 transport by transcobalamin",
+    "author": [
+      {
+        "family": "Wuerges",
+        "given": "J."
+      },
+      {
+        "family": "Garau",
+        "given": "G."
+      },
+      {
+        "family": "Geremia",
+        "given": "S."
+      },
+      {
+        "family": "Fedosov",
+        "given": "S. N."
+      },
+      {
+        "family": "Petersen",
+        "given": "T. E."
+      },
+      {
+        "family": "Randaccio",
+        "given": "L."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "4386-91",
+    "DOI": "10.1073/pnas.0509099103",
+    "PMID": "16537422",
+    "PMCID": "PMC1450181",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16537422/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "vitamin-b12_R06",
+    "type": "article-journal",
+    "title": "Crystal structure of human intrinsic factor: cobalamin complex at 2.6-A resolution",
+    "author": [
+      {
+        "family": "Mathews",
+        "given": "F. S."
+      },
+      {
+        "family": "Gordon",
+        "given": "M. M."
+      },
+      {
+        "family": "Chen",
+        "given": "Z."
+      },
+      {
+        "family": "Rajashankar",
+        "given": "K. R."
+      },
+      {
+        "family": "Ealick",
+        "given": "S. E."
+      },
+      {
+        "family": "Alpers",
+        "given": "D. H."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "17311-6",
+    "DOI": "10.1073/pnas.0703228104",
+    "PMID": "17954916",
+    "PMCID": "PMC2077253",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17954916/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "vitamin-b12_R07",
+    "type": "article-journal",
+    "title": "Structural basis for universal corrinoid recognition by the cobalamin transport protein haptocorrin",
+    "author": [
+      {
+        "family": "Furger",
+        "given": "E."
+      },
+      {
+        "family": "Frei",
+        "given": "D. C."
+      },
+      {
+        "family": "Schibli",
+        "given": "R."
+      },
+      {
+        "family": "Fischer",
+        "given": "E."
+      },
+      {
+        "family": "Prota",
+        "given": "A. E."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "288",
+    "page": "25466-25476",
+    "DOI": "10.1074/jbc.M113.483271",
+    "PMID": "23846701",
+    "PMCID": "PMC3757208",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23846701/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "vitamin-b12_R08",
+    "type": "article-journal",
+    "title": "How a protein binds B12: A 3.0 A X-ray structure of B12-binding domains of methionine synthase",
+    "author": [
+      {
+        "family": "Drennan",
+        "given": "C. L."
+      },
+      {
+        "family": "Huang",
+        "given": "S."
+      },
+      {
+        "family": "Drummond",
+        "given": "J. T."
+      },
+      {
+        "family": "Matthews",
+        "given": "R. G."
+      },
+      {
+        "family": "Ludwig",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "266",
+    "page": "1669-74",
+    "DOI": "10.1126/science.7992050",
+    "PMID": "7992050",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7992050/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "vitamin-b12_R09",
+    "type": "article-journal",
+    "title": "How coenzyme B12 radicals are generated: the crystal structure of methylmalonyl-coenzyme A mutase at 2 A resolution",
+    "author": [
+      {
+        "family": "Mancia",
+        "given": "F."
+      },
+      {
+        "family": "Keep",
+        "given": "N. H."
+      },
+      {
+        "family": "Nakagawa",
+        "given": "A."
+      },
+      {
+        "family": "Leadlay",
+        "given": "P. F."
+      },
+      {
+        "family": "McSweeney",
+        "given": "S."
+      },
+      {
+        "family": "Rasmussen",
+        "given": "B."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "339-50",
+    "DOI": "10.1016/s0969-2126(96)00037-8",
+    "PMID": "8805541",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8805541/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "vitamin-b12_R10",
+    "type": "article-journal",
+    "title": "Structural basis for receptor recognition of vitamin-B(12)-intrinsic factor complexes",
+    "author": [
+      {
+        "family": "Andersen",
+        "given": "C. B."
+      },
+      {
+        "family": "Madsen",
+        "given": "M."
+      },
+      {
+        "family": "Storm",
+        "given": "T."
+      },
+      {
+        "family": "Moestrup",
+        "given": "S. K."
+      },
+      {
+        "family": "Andersen",
+        "given": "G. R."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "464",
+    "page": "445-8",
+    "DOI": "10.1038/nature08874",
+    "PMID": "20237569",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20237569/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "vitamin-b12_R11",
+    "type": "article-journal",
+    "title": "Structural basis of transcobalamin recognition by human CD320 receptor",
+    "author": [
+      {
+        "family": "Alam",
+        "given": "A."
+      },
+      {
+        "family": "Woo",
+        "given": "J. S."
+      },
+      {
+        "family": "Schmitz",
+        "given": "J."
+      },
+      {
+        "family": "Prinz",
+        "given": "B."
+      },
+      {
+        "family": "Root",
+        "given": "K."
+      },
+      {
+        "family": "Chen",
+        "given": "F."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "12100",
+    "DOI": "10.1038/ncomms12100",
+    "PMID": "27411955",
+    "PMCID": "PMC4947154",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27411955/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "vitamin-b12_R12",
+    "type": "article-journal",
+    "title": "B12 cofactors directly stabilize an mRNA regulatory switch",
+    "author": [
+      {
+        "family": "Johnson",
+        "given": "J. E."
+      },
+      {
+        "family": "Reyes",
+        "given": "F. E."
+      },
+      {
+        "family": "Polaski",
+        "given": "J. T."
+      },
+      {
+        "family": "Batey",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "492",
+    "page": "133-7",
+    "DOI": "10.1038/nature11607",
+    "PMID": "23064232",
+    "PMCID": "PMC3518761",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23064232/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "vitamin-b12_R13",
+    "type": "article-journal",
+    "title": "Coenzyme B12 riboswitches are widespread genetic control elements in prokaryotes",
+    "author": [
+      {
+        "family": "Nahvi",
+        "given": "A."
+      },
+      {
+        "family": "Barrick",
+        "given": "J. E."
+      },
+      {
+        "family": "Breaker",
+        "given": "R. R."
+      }
+    ],
+    "container-title": "Nucleic Acids Res",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "143-50",
+    "DOI": "10.1093/nar/gkh167",
+    "PMID": "14704351",
+    "PMCID": "PMC373277",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14704351/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "vitamin-b12_R14",
+    "type": "article-journal",
+    "title": "Decyanation of vitamin B12 by a trafficking chaperone",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "J."
+      },
+      {
+        "family": "Gherasim",
+        "given": "C."
+      },
+      {
+        "family": "Banerjee",
+        "given": "R."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "105",
+    "page": "14551-4",
+    "DOI": "10.1073/pnas.0805989105",
+    "PMID": "18779575",
+    "PMCID": "PMC2567227",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18779575/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "vitamin-b12_R15",
+    "type": "article-journal",
+    "title": "A human vitamin B12 trafficking protein uses glutathione transferase activity for processing alkylcobalamins",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "J."
+      },
+      {
+        "family": "Hannibal",
+        "given": "L."
+      },
+      {
+        "family": "Gherasim",
+        "given": "C."
+      },
+      {
+        "family": "Jacobsen",
+        "given": "D. W."
+      },
+      {
+        "family": "Banerjee",
+        "given": "R."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "284",
+    "page": "33418-24",
+    "DOI": "10.1074/jbc.M109.057877",
+    "PMID": "19801555",
+    "PMCID": "PMC2785186",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19801555/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "vitamin-b12_R16",
+    "type": "article-journal",
+    "title": "Processing of alkylcobalamins in mammalian cells: A role for the MMACHC (cblC) gene product",
+    "author": [
+      {
+        "family": "Hannibal",
+        "given": "L."
+      },
+      {
+        "family": "Kim",
+        "given": "J."
+      },
+      {
+        "family": "Brasch",
+        "given": "N. E."
+      },
+      {
+        "family": "Wang",
+        "given": "S."
+      },
+      {
+        "family": "Rosenblatt",
+        "given": "D. S."
+      },
+      {
+        "family": "Banerjee",
+        "given": "R."
+      }
+    ],
+    "container-title": "Mol Genet Metab",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "260-6",
+    "DOI": "10.1016/j.ymgme.2009.04.005",
+    "PMID": "19447654",
+    "PMCID": "PMC2709701",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19447654/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "vitamin-b12_R17",
+    "type": "article-journal",
+    "title": "Structural basis of multifunctionality in a vitamin B12-processing enzyme",
+    "author": [
+      {
+        "family": "Koutmos",
+        "given": "M."
+      },
+      {
+        "family": "Gherasim",
+        "given": "C."
+      },
+      {
+        "family": "Smith",
+        "given": "J. L."
+      },
+      {
+        "family": "Banerjee",
+        "given": "R."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "286",
+    "page": "29780-7",
+    "DOI": "10.1074/jbc.M111.261370",
+    "PMID": "21697092",
+    "PMCID": "PMC3191019",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21697092/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "vitamin-b12_R18",
+    "type": "article-journal",
+    "title": "Structure of MMACHC reveals an arginine-rich pocket and a domain-swapped dimer for its B12 processing function",
+    "author": [
+      {
+        "family": "Froese",
+        "given": "D. S."
+      },
+      {
+        "family": "Krojer",
+        "given": "T."
+      },
+      {
+        "family": "Wu",
+        "given": "X."
+      },
+      {
+        "family": "Shrestha",
+        "given": "R."
+      },
+      {
+        "family": "Kiyani",
+        "given": "W."
+      },
+      {
+        "family": "von Delft",
+        "given": "F."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "51",
+    "page": "5083-90",
+    "DOI": "10.1021/bi300150y",
+    "PMID": "22642810",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22642810/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "vitamin-b12_R19",
+    "type": "article-journal",
+    "title": "Coordination chemistry controls the thiol oxidase activity of the B12-trafficking protein CblC",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Shanmuganathan",
+        "given": "A."
+      },
+      {
+        "family": "Ruetz",
+        "given": "M."
+      },
+      {
+        "family": "Yamada",
+        "given": "K."
+      },
+      {
+        "family": "Lesniak",
+        "given": "N. A."
+      },
+      {
+        "family": "Kräutler",
+        "given": "B."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "292",
+    "page": "9733-9744",
+    "DOI": "10.1074/jbc.M117.788554",
+    "PMID": "28442570",
+    "PMCID": "PMC5465496",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28442570/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "vitamin-b12_R20",
+    "type": "article-journal",
+    "title": "Comparative analysis of cobalamin binding kinetics and ligand protection for intrinsic factor, transcobalamin, and haptocorrin",
+    "author": [
+      {
+        "family": "Fedosov",
+        "given": "S. N."
+      },
+      {
+        "family": "Berglund",
+        "given": "L."
+      },
+      {
+        "family": "Fedosova",
+        "given": "N. U."
+      },
+      {
+        "family": "Nexo",
+        "given": "E."
+      },
+      {
+        "family": "Petersen",
+        "given": "T. E."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "9989-96",
+    "DOI": "10.1074/jbc.M111399200",
+    "PMID": "11788601",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11788601/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "vitamin-b12_R21",
+    "type": "article-journal",
+    "title": "Mechanisms of discrimination between cobalamins and their natural analogues during their binding to the specific B12-transporting proteins",
+    "author": [
+      {
+        "family": "Fedosov",
+        "given": "S. N."
+      },
+      {
+        "family": "Fedosova",
+        "given": "N. U."
+      },
+      {
+        "family": "Kräutler",
+        "given": "B."
+      },
+      {
+        "family": "Nexø",
+        "given": "E."
+      },
+      {
+        "family": "Petersen",
+        "given": "T. E."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "6446-58",
+    "DOI": "10.1021/bi062063l",
+    "PMID": "17487979",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17487979/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "vitamin-b12_R22",
+    "type": "article-journal",
+    "title": "Mechanisms of coenzyme B12-dependent rearrangements",
+    "author": [
+      {
+        "family": "Halpern",
+        "given": "J."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "volume": "227",
+    "page": "869-75",
+    "DOI": "10.1126/science.2857503",
+    "PMID": "2857503",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2857503/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "vitamin-b12_R23",
+    "type": "article-journal",
+    "title": "Photodegradation of cobalamins in aqueous solutions and in human blood",
+    "author": [
+      {
+        "family": "Juzeniene",
+        "given": "A."
+      },
+      {
+        "family": "Nizauskaite",
+        "given": "Z."
+      }
+    ],
+    "container-title": "J Photochem Photobiol B",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "7-14",
+    "DOI": "10.1016/j.jphotobiol.2013.03.001",
+    "PMID": "23558034",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23558034/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "vitamin-b12_R24",
+    "type": "article-journal",
+    "title": "Crystal chemistry and binding of NO2, SCN and SeCN to Co in cobalamins",
+    "author": [
+      {
+        "family": "Garau",
+        "given": "G."
+      },
+      {
+        "family": "Geremia",
+        "given": "S."
+      },
+      {
+        "family": "Marzilli",
+        "given": "L. G."
+      },
+      {
+        "family": "Nardin",
+        "given": "G."
+      },
+      {
+        "family": "Randaccio",
+        "given": "L."
+      },
+      {
+        "family": "Tauzher",
+        "given": "G."
+      }
+    ],
+    "container-title": "Acta Crystallogr B",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "51-9",
+    "DOI": "10.1107/s0108768102019353",
+    "PMID": "12554972",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12554972/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "vitamin-b12_R25",
+    "type": "article-journal",
+    "title": "Improved distribution analysis of cobalamins and cobalamin analogues in human plasma in which the use of thiol-blocking agents is a prerequisite",
+    "author": [
+      {
+        "family": "van Kapel",
+        "given": "J."
+      },
+      {
+        "family": "Spijkers",
+        "given": "L. J."
+      },
+      {
+        "family": "Lindemans",
+        "given": "J."
+      },
+      {
+        "family": "Abels",
+        "given": "J."
+      }
+    ],
+    "container-title": "Clin Chim Acta",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "131",
+    "page": "211-24",
+    "DOI": "10.1016/0009-8981(83)90090-6",
+    "PMID": "6883715",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6883715/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "vitamin-b12_R26",
+    "type": "article-journal",
+    "title": "Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets",
+    "author": [
+      {
+        "family": "Watanabe",
+        "given": "F."
+      },
+      {
+        "family": "Katsura",
+        "given": "H."
+      },
+      {
+        "family": "Takenaka",
+        "given": "S."
+      },
+      {
+        "family": "Fujita",
+        "given": "T."
+      },
+      {
+        "family": "Abe",
+        "given": "K."
+      },
+      {
+        "family": "Tamura",
+        "given": "Y."
+      }
+    ],
+    "container-title": "J Agric Food Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "4736-41",
+    "DOI": "10.1021/jf990541b",
+    "PMID": "10552882",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10552882/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "vitamin-b12_R27",
+    "type": "article-journal",
+    "title": "Structures of the human GTPase MMAA and vitamin B12-dependent methylmalonyl-CoA mutase and insight into their complex formation",
+    "author": [
+      {
+        "family": "Froese",
+        "given": "D. S."
+      },
+      {
+        "family": "Kochan",
+        "given": "G."
+      },
+      {
+        "family": "Muniz",
+        "given": "J. R."
+      },
+      {
+        "family": "Wu",
+        "given": "X."
+      },
+      {
+        "family": "Gileadi",
+        "given": "C."
+      },
+      {
+        "family": "Ugochukwu",
+        "given": "E."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "38204-13",
+    "DOI": "10.1074/jbc.M110.177717",
+    "PMID": "20876572",
+    "PMCID": "PMC2992254",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20876572/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "vitamin-b12_R28",
+    "type": "article-journal",
+    "title": "Asymmetry in the structure of the ABC transporter-binding protein complex BtuCD-BtuF",
+    "author": [
+      {
+        "family": "Hvorup",
+        "given": "R. N."
+      },
+      {
+        "family": "Goetz",
+        "given": "B. A."
+      },
+      {
+        "family": "Niederer",
+        "given": "M."
+      },
+      {
+        "family": "Hollenstein",
+        "given": "K."
+      },
+      {
+        "family": "Perozo",
+        "given": "E."
+      },
+      {
+        "family": "Locher",
+        "given": "K. P."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "317",
+    "page": "1387-90",
+    "DOI": "10.1126/science.1145950",
+    "PMID": "17673622",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17673622/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "vitamin-b12_R29",
+    "type": "article-journal",
+    "title": "Navigating the B(12) road: assimilation, delivery, and disorders of cobalamin",
+    "author": [
+      {
+        "family": "Gherasim",
+        "given": "C."
+      },
+      {
+        "family": "Lofgren",
+        "given": "M."
+      },
+      {
+        "family": "Banerjee",
+        "given": "R."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "288",
+    "page": "13186-93",
+    "DOI": "10.1074/jbc.R113.458810",
+    "PMID": "23539619",
+    "PMCID": "PMC3650358",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23539619/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "vitamin-b12_R30",
+    "type": "report",
+    "title": "21 CFR 184.1945, Vitamin B12",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Code of Federal Regulations, Title 21 (Legal Information Institute copy)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.law.cornell.edu/cfr/text/21/184.1945",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "vitamin-b12",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "vitamin-b12_R31",
+    "type": "dataset",
+    "title": "Drugs@FDA: ANDA 080737, cyanocobalamin",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=080737",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "vitamin-b12_R32",
+    "type": "report",
+    "title": "Cyanocobalamin prescribing information, ANDA 080737 (DailyMed set id 15c4de10-c059-8c2f-e063-6394a90a03a3)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15c4de10-c059-8c2f-e063-6394a90a03a3",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "vitamin-b12",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "vitamin-b12_R33",
+    "type": "dataset",
+    "title": "Drugs@FDA: NDA 022041, hydroxocobalamin",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022041",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "vitamin-b12_R34",
+    "type": "report",
+    "title": "European public assessment report: hydroxocobalamin medicine for cyanide poisoning (EMA product page)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "EMA medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "vitamin-b12_R35",
+    "type": "dataset",
+    "title": "Drug Product Database: DIN 00521515, Vitamin B12 (cyanocobalamin)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=4432",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "vitamin-b12_R36",
+    "type": "dataset",
+    "title": "Drug Product Database: DIN 02375370, hydroxocobalamin",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=86078",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "vitamin-b12_R37",
+    "type": "dataset",
+    "title": "Medicines data report (all EPAR medicines for human and veterinary use), searched for thiamine, cobalamin, cobamamide and taurine",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "EMA medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "vitamin-b12_R38",
+    "type": "article-journal",
+    "title": "Microbial and Genetic Resources for Cobalamin (Vitamin B12) Biosynthesis: From Ecosystems to Industrial Biotechnology.",
+    "author": [
+      {
+        "family": "Balabanova",
+        "given": "L."
+      },
+      {
+        "family": "Averianova",
+        "given": "L."
+      },
+      {
+        "family": "Marchenok",
+        "given": "M."
+      },
+      {
+        "family": "Son",
+        "given": "O."
+      },
+      {
+        "family": "Tekutyeva",
+        "given": "L."
+      }
+    ],
+    "container-title": "International journal of molecular sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "4522",
+    "DOI": "10.3390/ijms22094522",
+    "PMID": "33926061",
+    "PMCID": "PMC8123684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33926061/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vitamin-b12",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "vitamin-b12_R39",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 6438343 (corrin) and CID 66868 (porphine)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6438343",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vitamin-b12",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "vitamin-b12_R40",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "vitamin-b12",
+      "referenceId": "R40"
+    }
+  }
+]

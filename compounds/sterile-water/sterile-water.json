@@ -1,0 +1,1467 @@
+[
+  {
+    "id": "sterile-water_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 962, Water",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "sterile-water_R02",
+    "type": "dataset",
+    "title": "CHEBI:15377 water",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15377",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "sterile-water_R03",
+    "type": "dataset",
+    "title": "Computational Chemistry Comparison and Benchmark Database, Standard Reference Database 101, Release 22: experimental geometry of H2O (citing Hoy AR, Bunker PR, J. Mol. Spectrosc. 74, 1-8, 1979)",
+    "author": [
+      {
+        "literal": "National Institute of Standards and Technology"
+      }
+    ],
+    "container-title": "NIST CCCBDB",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://cccbdb.nist.gov/expgeom2x.asp",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "sterile-water_R04",
+    "type": "report",
+    "title": "STERILE WATER INJECTION",
+    "author": [
+      {
+        "literal": "Structured product label via U.S. National Library of Medicine DailyMed"
+      }
+    ],
+    "container-title": "DailyMed (set id bc04a883-babc-87a6-e053-2995a90a3dfd)",
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc04a883-babc-87a6-e053-2995a90a3dfd",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "sterile-water",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "sterile-water_R05",
+    "type": "article-journal",
+    "title": "The structure of the first coordination shell in liquid water.",
+    "author": [
+      {
+        "family": "Wernet",
+        "given": "P."
+      },
+      {
+        "family": "Nordlund",
+        "given": "D."
+      },
+      {
+        "family": "Bergmann",
+        "given": "U."
+      },
+      {
+        "family": "Cavalleri",
+        "given": "M."
+      },
+      {
+        "family": "Odelius",
+        "given": "M."
+      },
+      {
+        "family": "Ogasawara",
+        "given": "H."
+      },
+      {
+        "family": "Näslund",
+        "given": "L. A."
+      },
+      {
+        "family": "Hirsch",
+        "given": "T. K."
+      },
+      {
+        "family": "Ojamäe",
+        "given": "L."
+      },
+      {
+        "family": "Glatzel",
+        "given": "P."
+      },
+      {
+        "family": "Pettersson",
+        "given": "L. G."
+      },
+      {
+        "family": "Nilsson",
+        "given": "A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "304",
+    "page": "995-999",
+    "DOI": "10.1126/science.1096205",
+    "PMID": "15060287",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15060287/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "sterile-water_R06",
+    "type": "article-journal",
+    "title": "Autoionization in liquid water.",
+    "author": [
+      {
+        "family": "Geissler",
+        "given": "P. L."
+      },
+      {
+        "family": "Dellago",
+        "given": "C."
+      },
+      {
+        "family": "Chandler",
+        "given": "D."
+      },
+      {
+        "family": "Hutter",
+        "given": "J."
+      },
+      {
+        "family": "Parrinello",
+        "given": "M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "291",
+    "page": "2121-2124",
+    "DOI": "10.1126/science.1056991",
+    "PMID": "11251111",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11251111/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "sterile-water_R07",
+    "type": "article-journal",
+    "title": "The structural origin of anomalous properties of liquid water.",
+    "author": [
+      {
+        "family": "Nilsson",
+        "given": "A."
+      },
+      {
+        "family": "Pettersson",
+        "given": "L. G."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "8998",
+    "DOI": "10.1038/ncomms9998",
+    "PMID": "26643439",
+    "PMCID": "PMC4686860",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26643439/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "sterile-water_R08",
+    "type": "article-journal",
+    "title": "The structure of liquid water up to 360 MPa from x-ray diffraction measurements using a high Q-range and from molecular simulation.",
+    "author": [
+      {
+        "family": "Skinner",
+        "given": "L. B."
+      },
+      {
+        "family": "Galib",
+        "given": "M."
+      },
+      {
+        "family": "Fulton",
+        "given": "J. L."
+      },
+      {
+        "family": "Mundy",
+        "given": "C. J."
+      },
+      {
+        "family": "Parise",
+        "given": "J. B."
+      },
+      {
+        "family": "Pham",
+        "given": "V. T."
+      },
+      {
+        "family": "Schenter",
+        "given": "G. K."
+      },
+      {
+        "family": "Benmore",
+        "given": "C. J."
+      }
+    ],
+    "container-title": "Journal of Chemical Physics",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "144",
+    "page": "134504",
+    "DOI": "10.1063/1.4944935",
+    "PMID": "27059577",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27059577/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "sterile-water_R09",
+    "type": "article-journal",
+    "title": "Nearest-neighbor oxygen distances in liquid water and ice observed by x-ray Raman based extended x-ray absorption fine structure.",
+    "author": [
+      {
+        "family": "Bergmann",
+        "given": "U."
+      },
+      {
+        "family": "Di Cicco",
+        "given": "A."
+      },
+      {
+        "family": "Wernet",
+        "given": "P."
+      },
+      {
+        "family": "Principi",
+        "given": "E."
+      },
+      {
+        "family": "Glatzel",
+        "given": "P."
+      },
+      {
+        "family": "Nilsson",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Chemical Physics",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "127",
+    "page": "174504",
+    "DOI": "10.1063/1.2784123",
+    "PMID": "17994824",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17994824/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "sterile-water_R10",
+    "type": "article-journal",
+    "title": "A review: taking the sterile out of sterility.",
+    "author": [
+      {
+        "family": "Allison",
+        "given": "D. G."
+      }
+    ],
+    "container-title": "Journal of Applied Microbiology",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "789-793",
+    "DOI": "10.1046/j.1365-2672.1999.00948.x",
+    "PMID": "10664904",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10664904/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "sterile-water_R11",
+    "type": "article-journal",
+    "title": "Evaluation of growth based rapid microbiological methods for sterility testing of vaccines and other biological products.",
+    "author": [
+      {
+        "family": "Parveen",
+        "given": "S."
+      },
+      {
+        "family": "Kaur",
+        "given": "S."
+      },
+      {
+        "family": "David",
+        "given": "S. A."
+      },
+      {
+        "family": "Kenney",
+        "given": "J. L."
+      },
+      {
+        "family": "McCormick",
+        "given": "W. M."
+      },
+      {
+        "family": "Gupta",
+        "given": "R. K."
+      }
+    ],
+    "container-title": "Vaccine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "8012-8023",
+    "DOI": "10.1016/j.vaccine.2011.08.055",
+    "PMID": "21871516",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21871516/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "sterile-water_R12",
+    "type": "article-journal",
+    "title": "The history of the development of the Limulus amebocyte lysate test.",
+    "author": [
+      {
+        "family": "Levin",
+        "given": "J."
+      }
+    ],
+    "container-title": "Progress in Clinical and Biological Research",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "volume": "189",
+    "page": "3-30",
+    "PMID": "3901032",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3901032/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "sterile-water_R13",
+    "type": "article-journal",
+    "title": "Endotoxin detection--from limulus amebocyte lysate to recombinant factor C.",
+    "author": [
+      {
+        "family": "Ding",
+        "given": "J. L."
+      },
+      {
+        "family": "Ho",
+        "given": "B."
+      }
+    ],
+    "container-title": "Subcellular Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "187-208",
+    "DOI": "10.1007/978-90-481-9078-2_9",
+    "PMID": "20593268",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20593268/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "sterile-water_R14",
+    "type": "article-journal",
+    "title": "Comparison of LAL and rFC Assays-Participation in a Proficiency Test Program between 2014 and 2019.",
+    "author": [
+      {
+        "family": "Piehler",
+        "given": "M."
+      },
+      {
+        "family": "Roeder",
+        "given": "R."
+      },
+      {
+        "family": "Blessing",
+        "given": "S."
+      },
+      {
+        "family": "Reich",
+        "given": "J."
+      }
+    ],
+    "container-title": "Microorganisms",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "418",
+    "DOI": "10.3390/microorganisms8030418",
+    "PMID": "32188126",
+    "PMCID": "PMC7143553",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32188126/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "sterile-water_R15",
+    "type": "article-journal",
+    "title": "Comparison of Limulus Amoebocyte Lysate and Recombinant Factor C Assays for Endotoxin Detection in Four Human Vaccines with Complex Matrices.",
+    "author": [
+      {
+        "family": "Marius",
+        "given": "M."
+      },
+      {
+        "family": "Vacher",
+        "given": "F."
+      },
+      {
+        "family": "Bonnevay",
+        "given": "T."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "74",
+    "page": "394-407",
+    "DOI": "10.5731/pdajpst.2019.010389",
+    "PMID": "32179709",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32179709/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "sterile-water_R16",
+    "type": "article-journal",
+    "title": "An outbreak of neonatal deaths in Brazil associated with contaminated intravenous fluids.",
+    "author": [
+      {
+        "family": "Garrett",
+        "given": "D. O."
+      },
+      {
+        "family": "McDonald",
+        "given": "L. C."
+      },
+      {
+        "family": "Wanderley",
+        "given": "A."
+      },
+      {
+        "family": "Wanderley",
+        "given": "C."
+      },
+      {
+        "family": "Miller",
+        "given": "P."
+      },
+      {
+        "family": "Carr",
+        "given": "J."
+      },
+      {
+        "family": "Arduino",
+        "given": "M."
+      },
+      {
+        "family": "Sehulster",
+        "given": "L."
+      },
+      {
+        "family": "Anderson",
+        "given": "R."
+      },
+      {
+        "family": "Jarvis",
+        "given": "W. R."
+      }
+    ],
+    "container-title": "Journal of Infectious Diseases",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "186",
+    "page": "81-86",
+    "DOI": "10.1086/341083",
+    "PMID": "12089665",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12089665/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "sterile-water_R17",
+    "type": "article-journal",
+    "title": "Evaluation of endotoxin retention by adsorptive-based filtration media.",
+    "author": [
+      {
+        "family": "O'Brien",
+        "given": "T. P."
+      },
+      {
+        "family": "Conway",
+        "given": "R."
+      },
+      {
+        "family": "Chen",
+        "given": "H. L."
+      },
+      {
+        "family": "Buckland",
+        "given": "K."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "75-87",
+    "PMID": "17479715",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17479715/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "sterile-water_R18",
+    "type": "article-journal",
+    "title": "Validation Study and Quality Assurance of Pharmaceutical Water, Waterborne Microorganisms and Endotoxins.",
+    "author": [
+      {
+        "family": "Shintani",
+        "given": "H."
+      }
+    ],
+    "container-title": "Biocontrol Science",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "203-214",
+    "DOI": "10.4265/bio.21.203",
+    "PMID": "28003627",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28003627/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "sterile-water_R19",
+    "type": "article-journal",
+    "title": "Demonstration of the Maintaining of the Validated State of a System Used to Generate Water for Injection by Thermocompression Distillation.",
+    "author": [
+      {
+        "family": "Leyva",
+        "given": "A."
+      },
+      {
+        "family": "Bisquet",
+        "given": "I."
+      },
+      {
+        "family": "De La Cruz",
+        "given": "T."
+      },
+      {
+        "family": "Del Arco",
+        "given": "L."
+      },
+      {
+        "family": "Ríos",
+        "given": "J."
+      },
+      {
+        "family": "Valdés",
+        "given": "R."
+      },
+      {
+        "family": "Robles",
+        "given": "S."
+      },
+      {
+        "family": "Ugarte",
+        "given": "F."
+      },
+      {
+        "family": "Montané",
+        "given": "M."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "454-461",
+    "DOI": "10.5731/pdajpst.2017.007773",
+    "PMID": "28733332",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28733332/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "sterile-water_R20",
+    "type": "document",
+    "title": "Quality risk management for microbial control in membrane-based water for injection production using fuzzy-failure mode and effects analysis.",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "L."
+      },
+      {
+        "family": "Liang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "PeerJ Computer Science",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "e2565",
+    "DOI": "10.7717/peerj-cs.2565",
+    "PMID": "39896404",
+    "PMCID": "PMC11784823",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39896404/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "sterile-water_R21",
+    "type": "article-journal",
+    "title": "Application of membrane filtration for removal of diminutive bioburden organisms in pharmaceutical products and processes.",
+    "author": [
+      {
+        "family": "Sundaram",
+        "given": "S."
+      },
+      {
+        "family": "Auriemma",
+        "given": "M."
+      },
+      {
+        "family": "Howard G",
+        "given": "J. r."
+      },
+      {
+        "family": "Brandwein",
+        "given": "H."
+      },
+      {
+        "family": "Leo",
+        "given": "F."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "186-201",
+    "PMID": "10754712",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10754712/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "sterile-water_R22",
+    "type": "article-journal",
+    "title": "Method for qualifying microbial removal performance of 0.1 micron rated filters. Part IV: Retention of hydrogenophaga pseudoflava (ATCC 700892) and Ralstonia pickettii (ATCC 700591) by 0.2 and 0.22 micron rated filters.",
+    "author": [
+      {
+        "family": "Sundaram",
+        "given": "S."
+      },
+      {
+        "family": "Lewis",
+        "given": "M."
+      },
+      {
+        "family": "Eisenhuth",
+        "given": "J."
+      },
+      {
+        "family": "Howard G",
+        "given": "J. r."
+      },
+      {
+        "family": "Larson",
+        "given": "B."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "150-171",
+    "PMID": "12109335",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12109335/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "sterile-water_R23",
+    "type": "article-journal",
+    "title": "The Importance of Accurate Microorganism Identification in Microbial Challenge Tests of Membrane Filters. Part II. The Comparison of Hydrogenophaga pseudoflava ATTC 33668 and Curvibacter sp. ATCC 700892 by Microbial Challenge Tests with Membrane Filters.",
+    "author": [
+      {
+        "family": "Haake",
+        "given": "G."
+      },
+      {
+        "family": "Kaesler-Neumann",
+        "given": "I."
+      },
+      {
+        "family": "Hennig",
+        "given": "H."
+      },
+      {
+        "family": "Meltzer",
+        "given": "T. H."
+      },
+      {
+        "family": "Jornitz",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "346-353",
+    "DOI": "10.5731/pdajpst.2012.00876",
+    "PMID": "22767883",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22767883/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "sterile-water_R24",
+    "type": "article-journal",
+    "title": "A rapid culture independent methodology to quantitatively detect and identify common human bacterial pathogens associated with contaminated high purity water.",
+    "author": [
+      {
+        "family": "Minogue",
+        "given": "E."
+      },
+      {
+        "family": "Tuite",
+        "given": "N. L."
+      },
+      {
+        "family": "Smith",
+        "given": "C. J."
+      },
+      {
+        "family": "Reddington",
+        "given": "K."
+      },
+      {
+        "family": "Barry",
+        "given": "T."
+      }
+    ],
+    "container-title": "BMC Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "6",
+    "DOI": "10.1186/s12896-015-0124-1",
+    "PMID": "25888294",
+    "PMCID": "PMC4342816",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25888294/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "sterile-water_R25",
+    "type": "article-journal",
+    "title": "Quality attributes and evaluation of pharmaceutical glass containers for parenterals.",
+    "author": [
+      {
+        "family": "Srinivasan",
+        "given": "C."
+      },
+      {
+        "family": "Ma",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Hengst",
+        "given": "L."
+      },
+      {
+        "family": "Liu",
+        "given": "X."
+      },
+      {
+        "family": "Toth",
+        "given": "R."
+      },
+      {
+        "family": "Rodriguez",
+        "given": "J."
+      },
+      {
+        "family": "Mohammad",
+        "given": "A."
+      },
+      {
+        "family": "Bandaranayake",
+        "given": "B. M. B."
+      },
+      {
+        "family": "Simon",
+        "given": "D."
+      },
+      {
+        "family": "Beekman",
+        "given": "C."
+      },
+      {
+        "family": "Korang-Yeboah",
+        "given": "M."
+      },
+      {
+        "family": "Sivan",
+        "given": "S."
+      },
+      {
+        "family": "Lee",
+        "given": "S. L."
+      },
+      {
+        "family": "Cruz",
+        "given": "C. N."
+      }
+    ],
+    "container-title": "International Journal of Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "568",
+    "page": "118510",
+    "DOI": "10.1016/j.ijpharm.2019.118510",
+    "PMID": "31302170",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31302170/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "sterile-water_R26",
+    "type": "article-journal",
+    "title": "Comparative Leachable Study of Glass Vials to Demonstrate the Impact of Low Fill Volume.",
+    "author": [
+      {
+        "family": "Hladik",
+        "given": "B."
+      },
+      {
+        "family": "Buscke",
+        "given": "F."
+      },
+      {
+        "family": "Frost",
+        "given": "R."
+      },
+      {
+        "family": "Rothhaar",
+        "given": "U."
+      }
+    ],
+    "container-title": "PDA Journal of Pharmaceutical Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "73",
+    "page": "345-355",
+    "DOI": "10.5731/pdajpst.2018.009472",
+    "PMID": "30770482",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30770482/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "sterile-water_R27",
+    "type": "article-journal",
+    "title": "Impact of Vial Washing and Depyrogenation on Surface Properties and Delamination Risk of Glass Vials.",
+    "author": [
+      {
+        "family": "Ditter",
+        "given": "D."
+      },
+      {
+        "family": "Mahler",
+        "given": "H. C."
+      },
+      {
+        "family": "Gohlke",
+        "given": "L."
+      },
+      {
+        "family": "Nieto",
+        "given": "A."
+      },
+      {
+        "family": "Roehl",
+        "given": "H."
+      },
+      {
+        "family": "Huwyler",
+        "given": "J."
+      },
+      {
+        "family": "Wahl",
+        "given": "M."
+      },
+      {
+        "family": "Allmendinger",
+        "given": "A."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "146",
+    "DOI": "10.1007/s11095-018-2421-6",
+    "PMID": "29796727",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29796727/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "sterile-water_R28",
+    "type": "article-journal",
+    "title": "Effects of phosphate buffer in parenteral drugs on particle formation from glass vials.",
+    "author": [
+      {
+        "family": "Ogawa",
+        "given": "T."
+      },
+      {
+        "family": "Miyajima",
+        "given": "M."
+      },
+      {
+        "family": "Wakiyama",
+        "given": "N."
+      },
+      {
+        "family": "Terada",
+        "given": "K."
+      }
+    ],
+    "container-title": "Chemical and Pharmaceutical Bulletin",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "539-545",
+    "DOI": "10.1248/cpb.c12-01025",
+    "PMID": "23420583",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23420583/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "sterile-water",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "sterile-water_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA: NDA 018632, sterile water for injection in plastic container (Baxter Healthcare), product overview",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018632",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "sterile-water_R30",
+    "type": "dataset",
+    "title": "Drug Product Database: sterile water for injection USP (DIN 00402257), product information, status Marketed, schedule Ethical",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=3383",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "sterile-water_R31",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "sterile-water_R32",
+    "type": "dataset",
+    "title": "Water, ChemSpider ID 937.",
+    "author": [
+      {
+        "literal": "ChemSpider, Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.937.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "sterile-water_R33",
+    "type": "report",
+    "title": "Substance record for WATER, UNII 059QF0KO0R.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/059QF0KO0R",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "sterile-water_R34",
+    "type": "dataset",
+    "title": "ATC/DDD Index: V07AB Solvents and diluting agents, incl. irrigating solutions",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "ATC/DDD Index",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=V07AB&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "sterile-water",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "sterile-water_R35",
+    "type": "report",
+    "title": "Good manufacturing practices: water for pharmaceutical use. WHO Technical Report Series No. 1033, Annex 3",
+    "author": [
+      {
+        "literal": "World Health Organization, Expert Committee on Specifications for Pharmaceutical Preparations"
+      }
+    ],
+    "container-title": "WHO Technical Report Series",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "1033",
+    "page": "Annex 3",
+    "URL": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/inspections/trs1033-annex3-gmp-water-for-pharmaceuticals-use.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "sterile-water",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "sterile-water_R36",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA human drug compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "sterile-water",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "sterile-water_R37",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "sterile-water",
+      "referenceId": "R37"
+    }
+  }
+]

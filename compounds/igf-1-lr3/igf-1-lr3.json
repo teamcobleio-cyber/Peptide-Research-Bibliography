@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "igf-1-lr3_R01",
+    "type": "article-journal",
+    "title": "Novel recombinant fusion protein analogues of insulin-like growth factor (IGF)-I indicate the relative importance of IGF-binding protein and receptor binding for enhanced biological potency.",
+    "author": [
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Ross",
+        "given": "M."
+      },
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      },
+      {
+        "family": "Milner",
+        "given": "S. J."
+      },
+      {
+        "family": "Senn",
+        "given": "C."
+      },
+      {
+        "family": "McNeil",
+        "given": "K. A."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "King",
+        "given": "R."
+      },
+      {
+        "family": "Wells",
+        "given": "J. R."
+      }
+    ],
+    "container-title": "Journal of Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "213-23",
+    "DOI": "10.1677/jme.0.0080213",
+    "PMID": "1378742",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1378742/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R02",
+    "type": "article-journal",
+    "title": "Production and characterization of recombinant insulin-like growth factor-I (IGF-I) and potent analogues of IGF-I, with Gly or Arg substituted for Glu3, following their expression in Escherichia coli as fusion proteins.",
+    "author": [
+      {
+        "family": "King",
+        "given": "R."
+      },
+      {
+        "family": "Wells",
+        "given": "J. R."
+      },
+      {
+        "family": "Krieg",
+        "given": "P."
+      },
+      {
+        "family": "Snoswell",
+        "given": "M."
+      },
+      {
+        "family": "Brazier",
+        "given": "J."
+      },
+      {
+        "family": "Bagley",
+        "given": "C. J."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      },
+      {
+        "family": "Ross",
+        "given": "M."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      }
+    ],
+    "container-title": "Journal of Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "29-41",
+    "DOI": "10.1677/jme.0.0080029",
+    "PMID": "1311930",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1311930/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R03",
+    "type": "article-journal",
+    "title": "Solution structure and backbone dynamics of long-[Arg(3)]insulin-like growth factor-I.",
+    "author": [
+      {
+        "family": "Laajoki",
+        "given": "L. G."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "Carver",
+        "given": "J. A."
+      },
+      {
+        "family": "Keniry",
+        "given": "M. A."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "275",
+    "page": "10009-15",
+    "DOI": "10.1074/jbc.275.14.10009",
+    "PMID": "10744677",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10744677/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R04",
+    "type": "article-journal",
+    "title": "Secondary structure determination of 15N-labelled human Long-[Arg-3]-insulin-like growth factor 1 by multidimensional NMR spectroscopy.",
+    "author": [
+      {
+        "family": "Laajoki",
+        "given": "L. G."
+      },
+      {
+        "family": "Le Breton",
+        "given": "E."
+      },
+      {
+        "family": "Shooter",
+        "given": "G. K."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Carver",
+        "given": "J. A."
+      },
+      {
+        "family": "Keniry",
+        "given": "M. A."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "420",
+    "page": "97-102",
+    "DOI": "10.1016/s0014-5793(97)01496-8",
+    "PMID": "9450557",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9450557/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R05",
+    "type": "dataset",
+    "title": "PDB 3LRI: Solution structure and backbone dynamics of long-[Arg(3)]insulin-like growth factor-I.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb3LRI/pdb",
+    "URL": "https://www.rcsb.org/structure/3LRI",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R06",
+    "type": "dataset",
+    "title": "UniProtKB P05019 (IGF1_HUMAN): Insulin-like growth factor I, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P05019/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R07",
+    "type": "dataset",
+    "title": "UniProtKB P01248 (SOMA_PIG): Somatotropin, Sus scrofa.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P01248/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R08",
+    "type": "article-journal",
+    "title": "Design and characterisation of long-R3-insulin-like growth factor-I muteins which show resistance to pepsin digestion.",
+    "author": [
+      {
+        "family": "Bryant",
+        "given": "K. J."
+      },
+      {
+        "family": "Read",
+        "given": "L. C."
+      },
+      {
+        "family": "Forsberg",
+        "given": "G."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "Growth Factors",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "261-72",
+    "DOI": "10.3109/08977199609003227",
+    "PMID": "8919033",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8919033/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R09",
+    "type": "article-journal",
+    "title": "Probing the folding pathways of long R(3) insulin-like growth factor-I (LR(3)IGF-I) and IGF-I via capture and identification of disulfide intermediates by cyanylation methodology and mass spectrometry.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "J."
+      },
+      {
+        "family": "Watson",
+        "given": "J. T."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "274",
+    "page": "37598-604",
+    "DOI": "10.1074/jbc.274.53.37598",
+    "PMID": "10608814",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10608814/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R10",
+    "type": "article-journal",
+    "title": "Site-specific fluorescent derivatization and liquid chromatographic-mass spectrometric characterization of long R(3) IGF-I for bioanalytical applications.",
+    "author": [
+      {
+        "family": "Harvey",
+        "given": "M. D."
+      },
+      {
+        "family": "Banks",
+        "given": "P. R."
+      }
+    ],
+    "container-title": "Journal of Chromatography B",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "793",
+    "page": "115-25",
+    "DOI": "10.1016/s1570-0232(03)00369-6",
+    "PMID": "12880859",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12880859/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R11",
+    "type": "article-journal",
+    "title": "Effect of IGFBP-3 on IGF- and IGF-analogue-induced insulin-like growth factor-I receptor (IGFIR) signalling.",
+    "author": [
+      {
+        "family": "Devi",
+        "given": "G. R."
+      },
+      {
+        "family": "Graham",
+        "given": "D. L."
+      },
+      {
+        "family": "Oh",
+        "given": "Y."
+      },
+      {
+        "family": "Rosenfeld",
+        "given": "R. G."
+      }
+    ],
+    "container-title": "Growth Hormone & IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "231-9",
+    "DOI": "10.1054/ghir.2001.0231",
+    "PMID": "11735239",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11735239/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R12",
+    "type": "article-journal",
+    "title": "LONG R3IGF-I as a more potent alternative to insulin in serum-free culture of HEK293 cells.",
+    "author": [
+      {
+        "family": "Voorhamme",
+        "given": "D."
+      },
+      {
+        "family": "Yandell",
+        "given": "C. A."
+      }
+    ],
+    "container-title": "Molecular Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "201-4",
+    "DOI": "10.1385/mb:34:2:201",
+    "PMID": "17172665",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17172665/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R13",
+    "type": "article-journal",
+    "title": "The effect of insulin-like growth factor analogs on turkey satellite cell and embryonic myoblast proliferation.",
+    "author": [
+      {
+        "family": "Pesall",
+        "given": "J. E."
+      },
+      {
+        "family": "McFarland",
+        "given": "D. C."
+      },
+      {
+        "family": "McMurtry",
+        "given": "J. P."
+      },
+      {
+        "family": "Clapper",
+        "given": "J. A."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Gilkerson",
+        "given": "K. K."
+      }
+    ],
+    "container-title": "Poultry Science",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "80",
+    "page": "944-8",
+    "DOI": "10.1093/ps/80.7.944",
+    "PMID": "11469659",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11469659/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R14",
+    "type": "article-journal",
+    "title": "Detection of LongR(3) -IGF-I, Des(1-3)-IGF-I, and R(3) -IGF-I using immunopurification and high resolution mass spectrometry for antidoping purposes.",
+    "author": [
+      {
+        "family": "Mongongu",
+        "given": "C."
+      },
+      {
+        "family": "Coudoré",
+        "given": "F."
+      },
+      {
+        "family": "Domergue",
+        "given": "V."
+      },
+      {
+        "family": "Ericsson",
+        "given": "M."
+      },
+      {
+        "family": "Buisson",
+        "given": "C."
+      },
+      {
+        "family": "Marchand",
+        "given": "A."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1256-1269",
+    "DOI": "10.1002/dta.3016",
+    "PMID": "33587816",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33587816/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R15",
+    "type": "article-journal",
+    "title": "Detection of His-tagged Long-R³-IGF-I in a black market product.",
+    "author": [
+      {
+        "family": "Kohler",
+        "given": "M."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Walpurgis",
+        "given": "K."
+      },
+      {
+        "family": "Terlouw",
+        "given": "K."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Growth Hormone & IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "386-90",
+    "DOI": "10.1016/j.ghir.2010.07.001",
+    "PMID": "20675162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20675162/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R16",
+    "type": "article-journal",
+    "title": "Expanded test method for peptides >2 kDa employing immunoaffinity purification and LC-HRMS/MS.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Walpurgis",
+        "given": "K."
+      },
+      {
+        "family": "Tretzel",
+        "given": "L."
+      },
+      {
+        "family": "Brinkkötter",
+        "given": "P."
+      },
+      {
+        "family": "Fichant",
+        "given": "E."
+      },
+      {
+        "family": "Delahaut",
+        "given": "P."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "990-8",
+    "DOI": "10.1002/dta.1868",
+    "PMID": "26382721",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26382721/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R17",
+    "type": "article-journal",
+    "title": "IGF-I variants which bind poorly to IGF-binding proteins show more potent and prolonged hypoglycaemic action than native IGF-I in pigs and marmoset monkeys.",
+    "author": [
+      {
+        "family": "Tomas",
+        "given": "F. M."
+      },
+      {
+        "family": "Walton",
+        "given": "P. E."
+      },
+      {
+        "family": "Dunshea",
+        "given": "F. R."
+      },
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "155",
+    "page": "377-86",
+    "DOI": "10.1677/joe.0.1550377",
+    "PMID": "9415072",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9415072/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R18",
+    "type": "article-journal",
+    "title": "Insulin-like growth factor-I and more potent variants restore growth of diabetic rats without inducing all characteristic insulin effects.",
+    "author": [
+      {
+        "family": "Tomas",
+        "given": "F. M."
+      },
+      {
+        "family": "Knowles",
+        "given": "S. E."
+      },
+      {
+        "family": "Owens",
+        "given": "P. C."
+      },
+      {
+        "family": "Chandler",
+        "given": "C. S."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      }
+    ],
+    "container-title": "The Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "291 ( Pt 3)",
+    "page": "781-6",
+    "DOI": "10.1042/bj2910781",
+    "PMID": "7683875",
+    "PMCID": "PMC1132436",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7683875/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R19",
+    "type": "article-journal",
+    "title": "Long R3 insulin-like growth factor-I (IGF-I) infusion stimulates organ growth but reduces plasma IGF-I, IGF-II and IGF binding protein concentrations in the guinea pig.",
+    "author": [
+      {
+        "family": "Conlon",
+        "given": "M. A."
+      },
+      {
+        "family": "Tomas",
+        "given": "F. M."
+      },
+      {
+        "family": "Owens",
+        "given": "P. C."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "Howarth",
+        "given": "G. S."
+      },
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "146",
+    "page": "247-53",
+    "DOI": "10.1677/joe.0.1460247",
+    "PMID": "7561636",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7561636/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R20",
+    "type": "article-journal",
+    "title": "Long [R3] insulin-like growth factor-I reduces growth, plasma growth hormone, IGF binding protein-3 and endogenous IGF-I concentrations in pigs.",
+    "author": [
+      {
+        "family": "Dunaiski",
+        "given": "V."
+      },
+      {
+        "family": "Dunshea",
+        "given": "F. R."
+      },
+      {
+        "family": "Walton",
+        "given": "P. E."
+      },
+      {
+        "family": "Goddard",
+        "given": "C."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "155",
+    "page": "559-65",
+    "DOI": "10.1677/joe.0.1550559",
+    "PMID": "9488001",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9488001/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R21",
+    "type": "article-journal",
+    "title": "Short-term infusion of LongR(3) insulin-like growth factor (IGF)-I decreases hepatic IGF-I mRNA but not IGF binding protein-3 mRNA expression in pigs.",
+    "author": [
+      {
+        "family": "Dunaiski",
+        "given": "V."
+      },
+      {
+        "family": "Dunshea",
+        "given": "F. R."
+      },
+      {
+        "family": "Walton",
+        "given": "P. E."
+      },
+      {
+        "family": "Goddard",
+        "given": "C."
+      }
+    ],
+    "container-title": "General and Comparative Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "126",
+    "page": "221-8",
+    "DOI": "10.1006/gcen.2002.7796",
+    "PMID": "12030778",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12030778/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R22",
+    "type": "article-journal",
+    "title": "A key functional role for the insulin-like growth factor 1 N-terminal pentapeptide.",
+    "author": [
+      {
+        "family": "Bagley",
+        "given": "C. J."
+      },
+      {
+        "family": "May",
+        "given": "B. L."
+      },
+      {
+        "family": "Szabo",
+        "given": "L."
+      },
+      {
+        "family": "McNamara",
+        "given": "P. J."
+      },
+      {
+        "family": "Ross",
+        "given": "M."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "The Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "259",
+    "page": "665-71",
+    "DOI": "10.1042/bj2590665",
+    "PMID": "2730580",
+    "PMCID": "PMC1138570",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2730580/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R23",
+    "type": "article-journal",
+    "title": "Natural and synthetic forms of insulin-like growth factor-1 (IGF-1) and the potent derivative, destripeptide IGF-1: biological activities and receptor binding.",
+    "author": [
+      {
+        "family": "Ballard",
+        "given": "F. J."
+      },
+      {
+        "family": "Francis",
+        "given": "G. L."
+      },
+      {
+        "family": "Ross",
+        "given": "M."
+      },
+      {
+        "family": "Bagley",
+        "given": "C. J."
+      },
+      {
+        "family": "May",
+        "given": "B."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "149",
+    "page": "398-404",
+    "DOI": "10.1016/0006-291x(87)90380-9",
+    "PMID": "2962574",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2962574/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R24",
+    "type": "article-journal",
+    "title": "The interaction of insulin-like growth factor-I with the N-terminal domain of IGFBP-5.",
+    "author": [
+      {
+        "family": "Zesławski",
+        "given": "W."
+      },
+      {
+        "family": "Beisel",
+        "given": "H. G."
+      },
+      {
+        "family": "Kamionka",
+        "given": "M."
+      },
+      {
+        "family": "Kalus",
+        "given": "W."
+      },
+      {
+        "family": "Engh",
+        "given": "R. A."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      },
+      {
+        "family": "Lang",
+        "given": "K."
+      },
+      {
+        "family": "Holak",
+        "given": "T. A."
+      }
+    ],
+    "container-title": "The EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "3638-44",
+    "DOI": "10.1093/emboj/20.14.3638",
+    "PMID": "11447105",
+    "PMCID": "PMC125553",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11447105/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R25",
+    "type": "article-journal",
+    "title": "Structural basis for the inhibition of insulin-like growth factors by insulin-like growth factor-binding proteins.",
+    "author": [
+      {
+        "family": "Sitar",
+        "given": "T."
+      },
+      {
+        "family": "Popowicz",
+        "given": "G. M."
+      },
+      {
+        "family": "Siwanowicz",
+        "given": "I."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      },
+      {
+        "family": "Holak",
+        "given": "T. A."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "13028-33",
+    "DOI": "10.1073/pnas.0605652103",
+    "PMID": "16924115",
+    "PMCID": "PMC1551901",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16924115/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R26",
+    "type": "article-journal",
+    "title": "Interaction of insulin-like growth factor (IGF)-I and -II with IGF binding protein-2: mapping the binding surfaces by nuclear magnetic resonance.",
+    "author": [
+      {
+        "family": "Carrick",
+        "given": "F. E."
+      },
+      {
+        "family": "Hinds",
+        "given": "M. G."
+      },
+      {
+        "family": "McNeil",
+        "given": "K. A."
+      },
+      {
+        "family": "Wallace",
+        "given": "J. C."
+      },
+      {
+        "family": "Forbes",
+        "given": "B. E."
+      },
+      {
+        "family": "Norton",
+        "given": "R. S."
+      }
+    ],
+    "container-title": "Journal of Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "685-98",
+    "DOI": "10.1677/jme.1.01756",
+    "PMID": "15956340",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15956340/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R27",
+    "type": "article-journal",
+    "title": "Visualization of Ligand-Bound Ectodomain Assembly in the Full-Length Human IGF-1 Receptor by Cryo-EM Single-Particle Analysis.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Yu",
+        "given": "D."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Gong",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "L."
+      },
+      {
+        "family": "Liu",
+        "given": "S."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "D."
+      },
+      {
+        "family": "Ma",
+        "given": "Y."
+      },
+      {
+        "family": "Han",
+        "given": "X."
+      },
+      {
+        "family": "Zhu",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Ouyang",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "T."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "555-561.e4",
+    "DOI": "10.1016/j.str.2020.03.007",
+    "PMID": "32275863",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32275863/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R28",
+    "type": "article-journal",
+    "title": "Recombinant expression of IGF-1 and LR3 IGF-1 fused with xylanase in Pichia pastoris.",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Z."
+      },
+      {
+        "family": "Liu",
+        "given": "N."
+      },
+      {
+        "family": "Huang",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Tu",
+        "given": "T."
+      },
+      {
+        "family": "Qin",
+        "given": "X."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Su",
+        "given": "X."
+      },
+      {
+        "family": "Tian",
+        "given": "J."
+      },
+      {
+        "family": "Bai",
+        "given": "Y."
+      },
+      {
+        "family": "Luo",
+        "given": "H."
+      },
+      {
+        "family": "Yao",
+        "given": "B."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      }
+    ],
+    "container-title": "Applied Microbiology and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "107",
+    "page": "4543-4551",
+    "DOI": "10.1007/s00253-023-12606-0",
+    "PMID": "37261455",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37261455/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R29",
+    "type": "article-journal",
+    "title": "Effects of insulin and LongR(3) on serum-free Chinese hamster ovary cell cultures expressing two recombinant proteins.",
+    "author": [
+      {
+        "family": "Morris",
+        "given": "A. E."
+      },
+      {
+        "family": "Schmid",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biotechnology Progress",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "693-7",
+    "DOI": "10.1021/bp0000914",
+    "PMID": "11027158",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11027158/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R30",
+    "type": "article-journal",
+    "title": "Molecular and cellular effects of insulin-like growth factor-1 and LongR3-IGF-1 on in vitro maturation of bovine oocytes: comparative study.",
+    "author": [
+      {
+        "family": "Araujo",
+        "given": "M. S."
+      },
+      {
+        "family": "Guastali",
+        "given": "M. D."
+      },
+      {
+        "family": "Paulini",
+        "given": "F."
+      },
+      {
+        "family": "Silva",
+        "given": "A. N."
+      },
+      {
+        "family": "Tsunemi",
+        "given": "M. H."
+      },
+      {
+        "family": "Fontes",
+        "given": "P. K."
+      },
+      {
+        "family": "Castilho",
+        "given": "A. C. S."
+      },
+      {
+        "family": "Landim-Alvarenga",
+        "given": "F. C."
+      }
+    ],
+    "container-title": "Growth Hormone & IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "101357",
+    "DOI": "10.1016/j.ghir.2020.101357",
+    "PMID": "33038561",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33038561/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R31",
+    "type": "article-journal",
+    "title": "Inhibition of neuroretinal cell death by insulin-like growth factor-1 and its analogs.",
+    "author": [
+      {
+        "family": "Seigel",
+        "given": "G. M."
+      },
+      {
+        "family": "Chiu",
+        "given": "L."
+      },
+      {
+        "family": "Paxhia",
+        "given": "A."
+      }
+    ],
+    "container-title": "Molecular Vision",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "157-63",
+    "PMID": "10973501",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10973501/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R32",
+    "type": "article-journal",
+    "title": "Several insulin-like growth factor-I analogues and complexes of insulin-like growth factors-I and -II with insulin-like growth factor-binding protein-3 fail to mimic the effect of growth hormone upon lactation in the rat.",
+    "author": [
+      {
+        "family": "Flint",
+        "given": "D. J."
+      },
+      {
+        "family": "Tonner",
+        "given": "E."
+      },
+      {
+        "family": "Beattie",
+        "given": "J."
+      },
+      {
+        "family": "Gardner",
+        "given": "M."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "140",
+    "page": "211-6",
+    "DOI": "10.1677/joe.0.1400211",
+    "PMID": "7513341",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7513341/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R33",
+    "type": "article-journal",
+    "title": "Intranasal long R3 insulin-like growth factor-1 treatment promotes amyloid plaque remodeling in cerebral cortex but fails to preserve cognitive function in male 5XFAD mice.",
+    "author": [
+      {
+        "family": "Engel",
+        "given": "M. G."
+      },
+      {
+        "family": "Narayan",
+        "given": "S."
+      },
+      {
+        "family": "Cui",
+        "given": "M. H."
+      },
+      {
+        "family": "Branch",
+        "given": "C. A."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Gandy",
+        "given": "S. E."
+      },
+      {
+        "family": "Ehrlich",
+        "given": "M."
+      },
+      {
+        "family": "Huffman",
+        "given": "D. M."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "113-126",
+    "DOI": "10.1177/13872877241299056",
+    "PMID": "39610283",
+    "PMCID": "PMC12617435",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39610283/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R34",
+    "type": "article-journal",
+    "title": "The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration.",
+    "author": [
+      {
+        "family": "Dominikowski",
+        "given": "A."
+      },
+      {
+        "family": "Rękoś",
+        "given": "Z."
+      },
+      {
+        "family": "Olejarz",
+        "given": "M."
+      },
+      {
+        "family": "Szczepanek-Parulska",
+        "given": "E."
+      },
+      {
+        "family": "Domin",
+        "given": "R."
+      },
+      {
+        "family": "Ruchała",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1822475",
+    "DOI": "10.3389/fendo.2026.1822475",
+    "PMID": "42395176",
+    "PMCID": "PMC13322892",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42395176/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "igf-1-lr3",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R35",
+    "type": "dataset",
+    "title": "PDB 1H59: Complex of IGFBP-5 with IGF-I.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1H59/pdb",
+    "URL": "https://www.rcsb.org/structure/1H59",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R36",
+    "type": "dataset",
+    "title": "LONG-(ARG3)INSULIN-LIKE GROWTH FACTOR-I (UNII M9L22Y19H9)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "Global Substance Registration System (GSRS)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/09405a28-755a-4206-b0da-ddba31e97099",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R37",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R38",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R39",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R40",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "igf-1-lr3",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R41",
+    "type": "document",
+    "title": "LR3-IGF-I, Human (Receptor Grade), catalogue product datasheet",
+    "author": [
+      {
+        "literal": "GenScript Biotech Corporation"
+      }
+    ],
+    "container-title": "GenScript product datasheet",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.genscript.com/protein/Z03177-LR_3_IGF_I_Receptor_Grade_Human.html",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "igf-1-lr3",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R42",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "igf-1-lr3",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "igf-1-lr3_R43",
+    "type": "dataset",
+    "title": "RxNorm concept RXCUI 1809244, long-(ARG3)insulin-like growth factor-I",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "RxNorm, read through the RxNav REST service",
+    "URL": "https://rxnav.nlm.nih.gov/REST/rxcui/1809244/properties.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "igf-1-lr3",
+      "referenceId": "R43"
+    }
+  }
+]

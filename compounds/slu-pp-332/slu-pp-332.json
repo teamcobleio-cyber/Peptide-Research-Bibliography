@@ -1,0 +1,1853 @@
+[
+  {
+    "id": "slu-pp-332_R01",
+    "type": "article-journal",
+    "title": "Synthetic ERRα/β/γ Agonist Induces an ERRα-Dependent Acute Aerobic Exercise Response and Enhances Exercise Capacity.",
+    "author": [
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Sitaula",
+        "given": "S."
+      },
+      {
+        "family": "Banerjee",
+        "given": "S."
+      },
+      {
+        "family": "Welch",
+        "given": "R."
+      },
+      {
+        "family": "Elgendy",
+        "given": "B."
+      },
+      {
+        "family": "Hegazy",
+        "given": "L."
+      },
+      {
+        "family": "Oh",
+        "given": "T. G."
+      },
+      {
+        "family": "Kazantzis",
+        "given": "M."
+      },
+      {
+        "family": "Chatterjee",
+        "given": "A."
+      },
+      {
+        "family": "Chrivia",
+        "given": "J."
+      },
+      {
+        "family": "Hayes",
+        "given": "M. E."
+      },
+      {
+        "family": "Xu",
+        "given": "W."
+      },
+      {
+        "family": "Hamilton",
+        "given": "A."
+      },
+      {
+        "family": "Huss",
+        "given": "J. M."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Downes",
+        "given": "M."
+      },
+      {
+        "family": "Evans",
+        "given": "R. M."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "ACS Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "756-771",
+    "DOI": "10.1021/acschembio.2c00720",
+    "PMID": "36988910",
+    "PMCID": "PMC11584170",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36988910/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "slu-pp-332_R02",
+    "type": "article-journal",
+    "title": "Development and pharmacological evaluation of a new chemical series of potent pan-ERR agonists, identification of SLU-PP-915.",
+    "author": [
+      {
+        "family": "Hampton",
+        "given": "C. S."
+      },
+      {
+        "family": "Sitaula",
+        "given": "S."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Haynes",
+        "given": "K."
+      },
+      {
+        "family": "Avdagic",
+        "given": "A."
+      },
+      {
+        "family": "Wanninayake",
+        "given": "U."
+      },
+      {
+        "family": "Adeyemi",
+        "given": "C. M."
+      },
+      {
+        "family": "Chatterjee",
+        "given": "A."
+      },
+      {
+        "family": "Griffett",
+        "given": "K."
+      },
+      {
+        "family": "Banerjee",
+        "given": "S."
+      },
+      {
+        "family": "Burris",
+        "given": "S. L."
+      },
+      {
+        "family": "Schoepke",
+        "given": "E."
+      },
+      {
+        "family": "Boehm",
+        "given": "T."
+      },
+      {
+        "family": "Bess",
+        "given": "A."
+      },
+      {
+        "family": "de Vera",
+        "given": "I. M. S."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      }
+    ],
+    "container-title": "European Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "258",
+    "page": "115582",
+    "DOI": "10.1016/j.ejmech.2023.115582",
+    "PMID": "37421886",
+    "PMCID": "PMC10399613",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37421886/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "slu-pp-332_R03",
+    "type": "article-journal",
+    "title": "A Synthetic ERR Agonist Alleviates Metabolic Syndrome.",
+    "author": [
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Schoepke",
+        "given": "E."
+      },
+      {
+        "family": "Avdagic",
+        "given": "A."
+      },
+      {
+        "family": "Chatterjee",
+        "given": "A."
+      },
+      {
+        "family": "Butler",
+        "given": "A. A."
+      },
+      {
+        "family": "Elgendy",
+        "given": "B."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "The Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "388",
+    "page": "232-240",
+    "DOI": "10.1124/jpet.123.001733",
+    "PMID": "37739806",
+    "PMCID": "PMC10801787",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37739806/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "slu-pp-332_R04",
+    "type": "article-journal",
+    "title": "Novel Pan-ERR Agonists Ameliorate Heart Failure Through Enhancing Cardiac Fatty Acid Metabolism and Mitochondrial Function.",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "W."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Wilderman",
+        "given": "A."
+      },
+      {
+        "family": "Qi",
+        "given": "L."
+      },
+      {
+        "family": "Graves",
+        "given": "A."
+      },
+      {
+        "family": "Rideb",
+        "given": "J. R. D. C."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Hayes",
+        "given": "M."
+      },
+      {
+        "family": "Yu",
+        "given": "K."
+      },
+      {
+        "family": "Losby",
+        "given": "M."
+      },
+      {
+        "family": "Hampton",
+        "given": "C. S."
+      },
+      {
+        "family": "Adeyemi",
+        "given": "C. M."
+      },
+      {
+        "family": "Hong",
+        "given": "S. J."
+      },
+      {
+        "family": "Nasiotis",
+        "given": "E."
+      },
+      {
+        "family": "Fu",
+        "given": "C."
+      },
+      {
+        "family": "Oh",
+        "given": "T. G."
+      },
+      {
+        "family": "Fan",
+        "given": "W."
+      },
+      {
+        "family": "Downes",
+        "given": "M."
+      },
+      {
+        "family": "Welch",
+        "given": "R. D."
+      },
+      {
+        "family": "Evans",
+        "given": "R. M."
+      },
+      {
+        "family": "Milosavljevic",
+        "given": "A."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Jensen",
+        "given": "B. C."
+      },
+      {
+        "family": "Pei",
+        "given": "L."
+      },
+      {
+        "family": "Burris",
+        "given": "T."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      }
+    ],
+    "container-title": "Circulation",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "149",
+    "page": "227-250",
+    "DOI": "10.1161/CIRCULATIONAHA.123.066542",
+    "PMID": "37961903",
+    "PMCID": "PMC10842599",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37961903/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "slu-pp-332_R05",
+    "type": "article-journal",
+    "title": "Estrogen-Related Receptor Agonism Reverses Mitochondrial Dysfunction and Inflammation in the Aging Kidney.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "X. X."
+      },
+      {
+        "family": "Myakala",
+        "given": "K."
+      },
+      {
+        "family": "Libby",
+        "given": "A. E."
+      },
+      {
+        "family": "Krawczyk",
+        "given": "E."
+      },
+      {
+        "family": "Panov",
+        "given": "J."
+      },
+      {
+        "family": "Jones",
+        "given": "B. A."
+      },
+      {
+        "family": "Bhasin",
+        "given": "K."
+      },
+      {
+        "family": "Shults",
+        "given": "N."
+      },
+      {
+        "family": "Qi",
+        "given": "Y."
+      },
+      {
+        "family": "Krausz",
+        "given": "K. W."
+      },
+      {
+        "family": "Zerfas",
+        "given": "P. M."
+      },
+      {
+        "family": "Takahashi",
+        "given": "S."
+      },
+      {
+        "family": "Daneshpajouhnejad",
+        "given": "P."
+      },
+      {
+        "family": "Titievsky",
+        "given": "A."
+      },
+      {
+        "family": "Taranenko",
+        "given": "E."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Chatterjee",
+        "given": "A."
+      },
+      {
+        "family": "Elgendy",
+        "given": "B."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Albanese",
+        "given": "C."
+      },
+      {
+        "family": "Kopp",
+        "given": "J. B."
+      },
+      {
+        "family": "Rosenberg",
+        "given": "A. Z."
+      },
+      {
+        "family": "Gonzalez",
+        "given": "F. J."
+      },
+      {
+        "family": "Guha",
+        "given": "U."
+      },
+      {
+        "family": "Brodsky",
+        "given": "L."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      },
+      {
+        "family": "Levi",
+        "given": "M."
+      }
+    ],
+    "container-title": "The American Journal of Pathology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "193",
+    "page": "1969-1987",
+    "DOI": "10.1016/j.ajpath.2023.07.008",
+    "PMID": "37717940",
+    "PMCID": "PMC10734281",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37717940/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "slu-pp-332_R06",
+    "type": "article-journal",
+    "title": "The Estrogen Receptor-Related Orphan Receptors Regulate Autophagy through TFEB.",
+    "author": [
+      {
+        "family": "Losby",
+        "given": "M."
+      },
+      {
+        "family": "Hayes",
+        "given": "M."
+      },
+      {
+        "family": "Valfort",
+        "given": "A."
+      },
+      {
+        "family": "Sopariwala",
+        "given": "D. H."
+      },
+      {
+        "family": "Sanders",
+        "given": "R."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Xu",
+        "given": "W."
+      },
+      {
+        "family": "Narkar",
+        "given": "V. A."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "Molecular Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "106",
+    "page": "164-172",
+    "DOI": "10.1124/molpharm.124.000889",
+    "PMID": "39168657",
+    "PMCID": "PMC11413914",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39168657/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "slu-pp-332_R07",
+    "type": "article-journal",
+    "title": "Chemical optimization of the exercise mimetic SLU-PP-332 enables insight into estrogen-related receptor signaling.",
+    "author": [
+      {
+        "family": "Okda",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Hayes",
+        "given": "M."
+      },
+      {
+        "family": "Duvall",
+        "given": "C."
+      },
+      {
+        "family": "Quillin",
+        "given": "E."
+      },
+      {
+        "family": "Fang",
+        "given": "H."
+      },
+      {
+        "family": "Mohammed",
+        "given": "B. M."
+      },
+      {
+        "family": "Hegazy",
+        "given": "L."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      },
+      {
+        "family": "Elgendy",
+        "given": "B."
+      }
+    ],
+    "container-title": "International Journal of Biological Macromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "355",
+    "page": "151450",
+    "DOI": "10.1016/j.ijbiomac.2026.151450",
+    "PMID": "41850449",
+    "PMCID": "PMC13112601",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41850449/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "slu-pp-332_R08",
+    "type": "article-journal",
+    "title": "In Vitro Metabolism and Analytical Characterization of SLU-PP-332 and SLU-PP-915: Novel Pan-ERR Agonists With Doping Potential.",
+    "author": [
+      {
+        "family": "Möller",
+        "given": "T."
+      },
+      {
+        "family": "Krug",
+        "given": "O."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Rapid Communications in Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "e70039",
+    "DOI": "10.1002/rcm.70039",
+    "PMID": "41588687",
+    "PMCID": "PMC12835572",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41588687/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "slu-pp-332_R09",
+    "type": "article-journal",
+    "title": "Analysis and Identification of In Vitro Metabolites of Exercise Mimetic SLU-PP-332 ERRα/β/γ Agonist for Doping-Control Purposes.",
+    "author": [
+      {
+        "family": "Avliyakulov",
+        "given": "N. K."
+      },
+      {
+        "family": "Sobolevsky",
+        "given": "T."
+      },
+      {
+        "family": "Ahrens",
+        "given": "E."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "439-450",
+    "DOI": "10.1002/dta.70035",
+    "PMID": "41688415",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41688415/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "slu-pp-332_R10",
+    "type": "article-journal",
+    "title": "An orally active estrogen receptor-related receptor agonist, SLU-PP-915, enhances aerobic exercise capacity.",
+    "author": [
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Appourchaux",
+        "given": "K."
+      },
+      {
+        "family": "Côté",
+        "given": "I."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "The Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "393",
+    "page": "103787",
+    "DOI": "10.1016/j.jpet.2025.103787",
+    "PMID": "41421047",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41421047/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "slu-pp-332_R11",
+    "type": "article-journal",
+    "title": "Targeting ERRs to counteract age-related muscle atrophy associated with physical inactivity: a pilot study.",
+    "author": [
+      {
+        "family": "Bonanni",
+        "given": "R."
+      },
+      {
+        "family": "Falvino",
+        "given": "A."
+      },
+      {
+        "family": "Matticari",
+        "given": "A."
+      },
+      {
+        "family": "Rinaldi",
+        "given": "A. M."
+      },
+      {
+        "family": "D'Arcangelo",
+        "given": "G."
+      },
+      {
+        "family": "Cifelli",
+        "given": "P."
+      },
+      {
+        "family": "Iundusi",
+        "given": "R."
+      },
+      {
+        "family": "Gasbarra",
+        "given": "E."
+      },
+      {
+        "family": "Tancredi",
+        "given": "V."
+      },
+      {
+        "family": "Cariati",
+        "given": "I."
+      },
+      {
+        "family": "Tarantino",
+        "given": "U."
+      }
+    ],
+    "container-title": "Frontiers in Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1616693",
+    "DOI": "10.3389/fphys.2025.1616693",
+    "PMID": "40692696",
+    "PMCID": "PMC12277287",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40692696/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "slu-pp-332_R12",
+    "type": "article-journal",
+    "title": "Cold exposure induces the constitutively active thermogenic receptor, GPR3, via ERRα and ERRγ.",
+    "author": [
+      {
+        "family": "Sveidahl Johansen",
+        "given": "O."
+      },
+      {
+        "family": "McIntyre",
+        "given": "R. L."
+      },
+      {
+        "family": "Rahbani",
+        "given": "J. F."
+      },
+      {
+        "family": "Zhang",
+        "given": "Q."
+      },
+      {
+        "family": "Scholtes",
+        "given": "C."
+      },
+      {
+        "family": "Lagarde",
+        "given": "D. M."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Côté",
+        "given": "I."
+      },
+      {
+        "family": "Delgado-Martin",
+        "given": "M."
+      },
+      {
+        "family": "Tandio",
+        "given": "D."
+      },
+      {
+        "family": "Basse",
+        "given": "A. L."
+      },
+      {
+        "family": "Eury",
+        "given": "E."
+      },
+      {
+        "family": "Kralli",
+        "given": "A."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      },
+      {
+        "family": "Giguère",
+        "given": "V."
+      },
+      {
+        "family": "Kazak",
+        "given": "L."
+      },
+      {
+        "family": "Gerhart-Hines",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "102277",
+    "DOI": "10.1016/j.molmet.2025.102277",
+    "PMID": "41173363",
+    "PMCID": "PMC12639564",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41173363/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "slu-pp-332_R13",
+    "type": "article-journal",
+    "title": "Identification and structure-activity relationship of phenolic acyl hydrazones as selective agonists for the estrogen-related orphan nuclear receptors ERRbeta and ERRgamma.",
+    "author": [
+      {
+        "family": "Zuercher",
+        "given": "W. J."
+      },
+      {
+        "family": "Gaillard",
+        "given": "S."
+      },
+      {
+        "family": "Orband-Miller",
+        "given": "L. A."
+      },
+      {
+        "family": "Chao",
+        "given": "E. Y."
+      },
+      {
+        "family": "Shearer",
+        "given": "B. G."
+      },
+      {
+        "family": "Jones",
+        "given": "D. G."
+      },
+      {
+        "family": "Miller",
+        "given": "A. B."
+      },
+      {
+        "family": "Collins",
+        "given": "J. L."
+      },
+      {
+        "family": "McDonnell",
+        "given": "D. P."
+      },
+      {
+        "family": "Willson",
+        "given": "T. M."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "3107-3109",
+    "DOI": "10.1021/jm050161j",
+    "PMID": "15857113",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15857113/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "slu-pp-332_R14",
+    "type": "article-journal",
+    "title": "X-ray crystal structures of the estrogen-related receptor-gamma ligand binding domain in three functional states reveal the molecular basis of small molecule regulation.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Zuercher",
+        "given": "W. J."
+      },
+      {
+        "family": "Consler",
+        "given": "T. G."
+      },
+      {
+        "family": "Lambert",
+        "given": "M. H."
+      },
+      {
+        "family": "Miller",
+        "given": "A. B."
+      },
+      {
+        "family": "Orband-Miller",
+        "given": "L. A."
+      },
+      {
+        "family": "McKee",
+        "given": "D. D."
+      },
+      {
+        "family": "Willson",
+        "given": "T. M."
+      },
+      {
+        "family": "Nolte",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "281",
+    "page": "37773-37781",
+    "DOI": "10.1074/jbc.M608410200",
+    "PMID": "16990259",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16990259/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "slu-pp-332_R15",
+    "type": "article-journal",
+    "title": "Evidence for ligand-independent transcriptional activation of the human estrogen-related receptor alpha (ERRalpha): crystal structure of ERRalpha ligand binding domain in complex with peroxisome proliferator-activated receptor coactivator-1alpha.",
+    "author": [
+      {
+        "family": "Kallen",
+        "given": "J."
+      },
+      {
+        "family": "Schlaeppi",
+        "given": "J. M."
+      },
+      {
+        "family": "Bitsch",
+        "given": "F."
+      },
+      {
+        "family": "Filipuzzi",
+        "given": "I."
+      },
+      {
+        "family": "Schilb",
+        "given": "A."
+      },
+      {
+        "family": "Riou",
+        "given": "V."
+      },
+      {
+        "family": "Graham",
+        "given": "A."
+      },
+      {
+        "family": "Strauss",
+        "given": "A."
+      },
+      {
+        "family": "Geiser",
+        "given": "M."
+      },
+      {
+        "family": "Fournier",
+        "given": "B."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "49330-49337",
+    "DOI": "10.1074/jbc.M407999200",
+    "PMID": "15337744",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15337744/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "slu-pp-332_R16",
+    "type": "article-journal",
+    "title": "A Selective ERRα/γ Inverse Agonist, SLU-PP-1072, Inhibits the Warburg Effect and Induces Apoptosis in Prostate Cancer Cells.",
+    "author": [
+      {
+        "family": "Schoepke",
+        "given": "E."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Haynes",
+        "given": "K. M."
+      },
+      {
+        "family": "Avdagic",
+        "given": "A."
+      },
+      {
+        "family": "Sitaula",
+        "given": "S."
+      },
+      {
+        "family": "Sanders",
+        "given": "R."
+      },
+      {
+        "family": "Adeyemi",
+        "given": "C. M."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "ACS Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "2338-2345",
+    "DOI": "10.1021/acschembio.0c00670",
+    "PMID": "32897058",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32897058/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "slu-pp-332_R17",
+    "type": "article-journal",
+    "title": "Discovery of a Novel Class of ERRα Agonists.",
+    "author": [
+      {
+        "family": "Shinozuka",
+        "given": "T."
+      },
+      {
+        "family": "Ito",
+        "given": "S."
+      },
+      {
+        "family": "Kimura",
+        "given": "T."
+      },
+      {
+        "family": "Izumi",
+        "given": "M."
+      },
+      {
+        "family": "Wakabayashi",
+        "given": "K."
+      }
+    ],
+    "container-title": "ACS Medicinal Chemistry Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "817-821",
+    "DOI": "10.1021/acsmedchemlett.1c00100",
+    "PMID": "34055231",
+    "PMCID": "PMC8155236",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34055231/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "slu-pp-332_R18",
+    "type": "article-journal",
+    "title": "Pharmacology of estrogen-related receptors (ERRs) agonists.",
+    "author": [
+      {
+        "family": "Radwan",
+        "given": "M. O."
+      },
+      {
+        "family": "Guin",
+        "given": "S."
+      },
+      {
+        "family": "Burris",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "RSC Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "1265-1277",
+    "DOI": "10.1039/d6cb00077k",
+    "PMID": "42256350",
+    "PMCID": "PMC13234766",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42256350/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "slu-pp-332_R19",
+    "type": "article-journal",
+    "title": "International Union of Basic and Clinical Pharmacology CXIII: Nuclear Receptor Superfamily-Update 2023.",
+    "author": [
+      {
+        "family": "Burris",
+        "given": "T. P."
+      },
+      {
+        "family": "de Vera",
+        "given": "I. M. S."
+      },
+      {
+        "family": "Cote",
+        "given": "I."
+      },
+      {
+        "family": "Flaveny",
+        "given": "C. A."
+      },
+      {
+        "family": "Wanninayake",
+        "given": "U. S."
+      },
+      {
+        "family": "Chatterjee",
+        "given": "A."
+      },
+      {
+        "family": "Walker",
+        "given": "J. K."
+      },
+      {
+        "family": "Steinauer",
+        "given": "N."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Coons",
+        "given": "L. A."
+      },
+      {
+        "family": "Korach",
+        "given": "K. S."
+      },
+      {
+        "family": "Cain",
+        "given": "D. W."
+      },
+      {
+        "family": "Hollenberg",
+        "given": "A. N."
+      },
+      {
+        "family": "Webb",
+        "given": "P."
+      },
+      {
+        "family": "Forrest",
+        "given": "D."
+      },
+      {
+        "family": "Jetten",
+        "given": "A. M."
+      },
+      {
+        "family": "Edwards",
+        "given": "D. P."
+      },
+      {
+        "family": "Grimm",
+        "given": "S. L."
+      },
+      {
+        "family": "Hartig",
+        "given": "S."
+      },
+      {
+        "family": "Lange",
+        "given": "C. A."
+      },
+      {
+        "family": "Richer",
+        "given": "J. K."
+      },
+      {
+        "family": "Sartorius",
+        "given": "C. A."
+      },
+      {
+        "family": "Tetel",
+        "given": "M."
+      },
+      {
+        "family": "Billon",
+        "given": "C."
+      },
+      {
+        "family": "Elgendy",
+        "given": "B."
+      },
+      {
+        "family": "Hegazy",
+        "given": "L."
+      },
+      {
+        "family": "Griffett",
+        "given": "K."
+      },
+      {
+        "family": "Peinetti",
+        "given": "N."
+      },
+      {
+        "family": "Burnstein",
+        "given": "K. L."
+      },
+      {
+        "family": "Hughes",
+        "given": "T. S."
+      },
+      {
+        "family": "Sitaula",
+        "given": "S."
+      },
+      {
+        "family": "Stayrook",
+        "given": "K. R."
+      },
+      {
+        "family": "Culver",
+        "given": "A."
+      },
+      {
+        "family": "Murray",
+        "given": "M. H."
+      },
+      {
+        "family": "Finck",
+        "given": "B. N."
+      },
+      {
+        "family": "Cidlowski",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Pharmacological Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "75",
+    "page": "1233-1318",
+    "DOI": "10.1124/pharmrev.121.000436",
+    "PMID": "37586884",
+    "PMCID": "PMC10595025",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37586884/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "slu-pp-332_R20",
+    "type": "article-journal",
+    "title": "[Pharmacological Activation of ERRα/β/γ as an Exercise Mimetic: Potential Therapeutic Applications].",
+    "author": [
+      {
+        "family": "de Souza-Lima",
+        "given": "J."
+      },
+      {
+        "family": "Astrosa-Martin",
+        "given": "B. D."
+      },
+      {
+        "family": "Galaz-Rodríguez",
+        "given": "C. A."
+      },
+      {
+        "family": "Silva-Bernal",
+        "given": "J. E."
+      },
+      {
+        "family": "Orellana-Pizarro",
+        "given": "L. I."
+      },
+      {
+        "family": "Mena-Díaz",
+        "given": "C. A."
+      }
+    ],
+    "container-title": "Revista Médica de Chile",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "154",
+    "page": "237-245",
+    "DOI": "10.4067/s0034-98872026000200237",
+    "PMID": "42024694",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42024694/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "slu-pp-332",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "slu-pp-332_R21",
+    "type": "dataset",
+    "title": "Compound Summary for CID 5338394, 4-hydroxy-N-[(E)-naphthalen-2-ylmethylideneamino]benzamide",
+    "author": [
+      {
+        "literal": "PubChem (National Center for Biotechnology Information)"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5338394",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "slu-pp-332_R22",
+    "type": "dataset",
+    "title": "PDB 2GPP: Estrogen Related Receptor-gamma ligand binding domain complexed with a RIP140 peptide and synthetic ligand GSK4716",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Zuercher",
+        "given": "W. J."
+      },
+      {
+        "family": "Consler",
+        "given": "T. G."
+      },
+      {
+        "family": "Lambert",
+        "given": "M. H."
+      },
+      {
+        "literal": "Nolte RT (depositors)"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb2GPP/pdb",
+    "URL": "https://www.rcsb.org/structure/2GPP",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "slu-pp-332_R23",
+    "type": "dataset",
+    "title": "PDB 7E2E: Crystal structure of the Estrogen-Related Receptor alpha (ERRalpha) ligand-binding domain (LBD) in complex with an agonist DS45500853 and a PGC-1alpha peptide",
+    "author": [
+      {
+        "family": "Shinozuka",
+        "given": "T."
+      },
+      {
+        "family": "Ito",
+        "given": "S."
+      },
+      {
+        "family": "Kimura",
+        "given": "T."
+      },
+      {
+        "family": "Izumi",
+        "given": "M."
+      },
+      {
+        "literal": "Wakabayashi K (depositors)"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7E2E/pdb",
+    "URL": "https://www.rcsb.org/structure/7E2E",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "slu-pp-332_R24",
+    "type": "dataset",
+    "title": "UniProtKB P11474 (ERR1_HUMAN), steroid hormone receptor ERR1, gene ESRRA",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P11474",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "slu-pp-332_R25",
+    "type": "dataset",
+    "title": "UniProtKB P62508 (ERR3_HUMAN), estrogen-related receptor gamma, gene ESRRG",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P62508",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "slu-pp-332_R26",
+    "type": "dataset",
+    "title": "UniProtKB O95718 (ERR2_HUMAN), steroid hormone receptor ERR2, gene ESRRB",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/O95718",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "slu-pp-332_R27",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "slu-pp-332_R28",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "slu-pp-332_R29",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "slu-pp-332_R30",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "slu-pp-332_R31",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search for studies with intervention SLU-PP-332",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?intr=SLU-PP-332",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "slu-pp-332",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "slu-pp-332_R32",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA human drug compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "slu-pp-332",
+      "referenceId": "R32"
+    }
+  }
+]

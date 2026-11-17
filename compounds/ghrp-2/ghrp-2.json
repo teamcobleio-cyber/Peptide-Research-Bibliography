@@ -1,0 +1,2708 @@
+[
+  {
+    "id": "ghrp-2_R01",
+    "type": "article-journal",
+    "title": "Structure-activity relationship for peptídic growth hormone secretagogues.",
+    "author": [
+      {
+        "family": "Ferro",
+        "given": "P."
+      },
+      {
+        "family": "Krotov",
+        "given": "G."
+      },
+      {
+        "family": "Zvereva",
+        "given": "I."
+      },
+      {
+        "family": "Rodchenkov",
+        "given": "G."
+      },
+      {
+        "family": "Segura",
+        "given": "J."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "87-95",
+    "DOI": "10.1002/dta.1947",
+    "PMID": "26811125",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26811125/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "ghrp-2_R02",
+    "type": "article-journal",
+    "title": "Pharmacological characteristics of KP-102 (GHRP-2), a potent growth hormone-releasing peptide.",
+    "author": [
+      {
+        "family": "Doi",
+        "given": "N."
+      },
+      {
+        "family": "Hirotani",
+        "given": "C."
+      },
+      {
+        "family": "Ukai",
+        "given": "K."
+      },
+      {
+        "family": "Shimada",
+        "given": "O."
+      },
+      {
+        "family": "Okuno",
+        "given": "T."
+      },
+      {
+        "family": "Kurasaki",
+        "given": "S."
+      },
+      {
+        "family": "Kiyofuji",
+        "given": "T."
+      },
+      {
+        "family": "Ikegami",
+        "given": "R."
+      },
+      {
+        "family": "Futamata",
+        "given": "M."
+      },
+      {
+        "family": "Nakagawa",
+        "given": "T."
+      },
+      {
+        "family": "Ase",
+        "given": "K."
+      },
+      {
+        "family": "Chihara",
+        "given": "K."
+      }
+    ],
+    "container-title": "Arzneimittel-Forschung",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "857-67",
+    "DOI": "10.1055/s-0031-1297041",
+    "PMID": "15646370",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15646370/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "ghrp-2_R03",
+    "type": "article-journal",
+    "title": "The effect of GH-releasing peptide-2 (GHRP-2 or KP 102) on GH secretion from primary cultured ovine pituitary cells can be abolished by a specific GH-releasing factor (GRF) receptor antagonist.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "D."
+      },
+      {
+        "family": "Chen",
+        "given": "C."
+      },
+      {
+        "family": "Katoh",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "140",
+    "page": "R9-13",
+    "DOI": "10.1677/joe.0.140r009",
+    "PMID": "8169551",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8169551/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "ghrp-2_R04",
+    "type": "article-journal",
+    "title": "The effects of GH-releasing peptide-6 (GHRP-6) and GHRP-2 on intracellular adenosine 3',5'-monophosphate (cAMP) levels and GH secretion in ovine and rat somatotrophs.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "D."
+      },
+      {
+        "family": "Chen",
+        "given": "C."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "148",
+    "page": "197-205",
+    "DOI": "10.1677/joe.0.1480197",
+    "PMID": "8699133",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8699133/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "ghrp-2_R05",
+    "type": "article-journal",
+    "title": "Effect of growth hormone-releasing peptide-2 (GHRP-2) and GH-releasing hormone (GHRH) on the the cAMP levels and GH release from cultured acromegalic tumours.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "C."
+      },
+      {
+        "family": "Pullar",
+        "given": "M."
+      },
+      {
+        "family": "Loneragan",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      }
+    ],
+    "container-title": "Journal of Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "473-80",
+    "DOI": "10.1046/j.1365-2826.1998.00233.x",
+    "PMID": "9688350",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9688350/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "ghrp-2_R06",
+    "type": "article-journal",
+    "title": "Effects of growth hormone-releasing peptide-2 (GHRP-2) on membrane Ca2+ permeability in cultured ovine somatotrophs.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "C."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      }
+    ],
+    "container-title": "Journal of Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "179-86",
+    "DOI": "10.1111/j.1365-2826.1995.tb00745.x",
+    "PMID": "7606243",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7606243/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "ghrp-2_R07",
+    "type": "article-journal",
+    "title": "Growth hormone-releasing peptide-2 (GHRP-2) does not act via the human growth hormone-releasing factor receptor in GC cells.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "C."
+      },
+      {
+        "family": "Farnworth",
+        "given": "P."
+      },
+      {
+        "family": "Petersenn",
+        "given": "S."
+      },
+      {
+        "family": "Musgrave",
+        "given": "I."
+      },
+      {
+        "family": "Canny",
+        "given": "B. J."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      }
+    ],
+    "container-title": "Endocrine",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "71-7",
+    "DOI": "10.1385/ENDO:9:1:71",
+    "PMID": "9798733",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9798733/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "ghrp-2_R08",
+    "type": "article-journal",
+    "title": "Protein kinase C-dependent growth hormone releasing peptides stimulate cyclic adenosine 3',5'-monophosphate production by human pituitary somatotropinomas expressing gsp oncogenes: evidence for crosstalk between transduction pathways.",
+    "author": [
+      {
+        "family": "Adams",
+        "given": "E. F."
+      },
+      {
+        "family": "Lei",
+        "given": "T."
+      },
+      {
+        "family": "Buchfelder",
+        "given": "M."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      },
+      {
+        "family": "Fahlbusch",
+        "given": "R."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "432-8",
+    "DOI": "10.1210/mend.10.4.8721987",
+    "PMID": "8721987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8721987/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "ghrp-2_R09",
+    "type": "article-journal",
+    "title": "Presence of growth hormone secretagogue receptor messenger ribonucleic acid in human pituitary tumors and rat GH3 cells.",
+    "author": [
+      {
+        "family": "Adams",
+        "given": "E. F."
+      },
+      {
+        "family": "Huang",
+        "given": "B."
+      },
+      {
+        "family": "Buchfelder",
+        "given": "M."
+      },
+      {
+        "family": "Howard",
+        "given": "A."
+      },
+      {
+        "family": "Smith",
+        "given": "R. G."
+      },
+      {
+        "family": "Feighner",
+        "given": "S. D."
+      },
+      {
+        "family": "van der Ploeg",
+        "given": "L. H."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      },
+      {
+        "family": "Fahlbusch",
+        "given": "R."
+      }
+    ],
+    "container-title": "The Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "638-42",
+    "DOI": "10.1210/jcem.83.2.4597",
+    "PMID": "9467586",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9467586/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "ghrp-2_R10",
+    "type": "article-journal",
+    "title": "Growth hormone secretagogues: characterization, efficacy, and minimal bioactive conformation.",
+    "author": [
+      {
+        "family": "McDowell",
+        "given": "R. S."
+      },
+      {
+        "family": "Elias",
+        "given": "K. A."
+      },
+      {
+        "family": "Stanley",
+        "given": "M. S."
+      },
+      {
+        "family": "Burdick",
+        "given": "D. J."
+      },
+      {
+        "family": "Burnier",
+        "given": "J. P."
+      },
+      {
+        "family": "Chan",
+        "given": "K. S."
+      },
+      {
+        "family": "Fairbrother",
+        "given": "W. J."
+      },
+      {
+        "family": "Hammonds",
+        "given": "R. G."
+      },
+      {
+        "family": "Ingle",
+        "given": "G. S."
+      },
+      {
+        "family": "Jacobsen",
+        "given": "N. E."
+      },
+      {
+        "family": "Mortensen",
+        "given": "D. L."
+      },
+      {
+        "family": "Rawson",
+        "given": "T. E."
+      },
+      {
+        "family": "Won",
+        "given": "W. B."
+      },
+      {
+        "family": "Clark",
+        "given": "R. G."
+      },
+      {
+        "family": "Somers",
+        "given": "T. C."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "11165-9",
+    "DOI": "10.1073/pnas.92.24.11165",
+    "PMID": "7479958",
+    "PMCID": "PMC40592",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7479958/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "ghrp-2_R11",
+    "type": "article-journal",
+    "title": "Molecular recognition of an acyl-peptide hormone and activation of ghrelin receptor.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Guo",
+        "given": "S."
+      },
+      {
+        "family": "Zhuang",
+        "given": "Y."
+      },
+      {
+        "family": "Yun",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "P."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Guo",
+        "given": "J."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Xie",
+        "given": "X."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "5064",
+    "DOI": "10.1038/s41467-021-25364-2",
+    "PMID": "34417468",
+    "PMCID": "PMC8379176",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34417468/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "ghrp-2_R12",
+    "type": "article-journal",
+    "title": "A receptor in pituitary and hypothalamus that functions in growth hormone release.",
+    "author": [
+      {
+        "family": "Howard",
+        "given": "A. D."
+      },
+      {
+        "family": "Feighner",
+        "given": "S. D."
+      },
+      {
+        "family": "Cully",
+        "given": "D. F."
+      },
+      {
+        "family": "Arena",
+        "given": "J. P."
+      },
+      {
+        "family": "Liberator",
+        "given": "P. A."
+      },
+      {
+        "family": "Rosenblum",
+        "given": "C. I."
+      },
+      {
+        "family": "Hamelin",
+        "given": "M."
+      },
+      {
+        "family": "Hreniuk",
+        "given": "D. L."
+      },
+      {
+        "family": "Palyha",
+        "given": "O. C."
+      },
+      {
+        "family": "Anderson",
+        "given": "J."
+      },
+      {
+        "family": "Paress",
+        "given": "P. S."
+      },
+      {
+        "family": "Diaz",
+        "given": "C."
+      },
+      {
+        "family": "Chou",
+        "given": "M."
+      },
+      {
+        "family": "Liu",
+        "given": "K. K."
+      },
+      {
+        "family": "McKee",
+        "given": "K. K."
+      },
+      {
+        "family": "Pong",
+        "given": "S. S."
+      },
+      {
+        "family": "Chaung",
+        "given": "L. Y."
+      },
+      {
+        "family": "Elbrecht",
+        "given": "A."
+      },
+      {
+        "family": "Dashkevicz",
+        "given": "M."
+      },
+      {
+        "family": "Heavens",
+        "given": "R."
+      },
+      {
+        "family": "Rigby",
+        "given": "M."
+      },
+      {
+        "family": "Sirinathsinghji",
+        "given": "D. J."
+      },
+      {
+        "family": "Dean",
+        "given": "D. C."
+      },
+      {
+        "family": "Melillo",
+        "given": "D. G."
+      },
+      {
+        "family": "Patchett",
+        "given": "A. A."
+      },
+      {
+        "family": "Nargund",
+        "given": "R."
+      },
+      {
+        "family": "Griffin",
+        "given": "P. R."
+      },
+      {
+        "family": "DeMartino",
+        "given": "J. A."
+      },
+      {
+        "family": "Gupta",
+        "given": "S. K."
+      },
+      {
+        "family": "Schaeffer",
+        "given": "J. M."
+      },
+      {
+        "family": "Smith",
+        "given": "R. G."
+      },
+      {
+        "family": "Van der Ploeg",
+        "given": "L. H."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "273",
+    "page": "974-7",
+    "DOI": "10.1126/science.273.5277.974",
+    "PMID": "8688086",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8688086/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "ghrp-2_R13",
+    "type": "article-journal",
+    "title": "Ghrelin is a growth-hormone-releasing acylated peptide from stomach.",
+    "author": [
+      {
+        "family": "Kojima",
+        "given": "M."
+      },
+      {
+        "family": "Hosoda",
+        "given": "H."
+      },
+      {
+        "family": "Date",
+        "given": "Y."
+      },
+      {
+        "family": "Nakazato",
+        "given": "M."
+      },
+      {
+        "family": "Matsuo",
+        "given": "H."
+      },
+      {
+        "family": "Kangawa",
+        "given": "K."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "402",
+    "page": "656-60",
+    "DOI": "10.1038/45230",
+    "PMID": "10604470",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10604470/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "ghrp-2_R14",
+    "type": "article-journal",
+    "title": "Metabolism of growth hormone releasing peptides.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Delahaut",
+        "given": "P."
+      },
+      {
+        "family": "Krug",
+        "given": "O."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Analytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "10252-9",
+    "DOI": "10.1021/ac302034w",
+    "PMID": "23101768",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23101768/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "ghrp-2_R15",
+    "type": "article-journal",
+    "title": "Determination of growth hormone secretagogue pralmorelin (GHRP-2) and its metabolite in human urine by liquid chromatography/electrospray ionization tandem mass spectrometry.",
+    "author": [
+      {
+        "family": "Okano",
+        "given": "M."
+      },
+      {
+        "family": "Sato",
+        "given": "M."
+      },
+      {
+        "family": "Ikekita",
+        "given": "A."
+      },
+      {
+        "family": "Kageyama",
+        "given": "S."
+      }
+    ],
+    "container-title": "Rapid Communications in Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "2046-56",
+    "DOI": "10.1002/rcm.4619",
+    "PMID": "20552695",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20552695/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "ghrp-2_R16",
+    "type": "article-journal",
+    "title": "Determination of growth hormone releasing peptides (GHRP) and their major metabolites in human urine for doping controls by means of liquid chromatography mass spectrometry.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Höppner",
+        "given": "S."
+      },
+      {
+        "family": "Geyer",
+        "given": "H."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Petrou",
+        "given": "M."
+      },
+      {
+        "family": "Kwiatkowska",
+        "given": "D."
+      },
+      {
+        "family": "Pokrywka",
+        "given": "A."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Analytical and Bioanalytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "401",
+    "page": "507-16",
+    "DOI": "10.1007/s00216-011-4702-3",
+    "PMID": "21298258",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21298258/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "ghrp-2_R17",
+    "type": "article-journal",
+    "title": "On the road of dried blood spot sampling for antidoping tests: Detection of GHRP-2 abuse.",
+    "author": [
+      {
+        "family": "Reverter-Branchat",
+        "given": "G."
+      },
+      {
+        "family": "Segura",
+        "given": "J."
+      },
+      {
+        "family": "Pozo",
+        "given": "O. J."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "510-522",
+    "DOI": "10.1002/dta.2975",
+    "PMID": "33197153",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33197153/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "ghrp-2_R18",
+    "type": "article-journal",
+    "title": "Glycine-modified growth hormone secretagogues identified in seized doping material.",
+    "author": [
+      {
+        "family": "Gajda",
+        "given": "P. M."
+      },
+      {
+        "family": "Holm",
+        "given": "N. B."
+      },
+      {
+        "family": "Hoej",
+        "given": "L. J."
+      },
+      {
+        "family": "Rasmussen",
+        "given": "B. S."
+      },
+      {
+        "family": "Dalsgaard",
+        "given": "P. W."
+      },
+      {
+        "family": "Reitzel",
+        "given": "L. A."
+      },
+      {
+        "family": "Linnet",
+        "given": "K."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "350-354",
+    "DOI": "10.1002/dta.2489",
+    "PMID": "30136411",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30136411/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "ghrp-2_R19",
+    "type": "article-journal",
+    "title": "Pharmacokinetic evaluation of ipamorelin and other peptidyl growth hormone secretagogues with emphasis on nasal absorption.",
+    "author": [
+      {
+        "family": "Johansen",
+        "given": "P. B."
+      },
+      {
+        "family": "Hansen",
+        "given": "K. T."
+      },
+      {
+        "family": "Andersen",
+        "given": "J. V."
+      },
+      {
+        "family": "Johansen",
+        "given": "N. L."
+      }
+    ],
+    "container-title": "Xenobiotica",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "1083-92",
+    "DOI": "10.1080/004982598238976",
+    "PMID": "9879640",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9879640/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "ghrp-2_R20",
+    "type": "article-journal",
+    "title": "Growth hormone releasing peptides: a comparison of the growth hormone releasing activities of GHRP-2 and GHRP-6 in rat primary pituitary cells.",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "J."
+      },
+      {
+        "family": "Wu",
+        "given": "T. J."
+      },
+      {
+        "family": "Butler",
+        "given": "B."
+      },
+      {
+        "family": "Cheng",
+        "given": "K."
+      }
+    ],
+    "container-title": "Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "1385-92",
+    "DOI": "10.1016/s0024-3205(96)00655-8",
+    "PMID": "9096259",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9096259/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "ghrp-2_R21",
+    "type": "article-journal",
+    "title": "Mechanisms of action of growth hormone-releasing peptide-2 in bovine pituitary cells.",
+    "author": [
+      {
+        "family": "Roh",
+        "given": "S. G."
+      },
+      {
+        "family": "He",
+        "given": "M. L."
+      },
+      {
+        "family": "Matsunaga",
+        "given": "N."
+      },
+      {
+        "family": "Hidaka",
+        "given": "S."
+      },
+      {
+        "family": "Hidari",
+        "given": "H."
+      }
+    ],
+    "container-title": "Journal of Animal Science",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "75",
+    "page": "2744-8",
+    "DOI": "10.2527/1997.75102744x",
+    "PMID": "9331879",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9331879/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "ghrp-2_R22",
+    "type": "article-journal",
+    "title": "The role of protein kinase C in GH secretion induced by GH-releasing factor and GH-releasing peptides in cultured ovine somatotrophs.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "D."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      },
+      {
+        "family": "Chen",
+        "given": "C."
+      }
+    ],
+    "container-title": "The Journal of Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "154",
+    "page": "219-30",
+    "DOI": "10.1677/joe.0.1540219",
+    "PMID": "9291832",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9291832/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "ghrp-2_R23",
+    "type": "article-journal",
+    "title": "Growth hormone-releasing peptide-2 reduces inward rectifying K+ currents via a PKA-cAMP-mediated signalling pathway in ovine somatotropes.",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "R."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "C."
+      }
+    ],
+    "container-title": "The Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "545",
+    "page": "421-33",
+    "DOI": "10.1113/jphysiol.2002.030916",
+    "PMID": "12456822",
+    "PMCID": "PMC2290704",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12456822/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "ghrp-2_R24",
+    "type": "article-journal",
+    "title": "The effect of two-day treatment of primary cultured ovine somatotropes with GHRP-2 on membrane voltage-gated K+ currents.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "C."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "143",
+    "page": "2659-63",
+    "DOI": "10.1210/endo.143.7.8916",
+    "PMID": "12072399",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12072399/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "ghrp-2_R25",
+    "type": "article-journal",
+    "title": "Human fetal pituitary expresses functional growth hormone-releasing peptide receptors.",
+    "author": [
+      {
+        "family": "Shimon",
+        "given": "I."
+      },
+      {
+        "family": "Yan",
+        "given": "X."
+      },
+      {
+        "family": "Melmed",
+        "given": "S."
+      }
+    ],
+    "container-title": "The Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "174-8",
+    "DOI": "10.1210/jcem.83.1.4520",
+    "PMID": "9435437",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9435437/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "ghrp-2_R26",
+    "type": "article-journal",
+    "title": "Somatostatin octapeptides (lanreotide, octreotide, vapreotide, and their analogs) share the growth hormone-releasing peptide receptor in the human pituitary gland.",
+    "author": [
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Papotti",
+        "given": "M."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Muccioli",
+        "given": "G."
+      },
+      {
+        "family": "Locatelli",
+        "given": "V."
+      }
+    ],
+    "container-title": "Endocrine",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "29-33",
+    "DOI": "10.1385/ENDO:14:1:029",
+    "PMID": "11322499",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11322499/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "ghrp-2_R27",
+    "type": "article-journal",
+    "title": "Binding sites for growth hormone-releasing peptide.",
+    "author": [
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Bodart",
+        "given": "V."
+      },
+      {
+        "family": "McNicoll",
+        "given": "N."
+      },
+      {
+        "family": "Lamontagne",
+        "given": "D."
+      },
+      {
+        "family": "Bouchard",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "Growth Hormone & IGF Research",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "8 Suppl B",
+    "page": "137-40",
+    "DOI": "10.1016/s1096-6374(98)80038-5",
+    "PMID": "10990149",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10990149/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "ghrp-2_R28",
+    "type": "article-journal",
+    "title": "CD36 mediates the cardiovascular action of growth hormone-releasing peptides in the heart.",
+    "author": [
+      {
+        "family": "Bodart",
+        "given": "V."
+      },
+      {
+        "family": "Febbraio",
+        "given": "M."
+      },
+      {
+        "family": "Demers",
+        "given": "A."
+      },
+      {
+        "family": "McNicoll",
+        "given": "N."
+      },
+      {
+        "family": "Pohankova",
+        "given": "P."
+      },
+      {
+        "family": "Perreault",
+        "given": "A."
+      },
+      {
+        "family": "Sejlitz",
+        "given": "T."
+      },
+      {
+        "family": "Escher",
+        "given": "E."
+      },
+      {
+        "family": "Silverstein",
+        "given": "R. L."
+      },
+      {
+        "family": "Lamontagne",
+        "given": "D."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      }
+    ],
+    "container-title": "Circulation Research",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "844-9",
+    "DOI": "10.1161/01.res.0000016164.02525.b4",
+    "PMID": "11988484",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11988484/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "ghrp-2_R29",
+    "type": "article-journal",
+    "title": "Azapeptide analogues of the growth hormone releasing peptide 6 as cluster of differentiation 36 receptor ligands with reduced affinity for the growth hormone secretagogue receptor 1a.",
+    "author": [
+      {
+        "family": "Proulx",
+        "given": "C."
+      },
+      {
+        "literal": "Picard É"
+      },
+      {
+        "family": "Boeglin",
+        "given": "D."
+      },
+      {
+        "family": "Pohankova",
+        "given": "P."
+      },
+      {
+        "family": "Chemtob",
+        "given": "S."
+      },
+      {
+        "family": "Ong",
+        "given": "H."
+      },
+      {
+        "family": "Lubell",
+        "given": "W. D."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "6502-11",
+    "DOI": "10.1021/jm300557t",
+    "PMID": "22712585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22712585/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "ghrp-2_R30",
+    "type": "article-journal",
+    "title": "Growth hormone-releasing peptide-2 suppresses vascular oxidative stress in ApoE-/- mice but does not reduce atherosclerosis.",
+    "author": [
+      {
+        "family": "Titterington",
+        "given": "J. S."
+      },
+      {
+        "family": "Sukhanov",
+        "given": "S."
+      },
+      {
+        "family": "Higashi",
+        "given": "Y."
+      },
+      {
+        "family": "Vaughn",
+        "given": "C."
+      },
+      {
+        "family": "Bowers",
+        "given": "C."
+      },
+      {
+        "family": "Delafontaine",
+        "given": "P."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "150",
+    "page": "5478-87",
+    "DOI": "10.1210/en.2009-0283",
+    "PMID": "19819949",
+    "PMCID": "PMC2795722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19819949/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "ghrp-2_R31",
+    "type": "article-journal",
+    "title": "High constitutive signaling of the ghrelin receptor--identification of a potent inverse agonist.",
+    "author": [
+      {
+        "family": "Holst",
+        "given": "B."
+      },
+      {
+        "family": "Cygankiewicz",
+        "given": "A."
+      },
+      {
+        "family": "Jensen",
+        "given": "T. H."
+      },
+      {
+        "family": "Ankersen",
+        "given": "M."
+      },
+      {
+        "family": "Schwartz",
+        "given": "T. W."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "2201-10",
+    "DOI": "10.1210/me.2003-0069",
+    "PMID": "12907757",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12907757/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "ghrp-2_R32",
+    "type": "article-journal",
+    "title": "Growth hormone-releasing peptide-2 stimulates GH secretion in GH-deficient patients with mutated GH-releasing hormone receptor.",
+    "author": [
+      {
+        "family": "Gondo",
+        "given": "R. G."
+      },
+      {
+        "family": "Aguiar-Oliveira",
+        "given": "M. H."
+      },
+      {
+        "family": "Hayashida",
+        "given": "C. Y."
+      },
+      {
+        "family": "Toledo",
+        "given": "S. P."
+      },
+      {
+        "family": "Abelin",
+        "given": "N."
+      },
+      {
+        "family": "Levine",
+        "given": "M. A."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      },
+      {
+        "family": "Souza",
+        "given": "A. H."
+      },
+      {
+        "family": "Pereira",
+        "given": "R. M."
+      },
+      {
+        "family": "Santos",
+        "given": "N. L."
+      },
+      {
+        "family": "Salvatori",
+        "given": "R."
+      }
+    ],
+    "container-title": "The Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "3279-83",
+    "DOI": "10.1210/jcem.86.7.7694",
+    "PMID": "11443201",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11443201/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "ghrp-2_R33",
+    "type": "article-journal",
+    "title": "Effects of GHRP-2 and hexarelin, two synthetic GH-releasing peptides, on GH, prolactin, ACTH and cortisol levels in man. Comparison with the effects of GHRH, TRH and hCRH.",
+    "author": [
+      {
+        "family": "Arvat",
+        "given": "E."
+      },
+      {
+        "family": "di Vito",
+        "given": "L."
+      },
+      {
+        "family": "Maccagno",
+        "given": "B."
+      },
+      {
+        "family": "Broglio",
+        "given": "F."
+      },
+      {
+        "family": "Boghen",
+        "given": "M. F."
+      },
+      {
+        "family": "Deghenghi",
+        "given": "R."
+      },
+      {
+        "family": "Camanni",
+        "given": "F."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "885-91",
+    "DOI": "10.1016/s0196-9781(97)00016-8",
+    "PMID": "9285939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9285939/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "ghrp-2_R34",
+    "type": "article-journal",
+    "title": "Growth hormone releasing peptide-2 (GHRP-2), like ghrelin, increases food intake in healthy men.",
+    "author": [
+      {
+        "family": "Laferrère",
+        "given": "B."
+      },
+      {
+        "family": "Abraham",
+        "given": "C."
+      },
+      {
+        "family": "Russell",
+        "given": "C. D."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      }
+    ],
+    "container-title": "The Journal of Clinical Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "611-4",
+    "DOI": "10.1210/jc.2004-1719",
+    "PMID": "15699539",
+    "PMCID": "PMC2824650",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15699539/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "ghrp-2_R35",
+    "type": "article-journal",
+    "title": "GH-releasing peptide-2 increases fat mass in mice lacking NPY: indication for a crucial mediating role of hypothalamic agouti-related protein.",
+    "author": [
+      {
+        "family": "Tschöp",
+        "given": "M."
+      },
+      {
+        "family": "Statnick",
+        "given": "M. A."
+      },
+      {
+        "family": "Suter",
+        "given": "T. M."
+      },
+      {
+        "family": "Heiman",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "143",
+    "page": "558-68",
+    "DOI": "10.1210/endo.143.2.8633",
+    "PMID": "11796511",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11796511/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "ghrp-2_R36",
+    "type": "article-journal",
+    "title": "Effects of long-term treatment with growth hormone-releasing peptide-2 in the GHRH knockout mouse.",
+    "author": [
+      {
+        "family": "Alba",
+        "given": "M."
+      },
+      {
+        "family": "Fintini",
+        "given": "D."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      },
+      {
+        "family": "Parlow",
+        "given": "A. F."
+      },
+      {
+        "family": "Salvatori",
+        "given": "R."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "289",
+    "page": "E762-7",
+    "DOI": "10.1152/ajpendo.00203.2005",
+    "PMID": "15985453",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15985453/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "ghrp-2_R37",
+    "type": "article-journal",
+    "title": "Ghrelin receptor agonist, GHRP-2, produces antinociceptive effects at the supraspinal level via the opioid receptor in mice.",
+    "author": [
+      {
+        "family": "Zeng",
+        "given": "P."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Zheng",
+        "given": "Y. H."
+      },
+      {
+        "family": "Liu",
+        "given": "F. Y."
+      },
+      {
+        "family": "Wang",
+        "given": "J. L."
+      },
+      {
+        "family": "Zhang",
+        "given": "D. L."
+      },
+      {
+        "family": "Wei",
+        "given": "J."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "103-9",
+    "DOI": "10.1016/j.peptides.2014.02.013",
+    "PMID": "24607724",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24607724/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "ghrp-2_R38",
+    "type": "article-journal",
+    "title": "Growth Hormone Releasing Peptide-2 Attenuation of Protein Kinase C-Induced Inflammation in Human Ovarian Granulosa Cells.",
+    "author": [
+      {
+        "family": "Chao",
+        "given": "Y. N."
+      },
+      {
+        "family": "Sun",
+        "given": "D."
+      },
+      {
+        "family": "Peng",
+        "given": "Y. C."
+      },
+      {
+        "family": "Wu",
+        "given": "Y. L."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "17",
+    "DOI": "10.3390/ijms17081359",
+    "PMID": "27548147",
+    "PMCID": "PMC5000754",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27548147/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "ghrp-2_R39",
+    "type": "article-journal",
+    "title": "A new series of highly potent growth hormone-releasing peptides derived from ipamorelin.",
+    "author": [
+      {
+        "family": "Ankersen",
+        "given": "M."
+      },
+      {
+        "family": "Johansen",
+        "given": "N. L."
+      },
+      {
+        "family": "Madsen",
+        "given": "K."
+      },
+      {
+        "family": "Hansen",
+        "given": "B. S."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Nielsen",
+        "given": "K. K."
+      },
+      {
+        "family": "Thogersen",
+        "given": "H."
+      },
+      {
+        "family": "Hansen",
+        "given": "T. K."
+      },
+      {
+        "family": "Peschke",
+        "given": "B."
+      },
+      {
+        "family": "Lau",
+        "given": "J."
+      },
+      {
+        "family": "Lundt",
+        "given": "B. F."
+      },
+      {
+        "family": "Andersen",
+        "given": "P. H."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "3699-704",
+    "DOI": "10.1021/jm9801962",
+    "PMID": "9733495",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9733495/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "ghrp-2_R40",
+    "type": "article-journal",
+    "title": "Growth hormone-releasing peptides and their analogs.",
+    "author": [
+      {
+        "family": "Camanni",
+        "given": "F."
+      },
+      {
+        "family": "Ghigo",
+        "given": "E."
+      },
+      {
+        "family": "Arvat",
+        "given": "E."
+      }
+    ],
+    "container-title": "Frontiers in Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "47-72",
+    "DOI": "10.1006/frne.1997.0158",
+    "PMID": "9465289",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9465289/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "ghrp-2_R41",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6918245, pralmorelin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6918245",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "ghrp-2_R42",
+    "type": "dataset",
+    "title": "ChEMBL compound record CHEMBL106593 (pralmorelin) with its curated bioactivity table",
+    "author": [
+      {
+        "family": "Zdrazil",
+        "given": "B."
+      },
+      {
+        "family": "Felix",
+        "given": "E."
+      },
+      {
+        "family": "Hunter",
+        "given": "F."
+      },
+      {
+        "literal": "et al. (ChEMBL)"
+      }
+    ],
+    "container-title": "ChEMBL, European Molecular Biology Laboratory European Bioinformatics Institute",
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL106593/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "ghrp-2_R43",
+    "type": "dataset",
+    "title": "UniProtKB Q92847, growth hormone secretagogue receptor type 1 (human GHSR)",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/Q92847/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "ghrp-2_R44",
+    "type": "dataset",
+    "title": "RCSB PDB full-text searches for pralmorelin, GHRP-2 and growth hormone secretagogue receptor, with the entry and polymer-entity records returned, including 7F9Z",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "URL": "https://www.rcsb.org/structure/7F9Z",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "ghrp-2_R45",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6852372, H-D-Ala-D-2Nal-Ala-Trp-Phe-Lys-NH2",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6852372",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "ghrp-2_R46",
+    "type": "dataset",
+    "title": "KEGG DRUG D02040, Pralmorelin hydrochloride (JAN), therapeutic category 7223, diagnostic reagents for endocrine function, product in Japan",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "URL": "https://www.kegg.jp/entry/D02040",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "ghrp-2_R47",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for GHRP* and PRALMORELIN (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:GHRP*",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "ghrp-2_R48",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for pralmorelin and GHRP-2, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "ghrp-2_R49",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for pralmorelin and GHRP (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=pralmorelin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R49"
+    }
+  },
+  {
+    "id": "ghrp-2_R50",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ghrp-2",
+      "referenceId": "R50"
+    }
+  },
+  {
+    "id": "ghrp-2_R51",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ghrp-2",
+      "referenceId": "R51"
+    }
+  },
+  {
+    "id": "ghrp-2_R52",
+    "type": "article-journal",
+    "title": "The arginine and GHRP-2 tests as alternatives to the insulin tolerance test for the diagnosis of adult GH deficiency in Japanese patients: a comparison.",
+    "author": [
+      {
+        "family": "Kinoshita",
+        "given": "Y."
+      },
+      {
+        "family": "Tominaga",
+        "given": "A."
+      },
+      {
+        "family": "Usui",
+        "given": "S."
+      },
+      {
+        "family": "Arita",
+        "given": "K."
+      },
+      {
+        "family": "Sakoguchi",
+        "given": "T."
+      },
+      {
+        "family": "Sugiyama",
+        "given": "K."
+      },
+      {
+        "family": "Kurisu",
+        "given": "K."
+      }
+    ],
+    "container-title": "Endocrine Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "97-105",
+    "DOI": "10.1507/endocrj.ej12-0230",
+    "PMID": "23079545",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23079545/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R52"
+    }
+  },
+  {
+    "id": "ghrp-2_R53",
+    "type": "article-journal",
+    "title": "Obese subjects respond to the stimulatory effect of the ghrelin agonist growth hormone-releasing peptide-2 on food intake.",
+    "author": [
+      {
+        "family": "Laferrere",
+        "given": "B."
+      },
+      {
+        "family": "Hart",
+        "given": "A. B."
+      },
+      {
+        "family": "Bowers",
+        "given": "C. Y."
+      }
+    ],
+    "container-title": "Obesity (Silver Spring)",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1056-63",
+    "DOI": "10.1038/oby.2006.121",
+    "PMID": "16861611",
+    "PMCID": "PMC2824649",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16861611/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R53"
+    }
+  },
+  {
+    "id": "ghrp-2_R54",
+    "type": "article-journal",
+    "title": "Physiologically based pharmacokinetic model for pralmorelin hydrochloride in rats.",
+    "author": [
+      {
+        "family": "Nasu",
+        "given": "R."
+      },
+      {
+        "family": "Kumagai",
+        "given": "Y."
+      },
+      {
+        "family": "Kogetsu",
+        "given": "H."
+      },
+      {
+        "family": "Tsujimoto",
+        "given": "M."
+      },
+      {
+        "family": "Ohtani",
+        "given": "H."
+      },
+      {
+        "family": "Sawada",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Drug Metabolism and Disposition",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "1488-94",
+    "DOI": "10.1124/dmd.104.001040",
+    "PMID": "16033952",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16033952/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R54"
+    }
+  },
+  {
+    "id": "ghrp-2_R55",
+    "type": "article-journal",
+    "title": "In vitro models for metabolic studies of small peptide hormones in sport drug testing.",
+    "author": [
+      {
+        "family": "Esposito",
+        "given": "S."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Geldof",
+        "given": "L."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Peptide Science",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "1-9",
+    "DOI": "10.1002/psc.2710",
+    "PMID": "25469748",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25469748/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ghrp-2",
+      "referenceId": "R55"
+    }
+  },
+  {
+    "id": "ghrp-2_R56",
+    "type": "dataset",
+    "title": "Registry searches for pralmorelin and for GHRP-2, run 3 November 2026: no registered study returned for either term.",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (National Library of Medicine)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.term=pralmorelin&countTotal=true",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R56"
+    }
+  },
+  {
+    "id": "ghrp-2_R57",
+    "type": "dataset",
+    "title": "CompTox Chemicals Dashboard, substance search for pralmorelin, read 3 November 2026: DTXSID601032404 (Pralmorelin) and DTXSID101436190 (Pralmorelin dihydrochloride), both returned as approved-name matches.",
+    "author": [
+      {
+        "literal": "US Environmental Protection Agency"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://comptox.epa.gov/dashboard/chemical/details/DTXSID601032404",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "R57"
+    }
+  },
+  {
+    "id": "ghrp-2_R58",
+    "type": "document",
+    "title": "Pralmorelin.",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "URL": "https://en.wikipedia.org/wiki/Pralmorelin",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "ghrp-2",
+      "referenceId": "R58"
+    }
+  },
+  {
+    "id": "ghrp-2_cs-5293451",
+    "type": "dataset",
+    "title": "ChemSpider record 5293451: Pralmorelin, C45H55N9O6",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.5293451.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ghrp-2",
+      "referenceId": "cs-5293451"
+    }
+  },
+  {
+    "id": "ghrp-2_R59",
+    "type": "dataset",
+    "title": "International Nonproprietary Names for Pharmaceutical Substances (INN). Recommended International Nonproprietary Names (Rec. INN): List 39. Entry pralmorelinum / pralmorelin, page 53.",
+    "author": [
+      {
+        "literal": "World Health Organization, INN Programme"
+      }
+    ],
+    "container-title": "WHO Drug Information",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "Vol. 12, No. 1",
+    "page": "53",
+    "URL": "https://cdn.who.int/media/docs/default-source/international-nonproprietary-names-(inn)/rl39.pdf",
+    "note": "Source type: database-record. Access: open-access.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "open-access",
+      "compound": "ghrp-2",
+      "referenceId": "R59"
+    }
+  }
+]

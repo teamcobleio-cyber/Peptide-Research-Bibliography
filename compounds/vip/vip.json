@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "vip_R01",
+    "type": "article-journal",
+    "title": "Polypeptide with broad biological activity: isolation from small intestine.",
+    "author": [
+      {
+        "family": "Said",
+        "given": "S. I."
+      },
+      {
+        "family": "Mutt",
+        "given": "V."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1970
+        ]
+      ]
+    },
+    "volume": "169",
+    "page": "1217-1218",
+    "DOI": "10.1126/science.169.3951.1217",
+    "PMID": "5450698",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/5450698/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "vip_R02",
+    "type": "article-journal",
+    "title": "Structure of the porcine vasoactive intestinal octacosapeptide. The amino-acid sequence. Use of kallikrein in its determination.",
+    "author": [
+      {
+        "family": "Mutt",
+        "given": "V."
+      },
+      {
+        "family": "Said",
+        "given": "S. I."
+      }
+    ],
+    "container-title": "European Journal of Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1974
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "581-589",
+    "DOI": "10.1111/j.1432-1033.1974.tb03373.x",
+    "PMID": "4829446",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4829446/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "vip_R03",
+    "type": "article-journal",
+    "title": "Biological activities of synthetic peptides corresponding to fragments of and to the entire sequence of the vasoactive intestinal peptide.",
+    "author": [
+      {
+        "family": "Bodanszky",
+        "given": "M."
+      },
+      {
+        "family": "Klausner",
+        "given": "Y. S."
+      },
+      {
+        "family": "Said",
+        "given": "S. I."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "382-384",
+    "DOI": "10.1073/pnas.70.2.382",
+    "PMID": "4510282",
+    "PMCID": "PMC433264",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4510282/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "vip_R04",
+    "type": "article-journal",
+    "title": "Functional expression and tissue distribution of a novel receptor for vasoactive intestinal polypeptide.",
+    "author": [
+      {
+        "family": "Ishihara",
+        "given": "T."
+      },
+      {
+        "family": "Shigemoto",
+        "given": "R."
+      },
+      {
+        "family": "Mori",
+        "given": "K."
+      },
+      {
+        "family": "Takahashi",
+        "given": "K."
+      },
+      {
+        "family": "Nagata",
+        "given": "S."
+      }
+    ],
+    "container-title": "Neuron",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "811-819",
+    "DOI": "10.1016/0896-6273(92)90101-i",
+    "PMID": "1314625",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1314625/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "vip_R05",
+    "type": "article-journal",
+    "title": "The VIP2 receptor: molecular characterisation of a cDNA encoding a novel receptor for vasoactive intestinal peptide.",
+    "author": [
+      {
+        "family": "Lutz",
+        "given": "E. M."
+      },
+      {
+        "family": "Sheward",
+        "given": "W. J."
+      },
+      {
+        "family": "West",
+        "given": "K. M."
+      },
+      {
+        "family": "Morrow",
+        "given": "J. A."
+      },
+      {
+        "family": "Fink",
+        "given": "G."
+      },
+      {
+        "family": "Harmar",
+        "given": "A. J."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "334",
+    "page": "3-8",
+    "DOI": "10.1016/0014-5793(93)81668-p",
+    "PMID": "8224221",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8224221/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "vip_R06",
+    "type": "article-journal",
+    "title": "Cloning and functional characterization of the human vasoactive intestinal peptide (VIP)-2 receptor.",
+    "author": [
+      {
+        "family": "Adamou",
+        "given": "J. E."
+      },
+      {
+        "family": "Aiyar",
+        "given": "N."
+      },
+      {
+        "family": "Van Horn",
+        "given": "S."
+      },
+      {
+        "family": "Elshourbagy",
+        "given": "N. A."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "209",
+    "page": "385-392",
+    "DOI": "10.1006/bbrc.1995.1515",
+    "PMID": "7733904",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7733904/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "vip_R07",
+    "type": "article-journal",
+    "title": "Molecular cloning and tissue distribution of a receptor for pituitary adenylate cyclase-activating polypeptide.",
+    "author": [
+      {
+        "family": "Hashimoto",
+        "given": "H."
+      },
+      {
+        "family": "Ishihara",
+        "given": "T."
+      },
+      {
+        "family": "Shigemoto",
+        "given": "R."
+      },
+      {
+        "family": "Mori",
+        "given": "K."
+      },
+      {
+        "family": "Nagata",
+        "given": "S."
+      }
+    ],
+    "container-title": "Neuron",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "333-342",
+    "DOI": "10.1016/0896-6273(93)90188-w",
+    "PMID": "8394723",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8394723/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "vip_R08",
+    "type": "article-journal",
+    "title": "Isolation of a novel 38 residue-hypothalamic polypeptide which stimulates adenylate cyclase in pituitary cells.",
+    "author": [
+      {
+        "family": "Miyata",
+        "given": "A."
+      },
+      {
+        "family": "Arimura",
+        "given": "A."
+      },
+      {
+        "family": "Dahl",
+        "given": "R. R."
+      },
+      {
+        "family": "Minamino",
+        "given": "N."
+      },
+      {
+        "family": "Uehara",
+        "given": "A."
+      },
+      {
+        "family": "Jiang",
+        "given": "L."
+      },
+      {
+        "family": "Culler",
+        "given": "M. D."
+      },
+      {
+        "family": "Coy",
+        "given": "D. H."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "164",
+    "page": "567-574",
+    "DOI": "10.1016/0006-291x(89)91757-9",
+    "PMID": "2803320",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2803320/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "vip_R09",
+    "type": "article-journal",
+    "title": "Identification of key residues for interaction of vasoactive intestinal peptide with human VPAC1 and VPAC2 receptors and development of a highly selective VPAC1 receptor agonist. Alanine scanning and molecular modeling of the peptide.",
+    "author": [
+      {
+        "family": "Nicole",
+        "given": "P."
+      },
+      {
+        "family": "Lins",
+        "given": "L."
+      },
+      {
+        "family": "Rouyer-Fessard",
+        "given": "C."
+      },
+      {
+        "family": "Drouot",
+        "given": "C."
+      },
+      {
+        "family": "Fulcrand",
+        "given": "P."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Couvineau",
+        "given": "A."
+      },
+      {
+        "family": "Martinez",
+        "given": "J."
+      },
+      {
+        "family": "Brasseur",
+        "given": "R."
+      },
+      {
+        "family": "Laburthe",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "275",
+    "page": "24003-24012",
+    "DOI": "10.1074/jbc.M002325200",
+    "PMID": "10801840",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10801840/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "vip_R10",
+    "type": "article-journal",
+    "title": "[Directed mutagenesis of human recombinant receptors of vasoactive intestinal peptide of VIP1 and VIP2 type. Difference in structure-activity relationship].",
+    "author": [
+      {
+        "family": "Nicole",
+        "given": "P."
+      },
+      {
+        "family": "Du",
+        "given": "K."
+      },
+      {
+        "family": "Couvineau",
+        "given": "A."
+      },
+      {
+        "family": "Laburthe",
+        "given": "M."
+      }
+    ],
+    "container-title": "Gastroenterologie Clinique et Biologique",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "365-369",
+    "PMID": "9208011",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9208011/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "vip_R11",
+    "type": "article-journal",
+    "title": "Elucidation of vasoactive intestinal peptide pharmacophore for VPAC(1) receptors in human, rat, and guinea pig.",
+    "author": [
+      {
+        "family": "Igarashi",
+        "given": "H."
+      },
+      {
+        "family": "Ito",
+        "given": "T."
+      },
+      {
+        "family": "Hou",
+        "given": "W."
+      },
+      {
+        "family": "Mantey",
+        "given": "S. A."
+      },
+      {
+        "family": "Pradhan",
+        "given": "T. K."
+      },
+      {
+        "literal": "Ulrich CD 2nd"
+      },
+      {
+        "family": "Hocart",
+        "given": "S. J."
+      },
+      {
+        "family": "Coy",
+        "given": "D. H."
+      },
+      {
+        "family": "Jensen",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "301",
+    "page": "37-50",
+    "DOI": "10.1124/jpet.301.1.37",
+    "PMID": "11907155",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11907155/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "vip_R12",
+    "type": "article-journal",
+    "title": "The N-terminal parts of VIP and antagonist PG97-269 physically interact with different regions of the human VPAC1 receptor.",
+    "author": [
+      {
+        "family": "Ceraudo",
+        "given": "E."
+      },
+      {
+        "family": "Tan",
+        "given": "Y. V."
+      },
+      {
+        "family": "Nicole",
+        "given": "P."
+      },
+      {
+        "family": "Couvineau",
+        "given": "A."
+      },
+      {
+        "family": "Laburthe",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Molecular Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "245-248",
+    "DOI": "10.1007/s12031-008-9073-7",
+    "PMID": "18597186",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18597186/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "vip_R13",
+    "type": "article-journal",
+    "title": "Structural difference of vasoactive intestinal peptide in two distinct membrane-mimicking environments.",
+    "author": [
+      {
+        "family": "Umetsu",
+        "given": "Y."
+      },
+      {
+        "family": "Tenno",
+        "given": "T."
+      },
+      {
+        "family": "Goda",
+        "given": "N."
+      },
+      {
+        "family": "Shirakawa",
+        "given": "M."
+      },
+      {
+        "family": "Ikegami",
+        "given": "T."
+      },
+      {
+        "family": "Hiroaki",
+        "given": "H."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "1814",
+    "page": "724-730",
+    "DOI": "10.1016/j.bbapap.2011.03.009",
+    "PMID": "21439408",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21439408/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "vip_R14",
+    "type": "article-journal",
+    "title": "Cryo-EM structure of an activated VIP1 receptor-G protein complex revealed by a NanoBiT tethering strategy.",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "J."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Zhou",
+        "given": "X. E."
+      },
+      {
+        "family": "Bi",
+        "given": "P."
+      },
+      {
+        "family": "Liu",
+        "given": "Q. F."
+      },
+      {
+        "family": "Tan",
+        "given": "Y. X."
+      },
+      {
+        "family": "Zhuang",
+        "given": "Y. W."
+      },
+      {
+        "family": "Zhang",
+        "given": "H. B."
+      },
+      {
+        "family": "Xu",
+        "given": "P. Y."
+      },
+      {
+        "family": "Huang",
+        "given": "S. J."
+      },
+      {
+        "family": "Ma",
+        "given": "S. S."
+      },
+      {
+        "family": "He",
+        "given": "X. H."
+      },
+      {
+        "family": "Melcher",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "4121",
+    "DOI": "10.1038/s41467-020-17933-8",
+    "PMID": "32807782",
+    "PMCID": "PMC7431577",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32807782/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "vip_R15",
+    "type": "article-journal",
+    "title": "Understanding VPAC receptor family peptide binding and selectivity.",
+    "author": [
+      {
+        "family": "Piper",
+        "given": "S. J."
+      },
+      {
+        "family": "Deganutti",
+        "given": "G."
+      },
+      {
+        "family": "Lu",
+        "given": "J."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Liang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Lu",
+        "given": "Y."
+      },
+      {
+        "family": "Fletcher",
+        "given": "M. M."
+      },
+      {
+        "family": "Hossain",
+        "given": "M. A."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "A."
+      },
+      {
+        "family": "Reynolds",
+        "given": "C. A."
+      },
+      {
+        "family": "Danev",
+        "given": "R."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "7013",
+    "DOI": "10.1038/s41467-022-34629-3",
+    "PMID": "36385145",
+    "PMCID": "PMC9668914",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36385145/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "vip",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "vip_R16",
+    "type": "article-journal",
+    "title": "A distinctive ligand recognition mechanism by the human vasoactive intestinal polypeptide receptor 2.",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Y."
+      },
+      {
+        "family": "Feng",
+        "given": "W."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Liang",
+        "given": "A."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Yan",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "C. W."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Xia",
+        "given": "T."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "2272",
+    "DOI": "10.1038/s41467-022-30041-z",
+    "PMID": "35477937",
+    "PMCID": "PMC9046186",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35477937/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "vip_R17",
+    "type": "article-journal",
+    "title": "Structural basis of modified ligand selectivity from N-terminal PAC1R alternative splicing.",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "J. J."
+      },
+      {
+        "family": "Deganutti",
+        "given": "G."
+      },
+      {
+        "family": "Li",
+        "given": "M."
+      },
+      {
+        "family": "Humphrys",
+        "given": "L. J."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Nettleton",
+        "given": "T. J."
+      },
+      {
+        "family": "Venugopal",
+        "given": "H."
+      },
+      {
+        "family": "Julita",
+        "given": "V."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "G."
+      },
+      {
+        "family": "Reynolds",
+        "given": "C. A."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Piper",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "e2521157122",
+    "DOI": "10.1073/pnas.2521157122",
+    "PMID": "41264251",
+    "PMCID": "PMC12663942",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41264251/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "vip_R18",
+    "type": "article-journal",
+    "title": "Pharmacology and functions of receptors for vasoactive intestinal peptide and pituitary adenylate cyclase-activating polypeptide: IUPHAR review 1.",
+    "author": [
+      {
+        "family": "Harmar",
+        "given": "A. J."
+      },
+      {
+        "family": "Fahrenkrug",
+        "given": "J."
+      },
+      {
+        "family": "Gozes",
+        "given": "I."
+      },
+      {
+        "family": "Laburthe",
+        "given": "M."
+      },
+      {
+        "family": "May",
+        "given": "V."
+      },
+      {
+        "family": "Pisegna",
+        "given": "J. R."
+      },
+      {
+        "family": "Vaudry",
+        "given": "D."
+      },
+      {
+        "family": "Vaudry",
+        "given": "H."
+      },
+      {
+        "family": "Waschek",
+        "given": "J. A."
+      },
+      {
+        "family": "Said",
+        "given": "S. I."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "166",
+    "page": "4-17",
+    "DOI": "10.1111/j.1476-5381.2012.01871.x",
+    "PMID": "22289055",
+    "PMCID": "PMC3415633",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22289055/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "vip_R19",
+    "type": "article-journal",
+    "title": "VPAC receptors: structure, molecular pharmacology and interaction with accessory proteins.",
+    "author": [
+      {
+        "family": "Couvineau",
+        "given": "A."
+      },
+      {
+        "family": "Laburthe",
+        "given": "M."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "166",
+    "page": "42-50",
+    "DOI": "10.1111/j.1476-5381.2011.01676.x",
+    "PMID": "21951273",
+    "PMCID": "PMC3415636",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21951273/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "vip_R20",
+    "type": "article-journal",
+    "title": "Purification and characterization of a vasoactive intestinal polypeptide-degrading endoprotease from porcine antral mucosal membranes.",
+    "author": [
+      {
+        "family": "Jeohn",
+        "given": "G. H."
+      },
+      {
+        "family": "Takahashi",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "270",
+    "page": "7809-7815",
+    "DOI": "10.1074/jbc.270.14.7809",
+    "PMID": "7713870",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7713870/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "vip_R21",
+    "type": "article-journal",
+    "title": "Amino acid sequence of VIP, PHI and secretin from the rabbit small intestine.",
+    "author": [
+      {
+        "family": "Gossen",
+        "given": "D."
+      },
+      {
+        "family": "Buscail",
+        "given": "L."
+      },
+      {
+        "family": "Cauvin",
+        "given": "A."
+      },
+      {
+        "family": "Gourlet",
+        "given": "P."
+      },
+      {
+        "family": "De Neef",
+        "given": "P."
+      },
+      {
+        "family": "Rathe",
+        "given": "J."
+      },
+      {
+        "family": "Robberecht",
+        "given": "P."
+      },
+      {
+        "family": "Vandermeers-Piret",
+        "given": "M. C."
+      },
+      {
+        "family": "Vandermeers",
+        "given": "A."
+      },
+      {
+        "family": "Christophe",
+        "given": "J."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "123-128",
+    "DOI": "10.1016/0196-9781(90)90120-t",
+    "PMID": "2342988",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2342988/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "vip_R22",
+    "type": "dataset",
+    "title": "UniProtKB entry P01282 (VIP_HUMAN): VIP peptides precursor.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P01282.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "vip_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 53314964.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/53314964",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "vip_R24",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the VPAC1R-VIP-Gs complex. Protein Data Bank entry 8E3Z.",
+    "author": [
+      {
+        "family": "Piper",
+        "given": "S. J."
+      },
+      {
+        "family": "Deganutti",
+        "given": "G."
+      },
+      {
+        "family": "Lu",
+        "given": "J."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Liang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Lu",
+        "given": "Y."
+      },
+      {
+        "family": "Fletcher",
+        "given": "M. M."
+      },
+      {
+        "family": "Hossain",
+        "given": "M. A."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "A."
+      },
+      {
+        "family": "Reynolds",
+        "given": "C. A."
+      },
+      {
+        "family": "Danev",
+        "given": "R."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/8E3Z",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "vip_R25",
+    "type": "dataset",
+    "title": "NMR structure of vasoactive intestinal peptide in Methanol. Protein Data Bank entry 2RRH (companion entry 2RRI, micelle-bound).",
+    "author": [
+      {
+        "family": "Umetsu",
+        "given": "Y."
+      },
+      {
+        "family": "Tenno",
+        "given": "T."
+      },
+      {
+        "family": "Goda",
+        "given": "N."
+      },
+      {
+        "family": "Shirakawa",
+        "given": "M."
+      },
+      {
+        "family": "Ikegami",
+        "given": "T."
+      },
+      {
+        "family": "Hiroaki",
+        "given": "H."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/2RRH",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "vip_R26",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the PAC1sR-VIP-Gs complex. Protein Data Bank entry 9P93.",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "J. J."
+      },
+      {
+        "family": "Deganutti",
+        "given": "G."
+      },
+      {
+        "family": "Li",
+        "given": "M."
+      },
+      {
+        "family": "Humphrys",
+        "given": "L. J."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Nettleton",
+        "given": "T. J."
+      },
+      {
+        "family": "Venugopal",
+        "given": "H."
+      },
+      {
+        "family": "Julita",
+        "given": "V."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "G."
+      },
+      {
+        "family": "Reynolds",
+        "given": "C. A."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Piper",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/9P93",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "vip_R27",
+    "type": "dataset",
+    "title": "Cryo-EM structure of an activated VIP1 receptor-G protein complex. Protein Data Bank entry 6VN7.",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "J."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Zhou",
+        "given": "X. E."
+      },
+      {
+        "family": "Bi",
+        "given": "P."
+      },
+      {
+        "family": "Liu",
+        "given": "Q. F."
+      },
+      {
+        "family": "Tan",
+        "given": "Y. X."
+      },
+      {
+        "family": "Zhuang",
+        "given": "Y. W."
+      },
+      {
+        "family": "Zhang",
+        "given": "H. B."
+      },
+      {
+        "family": "Xu",
+        "given": "P. Y."
+      },
+      {
+        "family": "Huang",
+        "given": "S. J."
+      },
+      {
+        "family": "Ma",
+        "given": "S. S."
+      },
+      {
+        "family": "He",
+        "given": "X. H."
+      },
+      {
+        "family": "Melcher",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/6VN7",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "vip_R28",
+    "type": "dataset",
+    "title": "Crystal structure of the extracellular domain of human Vasoactive intestinal polypeptide receptor 2. Protein Data Bank entry 2X57.",
+    "author": [
+      {
+        "literal": "RCSB Protein Data Bank depositors"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/2X57",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "vip_R29",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 16140438, VIP (Human, Porcine).",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, US National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16140438",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "vip_R30",
+    "type": "dataset",
+    "title": "Global Substance Registration System record A67JUW790C: AVIPTADIL.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/api/v1/substances(A67JUW790C)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "vip_R31",
+    "type": "dataset",
+    "title": "Global Substance Registration System record 6J2WVD66KR: VASOACTIVE INTESTINAL PEPTIDE.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/api/v1/substances(6J2WVD66KR)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "vip_R32",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for aviptadil (no matches)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:aviptadil",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "vip_R33",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "vip_R34",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for aviptadil (no records)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=aviptadil",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "vip_R35",
+    "type": "dataset",
+    "title": "NCT06729606: A Multicenter, Adaptive, Randomized, Blinded Controlled Trial of the Safety and Efficacy of Investigational Therapeutics for Hospitalized Patients With Acute Respiratory Distress Syndrome Associated With COVID-19 (Trial H1: Aviptadil).",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov, US National Library of Medicine",
+    "URL": "https://clinicaltrials.gov/study/NCT06729606",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "vip_R36",
+    "type": "dataset",
+    "title": "Gene record 7432, VIP, vasoactive intestinal peptide (Homo sapiens)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "NCBI Gene",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ncbi.nlm.nih.gov/gene/7432",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vip",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "vip_R37",
+    "type": "article-journal",
+    "title": "Radioimmunoassay study of hepatic clearance and disappearance half-time of somatostatin and vasoactive intestinal peptide in dogs.",
+    "author": [
+      {
+        "family": "Chayvialle",
+        "given": "J. A."
+      },
+      {
+        "family": "Rayford",
+        "given": "P. L."
+      },
+      {
+        "family": "Thompson",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "Gut",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "732-7",
+    "DOI": "10.1136/gut.22.9.732",
+    "PMID": "6117506",
+    "PMCID": "PMC1419860",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6117506/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "vip_R38",
+    "type": "article-journal",
+    "title": "Treatment options of metastatic and nonmetastatic VIPoma: a review.",
+    "author": [
+      {
+        "family": "Azizian",
+        "given": "A."
+      },
+      {
+        "family": "König",
+        "given": "A."
+      },
+      {
+        "family": "Ghadimi",
+        "given": "M."
+      }
+    ],
+    "container-title": "Langenbeck's archives of surgery",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "407",
+    "page": "2629-2636",
+    "DOI": "10.1007/s00423-022-02620-7",
+    "PMID": "35931878",
+    "PMCID": "PMC9640398",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35931878/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "vip_R39",
+    "type": "article-journal",
+    "title": "A GABAergic network from AVP- to VIP-neurons in the suprachiasmatic nucleus sets the timing of circadian behavior rhythms.",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Y."
+      },
+      {
+        "family": "Tsuno",
+        "given": "Y."
+      },
+      {
+        "family": "Maejima",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "Jung",
+        "given": "J."
+      },
+      {
+        "family": "Matsui",
+        "given": "A."
+      }
+    ],
+    "container-title": "PLoS biology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "e3003706",
+    "DOI": "10.1371/journal.pbio.3003706",
+    "PMID": "41802008",
+    "PMCID": "PMC12991363",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41802008/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vip",
+      "referenceId": "R39"
+    }
+  }
+]

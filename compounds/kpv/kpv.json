@@ -1,0 +1,1841 @@
+[
+  {
+    "id": "kpv_R01",
+    "type": "article-journal",
+    "title": "Antiinflammatory activity of a COOH-terminal fragment of the neuropeptide alpha-MSH",
+    "author": [
+      {
+        "family": "Hiltz",
+        "given": "M. E."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "2282-2284",
+    "PMID": "2550304",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2550304/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "kpv_R02",
+    "type": "article-journal",
+    "title": "Antimicrobial effects of alpha-MSH peptides",
+    "author": [
+      {
+        "family": "Cutuli",
+        "given": "M."
+      },
+      {
+        "family": "Cristiani",
+        "given": "S."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      },
+      {
+        "family": "Catania",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Leukocyte Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "67",
+    "page": "233-239",
+    "DOI": "10.1002/jlb.67.2.233",
+    "PMID": "10670585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10670585/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "kpv_R03",
+    "type": "article-journal",
+    "title": "Alpha-melanocyte-stimulating hormone peptides inhibit HIV-1 expression in chronically infected promonocytic U1 cells and in acutely infected monocytes",
+    "author": [
+      {
+        "family": "Barcellini",
+        "given": "W."
+      },
+      {
+        "family": "Colombo",
+        "given": "G."
+      },
+      {
+        "family": "La Maestra",
+        "given": "L."
+      },
+      {
+        "family": "Clerici",
+        "given": "G."
+      },
+      {
+        "family": "Garofalo",
+        "given": "L."
+      },
+      {
+        "family": "Brini",
+        "given": "A. T."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      },
+      {
+        "family": "Catania",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Leukocyte Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "693-699",
+    "PMID": "11073109",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11073109/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "kpv_R04",
+    "type": "article-journal",
+    "title": "The neuropeptide alpha-MSH in host defense",
+    "author": [
+      {
+        "family": "Catania",
+        "given": "A."
+      },
+      {
+        "family": "Cutuli",
+        "given": "M."
+      },
+      {
+        "family": "Garofalo",
+        "given": "L."
+      },
+      {
+        "family": "Carlin",
+        "given": "A."
+      },
+      {
+        "family": "Airaghi",
+        "given": "L."
+      },
+      {
+        "family": "Barcellini",
+        "given": "W."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Annals of the New York Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "917",
+    "page": "227-231",
+    "DOI": "10.1111/j.1749-6632.2000.tb05387.x",
+    "PMID": "11268348",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11268348/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "kpv_R05",
+    "type": "article-journal",
+    "title": "The neuroimmunomodulatory peptide alpha-MSH",
+    "author": [
+      {
+        "family": "Ichiyama",
+        "given": "T."
+      },
+      {
+        "family": "Sato",
+        "given": "S."
+      },
+      {
+        "family": "Okada",
+        "given": "K."
+      },
+      {
+        "family": "Catania",
+        "given": "A."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Annals of the New York Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "917",
+    "page": "221-226",
+    "DOI": "10.1111/j.1749-6632.2000.tb05386.x",
+    "PMID": "11268347",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11268347/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "kpv_R06",
+    "type": "article-journal",
+    "title": "Dissection of the anti-inflammatory effect of the core and C-terminal (KPV) alpha-melanocyte-stimulating hormone peptides",
+    "author": [
+      {
+        "family": "Getting",
+        "given": "S. J."
+      },
+      {
+        "family": "Schioth",
+        "given": "H. B."
+      },
+      {
+        "family": "Perretti",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "306",
+    "page": "631-637",
+    "DOI": "10.1124/jpet.103.051623",
+    "PMID": "12750433",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12750433/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "kpv_R07",
+    "type": "article-journal",
+    "title": "New insights into the functions of alpha-MSH and related peptides in the immune system",
+    "author": [
+      {
+        "family": "Luger",
+        "given": "T. A."
+      },
+      {
+        "family": "Scholzen",
+        "given": "T. E."
+      },
+      {
+        "family": "Brzoska",
+        "given": "T."
+      },
+      {
+        "family": "Bohm",
+        "given": "M."
+      }
+    ],
+    "container-title": "Annals of the New York Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "994",
+    "page": "133-140",
+    "DOI": "10.1111/j.1749-6632.2003.tb03172.x",
+    "PMID": "12851308",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12851308/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "kpv_R08",
+    "type": "article-journal",
+    "title": "alpha-Melanocyte-stimulating hormone, MSH 11-13 KPV and adrenocorticotropic hormone signalling in human keratinocyte cells",
+    "author": [
+      {
+        "family": "Elliott",
+        "given": "R. J."
+      },
+      {
+        "family": "Szabo",
+        "given": "M."
+      },
+      {
+        "family": "Wagner",
+        "given": "M. J."
+      },
+      {
+        "family": "Kemp",
+        "given": "E. H."
+      },
+      {
+        "family": "MacNeil",
+        "given": "S."
+      },
+      {
+        "family": "Haycock",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Investigative Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "1010-1019",
+    "DOI": "10.1111/j.0022-202X.2004.22404.x",
+    "PMID": "15102092",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15102092/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "kpv_R09",
+    "type": "article-journal",
+    "title": "Three-dimensional structure of the alpha-MSH-derived candidacidal peptide [Ac-CKPV]2",
+    "author": [
+      {
+        "family": "Catania",
+        "given": "A."
+      },
+      {
+        "family": "Grieco",
+        "given": "P."
+      },
+      {
+        "family": "Randazzo",
+        "given": "A."
+      },
+      {
+        "family": "Novellino",
+        "given": "E."
+      },
+      {
+        "family": "Gatti",
+        "given": "S."
+      },
+      {
+        "family": "Rossi",
+        "given": "C."
+      },
+      {
+        "family": "Colombo",
+        "given": "G."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Journal of Peptide Research",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "19-26",
+    "DOI": "10.1111/j.1399-3011.2005.00265.x",
+    "PMID": "15946192",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15946192/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "kpv_R10",
+    "type": "article-journal",
+    "title": "Immobilized alpha-melanocyte stimulating hormone 10-13 (GKPV) inhibits tumor necrosis factor-alpha stimulated NF-kappaB activity",
+    "author": [
+      {
+        "family": "Kelly",
+        "given": "J. M."
+      },
+      {
+        "family": "Moir",
+        "given": "A. J."
+      },
+      {
+        "family": "Carlson",
+        "given": "K."
+      },
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "MacNeil",
+        "given": "S."
+      },
+      {
+        "family": "Haycock",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "431-437",
+    "DOI": "10.1016/j.peptides.2005.03.062",
+    "PMID": "16274845",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16274845/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "kpv_R11",
+    "type": "article-journal",
+    "title": "Inhibitory effects of the peptide (CKPV)2 on endotoxin-induced host reactions",
+    "author": [
+      {
+        "family": "Gatti",
+        "given": "S."
+      },
+      {
+        "family": "Carlin",
+        "given": "A."
+      },
+      {
+        "family": "Sordi",
+        "given": "A."
+      },
+      {
+        "family": "Leonardi",
+        "given": "P."
+      },
+      {
+        "family": "Colombo",
+        "given": "G."
+      },
+      {
+        "family": "Fassati",
+        "given": "L. R."
+      },
+      {
+        "family": "Lipton",
+        "given": "J. M."
+      },
+      {
+        "family": "Catania",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Surgical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "131",
+    "page": "209-214",
+    "DOI": "10.1016/j.jss.2005.08.009",
+    "PMID": "16413580",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16413580/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "kpv_R12",
+    "type": "article-journal",
+    "title": "Effects of the COOH-terminal tripeptide alpha-MSH(11-13) on corneal epithelial wound healing: role of nitric oxide",
+    "author": [
+      {
+        "family": "Bonfiglio",
+        "given": "V."
+      },
+      {
+        "family": "Camillieri",
+        "given": "G."
+      },
+      {
+        "family": "Avitabile",
+        "given": "T."
+      },
+      {
+        "family": "Leggio",
+        "given": "G. M."
+      },
+      {
+        "family": "Drago",
+        "given": "F."
+      }
+    ],
+    "container-title": "Experimental Eye Research",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "83",
+    "page": "1366-1372",
+    "DOI": "10.1016/j.exer.2006.07.014",
+    "PMID": "16965771",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16965771/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "kpv_R13",
+    "type": "article-journal",
+    "title": "alpha-MSH related peptides: a new class of anti-inflammatory and immunomodulating drugs",
+    "author": [
+      {
+        "family": "Luger",
+        "given": "T. A."
+      },
+      {
+        "family": "Brzoska",
+        "given": "T."
+      }
+    ],
+    "container-title": "Annals of the Rheumatic Diseases",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "66 Suppl 3",
+    "page": "iii52-iii55",
+    "DOI": "10.1136/ard.2007.079780",
+    "PMID": "17934097",
+    "PMCID": "PMC2095288",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17934097/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "kpv_R14",
+    "type": "article-journal",
+    "title": "PepT1-mediated tripeptide KPV uptake reduces intestinal inflammation",
+    "author": [
+      {
+        "family": "Dalmasso",
+        "given": "G."
+      },
+      {
+        "family": "Charrier-Hisamuddin",
+        "given": "L."
+      },
+      {
+        "family": "Nguyen",
+        "given": "H. T."
+      },
+      {
+        "family": "Yan",
+        "given": "Y."
+      },
+      {
+        "family": "Sitaraman",
+        "given": "S."
+      },
+      {
+        "family": "Merlin",
+        "given": "D."
+      }
+    ],
+    "container-title": "Gastroenterology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "134",
+    "page": "166-178",
+    "DOI": "10.1053/j.gastro.2007.10.026",
+    "PMID": "18061177",
+    "PMCID": "PMC2431115",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18061177/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "kpv_R15",
+    "type": "article-journal",
+    "title": "Melanocortin-derived tripeptide KPV has anti-inflammatory potential in murine models of inflammatory bowel disease",
+    "author": [
+      {
+        "family": "Kannengiesser",
+        "given": "K."
+      },
+      {
+        "family": "Maaser",
+        "given": "C."
+      },
+      {
+        "family": "Heidemann",
+        "given": "J."
+      },
+      {
+        "family": "Luegering",
+        "given": "A."
+      },
+      {
+        "family": "Ross",
+        "given": "M."
+      },
+      {
+        "family": "Brzoska",
+        "given": "T."
+      },
+      {
+        "family": "Bohm",
+        "given": "M."
+      },
+      {
+        "family": "Luger",
+        "given": "T. A."
+      },
+      {
+        "family": "Domschke",
+        "given": "W."
+      },
+      {
+        "family": "Kucharzik",
+        "given": "T."
+      }
+    ],
+    "container-title": "Inflammatory Bowel Diseases",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "324-331",
+    "DOI": "10.1002/ibd.20334",
+    "PMID": "18092346",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18092346/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "kpv_R16",
+    "type": "article-journal",
+    "title": "Alpha-melanocyte-stimulating hormone and related tripeptides: biochemistry, antiinflammatory and protective effects in vitro and in vivo, and future perspectives for the treatment of immune-mediated inflammatory diseases",
+    "author": [
+      {
+        "family": "Brzoska",
+        "given": "T."
+      },
+      {
+        "family": "Luger",
+        "given": "T. A."
+      },
+      {
+        "family": "Maaser",
+        "given": "C."
+      },
+      {
+        "family": "Abels",
+        "given": "C."
+      },
+      {
+        "family": "Bohm",
+        "given": "M."
+      }
+    ],
+    "container-title": "Endocrine Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "581-602",
+    "DOI": "10.1210/er.2007-0027",
+    "PMID": "18612139",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18612139/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "kpv_R17",
+    "type": "article-journal",
+    "title": "Drug-loaded nanoparticles targeted to the colon with polysaccharide hydrogel reduce colitis in a mouse model",
+    "author": [
+      {
+        "family": "Laroui",
+        "given": "H."
+      },
+      {
+        "family": "Dalmasso",
+        "given": "G."
+      },
+      {
+        "family": "Nguyen",
+        "given": "H. T."
+      },
+      {
+        "family": "Yan",
+        "given": "Y."
+      },
+      {
+        "family": "Sitaraman",
+        "given": "S. V."
+      },
+      {
+        "family": "Merlin",
+        "given": "D."
+      }
+    ],
+    "container-title": "Gastroenterology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "138",
+    "page": "843-853",
+    "DOI": "10.1053/j.gastro.2009.11.003",
+    "PMID": "19909746",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19909746/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "kpv_R18",
+    "type": "article-journal",
+    "title": "Terminal signal: anti-inflammatory effects of alpha-melanocyte-stimulating hormone related peptides beyond the pharmacophore",
+    "author": [
+      {
+        "family": "Brzoska",
+        "given": "T."
+      },
+      {
+        "family": "Bohm",
+        "given": "M."
+      },
+      {
+        "family": "Lugering",
+        "given": "A."
+      },
+      {
+        "family": "Loser",
+        "given": "K."
+      },
+      {
+        "family": "Luger",
+        "given": "T. A."
+      }
+    ],
+    "container-title": "Advances in Experimental Medicine and Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "681",
+    "page": "107-116",
+    "DOI": "10.1007/978-1-4419-6354-3_8",
+    "PMID": "21222263",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21222263/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "kpv_R19",
+    "type": "article-journal",
+    "title": "Inhibition of cellular and systemic inflammation cues in human bronchial epithelial cells by melanocortin-related peptides: mechanism of KPV action and a role for MC3R agonists",
+    "author": [
+      {
+        "family": "Land",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "International Journal of Physiology, Pathophysiology and Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "59-73",
+    "PMID": "22837805",
+    "PMCID": "PMC3403564",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22837805/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "kpv_R20",
+    "type": "article-journal",
+    "title": "Critical role of PepT1 in promoting colitis-associated cancer and therapeutic benefits of the anti-inflammatory PepT1-mediated tripeptide KPV in a murine model",
+    "author": [
+      {
+        "family": "Viennois",
+        "given": "E."
+      },
+      {
+        "family": "Ingersoll",
+        "given": "S. A."
+      },
+      {
+        "family": "Ayyadurai",
+        "given": "S."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Zhang",
+        "given": "M."
+      },
+      {
+        "family": "Han",
+        "given": "M. K."
+      },
+      {
+        "family": "Garg",
+        "given": "P."
+      },
+      {
+        "family": "Xiao",
+        "given": "B."
+      },
+      {
+        "family": "Merlin",
+        "given": "D."
+      }
+    ],
+    "container-title": "Cellular and Molecular Gastroenterology and Hepatology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "340-357",
+    "DOI": "10.1016/j.jcmgh.2016.01.006",
+    "PMID": "27458604",
+    "PMCID": "PMC4957955",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4957955/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "kpv",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "kpv_R21",
+    "type": "article-journal",
+    "title": "Orally Targeted Delivery of Tripeptide KPV via Hyaluronic Acid-Functionalized Nanoparticles Efficiently Alleviates Ulcerative Colitis",
+    "author": [
+      {
+        "family": "Xiao",
+        "given": "B."
+      },
+      {
+        "family": "Xu",
+        "given": "Z."
+      },
+      {
+        "family": "Viennois",
+        "given": "E."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Zhang",
+        "given": "M."
+      },
+      {
+        "family": "Han",
+        "given": "M. K."
+      },
+      {
+        "family": "Kang",
+        "given": "Y."
+      },
+      {
+        "family": "Merlin",
+        "given": "D."
+      }
+    ],
+    "container-title": "Molecular Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "1628-1640",
+    "DOI": "10.1016/j.ymthe.2016.11.020",
+    "PMID": "28143741",
+    "PMCID": "PMC5498804",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28143741/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "kpv_R22",
+    "type": "article-journal",
+    "title": "Peptide Receptor-Targeted Fluorescent Probe: Visualization and Discrimination between Chronic and Acute Ulcerative Colitis",
+    "author": [
+      {
+        "family": "Zeng",
+        "given": "M."
+      },
+      {
+        "family": "Shao",
+        "given": "A."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Tang",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "Q."
+      },
+      {
+        "family": "Guo",
+        "given": "Z."
+      },
+      {
+        "family": "Wu",
+        "given": "C."
+      },
+      {
+        "family": "Cheng",
+        "given": "Y."
+      },
+      {
+        "family": "Tian",
+        "given": "H."
+      },
+      {
+        "family": "Zhu",
+        "given": "W. H."
+      }
+    ],
+    "container-title": "ACS Applied Materials and Interfaces",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "13029-13036",
+    "DOI": "10.1021/acsami.7b00936",
+    "PMID": "28349696",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28349696/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "kpv_R23",
+    "type": "article-journal",
+    "title": "A PepT1 mediated medicinal nano-system for targeted delivery of cyclosporine A to alleviate acute severe ulcerative colitis",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Sun",
+        "given": "M."
+      },
+      {
+        "family": "Wang",
+        "given": "D."
+      },
+      {
+        "family": "Li",
+        "given": "G."
+      },
+      {
+        "family": "Huang",
+        "given": "J."
+      },
+      {
+        "family": "Tan",
+        "given": "S."
+      },
+      {
+        "family": "Bao",
+        "given": "L."
+      },
+      {
+        "family": "Li",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "G."
+      },
+      {
+        "family": "Si",
+        "given": "L."
+      }
+    ],
+    "container-title": "Biomaterials Science",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "4299-4309",
+    "DOI": "10.1039/c9bm00925f",
+    "PMID": "31408067",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31408067/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "kpv_R24",
+    "type": "article-journal",
+    "title": "Are melanocortin peptides future therapeutics for cutaneous wound healing?",
+    "author": [
+      {
+        "family": "Bohm",
+        "given": "M."
+      },
+      {
+        "family": "Luger",
+        "given": "T."
+      }
+    ],
+    "container-title": "Experimental Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "219-224",
+    "DOI": "10.1111/exd.13887",
+    "PMID": "30661264",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30661264/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "kpv_R25",
+    "type": "article-journal",
+    "title": "Novel anti-inflammatory and chondroprotective effects of the human melanocortin MC1 receptor agonist BMS-470539 dihydrochloride and human melanocortin MC3 receptor agonist PG-990 on lipopolysaccharide activated chondrocytes",
+    "author": [
+      {
+        "family": "Can",
+        "given": "V. C."
+      },
+      {
+        "family": "Locke",
+        "given": "I. C."
+      },
+      {
+        "family": "Kaneva",
+        "given": "M. K."
+      },
+      {
+        "family": "Kerrigan",
+        "given": "M. J. P."
+      },
+      {
+        "family": "Merlino",
+        "given": "F."
+      },
+      {
+        "family": "De Pascale",
+        "given": "C."
+      },
+      {
+        "family": "Grieco",
+        "given": "P."
+      },
+      {
+        "family": "Getting",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "European Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "872",
+    "page": "172971",
+    "DOI": "10.1016/j.ejphar.2020.172971",
+    "PMID": "32004526",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32004526/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "kpv_R26",
+    "type": "article-journal",
+    "title": "Self-Cross-Linked Hydrogel of Cysteamine-Grafted gamma-Polyglutamic Acid Stabilized Tripeptide KPV for Alleviating TNBS-Induced Ulcerative Colitis in Rats",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Xue",
+        "given": "P."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Lin",
+        "given": "G."
+      },
+      {
+        "family": "Ran",
+        "given": "K."
+      },
+      {
+        "family": "Yang",
+        "given": "J."
+      },
+      {
+        "family": "Lu",
+        "given": "C."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y. Z."
+      },
+      {
+        "family": "Xu",
+        "given": "H. L."
+      }
+    ],
+    "container-title": "ACS Biomaterials Science and Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "4859-4869",
+    "DOI": "10.1021/acsbiomaterials.1c00792",
+    "PMID": "34547895",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34547895/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "kpv_R27",
+    "type": "article-journal",
+    "title": "In situ mucoadhesive hydrogel capturing tripeptide KPV: the anti-inflammatory, antibacterial and repairing effect on chemotherapy-induced oral mucositis",
+    "author": [
+      {
+        "family": "Shao",
+        "given": "W."
+      },
+      {
+        "family": "Chen",
+        "given": "R."
+      },
+      {
+        "family": "Lin",
+        "given": "G."
+      },
+      {
+        "family": "Ran",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Yang",
+        "given": "J."
+      },
+      {
+        "family": "Pan",
+        "given": "H."
+      },
+      {
+        "family": "Shangguan",
+        "given": "J."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H."
+      }
+    ],
+    "container-title": "Biomaterials Science",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "227-242",
+    "DOI": "10.1039/d1bm01466h",
+    "PMID": "34846053",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34846053/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "kpv_R28",
+    "type": "article-journal",
+    "title": "Skin-adaptive film dressing with smart-release of growth factors accelerated diabetic wound healing",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Lin",
+        "given": "G."
+      },
+      {
+        "family": "Tong",
+        "given": "M."
+      },
+      {
+        "family": "Xie",
+        "given": "Y."
+      },
+      {
+        "family": "Pan",
+        "given": "H."
+      },
+      {
+        "family": "Shangguan",
+        "given": "J."
+      },
+      {
+        "family": "Yao",
+        "given": "Q."
+      },
+      {
+        "family": "Xu",
+        "given": "S."
+      },
+      {
+        "family": "Xu",
+        "given": "H."
+      }
+    ],
+    "container-title": "International Journal of Biological Macromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "222",
+    "page": "2729-2743",
+    "DOI": "10.1016/j.ijbiomac.2022.10.054",
+    "PMID": "36240893",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36240893/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "kpv_R29",
+    "type": "article-journal",
+    "title": "Exploring the Role of Tripeptides in Wound Healing and Skin Regeneration: A Comprehensive Review",
+    "author": [
+      {
+        "family": "Adnan",
+        "given": "S. B."
+      },
+      {
+        "family": "Maarof",
+        "given": "M."
+      },
+      {
+        "family": "Fauzi",
+        "given": "M. B."
+      },
+      {
+        "family": "Fadilah",
+        "given": "N. I. M."
+      }
+    ],
+    "container-title": "International Journal of Medical Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "4175-4200",
+    "DOI": "10.7150/ijms.118118",
+    "PMID": "41209547",
+    "PMCID": "PMC12595317",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41209547/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "kpv_R30",
+    "type": "article-journal",
+    "title": "KPV attenuates adipogenesis and lipid metabolism through modulation of ROS-mediated AKT/mTORC1/PPARgamma signaling",
+    "author": [
+      {
+        "family": "An",
+        "given": "S. H."
+      },
+      {
+        "family": "Park",
+        "given": "J. Y."
+      },
+      {
+        "family": "Lee",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Tissue & Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "103837",
+    "DOI": "10.1016/j.tice.2026.103837",
+    "PMID": "42585803",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42585803/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kpv",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "kpv_R31",
+    "type": "dataset",
+    "title": "Msh (11-13) (Lys-Pro-Val), Compound Summary for CID 125672",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/125672",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "kpv_R32",
+    "type": "dataset",
+    "title": "P01189, Pro-opiomelanocortin (POMC), Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P01189.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "kpv_R33",
+    "type": "dataset",
+    "title": "Polymer entity 7RNE_3, Ac-YKPVD-CHO",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "URL": "https://data.rcsb.org/rest/v1/core/polymer_entity/7RNE/3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "kpv_R34",
+    "type": "dataset",
+    "title": "5-Phenyl-2-keto-valeric acid (2-oxo-5-phenylpentanoic acid), Compound Summary for CID 13294447",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/13294447",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "kpv_R35",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): approved-product active ingredient search for KPV or lysyl-prolyl-valine, no matches",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:(%22KPV%22+%22LYSYL-PROLYL-VALINE%22)",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "kpv_R36",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports for human and veterinary medicines (full list, JSON report)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "kpv_R37",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for KPV, no records",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=KPV",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "kpv_R38",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov study search by intervention for KPV, no records",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.intr=KPV",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "kpv_R39",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "kpv",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "kpv_R40",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "kpv",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "kpv_R41",
+    "type": "dataset",
+    "title": "L-Lysyl-L-prolyl-L-valine, C16H30N4O4, ChemSpider ID 111779",
+    "author": [
+      {
+        "literal": "ChemSpider, Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.111779.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "kpv_R42",
+    "type": "dataset",
+    "title": "CompTox Chemicals Dashboard: InChIKey-exact search returning DTXSID80987067 for YSPZCHGIWAQVKQ-AVGNSLFASA-N",
+    "author": [
+      {
+        "literal": "U.S. Environmental Protection Agency"
+      }
+    ],
+    "container-title": "CompTox Chemicals Dashboard",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://comptox.epa.gov/dashboard/chemical/details/DTXSID80987067",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kpv",
+      "referenceId": "R42"
+    }
+  }
+]

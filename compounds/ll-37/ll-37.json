@@ -1,0 +1,2149 @@
+[
+  {
+    "id": "ll-37_R01",
+    "type": "article-journal",
+    "title": "FALL-39, a putative human peptide antibiotic, is cysteine-free and expressed in bone marrow and testis",
+    "author": [
+      {
+        "family": "Agerberth",
+        "given": "B."
+      },
+      {
+        "family": "Gunne",
+        "given": "H."
+      },
+      {
+        "family": "Odeberg",
+        "given": "J."
+      },
+      {
+        "family": "Kogner",
+        "given": "P."
+      },
+      {
+        "family": "Boman",
+        "given": "H. G."
+      },
+      {
+        "family": "Gudmundsson",
+        "given": "G. H."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "195-199",
+    "DOI": "10.1073/pnas.92.1.195",
+    "PMID": "7529412",
+    "PMCID": "PMC42844",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7529412/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "ll-37_R02",
+    "type": "article-journal",
+    "title": "The human gene FALL39 and processing of the cathelin precursor to the antibacterial peptide LL-37 in granulocytes",
+    "author": [
+      {
+        "family": "Gudmundsson",
+        "given": "G. H."
+      },
+      {
+        "family": "Agerberth",
+        "given": "B."
+      },
+      {
+        "family": "Odeberg",
+        "given": "J."
+      },
+      {
+        "family": "Bergman",
+        "given": "T."
+      },
+      {
+        "family": "Olsson",
+        "given": "B."
+      },
+      {
+        "family": "Salcedo",
+        "given": "R."
+      }
+    ],
+    "container-title": "European Journal of Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "238",
+    "page": "325-332",
+    "DOI": "10.1111/j.1432-1033.1996.0325z.x",
+    "PMID": "8681941",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8681941/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "ll-37_R04",
+    "type": "article-journal",
+    "title": "Conformation-dependent antibacterial activity of the naturally occurring human peptide LL-37",
+    "author": [
+      {
+        "family": "Johansson",
+        "given": "J."
+      },
+      {
+        "family": "Gudmundsson",
+        "given": "G. H."
+      },
+      {
+        "family": "Rottenberg",
+        "given": "M. E."
+      },
+      {
+        "family": "Berndt",
+        "given": "K. D."
+      },
+      {
+        "family": "Agerberth",
+        "given": "B."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "273",
+    "page": "3718-3724",
+    "DOI": "10.1074/jbc.273.6.3718",
+    "PMID": "9452503",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9452503/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "ll-37_R05",
+    "type": "article-journal",
+    "title": "Human cathelicidin, hCAP-18, is processed to the antimicrobial peptide LL-37 by extracellular cleavage with proteinase 3",
+    "author": [
+      {
+        "family": "Sorensen",
+        "given": "O. E."
+      },
+      {
+        "family": "Follin",
+        "given": "P."
+      },
+      {
+        "family": "Johnsen",
+        "given": "A. H."
+      },
+      {
+        "family": "Calafat",
+        "given": "J."
+      },
+      {
+        "family": "Tjabringa",
+        "given": "G. S."
+      },
+      {
+        "family": "Hiemstra",
+        "given": "P. S."
+      },
+      {
+        "family": "Borregaard",
+        "given": "N."
+      }
+    ],
+    "container-title": "Blood",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "3951-3959",
+    "DOI": "10.1182/blood.v97.12.3951",
+    "PMID": "11389039",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11389039/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "ll-37_R06",
+    "type": "article-journal",
+    "title": "Activities of LL-37, a cathelin-associated antimicrobial peptide of human neutrophils",
+    "author": [
+      {
+        "family": "Turner",
+        "given": "J."
+      },
+      {
+        "family": "Cho",
+        "given": "Y."
+      },
+      {
+        "family": "Dinh",
+        "given": "N. N."
+      },
+      {
+        "family": "Waring",
+        "given": "A. J."
+      },
+      {
+        "family": "Lehrer",
+        "given": "R. I."
+      }
+    ],
+    "container-title": "Antimicrobial Agents and Chemotherapy",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "2206-2214",
+    "DOI": "10.1128/AAC.42.9.2206",
+    "PMID": "9736536",
+    "PMCID": "PMC105778",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9736536/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "ll-37_R07",
+    "type": "article-journal",
+    "title": "Structure and organization of the human antimicrobial peptide LL-37 in phospholipid membranes: relevance to the molecular basis for its non-cell-selective activity",
+    "author": [
+      {
+        "family": "Oren",
+        "given": "Z."
+      },
+      {
+        "family": "Lerman",
+        "given": "J. C."
+      },
+      {
+        "family": "Gudmundsson",
+        "given": "G. H."
+      },
+      {
+        "family": "Agerberth",
+        "given": "B."
+      },
+      {
+        "family": "Shai",
+        "given": "Y."
+      }
+    ],
+    "container-title": "The Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "341",
+    "page": "501-513",
+    "PMID": "10417311",
+    "PMCID": "PMC1220385",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10417311/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "ll-37_R08",
+    "type": "article-journal",
+    "title": "Mechanism of lipid bilayer disruption by the human antimicrobial peptide, LL-37",
+    "author": [
+      {
+        "family": "Henzler Wildman",
+        "given": "K. A."
+      },
+      {
+        "family": "Lee",
+        "given": "D. K."
+      },
+      {
+        "family": "Ramamoorthy",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "42",
+    "page": "6545-6558",
+    "DOI": "10.1021/bi0273563",
+    "PMID": "12767238",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12767238/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "ll-37_R09",
+    "type": "article-journal",
+    "title": "Structures of human host defense cathelicidin LL-37 and its smallest antimicrobial peptide KR-12 in lipid micelles",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "G."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "283",
+    "page": "32637-32643",
+    "DOI": "10.1074/jbc.M805533200",
+    "PMID": "18818205",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18818205/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "ll-37_R10",
+    "type": "article-journal",
+    "title": "Structural remodeling and oligomerization of human cathelicidin on membranes suggest fibril-like structures as active species",
+    "author": [
+      {
+        "family": "Sancho-Vaello",
+        "given": "E."
+      },
+      {
+        "family": "Francois",
+        "given": "P."
+      },
+      {
+        "family": "Bonetti",
+        "given": "E. J."
+      },
+      {
+        "family": "Lilie",
+        "given": "H."
+      },
+      {
+        "family": "Finger",
+        "given": "S."
+      },
+      {
+        "family": "Gil-Ortiz",
+        "given": "F."
+      },
+      {
+        "family": "Gil-Carton",
+        "given": "D."
+      },
+      {
+        "family": "Zeth",
+        "given": "K."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "15371",
+    "DOI": "10.1038/s41598-017-14206-1",
+    "PMID": "29133814",
+    "PMCID": "PMC5684418",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5684418/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ll-37",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "ll-37_R11",
+    "type": "article-journal",
+    "title": "The structure of the antimicrobial human cathelicidin LL-37 shows oligomerization and channel formation in the presence of membrane mimics",
+    "author": [
+      {
+        "family": "Sancho-Vaello",
+        "given": "E."
+      },
+      {
+        "family": "Gil-Carton",
+        "given": "D."
+      },
+      {
+        "family": "Francois",
+        "given": "P."
+      },
+      {
+        "family": "Bonetti",
+        "given": "E. J."
+      },
+      {
+        "family": "Kreir",
+        "given": "M."
+      },
+      {
+        "family": "Pothula",
+        "given": "K. R."
+      },
+      {
+        "family": "Kleinekathofer",
+        "given": "U."
+      },
+      {
+        "family": "Zeth",
+        "given": "K."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "17356",
+    "DOI": "10.1038/s41598-020-74401-5",
+    "PMID": "33060695",
+    "PMCID": "PMC7562864",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33060695/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "ll-37_R12",
+    "type": "article-journal",
+    "title": "The Human LL-37(17-29) antimicrobial peptide reveals a functional supramolecular structure",
+    "author": [
+      {
+        "family": "Engelberg",
+        "given": "Y."
+      },
+      {
+        "family": "Landau",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "3894",
+    "DOI": "10.1038/s41467-020-17736-x",
+    "PMID": "32753597",
+    "PMCID": "PMC7403366",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32753597/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "ll-37_R13",
+    "type": "article-journal",
+    "title": "An M protein coiled coil unfurls and exposes its hydrophobic core to capture LL-37",
+    "author": [
+      {
+        "family": "Kolesinski",
+        "given": "P."
+      },
+      {
+        "family": "Wang",
+        "given": "K. C."
+      },
+      {
+        "family": "Hirose",
+        "given": "Y."
+      },
+      {
+        "family": "Nizet",
+        "given": "V."
+      },
+      {
+        "family": "Ghosh",
+        "given": "P."
+      }
+    ],
+    "container-title": "eLife",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "e77989",
+    "DOI": "10.7554/eLife.77989",
+    "PMID": "35726694",
+    "PMCID": "PMC9212996",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35726694/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "ll-37_R14",
+    "type": "article-journal",
+    "title": "Structural Basis of Peptide-Based Antimicrobial Inhibition of a Resistance-Nodulation-Cell Division Multidrug Efflux Pump",
+    "author": [
+      {
+        "family": "Lyu",
+        "given": "M."
+      },
+      {
+        "family": "Ayala",
+        "given": "J. C."
+      },
+      {
+        "family": "Chirakos",
+        "given": "I."
+      },
+      {
+        "family": "Su",
+        "given": "C. C."
+      },
+      {
+        "family": "Shafer",
+        "given": "W. M."
+      },
+      {
+        "family": "Yu",
+        "given": "E. W."
+      }
+    ],
+    "container-title": "Microbiology Spectrum",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "e0299022",
+    "DOI": "10.1128/spectrum.02990-22",
+    "PMID": "36121287",
+    "PMCID": "PMC9603588",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36121287/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "ll-37_R15",
+    "type": "article-journal",
+    "title": "LL-37, the neutrophil granule- and epithelial cell-derived cathelicidin, utilizes formyl peptide receptor-like 1 (FPRL1) as a receptor to chemoattract human peripheral blood neutrophils, monocytes, and T cells",
+    "author": [
+      {
+        "family": "De",
+        "given": "Y. a. n. g."
+      },
+      {
+        "family": "Chen",
+        "given": "Q."
+      },
+      {
+        "family": "Schmidt",
+        "given": "A. P."
+      },
+      {
+        "family": "Anderson",
+        "given": "G. M."
+      },
+      {
+        "family": "Wang",
+        "given": "J. M."
+      },
+      {
+        "family": "Wooters",
+        "given": "J."
+      },
+      {
+        "family": "Oppenheim",
+        "given": "J. J."
+      },
+      {
+        "family": "Chertov",
+        "given": "O."
+      }
+    ],
+    "container-title": "The Journal of Experimental Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "192",
+    "page": "1069-1074",
+    "DOI": "10.1084/jem.192.7.1069",
+    "PMID": "11015447",
+    "PMCID": "PMC2193321",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11015447/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "ll-37_R16",
+    "type": "article-journal",
+    "title": "Plasmacytoid dendritic cells sense self-DNA coupled with antimicrobial peptide",
+    "author": [
+      {
+        "family": "Lande",
+        "given": "R."
+      },
+      {
+        "family": "Gregorio",
+        "given": "J."
+      },
+      {
+        "family": "Facchinetti",
+        "given": "V."
+      },
+      {
+        "family": "Chatterjee",
+        "given": "B."
+      },
+      {
+        "family": "Wang",
+        "given": "Y. H."
+      },
+      {
+        "family": "Homey",
+        "given": "B."
+      },
+      {
+        "family": "Cao",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "Y. H."
+      },
+      {
+        "family": "Su",
+        "given": "B."
+      },
+      {
+        "family": "Nestle",
+        "given": "F. O."
+      },
+      {
+        "family": "Zal",
+        "given": "T."
+      },
+      {
+        "family": "Mellman",
+        "given": "I."
+      },
+      {
+        "family": "Schroder",
+        "given": "J. M."
+      },
+      {
+        "family": "Liu",
+        "given": "Y. J."
+      },
+      {
+        "family": "Gilliet",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "449",
+    "page": "564-569",
+    "DOI": "10.1038/nature06116",
+    "PMID": "17873860",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17873860/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "ll-37_R17",
+    "type": "article-journal",
+    "title": "Human cathelicidin antimicrobial peptide (CAMP) gene is a direct target of the vitamin D receptor and is strongly up-regulated in myeloid cells by 1,25-dihydroxyvitamin D3",
+    "author": [
+      {
+        "family": "Gombart",
+        "given": "A. F."
+      },
+      {
+        "family": "Borregaard",
+        "given": "N."
+      },
+      {
+        "family": "Koeffler",
+        "given": "H. P."
+      }
+    ],
+    "container-title": "The FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "1067-1077",
+    "DOI": "10.1096/fj.04-3284com",
+    "PMID": "15985530",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15985530/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "ll-37_R18",
+    "type": "article-journal",
+    "title": "Kallikrein-mediated proteolysis regulates the antimicrobial effects of cathelicidins in skin",
+    "author": [
+      {
+        "family": "Yamasaki",
+        "given": "K."
+      },
+      {
+        "family": "Schauber",
+        "given": "J."
+      },
+      {
+        "family": "Coda",
+        "given": "A."
+      },
+      {
+        "family": "Lin",
+        "given": "H."
+      },
+      {
+        "family": "Dorschner",
+        "given": "R. A."
+      },
+      {
+        "family": "Schechter",
+        "given": "N. M."
+      },
+      {
+        "family": "Bonnart",
+        "given": "C."
+      },
+      {
+        "family": "Descargues",
+        "given": "P."
+      },
+      {
+        "family": "Hovnanian",
+        "given": "A."
+      },
+      {
+        "family": "Gallo",
+        "given": "R. L."
+      }
+    ],
+    "container-title": "The FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "2068-2080",
+    "DOI": "10.1096/fj.06-6075com",
+    "PMID": "17012259",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17012259/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "ll-37_R19",
+    "type": "article-journal",
+    "title": "The expression of the gene coding for the antibacterial peptide LL-37 is induced in human keratinocytes during inflammatory disorders",
+    "author": [
+      {
+        "family": "Frohm",
+        "given": "M."
+      },
+      {
+        "family": "Agerberth",
+        "given": "B."
+      },
+      {
+        "family": "Ahangari",
+        "given": "G."
+      },
+      {
+        "family": "Stahle-Backdahl",
+        "given": "M."
+      },
+      {
+        "family": "Liden",
+        "given": "S."
+      },
+      {
+        "family": "Wigzell",
+        "given": "H."
+      },
+      {
+        "family": "Gudmundsson",
+        "given": "G. H."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "272",
+    "page": "15258-15263",
+    "DOI": "10.1074/jbc.272.24.15258",
+    "PMID": "9182550",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9182550/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "ll-37_R20",
+    "type": "article-journal",
+    "title": "The peptide antibiotic LL-37/hCAP-18 is expressed in epithelia of the human lung where it has broad antimicrobial activity at the airway surface",
+    "author": [
+      {
+        "family": "Bals",
+        "given": "R."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Zasloff",
+        "given": "M."
+      },
+      {
+        "family": "Wilson",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "95",
+    "page": "9541-9546",
+    "DOI": "10.1073/pnas.95.16.9541",
+    "PMID": "9689116",
+    "PMCID": "PMC21374",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9689116/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "ll-37_R21",
+    "type": "article-journal",
+    "title": "Decoding the functional roles of cationic side chains of the major antimicrobial region of human cathelicidin LL-37",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "G."
+      },
+      {
+        "family": "Epand",
+        "given": "R. F."
+      },
+      {
+        "family": "Mishra",
+        "given": "B."
+      },
+      {
+        "family": "Lushnikova",
+        "given": "T."
+      },
+      {
+        "family": "Thomas",
+        "given": "V. C."
+      },
+      {
+        "family": "Bayles",
+        "given": "K. W."
+      },
+      {
+        "family": "Epand",
+        "given": "R. M."
+      }
+    ],
+    "container-title": "Antimicrobial Agents and Chemotherapy",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "845-856",
+    "DOI": "10.1128/AAC.05637-11",
+    "PMID": "22083479",
+    "PMCID": "PMC3264245",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22083479/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "ll-37_R22",
+    "type": "article-journal",
+    "title": "LL-37, the only human member of the cathelicidin family of antimicrobial peptides",
+    "author": [
+      {
+        "family": "Durr",
+        "given": "U. H."
+      },
+      {
+        "family": "Sudheendra",
+        "given": "U. S."
+      },
+      {
+        "family": "Ramamoorthy",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "1758",
+    "page": "1408-1425",
+    "DOI": "10.1016/j.bbamem.2006.03.030",
+    "PMID": "16716248",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16716248/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "ll-37_R23",
+    "type": "article-journal",
+    "title": "The human cathelicidin LL-37--A pore-forming antibacterial peptide and host-cell modulator",
+    "author": [
+      {
+        "family": "Xhindoli",
+        "given": "D."
+      },
+      {
+        "family": "Pacor",
+        "given": "S."
+      },
+      {
+        "family": "Benincasa",
+        "given": "M."
+      },
+      {
+        "family": "Scocchi",
+        "given": "M."
+      },
+      {
+        "family": "Gennaro",
+        "given": "R."
+      },
+      {
+        "family": "Tossi",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "1858",
+    "page": "546-566",
+    "DOI": "10.1016/j.bbamem.2015.11.003",
+    "PMID": "26556394",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26556394/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "ll-37_R24",
+    "type": "dataset",
+    "title": "UniProtKB P49913 (CAMP_HUMAN), Cathelicidin antimicrobial peptide, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://rest.uniprot.org/uniprotkb/P49913.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "ll-37_R25",
+    "type": "dataset",
+    "title": "Compound summary CID 16198951, LL-37",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16198951",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "ll-37_R26",
+    "type": "dataset",
+    "title": "Atomic resolution structure of LL-37 in a monomeric state",
+    "author": [
+      {
+        "family": "Sancho-Vaello",
+        "given": "E."
+      },
+      {
+        "family": "Gil-Ortiz",
+        "given": "F."
+      },
+      {
+        "family": "Zeth",
+        "given": "K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 5NMN",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5NMN/pdb",
+    "URL": "https://www.rcsb.org/structure/5NMN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "ll-37_R27",
+    "type": "dataset",
+    "title": "Human LL-37 Structure",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "G."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 2K6O",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb2K6O/pdb",
+    "URL": "https://www.rcsb.org/structure/2K6O",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "ll-37_R28",
+    "type": "dataset",
+    "title": "The structure of the human tetrameric LL-37 peptide in a channel conformation",
+    "author": [
+      {
+        "family": "Sancho-Vaello",
+        "given": "E."
+      },
+      {
+        "family": "Gil-Carton",
+        "given": "D."
+      },
+      {
+        "family": "Zeth",
+        "given": "K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 7PDC",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7PDC/pdb",
+    "URL": "https://www.rcsb.org/structure/7PDC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "ll-37_R29",
+    "type": "dataset",
+    "title": "The crystal structure of dimeric LL-37",
+    "author": [
+      {
+        "family": "Sancho-Vaello",
+        "given": "E."
+      },
+      {
+        "family": "Gil-Ortiz",
+        "given": "F."
+      },
+      {
+        "family": "Zeth",
+        "given": "K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 5NNM",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5NNM/pdb",
+    "URL": "https://www.rcsb.org/structure/5NNM",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "ll-37_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"ropocamptide\", \"cathelicidin\", \"LL-37\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ropocamptide%22+openfda.generic_name:%22ropocamptide%22+products.active_ingredients.name:%22cathelicidin%22+openfda.generic_name:%22cathelicidin%22+products.active_ingredients.name:%22LL-37%22+openfda.generic_name:%22LL-37%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "ll-37_R31",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "ll-37_R32",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"ropocamptide\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=ropocamptide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "ll-37_R33",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"cathelicidin\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=cathelicidin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "ll-37_R34",
+    "type": "dataset",
+    "title": "The Efficacy of LL-37 Cream on Aerobic Bacteria Colonization Pattern, Inflammation Response: Interleukin 1 alpha and Tumor Necrosis Factor alpha, and Healing Rate of Diabetic Foot Ulcers (NCT04098562)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (U.S. National Library of Medicine)"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT04098562",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "ll-37_R35",
+    "type": "dataset",
+    "title": "Induction of Antitumor Response in Melanoma Patients Using the Antimicrobial Peptide LL37 (NCT02225366)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (U.S. National Library of Medicine)"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT02225366",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "ll-37_R36",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (page content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ll-37",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "ll-37_R37",
+    "type": "dataset",
+    "title": "HGNC:1472, approved symbol CAMP, approved name cathelicidin antimicrobial peptide; NCBI Gene 820, Ensembl ENSG00000164047, chromosomal location 3p21.31, UniProt P49913.",
+    "author": [
+      {
+        "literal": "HUGO Gene Nomenclature Committee"
+      }
+    ],
+    "container-title": "HGNC",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.genenames.org/fetch/symbol/CAMP",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "ll-37_R38",
+    "type": "dataset",
+    "title": "ChEMBL molecule record CHEMBL530345: preferred name CATHELICIDIN, molecule type Protein, no maximum phase recorded, full molecular weight 4493.34, standard InChIKey POIUWJQBRNEFGX-XAMSXPGMSA-N.",
+    "author": [
+      {
+        "literal": "EMBL-EBI"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL530345/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ll-37",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "ll-37_R39",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ll-37",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "ll-37_R40",
+    "type": "article-journal",
+    "title": "Evaluation of LL-37 in healing of hard-to-heal venous leg ulcers: A multicentric prospective randomized placebo-controlled clinical trial.",
+    "author": [
+      {
+        "family": "Mahlapuu",
+        "given": "M."
+      },
+      {
+        "family": "Sidorowicz",
+        "given": "A."
+      },
+      {
+        "family": "Mikosinski",
+        "given": "J."
+      },
+      {
+        "family": "Krzyzanowski",
+        "given": "M."
+      },
+      {
+        "family": "Orleanski",
+        "given": "J."
+      },
+      {
+        "family": "Twardowska-Saucha",
+        "given": "K."
+      },
+      {
+        "family": "Nykaza",
+        "given": "A."
+      },
+      {
+        "family": "Dyaczynski",
+        "given": "M."
+      },
+      {
+        "family": "Belz-Lagoda",
+        "given": "B."
+      },
+      {
+        "family": "Dziwiszek",
+        "given": "G."
+      },
+      {
+        "family": "Kujawiak",
+        "given": "M."
+      },
+      {
+        "family": "Karczewski",
+        "given": "M."
+      },
+      {
+        "family": "Sjoberg",
+        "given": "F."
+      },
+      {
+        "family": "Grzela",
+        "given": "T."
+      },
+      {
+        "family": "Wegrzynowski",
+        "given": "A."
+      },
+      {
+        "family": "Thunarf",
+        "given": "F."
+      },
+      {
+        "family": "Bjork",
+        "given": "J."
+      },
+      {
+        "family": "Ekblom",
+        "given": "J."
+      },
+      {
+        "family": "Jawien",
+        "given": "A."
+      },
+      {
+        "family": "Apelqvist",
+        "given": "J."
+      }
+    ],
+    "container-title": "Wound Repair and Regeneration",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "938-950",
+    "DOI": "10.1111/wrr.12977",
+    "PMID": "34687253",
+    "PMCID": "PMC9298190",
+    "URL": "https://doi.org/10.1111/wrr.12977",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "ll-37_R41",
+    "type": "article-journal",
+    "title": "Treatment with LL-37 is safe and effective in enhancing healing of hard-to-heal venous leg ulcers: a randomized, placebo-controlled clinical trial.",
+    "author": [
+      {
+        "family": "Gronberg",
+        "given": "A."
+      },
+      {
+        "family": "Mahlapuu",
+        "given": "M."
+      },
+      {
+        "family": "Stahle",
+        "given": "M."
+      },
+      {
+        "family": "Whately-Smith",
+        "given": "C."
+      },
+      {
+        "family": "Rollman",
+        "given": "O."
+      }
+    ],
+    "container-title": "Wound Repair and Regeneration",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "613-621",
+    "DOI": "10.1111/wrr.12211",
+    "PMID": "25041740",
+    "URL": "https://doi.org/10.1111/wrr.12211",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "ll-37_R42",
+    "type": "report",
+    "title": "Meeting of the Pharmacy Compounding Advisory Committee: February 2027 meeting, agenda of bulk drug substances being considered for inclusion on the 503A bulks list, which names Cathelicidin (LL-37); page last modified 15 April 2026, time and location not yet scheduled and meeting materials not yet released.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/meeting-pharmacy-compounding-advisory-committee",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ll-37",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "ll-37_R43",
+    "type": "report",
+    "title": "International Nonproprietary Names for Pharmaceutical Substances: Proposed INN List 121, carrying the standing statement that inclusion of a name in the proposed lists implies no recommendation of the use of the substance in medicine or pharmacy.",
+    "author": [
+      {
+        "literal": "World Health Organization"
+      }
+    ],
+    "container-title": "WHO, Programme on International Nonproprietary Names",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://www.who.int/publications/m/item/inn-pl-121",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ll-37",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "ll-37_R44",
+    "type": "article-journal",
+    "title": "Antimicrobial host defence peptide, LL-37, as a potential vaginal contraceptive.",
+    "author": [
+      {
+        "family": "Srakaew",
+        "given": "N."
+      },
+      {
+        "family": "Young",
+        "given": "C. D."
+      },
+      {
+        "family": "Sae-wu",
+        "given": "A."
+      },
+      {
+        "family": "Xu",
+        "given": "H."
+      },
+      {
+        "family": "Quesnel",
+        "given": "K. L."
+      },
+      {
+        "family": "di Brisco",
+        "given": "R."
+      },
+      {
+        "family": "Kongmanas",
+        "given": "K."
+      },
+      {
+        "family": "Fongmoon",
+        "given": "D."
+      },
+      {
+        "family": "Hommalai",
+        "given": "G."
+      },
+      {
+        "family": "Weerachatyanukul",
+        "given": "W."
+      },
+      {
+        "family": "Hall",
+        "given": "S. H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Rattanachaiyanont",
+        "given": "M."
+      },
+      {
+        "family": "Tantibhedhyangkul",
+        "given": "W."
+      },
+      {
+        "family": "Saewu",
+        "given": "A."
+      }
+    ],
+    "container-title": "Human Reproduction",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "683-696",
+    "DOI": "10.1093/humrep/deu018",
+    "PMID": "24549217",
+    "URL": "https://doi.org/10.1093/humrep/deu018",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "ll-37_R45",
+    "type": "article-journal",
+    "title": "Safety of multiple administrations of spermicidal LL-37 antimicrobial peptide into the mouse female reproductive tract.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "S. G."
+      },
+      {
+        "family": "Kiattiburut",
+        "given": "W."
+      },
+      {
+        "family": "Burke Schinkel",
+        "given": "S. C."
+      },
+      {
+        "family": "Angel",
+        "given": "J."
+      },
+      {
+        "family": "Tanphaichitr",
+        "given": "N."
+      }
+    ],
+    "container-title": "Molecular Human Reproduction",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "gaad023",
+    "DOI": "10.1093/molehr/gaad023",
+    "PMID": "37326833",
+    "PMCID": "PMC10323174",
+    "URL": "https://doi.org/10.1093/molehr/gaad023",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "ll-37_R46",
+    "type": "article-journal",
+    "title": "The pro-inflammatory peptide LL-37 promotes ovarian tumor progression through recruitment of multipotent mesenchymal stromal cells.",
+    "author": [
+      {
+        "family": "Coffelt",
+        "given": "S. B."
+      },
+      {
+        "family": "Marini",
+        "given": "F. C."
+      },
+      {
+        "family": "Watson",
+        "given": "K."
+      },
+      {
+        "family": "Zwezdaryk",
+        "given": "K. J."
+      },
+      {
+        "family": "Dembinski",
+        "given": "J. L."
+      },
+      {
+        "family": "LaMarca",
+        "given": "H. L."
+      },
+      {
+        "family": "Tomchuck",
+        "given": "S. L."
+      },
+      {
+        "family": "Honer zu Bentrup",
+        "given": "K."
+      },
+      {
+        "family": "Danka",
+        "given": "E. S."
+      },
+      {
+        "family": "Henkle",
+        "given": "S. L."
+      },
+      {
+        "family": "Scandurro",
+        "given": "A. B."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "106",
+    "page": "3806-3811",
+    "DOI": "10.1073/pnas.0900244106",
+    "PMID": "19234121",
+    "PMCID": "PMC2656161",
+    "URL": "https://doi.org/10.1073/pnas.0900244106",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "ll-37_R47",
+    "type": "article-journal",
+    "title": "The host defence peptide LL-37/hCAP-18 is a growth factor for lung cancer cells.",
+    "author": [
+      {
+        "family": "von Haussen",
+        "given": "J."
+      },
+      {
+        "family": "Koczulla",
+        "given": "R."
+      },
+      {
+        "family": "Shaykhiev",
+        "given": "R."
+      },
+      {
+        "family": "Herr",
+        "given": "C."
+      },
+      {
+        "family": "Pinkenburg",
+        "given": "O."
+      },
+      {
+        "family": "Reimer",
+        "given": "D."
+      },
+      {
+        "family": "Wiewrodt",
+        "given": "R."
+      },
+      {
+        "family": "Biesterfeld",
+        "given": "S."
+      },
+      {
+        "family": "Aigner",
+        "given": "A."
+      },
+      {
+        "family": "Czubayko",
+        "given": "F."
+      },
+      {
+        "family": "Bals",
+        "given": "R."
+      }
+    ],
+    "container-title": "Lung Cancer",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "59",
+    "page": "12-23",
+    "DOI": "10.1016/j.lungcan.2007.07.014",
+    "PMID": "17764778",
+    "URL": "https://doi.org/10.1016/j.lungcan.2007.07.014",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "ll-37_R48",
+    "type": "article-journal",
+    "title": "Human antimicrobial protein hCAP18/LL-37 promotes a metastatic phenotype in breast cancer.",
+    "author": [
+      {
+        "family": "Weber",
+        "given": "G."
+      },
+      {
+        "family": "Chamorro",
+        "given": "C. I."
+      },
+      {
+        "family": "Granath",
+        "given": "F."
+      },
+      {
+        "family": "Liljegren",
+        "given": "A."
+      },
+      {
+        "family": "Zreika",
+        "given": "S."
+      },
+      {
+        "family": "Saidak",
+        "given": "Z."
+      },
+      {
+        "family": "Sandstedt",
+        "given": "B."
+      },
+      {
+        "family": "Rotstein",
+        "given": "S."
+      },
+      {
+        "family": "Mentaverri",
+        "given": "R."
+      },
+      {
+        "family": "Sanchez",
+        "given": "F."
+      },
+      {
+        "family": "Pivarcsi",
+        "given": "A."
+      },
+      {
+        "family": "Stahle",
+        "given": "M."
+      }
+    ],
+    "container-title": "Breast Cancer Research",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "R6",
+    "DOI": "10.1186/bcr2221",
+    "PMID": "19183447",
+    "PMCID": "PMC2687709",
+    "URL": "https://doi.org/10.1186/bcr2221",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ll-37",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "ll-37_R03",
+    "type": "dataset",
+    "title": "International Nonproprietary Names for Pharmaceutical Substances (INN). Recommended International Nonproprietary Names: List 83. Entry ropocamptidum / ropocamptide, page 85.",
+    "author": [
+      {
+        "literal": "World Health Organization, INN Programme"
+      }
+    ],
+    "container-title": "WHO Drug Information",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "Vol. 34, No. 1",
+    "page": "85",
+    "URL": "https://cdn.who.int/media/docs/default-source/international-nonproprietary-names-(inn)/rl83.pdf",
+    "note": "Source type: database-record. Access: open-access.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "open-access",
+      "compound": "ll-37",
+      "referenceId": "R03"
+    }
+  }
+]

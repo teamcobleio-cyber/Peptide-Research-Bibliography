@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "cortagen_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 18439621, Cortagen.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/18439621",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "cortagen_R02",
+    "type": "dataset",
+    "title": "alanyl-glutamyl-aspartylprolyine, MeSH supplementary concept record C431545.",
+    "author": [
+      {
+        "literal": "National Library of Medicine"
+      }
+    ],
+    "container-title": "Medical Subject Headings",
+    "URL": "https://www.ncbi.nlm.nih.gov/mesh/?term=alanyl-glutamyl-aspartylprolyine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "cortagen_R03",
+    "type": "patent",
+    "title": "Tetrapeptide stimulating functional activity of neurons pharmacological agent based thereon and method of use thereof.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Morozov",
+        "given": "V. G."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Grigoriev",
+        "given": "E. I."
+      }
+    ],
+    "container-title": "United States patent US7189701B1 (priority RU2155063C1, 1999-10-20; PCT WO2001029067A1)",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/US7189701B1/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "cortagen_R04",
+    "type": "article-journal",
+    "title": "Feasibility of Transport of 26 Biologically Active Ultrashort Peptides via LAT and PEPT Family Transporters.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Rudskoy",
+        "given": "A. I."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "552",
+    "DOI": "10.3390/biom13030552",
+    "PMID": "36979488",
+    "PMCID": "PMC10046148",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10046148/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "cortagen_R05",
+    "type": "article-journal",
+    "title": "Transport of Biologically Active Ultrashort Peptides Using POT and LAT Carriers.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Kozhevnikova",
+        "given": "E."
+      },
+      {
+        "family": "Dyatlova",
+        "given": "A."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "7733",
+    "DOI": "10.3390/ijms23147733",
+    "PMID": "35887081",
+    "PMCID": "PMC9323678",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9323678/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "cortagen_R06",
+    "type": "article-journal",
+    "title": "Elucidation of the effect of brain cortex tetrapeptide Cortagen on gene expression in mouse heart by microarray.",
+    "author": [
+      {
+        "family": "Anisimov",
+        "given": "S. V."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Anisimov",
+        "given": "V. N."
+      }
+    ],
+    "container-title": "Neuroendocrinology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "87-93",
+    "PMID": "15159690",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15159690/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "cortagen_R07",
+    "type": "article-journal",
+    "title": "Effect of tetrapeptide cortagen on regeneration of sciatic nerve.",
+    "author": [
+      {
+        "family": "Turchaninova",
+        "given": "L. N."
+      },
+      {
+        "family": "Kolosova",
+        "given": "L. I."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Moiseeva",
+        "given": "A. B."
+      },
+      {
+        "family": "Nozdrachev",
+        "given": "A. D."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "130",
+    "page": "1172-1174",
+    "PMID": "11276314",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11276314/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "cortagen_R08",
+    "type": "article-journal",
+    "title": "[Effects of epithalon and cortagene on immunity and hemostasis in neonatally hypophysectomized chicken and old birds].",
+    "author": [
+      {
+        "family": "Kuznik",
+        "given": "B. I."
+      },
+      {
+        "family": "Pateiuk",
+        "given": "A. V."
+      },
+      {
+        "family": "Baranchugova",
+        "given": "L. M."
+      },
+      {
+        "family": "Rusaeva",
+        "given": "N. S."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "372-381",
+    "PMID": "19432169",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19432169/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "cortagen_R09",
+    "type": "article-journal",
+    "title": "Effects of short peptides on thymocyte blast transformation and signal transduction along the sphingomyelin pathway.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Rybakina",
+        "given": "E. G."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Pivanovich",
+        "given": "I. Y."
+      },
+      {
+        "family": "Shanin",
+        "given": "S. N."
+      },
+      {
+        "family": "Korneva",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "133",
+    "page": "497-499",
+    "DOI": "10.1023/a:1019830308824",
+    "PMID": "12420072",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12420072/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "cortagen_R10",
+    "type": "article-journal",
+    "title": "In vitro effect of short peptides on expression of interleukin-2 gene in splenocytes.",
+    "author": [
+      {
+        "family": "Kazakova",
+        "given": "T. B."
+      },
+      {
+        "family": "Barabanova",
+        "given": "S. V."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Glushikhina",
+        "given": "M. S."
+      },
+      {
+        "family": "Parkhomenko",
+        "given": "E. P."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Korneva",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "133",
+    "page": "614-616",
+    "DOI": "10.1023/a:1020210615148",
+    "PMID": "12447482",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12447482/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "cortagen_R11",
+    "type": "article-journal",
+    "title": "Synthesis of IL-2 mRNA in cells of rat hypothalamic structures after injection of short peptides.",
+    "author": [
+      {
+        "family": "Kazakova",
+        "given": "T. B."
+      },
+      {
+        "family": "Barabanova",
+        "given": "S. V."
+      },
+      {
+        "family": "Novikova",
+        "given": "N. S."
+      },
+      {
+        "family": "Glushikhina",
+        "given": "M. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Korneva",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "139",
+    "page": "718-720",
+    "DOI": "10.1007/s10517-005-0388-x",
+    "PMID": "16224591",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16224591/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "cortagen_R12",
+    "type": "article-journal",
+    "title": "Production of lymphocyte-activating factors by mouse macrophages during aging and under the effect of short peptides.",
+    "author": [
+      {
+        "family": "Gumen",
+        "given": "A. V."
+      },
+      {
+        "family": "Kozinets",
+        "given": "I. A."
+      },
+      {
+        "family": "Shanin",
+        "given": "S. N."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Rybakina",
+        "given": "E. G."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "142",
+    "page": "360-362",
+    "DOI": "10.1007/s10517-006-0366-y",
+    "PMID": "17426849",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17426849/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "cortagen_R13",
+    "type": "article-journal",
+    "title": "Effects of bioactive tetrapeptides on free-radical processes.",
+    "author": [
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "143",
+    "page": "744-746",
+    "DOI": "10.1007/s10517-007-0230-8",
+    "PMID": "18239817",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18239817/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "cortagen_R14",
+    "type": "article-journal",
+    "title": "Effects of short peptides on lymphocyte chromatin in senile subjects.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Lezhava",
+        "given": "T. A."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "137",
+    "page": "78-81",
+    "DOI": "10.1023/b:bebm.0000024393.40560.05",
+    "PMID": "15085253",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15085253/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "cortagen_R15",
+    "type": "article-journal",
+    "title": "EPIGENETIC MODIFICATION UNDER THE INFLUENCE OF PEPTIDE BIOREGULATORS ON \"AGED\" HETEROCHROMATIN.",
+    "author": [
+      {
+        "family": "Lezhava",
+        "given": "T."
+      },
+      {
+        "family": "Jokhadze",
+        "given": "T."
+      },
+      {
+        "family": "Monaselidze",
+        "given": "J."
+      },
+      {
+        "family": "Buadze",
+        "given": "T."
+      },
+      {
+        "family": "Gaiozishvili",
+        "given": "M."
+      },
+      {
+        "family": "Sigua",
+        "given": "T."
+      }
+    ],
+    "container-title": "Georgian Medical News",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "(309)",
+    "page": "120-124",
+    "PMID": "33526740",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33526740/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "cortagen_R16",
+    "type": "article-journal",
+    "title": "EPIGENETIC MODIFICATION UNDER THE INFLUENCE OF PEPTIDE BIOREGULATORS ON THE \"OLD\" CHROMATIN.",
+    "author": [
+      {
+        "family": "Lezhava",
+        "given": "T."
+      },
+      {
+        "family": "Jokhadze",
+        "given": "T."
+      },
+      {
+        "family": "Monaselidze",
+        "given": "J."
+      },
+      {
+        "family": "Buadze",
+        "given": "T."
+      },
+      {
+        "family": "Gaiozishvili",
+        "given": "M."
+      },
+      {
+        "family": "Sigua",
+        "given": "T."
+      },
+      {
+        "family": "Khujadze",
+        "given": "I."
+      },
+      {
+        "family": "Gogidze",
+        "given": "K."
+      },
+      {
+        "family": "Mikaia",
+        "given": "N."
+      },
+      {
+        "family": "Chigvinadze",
+        "given": "N."
+      }
+    ],
+    "container-title": "Georgian Medical News",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "(335)",
+    "page": "79-83",
+    "PMID": "37042594",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37042594/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "cortagen_R17",
+    "type": "article-journal",
+    "title": "[Cortexin and cortagen as correcting agents in functional and metabolic disorders in the brain in chronic ischemia].",
+    "author": [
+      {
+        "family": "Zarubina",
+        "given": "I. V."
+      },
+      {
+        "family": "Shabanov",
+        "given": "P. D."
+      }
+    ],
+    "container-title": "Eksperimental'naia i Klinicheskaia Farmakologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "74",
+    "page": "8-15",
+    "PMID": "21476278",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21476278/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "cortagen_R18",
+    "type": "article-journal",
+    "title": "Tissue-specific effects of peptides.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "132",
+    "page": "807-808",
+    "DOI": "10.1023/a:1013058701974",
+    "PMID": "11713572",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11713572/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "cortagen_R19",
+    "type": "article-journal",
+    "title": "[Tissue-specific action of peptides in tissue culture of rats of various ages].",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Grigor'ev",
+        "given": "E. I."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "95-100",
+    "PMID": "12096446",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12096446/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "cortagen_R20",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Cell Differentiation.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      }
+    ],
+    "container-title": "Stem Cell Reviews and Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "118-125",
+    "DOI": "10.1007/s12015-019-09938-8",
+    "PMID": "31808038",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31808038/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "cortagen_R21",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Gene Expression: A Systematic Review.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Ilina",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7053",
+    "DOI": "10.3390/molecules26227053",
+    "PMID": "34834147",
+    "PMCID": "PMC8619776",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8619776/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "cortagen_R22",
+    "type": "article-journal",
+    "title": "Effect of short peptides on neuronal differentiation of stem cells.",
+    "author": [
+      {
+        "family": "Caputi",
+        "given": "S."
+      },
+      {
+        "family": "Trubiani",
+        "given": "O."
+      },
+      {
+        "family": "Sinjari",
+        "given": "B."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Diomede",
+        "given": "F."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      }
+    ],
+    "container-title": "International Journal of Immunopathology and Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "2058738419828613",
+    "DOI": "10.1177/2058738419828613",
+    "PMID": "30791821",
+    "PMCID": "PMC6376556",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6376556/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "cortagen_R23",
+    "type": "article-journal",
+    "title": "Short Peptides Regulate Gene Expression.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "162",
+    "page": "288-292",
+    "DOI": "10.1007/s10517-016-3596-7",
+    "PMID": "27909961",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27909961/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "cortagen_R24",
+    "type": "article-journal",
+    "title": "Penetration of short fluorescence-labeled peptides into the nucleus in HeLa cells and in vitro specific interaction of the peptides with deoxyribooligonucleotides and DNA.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Kireev",
+        "given": "I. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "1210-1219",
+    "DOI": "10.1134/S0006297911110022",
+    "PMID": "22117547",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22117547/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "cortagen_R25",
+    "type": "article-journal",
+    "title": "Interaction of short peptides with FITC-labeled wheat histones and their complexes with deoxyribooligonucleotides.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Smirnova",
+        "given": "T. A."
+      },
+      {
+        "family": "Kolomijtseva",
+        "given": "G. Y."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "166-175",
+    "DOI": "10.1134/S0006297913020053",
+    "PMID": "23581987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23581987/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "cortagen_R26",
+    "type": "article-journal",
+    "title": "Peptides and Ageing.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Neuroendocrinology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "23 Suppl 3",
+    "page": "11-144",
+    "PMID": "12374906",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12374906/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "cortagen_R27",
+    "type": "article-journal",
+    "title": "[Neuroprotective effects of peptides bioregulators in people of various age].",
+    "author": [
+      {
+        "family": "Umnov",
+        "given": "R. S."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "671-678",
+    "PMID": "24738258",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24738258/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "cortagen_R28",
+    "type": "article-journal",
+    "title": "[Epigenetic regulation of adaptogenesis by pathology and aging.].",
+    "author": [
+      {
+        "family": "Rubinskii",
+        "given": "A. V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Noskin",
+        "given": "L. A."
+      },
+      {
+        "family": "Marchenko",
+        "given": "V. N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "10-17",
+    "PMID": "33993656",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33993656/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "cortagen_R29",
+    "type": "article-journal",
+    "title": "Neuroprotective Effects of Peptides during Ischemic Preconditioning.",
+    "author": [
+      {
+        "family": "Zarubina",
+        "given": "I. V."
+      },
+      {
+        "family": "Shabanov",
+        "given": "P. D."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "160",
+    "page": "448-451",
+    "DOI": "10.1007/s10517-016-3193-9",
+    "PMID": "26902350",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26902350/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "cortagen_R30",
+    "type": "article-journal",
+    "title": "The delayed effect of cortagen on the restoration of injured nerve function.",
+    "author": [
+      {
+        "family": "Kolosova",
+        "given": "L. I."
+      },
+      {
+        "family": "Moiseeva",
+        "given": "A. B."
+      },
+      {
+        "family": "Turchaninova",
+        "given": "L. N."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Polyakov",
+        "given": "E. L."
+      },
+      {
+        "family": "Nozdrachev",
+        "given": "A. D."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Doklady Biological Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "384",
+    "page": "183-184",
+    "DOI": "10.1023/a:1016098302564",
+    "PMID": "12134478",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12134478/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cortagen",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "cortagen_R31",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "cortagen_R32",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "cortagen_R33",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "cortagen_R34",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for \"cortagen\"",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=cortagen",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "cortagen_R35",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "cortagen_R36",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cortagen",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "cortagen_R38",
+    "type": "dataset",
+    "title": "ChemSpider record 16364972, ala-glu-asp-pro",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.16364972.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cortagen",
+      "referenceId": "R38"
+    }
+  }
+]

@@ -1,0 +1,1731 @@
+[
+  {
+    "id": "hgh-fragment-176-191_R01",
+    "type": "article-journal",
+    "title": "Hyperglycemic action of synthetic C-terminal fragments of human growth hormone.",
+    "author": [
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "American Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "234",
+    "page": "E521-E526",
+    "DOI": "10.1152/ajpendo.1978.234.5.E521",
+    "PMID": "645904",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/645904/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R02",
+    "type": "article-journal",
+    "title": "Diabetogenic action of human growth hormone. Synthesis and activity of C-terminal fragments.",
+    "author": [
+      {
+        "family": "Wade",
+        "given": "J. D."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "International Journal of Peptide and Protein Research",
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "195-200",
+    "DOI": "10.1111/j.1399-3011.1979.tb01868.x",
+    "PMID": "429095",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/429095/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R03",
+    "type": "article-journal",
+    "title": "Effect of C-terminal chain shortening on the insulin-antagonistic activity of human growth hormone 177--191.",
+    "author": [
+      {
+        "family": "Wade",
+        "given": "J. D."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      },
+      {
+        "family": "Pullin",
+        "given": "C. O."
+      },
+      {
+        "family": "Pearce",
+        "given": "J. S."
+      }
+    ],
+    "container-title": "Acta Endocrinologica (Copenhagen)",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "10-14",
+    "DOI": "10.1530/acta.0.1010010",
+    "PMID": "6751009",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6751009/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R04",
+    "type": "article-journal",
+    "title": "The mechanism of the hyperglycaemic action of synthetic peptides related to the C-terminal sequence of human growth hormone.",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "G. Y."
+      },
+      {
+        "family": "Macaulay",
+        "given": "S. L."
+      },
+      {
+        "family": "Maggs",
+        "given": "J. A."
+      },
+      {
+        "family": "Armstrong",
+        "given": "J. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "716",
+    "page": "400-409",
+    "DOI": "10.1016/0304-4165(82)90033-2",
+    "PMID": "6810951",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6810951/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R05",
+    "type": "article-journal",
+    "title": "Regulation of glycogen synthase activity in muscle by a C-terminal part sequence of human growth hormone.",
+    "author": [
+      {
+        "family": "Macaulay",
+        "given": "S. L."
+      },
+      {
+        "family": "Armstrong",
+        "given": "J. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "Archives of Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "224",
+    "page": "365-371",
+    "DOI": "10.1016/0003-9861(83)90221-7",
+    "PMID": "6307153",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6307153/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R06",
+    "type": "article-journal",
+    "title": "Effects of part sequences of human growth hormone on in vivo hepatic glycogen metabolism in the rat.",
+    "author": [
+      {
+        "family": "Newman",
+        "given": "J. D."
+      },
+      {
+        "family": "Armstrong",
+        "given": "J. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "544",
+    "page": "234-244",
+    "DOI": "10.1016/0304-4165(78)90093-4",
+    "PMID": "214153",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/214153/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R07",
+    "type": "article-journal",
+    "title": "Effect of synthetic C-terminal fragments of hGH on insulin release by isolated islets.",
+    "author": [
+      {
+        "family": "Weerasinghe",
+        "given": "C."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "American Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "234",
+    "page": "E527-E531",
+    "DOI": "10.1152/ajpendo.1978.234.5.E527",
+    "PMID": "206156",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/206156/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R08",
+    "type": "article-journal",
+    "title": "Effect of synthetic C-terminal fragments of hGH on glucose oxidation by isolated islets.",
+    "author": [
+      {
+        "family": "Weerasinghe",
+        "given": "C."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "American Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "volume": "236",
+    "page": "E4-E9",
+    "DOI": "10.1152/ajpendo.1979.236.1.E4",
+    "PMID": "373464",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/373464/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R09",
+    "type": "article-journal",
+    "title": "Metabolic actions of pituitary growth hormone. I. Inhibition of acetyl CoA carboxylase by human growth hormone and a carboxyl terminal part sequence acting through a second messenger.",
+    "author": [
+      {
+        "family": "Bornstein",
+        "given": "J."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Heng",
+        "given": "D."
+      },
+      {
+        "family": "Wong",
+        "given": "K. P."
+      }
+    ],
+    "container-title": "Acta Endocrinologica (Copenhagen)",
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "479-486",
+    "PMID": "6137122",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6137122/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R10",
+    "type": "article-journal",
+    "title": "Altered profiles of biological activity of growth hormone fragments on adipocyte metabolism.",
+    "author": [
+      {
+        "family": "Goodman",
+        "given": "H. M."
+      },
+      {
+        "family": "Kostyo",
+        "given": "J. L."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "553-558",
+    "DOI": "10.1210/endo-108-2-553",
+    "PMID": "6778684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6778684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R11",
+    "type": "article-journal",
+    "title": "Antilipogenic action of synthetic C-terminal sequence 177-191 of human growth hormone.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry and Molecular Biology International",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "187-196",
+    "PMID": "8358331",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8358331/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R12",
+    "type": "article-journal",
+    "title": "Effect of an antilipogenic fragment of human growth hormone on glucose transport in rat adipocytes.",
+    "author": [
+      {
+        "family": "Wijaya",
+        "given": "E."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry and Molecular Biology International",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "543-552",
+    "PMID": "8118430",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8118430/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R13",
+    "type": "article-journal",
+    "title": "Reduction of cumulative body weight gain and adipose tissue mass in obese mice: response to chronic treatment with synthetic hGH 177-191 peptide.",
+    "author": [
+      {
+        "family": "Natera",
+        "given": "S. H."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry and Molecular Biology International",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "1011-1021",
+    "PMID": "7987248",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7987248/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R14",
+    "type": "article-journal",
+    "title": "The conformational and biological analysis of a cyclic anti-obesity peptide from the C-terminal domain of human growth hormone.",
+    "author": [
+      {
+        "family": "Ogru",
+        "given": "E."
+      },
+      {
+        "family": "Wilson",
+        "given": "J. C."
+      },
+      {
+        "family": "Heffernan",
+        "given": "M."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Chalmers",
+        "given": "D. K."
+      },
+      {
+        "family": "Libinaki",
+        "given": "R."
+      },
+      {
+        "family": "Ng",
+        "given": "F."
+      }
+    ],
+    "container-title": "Journal of Peptide Research",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "388-397",
+    "DOI": "10.1034/j.1399-3011.2000.00771.x",
+    "PMID": "11152298",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11152298/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R15",
+    "type": "article-journal",
+    "title": "Molecular and cellular actions of a structural domain of human growth hormone (AOD9401) on lipid metabolism in Zucker fatty rats.",
+    "author": [
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Gianello",
+        "given": "R."
+      },
+      {
+        "family": "Pitt",
+        "given": "S."
+      },
+      {
+        "family": "Roupas",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "287-298",
+    "DOI": "10.1677/jme.0.0250287",
+    "PMID": "11116208",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11116208/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R16",
+    "type": "article-journal",
+    "title": "Effects of oral administration of a synthetic fragment of human growth hormone on lipid metabolism.",
+    "author": [
+      {
+        "family": "Heffernan",
+        "given": "M. A."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Thorburn",
+        "given": "A. W."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "American Journal of Physiology. Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "E501-E507",
+    "DOI": "10.1152/ajpendo.2000.279.3.E501",
+    "PMID": "10950816",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10950816/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R17",
+    "type": "article-journal",
+    "title": "Metabolic studies of a synthetic lipolytic domain (AOD9604) of human growth hormone.",
+    "author": [
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Sharma",
+        "given": "L."
+      },
+      {
+        "family": "Libinaka",
+        "given": "R."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Gianello",
+        "given": "R."
+      }
+    ],
+    "container-title": "Hormone Research",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "274-278",
+    "DOI": "10.1159/000053183",
+    "PMID": "11146367",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11146367/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R18",
+    "type": "article-journal",
+    "title": "The effects of human GH and its lipolytic fragment (AOD9604) on lipid metabolism following chronic treatment in obese mice and beta(3)-AR knock-out mice.",
+    "author": [
+      {
+        "family": "Heffernan",
+        "given": "M."
+      },
+      {
+        "family": "Summers",
+        "given": "R. J."
+      },
+      {
+        "family": "Thorburn",
+        "given": "A."
+      },
+      {
+        "family": "Ogru",
+        "given": "E."
+      },
+      {
+        "family": "Gianello",
+        "given": "R."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "142",
+    "page": "5182-5189",
+    "DOI": "10.1210/endo.142.12.8522",
+    "PMID": "11713213",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11713213/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R19",
+    "type": "article-journal",
+    "title": "Significance of the disulphide bonds of human growth hormone.",
+    "author": [
+      {
+        "family": "Junnila",
+        "given": "R. K."
+      },
+      {
+        "family": "Kopchick",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Endokrynologia Polska",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "64",
+    "page": "300-305",
+    "DOI": "10.5603/ep.2013.0009",
+    "PMID": "24002958",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24002958/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R20",
+    "type": "article-journal",
+    "title": "Expression, purification, and lipolytic activity of recombinant human serum albumin fusion proteins with one domain of human growth hormone in Pichia pastoris.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "F."
+      },
+      {
+        "family": "Wu",
+        "given": "M."
+      },
+      {
+        "family": "Liu",
+        "given": "W."
+      },
+      {
+        "family": "Shen",
+        "given": "Q."
+      },
+      {
+        "family": "Sun",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "S."
+      }
+    ],
+    "container-title": "Biotechnology and Applied Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "60",
+    "page": "405-411",
+    "DOI": "10.1002/bab.1108",
+    "PMID": "23750891",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23750891/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R21",
+    "type": "article-journal",
+    "title": "Detection and in vitro metabolism of AOD9604.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "H. D."
+      },
+      {
+        "family": "Smeal",
+        "given": "S. J."
+      },
+      {
+        "family": "Hughes",
+        "given": "C. M."
+      },
+      {
+        "family": "Cox",
+        "given": "J. E."
+      },
+      {
+        "family": "Eichner",
+        "given": "D."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "31-38",
+    "DOI": "10.1002/dta.1715",
+    "PMID": "25208511",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25208511/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R22",
+    "type": "article-journal",
+    "title": "Simplifying and expanding the screening for peptides <2 kDa by direct urine injection, liquid chromatography, and ion mobility mass spectrometry.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Görgens",
+        "given": "C."
+      },
+      {
+        "family": "Guddat",
+        "given": "S."
+      },
+      {
+        "family": "Thieme",
+        "given": "D."
+      },
+      {
+        "family": "Dellanna",
+        "given": "F."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Separation Science",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "333-341",
+    "DOI": "10.1002/jssc.201501060",
+    "PMID": "26578461",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26578461/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R23",
+    "type": "article-journal",
+    "title": "Rapid and harmonized analytical workflow for the determination of peptidic and non-peptidic doping agents in dried and liquid blood matrices.",
+    "author": [
+      {
+        "family": "Mazzarino",
+        "given": "M."
+      },
+      {
+        "family": "Colpaert",
+        "given": "T."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      }
+    ],
+    "container-title": "Analyst",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "4398-4413",
+    "DOI": "10.1039/d6an00455e",
+    "PMID": "42328738",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42328738/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R24",
+    "type": "article-journal",
+    "title": "Effect of Intra-articular Injection of AOD9604 with or without Hyaluronic Acid in Rabbit Osteoarthritis Model.",
+    "author": [
+      {
+        "family": "Kwon",
+        "given": "D. R."
+      },
+      {
+        "family": "Park",
+        "given": "G. Y."
+      }
+    ],
+    "container-title": "Annals of Clinical and Laboratory Science",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "426-432",
+    "PMID": "26275694",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26275694/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R25",
+    "type": "article-journal",
+    "title": "Human Growth Hormone Fragment 176-191 Peptide Enhances the Toxicity of Doxorubicin-Loaded Chitosan Nanoparticles Against MCF-7 Breast Cancer Cells.",
+    "author": [
+      {
+        "family": "Habibullah",
+        "given": "M. M."
+      },
+      {
+        "family": "Mohan",
+        "given": "S."
+      },
+      {
+        "family": "Syed",
+        "given": "N. K."
+      },
+      {
+        "family": "Makeen",
+        "given": "H. A."
+      },
+      {
+        "family": "Jamal",
+        "given": "Q. M. S."
+      },
+      {
+        "family": "Alothaid",
+        "given": "H."
+      },
+      {
+        "family": "Bantun",
+        "given": "F."
+      },
+      {
+        "family": "Alhazmi",
+        "given": "A."
+      },
+      {
+        "family": "Hakamy",
+        "given": "A."
+      },
+      {
+        "family": "Kaabi",
+        "given": "Y. A."
+      },
+      {
+        "family": "Samlan",
+        "given": "G."
+      },
+      {
+        "family": "Lohani",
+        "given": "M."
+      },
+      {
+        "family": "Thangavel",
+        "given": "N."
+      },
+      {
+        "family": "Al-Kasim",
+        "given": "M. A."
+      }
+    ],
+    "container-title": "Drug Design, Development and Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1963-1974",
+    "DOI": "10.2147/DDDT.S367586",
+    "PMID": "35783198",
+    "PMCID": "PMC9249349",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35783198/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R26",
+    "type": "article-journal",
+    "title": "The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration.",
+    "author": [
+      {
+        "family": "Dominikowski",
+        "given": "A."
+      },
+      {
+        "family": "Rękoś",
+        "given": "Z."
+      },
+      {
+        "family": "Olejarz",
+        "given": "M."
+      },
+      {
+        "family": "Szczepanek-Parulska",
+        "given": "E."
+      },
+      {
+        "family": "Domin",
+        "given": "R."
+      },
+      {
+        "family": "Ruchała",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1822475",
+    "DOI": "10.3389/fendo.2026.1822475",
+    "PMID": "42395176",
+    "PMCID": "PMC13322892",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42395176/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R27",
+    "type": "article-journal",
+    "title": "Safety and Efficacy of Approved and Unapproved Peptide Therapies for Musculoskeletal Injuries and Athletic Performance.",
+    "author": [
+      {
+        "family": "Mendias",
+        "given": "C. L."
+      },
+      {
+        "family": "Awan",
+        "given": "T. M."
+      }
+    ],
+    "container-title": "Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "1921-1935",
+    "DOI": "10.1007/s40279-026-02437-0",
+    "PMID": "41966639",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41966639/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R28",
+    "type": "article-journal",
+    "title": "Analytical approaches for the detection of emerging therapeutics and non-approved drugs in human doping controls.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "66-83",
+    "DOI": "10.1016/j.jpba.2014.05.020",
+    "PMID": "24906629",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24906629/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R29",
+    "type": "article-journal",
+    "title": "Detecting peptidic drugs, drug candidates and analogs in sports doping: current status and future directions.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Expert Review of Proteomics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "663-673",
+    "DOI": "10.1586/14789450.2014.965159",
+    "PMID": "25382550",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25382550/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R30",
+    "type": "article-journal",
+    "title": "AOD-9604 Metabolic.",
+    "author": [
+      {
+        "family": "Wilding",
+        "given": "J."
+      }
+    ],
+    "container-title": "Current Opinion in Investigational Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "436-440",
+    "PMID": "15134286",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15134286/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R31",
+    "type": "article-journal",
+    "title": "Obesity drugs in clinical development.",
+    "author": [
+      {
+        "family": "Halford",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "Current Opinion in Investigational Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "312-318",
+    "PMID": "16625817",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16625817/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R32",
+    "type": "dataset",
+    "title": "Compound Summary: CID 172966176, HGH Fragment 176-191.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/172966176",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R33",
+    "type": "dataset",
+    "title": "Compound Summary: CID 71300630, AOD-9604.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71300630",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R34",
+    "type": "dataset",
+    "title": "UniProtKB P01241 (SOMA_HUMAN), somatotropin, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://rest.uniprot.org/uniprotkb/P01241.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R35",
+    "type": "report",
+    "title": "Substance record UNII 7UP768IP4M (AOD-9604, preferred name LAT-8881).",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/7UP768IP4M",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R36",
+    "type": "dataset",
+    "title": "THE CRYSTAL-STRUCTURE OF WILD-TYPE GROWTH-HORMONE AT 2.5 ANGSTROM RESOLUTION.",
+    "author": [
+      {
+        "family": "Chantalat",
+        "given": "L."
+      },
+      {
+        "family": "Jones",
+        "given": "N. D."
+      },
+      {
+        "family": "Korber",
+        "given": "F."
+      },
+      {
+        "family": "Navaza",
+        "given": "J."
+      },
+      {
+        "family": "Pavlovsky",
+        "given": "A. G."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 1HGU; primary citation Protein and Peptide Letters",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1HGU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R37",
+    "type": "dataset",
+    "title": "Structural and functional analysis of the 1:1 growth hormone:receptor complex reveals the molecular basis for receptor affinity.",
+    "author": [
+      {
+        "family": "Clackson",
+        "given": "T."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M. H."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 1A22; primary citation Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1A22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R38",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R39",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R40",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R41",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R46",
+    "type": "article-journal",
+    "title": "Structural and functional analysis of the 1:1 growth hormone:receptor complex reveals the molecular basis for receptor affinity.",
+    "author": [
+      {
+        "family": "Clackson",
+        "given": "T."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M. H."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "1111-1128",
+    "DOI": "10.1006/jmbi.1998.1669",
+    "PMID": "9571026",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9571026/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R42",
+    "type": "dataset",
+    "title": "Compound Summary: CID 16131230, Somatotropin (176-191)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16131230",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R43",
+    "type": "dataset",
+    "title": "CompTox Chemicals Dashboard, substance DTXSID10216216, matched on CAS 66004-57-7",
+    "author": [
+      {
+        "literal": "U.S. Environmental Protection Agency"
+      }
+    ],
+    "container-title": "U.S. Environmental Protection Agency CompTox Chemicals Dashboard",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://comptox.epa.gov/dashboard/chemical/details/DTXSID10216216",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R44",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act (updated May 14, 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "hgh-fragment-176-191_R45",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hgh-fragment-176-191",
+      "referenceId": "R45"
+    }
+  }
+]

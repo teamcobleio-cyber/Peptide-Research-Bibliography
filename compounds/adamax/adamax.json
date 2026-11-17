@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "adamax_R01",
+    "type": "document",
+    "title": "Adamax",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://en.wikipedia.org/wiki/Adamax",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "adamax",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "adamax_R02",
+    "type": "report",
+    "title": "Classification of Unscheduled Peptides. Submission to the Medicines Classification Committee",
+    "author": [
+      {
+        "literal": "Medsafe, New Zealand Medicines and Medical Devices Safety Authority"
+      }
+    ],
+    "container-title": "Medicines Classification Committee, 74th meeting agenda, item 5.7",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.medsafe.govt.nz/profs/class/Agendas/Agen74/5.7Peptides.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "adamax",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "adamax_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9811102, Semax",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9811102",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adamax",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "adamax_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 56589645",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/56589645",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adamax",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "adamax_R05",
+    "type": "article-journal",
+    "title": "Influence of the N-terminus acetylation of Semax, a synthetic analog of ACTH(4-10), on copper(II) and zinc(II) coordination and biological properties",
+    "author": [
+      {
+        "family": "Magrì",
+        "given": "A."
+      },
+      {
+        "family": "Tabbì",
+        "given": "G."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "A."
+      },
+      {
+        "family": "Pappalardo",
+        "given": "G."
+      },
+      {
+        "family": "Satriano",
+        "given": "C."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Nicoletti",
+        "given": "V. G."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      }
+    ],
+    "container-title": "Journal of Inorganic Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "164",
+    "page": "59-69",
+    "DOI": "10.1016/j.jinorgbio.2016.08.013",
+    "PMID": "27586814",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27586814/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "adamax_R06",
+    "type": "article-journal",
+    "title": "Semax, an ACTH4-10 peptide analog with high affinity for copper(II) ion and protective ability against metal induced cell toxicity",
+    "author": [
+      {
+        "family": "Tabbì",
+        "given": "G."
+      },
+      {
+        "family": "Magrì",
+        "given": "A."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "A."
+      },
+      {
+        "family": "Lanza",
+        "given": "V."
+      },
+      {
+        "family": "Pappalardo",
+        "given": "G."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Nicoletti",
+        "given": "V. G."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      },
+      {
+        "family": "Rizzarelli",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Inorganic Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "142",
+    "page": "39-46",
+    "DOI": "10.1016/j.jinorgbio.2014.09.008",
+    "PMID": "25310602",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25310602/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "adamax_R07",
+    "type": "article-journal",
+    "title": "Semax, a Copper Chelator Peptide, Decreases the Cu(II)-Catalyzed ROS Production and Cytotoxicity of aβ by Metal Ion Stripping and Redox Silencing",
+    "author": [
+      {
+        "family": "Tomasello",
+        "given": "M. F."
+      },
+      {
+        "family": "Di Rosa",
+        "given": "M. C."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Sciacca",
+        "given": "M. F. M."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "A."
+      },
+      {
+        "family": "Maccarrone",
+        "given": "G."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      }
+    ],
+    "container-title": "Bioinorganic Chemistry and Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "2025",
+    "page": "4226220",
+    "DOI": "10.1155/bca/4226220",
+    "PMID": "40496623",
+    "PMCID": "PMC12151629",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40496623/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "adamax_R08",
+    "type": "article-journal",
+    "title": "Semax, a Synthetic Regulatory Peptide, Affects Copper-Induced Abeta Aggregation and Amyloid Formation in Artificial Membrane Models",
+    "author": [
+      {
+        "family": "Sciacca",
+        "given": "M. F. M."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "M. L."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      }
+    ],
+    "container-title": "ACS Chemical Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "486-496",
+    "DOI": "10.1021/acschemneuro.1c00707",
+    "PMID": "35080861",
+    "PMCID": "PMC8855339",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35080861/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "adamax_R09",
+    "type": "article-journal",
+    "title": "Degradation of the ACTH(4-10) analog Semax in the presence of rat basal forebrain cell cultures and plasma membranes",
+    "author": [
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Dadayan",
+        "given": "A. K."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. Y."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "403-408",
+    "DOI": "10.1007/s00726-006-0328-8",
+    "PMID": "16773243",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16773243/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "adamax_R10",
+    "type": "article-journal",
+    "title": "Characterisation of the melanocortin 4 receptor by radioligand binding",
+    "author": [
+      {
+        "family": "Schiöth",
+        "given": "H. B."
+      },
+      {
+        "family": "Muceniece",
+        "given": "R."
+      },
+      {
+        "family": "Wikberg",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Pharmacology & Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "79",
+    "page": "161-165",
+    "DOI": "10.1111/j.1600-0773.1996.tb00261.x",
+    "PMID": "8884876",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8884876/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "adamax_R11",
+    "type": "article-journal",
+    "title": "Ligand-dependent activation of the melanocortin 5 receptor: cAMP production and ryanodine receptor-dependent elevations of [Ca(2+)](I)",
+    "author": [
+      {
+        "family": "Hoogduijn",
+        "given": "M. J."
+      },
+      {
+        "family": "McGurk",
+        "given": "S."
+      },
+      {
+        "family": "Smit",
+        "given": "N. P."
+      },
+      {
+        "family": "Nibbering",
+        "given": "P. H."
+      },
+      {
+        "family": "Ancans",
+        "given": "J."
+      },
+      {
+        "family": "van der Laarse",
+        "given": "A."
+      },
+      {
+        "family": "Thody",
+        "given": "A. J."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "290",
+    "page": "844-850",
+    "DOI": "10.1006/bbrc.2001.6283",
+    "PMID": "11785979",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11785979/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "adamax_R12",
+    "type": "article-journal",
+    "title": "Melanin-concentrating hormone, melanocortin receptors and regulation of luteinizing hormone release",
+    "author": [
+      {
+        "family": "Murray",
+        "given": "J. F."
+      },
+      {
+        "family": "Adan",
+        "given": "R. A."
+      },
+      {
+        "family": "Walker",
+        "given": "R."
+      },
+      {
+        "family": "Baker",
+        "given": "B. I."
+      },
+      {
+        "family": "Thody",
+        "given": "A. J."
+      },
+      {
+        "family": "Nijenhuis",
+        "given": "W. A."
+      },
+      {
+        "family": "Yukitake",
+        "given": "J."
+      },
+      {
+        "family": "Wilson",
+        "given": "C. A."
+      }
+    ],
+    "container-title": "Journal of Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "217-223",
+    "DOI": "10.1046/j.1365-2826.2000.00440.x",
+    "PMID": "10718917",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10718917/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "adamax_R13",
+    "type": "article-journal",
+    "title": "MC3-R as a novel target for antiinflammatory therapy",
+    "author": [
+      {
+        "family": "Getting",
+        "given": "S. J."
+      },
+      {
+        "family": "Perretti",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drug News & Perspectives",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "19-27",
+    "PMID": "12937649",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12937649/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "adamax_R14",
+    "type": "article-journal",
+    "title": "Structure-activity analysis for the effects of gamma-MSH/ACTH-like peptides on cerebral hemodynamics in rats",
+    "author": [
+      {
+        "family": "Van Bergen",
+        "given": "P."
+      },
+      {
+        "family": "Van Der Vaart",
+        "given": "J. G."
+      },
+      {
+        "family": "Kasbergen",
+        "given": "C. M."
+      },
+      {
+        "family": "Versteeg",
+        "given": "D. H."
+      },
+      {
+        "family": "De Wildt",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "European Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "318",
+    "page": "357-368",
+    "DOI": "10.1016/s0014-2999(96)00806-0",
+    "PMID": "9016926",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9016926/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "adamax_R15",
+    "type": "article-journal",
+    "title": "Synthesis and antinociceptive activity of [D-Ala2]Leu-enkephalin derivatives conjugated with the adamantane moiety",
+    "author": [
+      {
+        "family": "Kitagawa",
+        "given": "K."
+      },
+      {
+        "family": "Mizobuchi",
+        "given": "N."
+      },
+      {
+        "family": "Hama",
+        "given": "T."
+      },
+      {
+        "family": "Hibi",
+        "given": "T."
+      },
+      {
+        "family": "Konishi",
+        "given": "R."
+      },
+      {
+        "family": "Futaki",
+        "given": "S."
+      }
+    ],
+    "container-title": "Chemical & Pharmaceutical Bulletin",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "1782-1787",
+    "DOI": "10.1248/cpb.45.1782",
+    "PMID": "9396154",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9396154/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "adamax_R16",
+    "type": "article-journal",
+    "title": "The lipophilic bullet hits the targets: medicinal chemistry of adamantane derivatives",
+    "author": [
+      {
+        "family": "Wanka",
+        "given": "L."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Schreiner",
+        "given": "P. R."
+      }
+    ],
+    "container-title": "Chemical Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "113",
+    "page": "3516-3604",
+    "DOI": "10.1021/cr100264t",
+    "PMID": "23432396",
+    "PMCID": "PMC3650105",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3650105/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "adamax",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "adamax_R17",
+    "type": "article-journal",
+    "title": "The adamantane scaffold: Beyond a lipophilic moiety",
+    "author": [
+      {
+        "family": "Dane",
+        "given": "C."
+      },
+      {
+        "family": "Montgomery",
+        "given": "A. P."
+      },
+      {
+        "family": "Kassiou",
+        "given": "M."
+      }
+    ],
+    "container-title": "European Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "291",
+    "page": "117592",
+    "DOI": "10.1016/j.ejmech.2025.117592",
+    "PMID": "40199023",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40199023/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "adamax_R18",
+    "type": "article-journal",
+    "title": "Structure-activity relationship study on new hemorphin-4 analogues containing steric restricted amino acids moiety for evaluation of their anticonvulsant activity",
+    "author": [
+      {
+        "family": "Todorov",
+        "given": "P."
+      },
+      {
+        "family": "Peneva",
+        "given": "P."
+      },
+      {
+        "family": "Tchekalarova",
+        "given": "J."
+      },
+      {
+        "family": "Georgieva",
+        "given": "S."
+      },
+      {
+        "family": "Rangelov",
+        "given": "M."
+      },
+      {
+        "family": "Todorova",
+        "given": "N."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "52",
+    "page": "1375-1390",
+    "DOI": "10.1007/s00726-020-02898-1",
+    "PMID": "33011823",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33011823/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "adamax_R19",
+    "type": "article-journal",
+    "title": "Disease modifying effect of chronic oral treatment with a neurotrophic peptidergic compound in a triple transgenic mouse model of Alzheimer's disease",
+    "author": [
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Dai",
+        "given": "C. L."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "LaFerla",
+        "given": "F. M."
+      },
+      {
+        "family": "Iqbal",
+        "given": "I. G."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Neurobiology of Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "110-130",
+    "DOI": "10.1016/j.nbd.2014.07.001",
+    "PMID": "25046994",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25046994/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "adamax_R20",
+    "type": "article-journal",
+    "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Lyapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Kamenskii",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Pathophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "179-185",
+    "DOI": "10.1016/j.pathophys.2004.10.001",
+    "PMID": "15837162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15837162/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "adamax_R21",
+    "type": "article-journal",
+    "title": "The Effect of Peptide Semax, an ACTH(4-10) Analogue, on Intracellular Calcium Dynamics in Rat Brain Neurons",
+    "author": [
+      {
+        "family": "Kolbaev",
+        "given": "S. N."
+      },
+      {
+        "family": "Sharonova",
+        "given": "I. N."
+      },
+      {
+        "family": "Skrebitsky",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "179",
+    "page": "416-420",
+    "DOI": "10.1007/s10517-025-06501-z",
+    "PMID": "41171324",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41171324/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "adamax_R22",
+    "type": "article-journal",
+    "title": "Bioisosteric substitution of adamantane with bicyclic lipophilic groups improves water solubility of human soluble epoxide hydrolase inhibitors",
+    "author": [
+      {
+        "family": "Burmistrov",
+        "given": "V."
+      },
+      {
+        "family": "Morisseau",
+        "given": "C."
+      },
+      {
+        "family": "Karlov",
+        "given": "D."
+      },
+      {
+        "family": "Pitushkin",
+        "given": "D."
+      },
+      {
+        "family": "Vernigora",
+        "given": "A."
+      },
+      {
+        "family": "Rasskazova",
+        "given": "E."
+      },
+      {
+        "family": "Butov",
+        "given": "G. M."
+      },
+      {
+        "family": "Hammock",
+        "given": "B. D."
+      }
+    ],
+    "container-title": "Bioorganic & Medicinal Chemistry Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "127430",
+    "DOI": "10.1016/j.bmcl.2020.127430",
+    "PMID": "32736212",
+    "PMCID": "PMC7494652",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32736212/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "adamax_R23",
+    "type": "article-journal",
+    "title": "Brain Protein Expression Profile Confirms the Protective Effect of the ACTH((4-7))PGP Peptide (Semax) in a Rat Model of Cerebral Ischemia-Reperfusion",
+    "author": [
+      {
+        "family": "Sudarkina",
+        "given": "O. Y."
+      },
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Yuzhakov",
+        "given": "V. V."
+      },
+      {
+        "family": "Sevan'kaeva",
+        "given": "L. E."
+      },
+      {
+        "family": "Valieva",
+        "given": "L. V."
+      },
+      {
+        "family": "Remizova",
+        "given": "J. A."
+      },
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "6179",
+    "DOI": "10.3390/ijms22126179",
+    "PMID": "34201112",
+    "PMCID": "PMC8226508",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34201112/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "adamax",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "adamax_R24",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adamax",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "adamax_R25",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adamax",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "adamax_R26",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "adamax",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "adamax_R27",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for Adamax peptide",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=Adamax%20peptide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "adamax",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "adamax_R28",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "adamax",
+      "referenceId": "R28"
+    }
+  }
+]

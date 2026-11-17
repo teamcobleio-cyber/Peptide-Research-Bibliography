@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "aod-9604_R01",
+    "type": "article-journal",
+    "title": "Hyperglycemic action of synthetic C-terminal fragments of human growth hormone.",
+    "author": [
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Bornstein",
+        "given": "J."
+      }
+    ],
+    "container-title": "American Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "234",
+    "page": "E521-6",
+    "DOI": "10.1152/ajpendo.1978.234.5.E521",
+    "PMID": "645904",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/645904/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "aod-9604_R02",
+    "type": "article-journal",
+    "title": "Antilipogenic action of synthetic C-terminal sequence 177-191 of human growth hormone.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry and Molecular Biology International",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "187-96",
+    "PMID": "8358331",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8358331/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "aod-9604_R03",
+    "type": "article-journal",
+    "title": "Effect of an antilipogenic fragment of human growth hormone on glucose transport in rat adipocytes.",
+    "author": [
+      {
+        "family": "Wijaya",
+        "given": "E."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry and Molecular Biology International",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "543-52",
+    "PMID": "8118430",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8118430/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "aod-9604_R04",
+    "type": "article-journal",
+    "title": "Reduction of cumulative body weight gain and adipose tissue mass in obese mice: response to chronic treatment with synthetic hGH 177-191 peptide.",
+    "author": [
+      {
+        "family": "Natera",
+        "given": "S. H."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Biochemistry and Molecular Biology International",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "1011-21",
+    "PMID": "7987248",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7987248/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "aod-9604_R05",
+    "type": "article-journal",
+    "title": "Effects of oral administration of a synthetic fragment of human growth hormone on lipid metabolism.",
+    "author": [
+      {
+        "family": "Heffernan",
+        "given": "M. A."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Thorburn",
+        "given": "A. W."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "American Journal of Physiology: Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "E501-7",
+    "DOI": "10.1152/ajpendo.2000.279.3.E501",
+    "PMID": "10950816",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10950816/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "aod-9604_R06",
+    "type": "article-journal",
+    "title": "Molecular and cellular actions of a structural domain of human growth hormone (AOD9401) on lipid metabolism in Zucker fatty rats.",
+    "author": [
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Gianello",
+        "given": "R."
+      },
+      {
+        "family": "Pitt",
+        "given": "S."
+      },
+      {
+        "family": "Roupas",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "287-98",
+    "DOI": "10.1677/jme.0.0250287",
+    "PMID": "11116208",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11116208/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "aod-9604_R07",
+    "type": "article-journal",
+    "title": "The conformational and biological analysis of a cyclic anti-obesity peptide from the C-terminal domain of human growth hormone.",
+    "author": [
+      {
+        "family": "Ogru",
+        "given": "E."
+      },
+      {
+        "family": "Wilson",
+        "given": "J. C."
+      },
+      {
+        "family": "Heffernan",
+        "given": "M."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Chalmers",
+        "given": "D. K."
+      },
+      {
+        "family": "Libinaki",
+        "given": "R."
+      },
+      {
+        "family": "Ng",
+        "given": "F."
+      }
+    ],
+    "container-title": "Journal of Peptide Research",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "388-97",
+    "DOI": "10.1034/j.1399-3011.2000.00771.x",
+    "PMID": "11152298",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11152298/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "aod-9604_R08",
+    "type": "article-journal",
+    "title": "Metabolic studies of a synthetic lipolytic domain (AOD9604) of human growth hormone.",
+    "author": [
+      {
+        "family": "Ng",
+        "given": "F. M."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Sharma",
+        "given": "L."
+      },
+      {
+        "family": "Libinaka",
+        "given": "R."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Gianello",
+        "given": "R."
+      }
+    ],
+    "container-title": "Hormone Research",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "274-8",
+    "DOI": "10.1159/000053183",
+    "PMID": "11146367",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11146367/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "aod-9604_R09",
+    "type": "article-journal",
+    "title": "Increase of fat oxidation and weight loss in obese mice caused by chronic treatment with human growth hormone or a modified C-terminal fragment.",
+    "author": [
+      {
+        "family": "Heffernan",
+        "given": "M. A."
+      },
+      {
+        "family": "Thorburn",
+        "given": "A. W."
+      },
+      {
+        "family": "Fam",
+        "given": "B."
+      },
+      {
+        "family": "Summers",
+        "given": "R."
+      },
+      {
+        "family": "Conway-Campbell",
+        "given": "B."
+      },
+      {
+        "family": "Waters",
+        "given": "M. J."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "International Journal of Obesity and Related Metabolic Disorders",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "1442-9",
+    "DOI": "10.1038/sj.ijo.0801740",
+    "PMID": "11673763",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11673763/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "aod-9604_R10",
+    "type": "article-journal",
+    "title": "The effects of human GH and its lipolytic fragment (AOD9604) on lipid metabolism following chronic treatment in obese mice and beta(3)-AR knock-out mice.",
+    "author": [
+      {
+        "family": "Heffernan",
+        "given": "M."
+      },
+      {
+        "family": "Summers",
+        "given": "R. J."
+      },
+      {
+        "family": "Thorburn",
+        "given": "A."
+      },
+      {
+        "family": "Ogru",
+        "given": "E."
+      },
+      {
+        "family": "Gianello",
+        "given": "R."
+      },
+      {
+        "family": "Jiang",
+        "given": "W. J."
+      },
+      {
+        "family": "Ng",
+        "given": "F. M."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "142",
+    "page": "5182-9",
+    "DOI": "10.1210/endo.142.12.8522",
+    "PMID": "11713213",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11713213/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "aod-9604_R11",
+    "type": "article-journal",
+    "title": "Effect of Intra-articular Injection of AOD9604 with or without Hyaluronic Acid in Rabbit Osteoarthritis Model.",
+    "author": [
+      {
+        "family": "Kwon",
+        "given": "D. R."
+      },
+      {
+        "family": "Park",
+        "given": "G. Y."
+      }
+    ],
+    "container-title": "Annals of Clinical and Laboratory Science",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "426-32",
+    "PMID": "26275694",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26275694/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "aod-9604_R12",
+    "type": "article-journal",
+    "title": "Detection and in vitro metabolism of AOD9604.",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "H. D."
+      },
+      {
+        "family": "Smeal",
+        "given": "S. J."
+      },
+      {
+        "family": "Hughes",
+        "given": "C. M."
+      },
+      {
+        "family": "Cox",
+        "given": "J. E."
+      },
+      {
+        "family": "Eichner",
+        "given": "D."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "31-8",
+    "DOI": "10.1002/dta.1715",
+    "PMID": "25208511",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25208511/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "aod-9604_R13",
+    "type": "article-journal",
+    "title": "Naturally derived cytokine peptides limit virus replication and severe disease during influenza A virus infection.",
+    "author": [
+      {
+        "family": "Harpur",
+        "given": "C. M."
+      },
+      {
+        "family": "West",
+        "given": "A. C."
+      },
+      {
+        "family": "Le Page",
+        "given": "M. A."
+      },
+      {
+        "family": "Lam",
+        "given": "M."
+      },
+      {
+        "family": "Hodges",
+        "given": "C."
+      },
+      {
+        "family": "Oseghale",
+        "given": "O."
+      },
+      {
+        "family": "Gearing",
+        "given": "A. J."
+      },
+      {
+        "family": "Tate",
+        "given": "M. D."
+      }
+    ],
+    "container-title": "Clinical & Translational Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "e1443",
+    "DOI": "10.1002/cti2.1443",
+    "PMID": "36969366",
+    "PMCID": "PMC10034483",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36969366/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "aod-9604_R14",
+    "type": "article-journal",
+    "title": "Harnessing Endogenous Peptide Compounds as Potential Therapeutics for Severe Influenza.",
+    "author": [
+      {
+        "family": "West",
+        "given": "A. C."
+      },
+      {
+        "family": "Harpur",
+        "given": "C. M."
+      },
+      {
+        "family": "Le Page",
+        "given": "M. A."
+      },
+      {
+        "family": "Lam",
+        "given": "M."
+      },
+      {
+        "family": "Hodges",
+        "given": "C."
+      },
+      {
+        "family": "Ely",
+        "given": "L. K."
+      },
+      {
+        "family": "Gearing",
+        "given": "A. J."
+      },
+      {
+        "family": "Tate",
+        "given": "M. D."
+      }
+    ],
+    "container-title": "The Journal of Infectious Diseases",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "230",
+    "page": "e384-e394",
+    "DOI": "10.1093/infdis/jiad566",
+    "PMID": "38060822",
+    "PMCID": "PMC11326819",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38060822/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "aod-9604_R15",
+    "type": "article-journal",
+    "title": "Short-course intranasal LAT9997 therapy limits post-influenza bacterial pneumonia by recalibrating lung immunity.",
+    "author": [
+      {
+        "family": "West",
+        "given": "A. C."
+      },
+      {
+        "family": "Harpur",
+        "given": "C. M."
+      },
+      {
+        "family": "Lam",
+        "given": "M."
+      },
+      {
+        "family": "Ambrose",
+        "given": "R. L."
+      },
+      {
+        "family": "Hodges",
+        "given": "C. J."
+      },
+      {
+        "family": "Mudge",
+        "given": "S."
+      },
+      {
+        "family": "Kenley",
+        "given": "D."
+      },
+      {
+        "family": "Gearing",
+        "given": "A. J."
+      },
+      {
+        "family": "Tate",
+        "given": "M. D."
+      }
+    ],
+    "container-title": "Mucosal Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "1875-1888",
+    "DOI": "10.1016/j.mucimm.2026.01.008",
+    "PMID": "41581760",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41581760/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "aod-9604_R16",
+    "type": "article-journal",
+    "title": "Lanthionine synthetase C-like protein 1 (LanCL1): a therapeutic target for neuropathic pain.",
+    "author": [
+      {
+        "family": "Spanswick",
+        "given": "D. C."
+      },
+      {
+        "family": "Wei",
+        "given": "H."
+      },
+      {
+        "family": "Zhao",
+        "given": "F. Y."
+      },
+      {
+        "family": "Caldeira Borges da Cruz",
+        "given": "M. P."
+      },
+      {
+        "family": "Whyment",
+        "given": "A. D."
+      },
+      {
+        "family": "Campbell-Galland",
+        "given": "A."
+      },
+      {
+        "family": "O'Sullivan",
+        "given": "K."
+      },
+      {
+        "family": "Autelitano",
+        "given": "F."
+      },
+      {
+        "family": "Guillemot",
+        "given": "M."
+      },
+      {
+        "family": "Kenley",
+        "given": "D."
+      },
+      {
+        "family": "Gearing",
+        "given": "A. J."
+      },
+      {
+        "family": "Pickering",
+        "given": "A. E."
+      },
+      {
+        "family": "Imlach",
+        "given": "W. L."
+      }
+    ],
+    "container-title": "Pain",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "167",
+    "page": "1850-1868",
+    "DOI": "10.1097/j.pain.0000000000004014",
+    "PMID": "42263267",
+    "PMCID": "PMC13382871",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42263267/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "aod-9604_R17",
+    "type": "article-journal",
+    "title": "Rapid and harmonized analytical workflow for the determination of peptidic and non-peptidic doping agents in dried and liquid blood matrices.",
+    "author": [
+      {
+        "family": "Mazzarino",
+        "given": "M."
+      },
+      {
+        "family": "Colpaert",
+        "given": "T."
+      },
+      {
+        "family": "Deventer",
+        "given": "K."
+      },
+      {
+        "family": "Van Eenoo",
+        "given": "P."
+      }
+    ],
+    "container-title": "Analyst",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "4398-4413",
+    "DOI": "10.1039/d6an00455e",
+    "PMID": "42328738",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42328738/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "aod-9604_R18",
+    "type": "article-journal",
+    "title": "Simplifying and expanding the screening for peptides <2 kDa by direct urine injection, liquid chromatography, and ion mobility mass spectrometry.",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Görgens",
+        "given": "C."
+      },
+      {
+        "family": "Guddat",
+        "given": "S."
+      },
+      {
+        "family": "Thieme",
+        "given": "D."
+      },
+      {
+        "family": "Dellanna",
+        "given": "F."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Separation Science",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "333-41",
+    "DOI": "10.1002/jssc.201501060",
+    "PMID": "26578461",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26578461/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "aod-9604_R19",
+    "type": "article-journal",
+    "title": "Analytical approaches for the detection of emerging therapeutics and non-approved drugs in human doping controls.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "66-83",
+    "DOI": "10.1016/j.jpba.2014.05.020",
+    "PMID": "24906629",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24906629/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "aod-9604_R20",
+    "type": "article-journal",
+    "title": "Detecting peptidic drugs, drug candidates and analogs in sports doping: current status and future directions.",
+    "author": [
+      {
+        "family": "Thevis",
+        "given": "M."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      }
+    ],
+    "container-title": "Expert Review of Proteomics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "663-73",
+    "DOI": "10.1586/14789450.2014.965159",
+    "PMID": "25382550",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25382550/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "aod-9604_R21",
+    "type": "article-journal",
+    "title": "Human sports drug testing by mass spectrometry.",
+    "author": [
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Mass Spectrometry Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "16-46",
+    "DOI": "10.1002/mas.21479",
+    "PMID": "26213263",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26213263/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "aod-9604_R22",
+    "type": "article-journal",
+    "title": "AOD-9604 Metabolic.",
+    "author": [
+      {
+        "family": "Wilding",
+        "given": "J."
+      }
+    ],
+    "container-title": "Current Opinion in Investigational Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "436-40",
+    "PMID": "15134286",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15134286/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "aod-9604_R27",
+    "type": "article-journal",
+    "title": "Investigational Drugs for the Treatment of Postherpetic Neuralgia: Systematic Review of Randomized Controlled Trials.",
+    "author": [
+      {
+        "literal": "Huerta MÁ"
+      },
+      {
+        "family": "Garcia",
+        "given": "M. M."
+      },
+      {
+        "family": "García-Parra",
+        "given": "B."
+      },
+      {
+        "family": "Serrano-Afonso",
+        "given": "A."
+      },
+      {
+        "family": "Paniagua",
+        "given": "N."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "12987",
+    "DOI": "10.3390/ijms241612987",
+    "PMID": "37629168",
+    "PMCID": "PMC10455720",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37629168/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "aod-9604_R28",
+    "type": "article-journal",
+    "title": "Therapeutic Peptides in Orthopaedics: Applications, Challenges, and Future Directions.",
+    "author": [
+      {
+        "family": "Rahman",
+        "given": "O. F."
+      },
+      {
+        "family": "Lee",
+        "given": "S. J."
+      },
+      {
+        "family": "Seeds",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "Journal of the American Academy of Orthopaedic Surgeons: Global Research and Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "e25.00236",
+    "DOI": "10.5435/JAAOSGlobal-D-25-00236",
+    "PMID": "41490200",
+    "PMCID": "PMC12753158",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41490200/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "aod-9604_R29",
+    "type": "article-journal",
+    "title": "Safety and Efficacy of Approved and Unapproved Peptide Therapies for Musculoskeletal Injuries and Athletic Performance.",
+    "author": [
+      {
+        "family": "Mendias",
+        "given": "C. L."
+      },
+      {
+        "family": "Awan",
+        "given": "T. M."
+      }
+    ],
+    "container-title": "Sports Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "1921-1935",
+    "DOI": "10.1007/s40279-026-02437-0",
+    "PMID": "41966639",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41966639/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "aod-9604_R30",
+    "type": "article-journal",
+    "title": "The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration.",
+    "author": [
+      {
+        "family": "Dominikowski",
+        "given": "A."
+      },
+      {
+        "family": "Rękoś",
+        "given": "Z."
+      },
+      {
+        "family": "Olejarz",
+        "given": "M."
+      },
+      {
+        "family": "Szczepanek-Parulska",
+        "given": "E."
+      },
+      {
+        "family": "Domin",
+        "given": "R."
+      },
+      {
+        "family": "Ruchała",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1822475",
+    "DOI": "10.3389/fendo.2026.1822475",
+    "PMID": "42395176",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42395176/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "aod-9604_R31",
+    "type": "dataset",
+    "title": "Compound Summary: CID 71300630, AOD-9604.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71300630",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "aod-9604_R32",
+    "type": "report",
+    "title": "Substance record UNII 7UP768IP4M (AOD-9604, display name LAT-8881).",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "GSRS, National Center for Advancing Translational Sciences",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/7UP768IP4M",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "aod-9604_R33",
+    "type": "dataset",
+    "title": "UniProtKB P01241 (SOMA_HUMAN), somatotropin, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/P01241/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "aod-9604_R34",
+    "type": "dataset",
+    "title": "THE CRYSTAL-STRUCTURE OF WILD-TYPE GROWTH-HORMONE AT 2.5 ANGSTROM RESOLUTION.",
+    "author": [
+      {
+        "family": "Chantalat",
+        "given": "L."
+      },
+      {
+        "family": "Jones",
+        "given": "N. D."
+      },
+      {
+        "family": "Korber",
+        "given": "F."
+      },
+      {
+        "family": "Navaza",
+        "given": "J."
+      },
+      {
+        "family": "Pavlovsky",
+        "given": "A. G."
+      }
+    ],
+    "container-title": "Protein and Peptide Letters; Protein Data Bank entry 1HGU",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "333-340",
+    "URL": "https://www.rcsb.org/structure/1HGU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "aod-9604_R35",
+    "type": "dataset",
+    "title": "Molecule record CHEMBL6068615, AOD-9604.",
+    "author": [
+      {
+        "literal": "ChEMBL"
+      }
+    ],
+    "container-title": "ChEMBL, European Bioinformatics Institute",
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL6068615/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "aod-9604_R36",
+    "type": "dataset",
+    "title": "CHEBI:760521, lat-8881.",
+    "author": [
+      {
+        "literal": "ChEBI"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:760521",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "aod-9604_R37",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "aod-9604_R38",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "aod-9604_R39",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "aod-9604_R40",
+    "type": "dataset",
+    "title": "A Proof of Concept Study of the Efficacy and Safety of Oral LAT8881 in Acute Migraine (NCT04153409)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT04153409",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "aod-9604_R41",
+    "type": "dataset",
+    "title": "Oral LAT8881 in Neuropathic Pain (NCT03865953)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT03865953",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "aod-9604_R42",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aod-9604",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "aod-9604_R43",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aod-9604",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "aod-9604_R44",
+    "type": "article-journal",
+    "title": "Safety and Tolerability of the Hexadecapeptide AOD9604 in Humans",
+    "author": [
+      {
+        "family": "Stier",
+        "given": "H."
+      },
+      {
+        "family": "Vos",
+        "given": "E."
+      },
+      {
+        "family": "Kenley",
+        "given": "D."
+      }
+    ],
+    "container-title": "Journal of Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "7-15",
+    "DOI": "10.4021/jem157w",
+    "URL": "https://jofem.org/index.php/jofem/article/view/157",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "aod-9604_R45",
+    "type": "article-journal",
+    "title": "AOD-9604 does not influence the WADA hGH isoform immunoassay.",
+    "author": [
+      {
+        "family": "Orlovius",
+        "given": "A. K."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Schänzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drug Test Anal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "850-852",
+    "DOI": "10.1002/dta.1557",
+    "PMID": "24124033",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24124033/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "aod-9604_R46",
+    "type": "article-journal",
+    "title": "Identification and characterization of peptide drugs in unknown pharmaceutical preparations seized by the Belgian authorities: case report on AOD9604.",
+    "author": [
+      {
+        "family": "Vanhee",
+        "given": "C."
+      },
+      {
+        "family": "Moens",
+        "given": "G."
+      },
+      {
+        "family": "Deconinck",
+        "given": "E."
+      },
+      {
+        "family": "De Beer",
+        "given": "J. O."
+      }
+    ],
+    "container-title": "Drug Test Anal",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "964-968",
+    "DOI": "10.1002/dta.1687",
+    "PMID": "24976118",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24976118/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "aod-9604_R47",
+    "type": "document",
+    "title": "AOD-9604 (acetate), Item No. 36790: product record for the acetate salt of the hexadecapeptide",
+    "author": [
+      {
+        "literal": "Cayman Chemical"
+      }
+    ],
+    "container-title": "Cayman Chemical product records",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.caymanchem.com/product/36790",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "aod-9604",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "aod-9604_R48",
+    "type": "dataset",
+    "title": "ChemSpider record 57582224, AOD9604",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.57582224.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "aod-9604_R49",
+    "type": "dataset",
+    "title": "HUMAN GROWTH HORMONE BOUND TO SINGLE RECEPTOR.",
+    "author": [
+      {
+        "family": "Clackson",
+        "given": "T."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M. H."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 1A22",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1A22/pdb",
+    "URL": "https://www.rcsb.org/structure/1A22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aod-9604",
+      "referenceId": "R49"
+    }
+  },
+  {
+    "id": "aod-9604_R50",
+    "type": "article-journal",
+    "title": "Structural and functional analysis of the 1:1 growth hormone:receptor complex reveals the molecular basis for receptor affinity.",
+    "author": [
+      {
+        "family": "Clackson",
+        "given": "T."
+      },
+      {
+        "family": "Ultsch",
+        "given": "M. H."
+      },
+      {
+        "family": "Wells",
+        "given": "J. A."
+      },
+      {
+        "family": "de Vos",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "1111-1128",
+    "DOI": "10.1006/jmbi.1998.1669",
+    "PMID": "9571026",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9571026/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "aod-9604",
+      "referenceId": "R50"
+    }
+  }
+]

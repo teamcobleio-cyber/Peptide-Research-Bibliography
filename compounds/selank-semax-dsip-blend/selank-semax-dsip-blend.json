@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "selank-semax-dsip-blend_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 11765600, Selank",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/11765600",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9811102, ACTH (4-7), Pro-Gly-Pro- (Semax)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9811102",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 68816, Delta Sleep-Inducing Peptide (emideltide)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/68816",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R04",
+    "type": "dataset",
+    "title": "Substance record SELANK, UNII TS9JR8EP1G",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/TS9JR8EP1G",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R05",
+    "type": "dataset",
+    "title": "Substance record SEMAX, UNII I5FAL2585H",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/I5FAL2585H",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R06",
+    "type": "dataset",
+    "title": "Substance record EMIDELTIDE, UNII YN28Z5YZ73",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/YN28Z5YZ73",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R07",
+    "type": "article-journal",
+    "title": "Therapeutic Peptides in Orthopaedics: Applications, Challenges, and Future Directions.",
+    "author": [
+      {
+        "family": "Rahman",
+        "given": "O. F."
+      },
+      {
+        "family": "Lee",
+        "given": "S. J."
+      },
+      {
+        "family": "Seeds",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "JAAOS Global Research and Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "e25.00236",
+    "DOI": "10.5435/JAAOSGlobal-D-25-00236",
+    "PMID": "41490200",
+    "PMCID": "PMC12753158",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41490200/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R08",
+    "type": "article-journal",
+    "title": "Delta-sleep inducing peptide (DSIP) and ACTH (4-10) analogue influence fos-induction in the limbic structures of the rat brain under emotional stress.",
+    "author": [
+      {
+        "family": "Sudakov",
+        "given": "K. V."
+      },
+      {
+        "family": "Umriukhin",
+        "given": "P. E."
+      },
+      {
+        "family": "Koplik",
+        "given": "E. V."
+      },
+      {
+        "family": "Anokhin",
+        "given": "K. V."
+      }
+    ],
+    "container-title": "Stress",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "143-153",
+    "DOI": "10.3109/10253890109115728",
+    "PMID": "22432135",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22432135/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R09",
+    "type": "article-journal",
+    "title": "Blood albumin in the mechanisms of individual resistance of rats to emotional stress.",
+    "author": [
+      {
+        "family": "Koplik",
+        "given": "E. V."
+      },
+      {
+        "family": "Gryzunov",
+        "given": "Y. A."
+      },
+      {
+        "family": "Dobretsov",
+        "given": "G. E."
+      }
+    ],
+    "container-title": "Neuroscience and Behavioral Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "827-832",
+    "DOI": "10.1023/a:1025109717945",
+    "PMID": "14636000",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14636000/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R10",
+    "type": "article-journal",
+    "title": "[Evolution of the stress concept].",
+    "author": [
+      {
+        "family": "Sudakov",
+        "given": "K. V."
+      }
+    ],
+    "container-title": "Vestnik Rossiiskoi Akademii Meditsinskikh Nauk",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "page": "59-66",
+    "PMID": "19140465",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19140465/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R11",
+    "type": "article-journal",
+    "title": "[Searching for the optimal combinations of regulator anxiolytic peptides: theoretical rationale].",
+    "author": [
+      {
+        "family": "Koroleva",
+        "given": "S. V."
+      },
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      }
+    ],
+    "container-title": "Izvestiia Akademii Nauk. Seriia Biologicheskaia",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "page": "63-73",
+    "PMID": "11236582",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11236582/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R12",
+    "type": "article-journal",
+    "title": "The occurrence of putative cognitive enhancing research peptides in seized pharmaceutical preparations: An incentive for controlling agencies to prepare for future encounters of the kind.",
+    "author": [
+      {
+        "family": "Vanhee",
+        "given": "C."
+      },
+      {
+        "family": "Francotte",
+        "given": "A."
+      },
+      {
+        "family": "Janvier",
+        "given": "S."
+      },
+      {
+        "family": "Deconinck",
+        "given": "E."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "371-381",
+    "DOI": "10.1002/dta.2717",
+    "PMID": "31667971",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31667971/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R13",
+    "type": "article-journal",
+    "title": "[Semax and selank inhibit the enkephalin-degrading enzymes from human serum].",
+    "author": [
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "180-183",
+    "DOI": "10.1023/a:1011373002885",
+    "PMID": "11443939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11443939/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R14",
+    "type": "article-journal",
+    "title": "[Evenly tritium-labeled peptides and their in vivo and in vitro biodegradation].",
+    "author": [
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Dadaian",
+        "given": "A. K."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Kozik",
+        "given": "V. S."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "183-191",
+    "PMID": "16637290",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16637290/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R15",
+    "type": "article-journal",
+    "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides.",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Lyapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Kamenskii",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      }
+    ],
+    "container-title": "Pathophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "179-185",
+    "DOI": "10.1016/j.pathophys.2004.10.001",
+    "PMID": "15837162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15837162/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R16",
+    "type": "article-journal",
+    "title": "Development of Peptide Biopharmaceuticals in Russia.",
+    "author": [
+      {
+        "family": "Deigin",
+        "given": "V. I."
+      },
+      {
+        "family": "Poluektova",
+        "given": "E. A."
+      },
+      {
+        "family": "Beniashvili",
+        "given": "A. G."
+      },
+      {
+        "family": "Kozin",
+        "given": "S. A."
+      },
+      {
+        "family": "Poluektov",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "716",
+    "DOI": "10.3390/pharmaceutics14040716",
+    "PMID": "35456550",
+    "PMCID": "PMC9030433",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35456550/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R17",
+    "type": "article-journal",
+    "title": "Characterization of a delta-electroencephalogram (-sleep)-inducing peptide.",
+    "author": [
+      {
+        "family": "Schoenenberger",
+        "given": "G. A."
+      },
+      {
+        "family": "Monnier",
+        "given": "M."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the USA",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "74",
+    "page": "1282-1286",
+    "DOI": "10.1073/pnas.74.3.1282",
+    "PMID": "265572",
+    "PMCID": "PMC430668",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/265572/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R18",
+    "type": "article-journal",
+    "title": "The delta EEG (sleep)-inducing peptide (DSIP). XI. Amino-acid analysis, sequence, synthesis and activity of the nonapeptide.",
+    "author": [
+      {
+        "family": "Schoenenberger",
+        "given": "G. A."
+      },
+      {
+        "family": "Maier",
+        "given": "P. F."
+      },
+      {
+        "family": "Tobler",
+        "given": "H. J."
+      },
+      {
+        "family": "Wilson",
+        "given": "K."
+      },
+      {
+        "family": "Monnier",
+        "given": "M."
+      }
+    ],
+    "container-title": "Pflugers Archiv",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "376",
+    "page": "119-129",
+    "DOI": "10.1007/BF00581575",
+    "PMID": "568769",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/568769/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R19",
+    "type": "article-journal",
+    "title": "Delta sleep-inducing peptide (DSIP): a still unresolved riddle.",
+    "author": [
+      {
+        "family": "Kovalzon",
+        "given": "V. M."
+      },
+      {
+        "family": "Strekalova",
+        "given": "T. V."
+      }
+    ],
+    "container-title": "Journal of Neurochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "303-309",
+    "DOI": "10.1111/j.1471-4159.2006.03693.x",
+    "PMID": "16539679",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16539679/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R20",
+    "type": "article-journal",
+    "title": "Delta-sleep-inducing peptide (DSIP): a review.",
+    "author": [
+      {
+        "family": "Graf",
+        "given": "M. V."
+      },
+      {
+        "family": "Kastin",
+        "given": "A. J."
+      }
+    ],
+    "container-title": "Neuroscience and Biobehavioral Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "83-93",
+    "DOI": "10.1016/0149-7634(84)90022-8",
+    "PMID": "6145137",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6145137/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R21",
+    "type": "article-journal",
+    "title": "Degradation and aggregation of delta sleep-inducing peptide (DSIP) and two analogs in plasma and serum.",
+    "author": [
+      {
+        "family": "Graf",
+        "given": "M. V."
+      },
+      {
+        "family": "Saegesser",
+        "given": "B."
+      },
+      {
+        "family": "Schoenenberger",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "599-603",
+    "DOI": "10.1016/0196-9781(87)90031-3",
+    "PMID": "3628078",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3628078/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R22",
+    "type": "article-journal",
+    "title": "Aminopeptidase in human CSF which degrades delta-sleep inducing peptide (DSIP).",
+    "author": [
+      {
+        "family": "Nyberg",
+        "given": "F."
+      },
+      {
+        "family": "Thornwall",
+        "given": "M."
+      },
+      {
+        "family": "Hetta",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "167",
+    "page": "1256-1262",
+    "DOI": "10.1016/0006-291x(90)90659-b",
+    "PMID": "2322270",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2322270/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R23",
+    "type": "article-journal",
+    "title": "Peptidyl dipeptidase A-catalyzed metabolism of delta sleep-inducing peptide in bovine brain microvessel endothelial cells: a cell culture model of the blood brain barrier.",
+    "author": [
+      {
+        "family": "Augustijns",
+        "given": "P. F."
+      },
+      {
+        "family": "Ng",
+        "given": "K. Y."
+      },
+      {
+        "family": "Williams",
+        "given": "T. M."
+      },
+      {
+        "family": "Borchardt",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "210",
+    "page": "987-994",
+    "DOI": "10.1006/bbrc.1995.1754",
+    "PMID": "7763273",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7763273/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R24",
+    "type": "article-journal",
+    "title": "Insight into Glyproline Peptides' Activity through the Modulation of the Inflammatory and Neurosignaling Genetic Response Following Cerebral Ischemia-Reperfusion.",
+    "author": [
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Remizova",
+        "given": "J. A."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Mozgovoy",
+        "given": "I. V."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Genes",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "2380",
+    "DOI": "10.3390/genes13122380",
+    "PMID": "36553646",
+    "PMCID": "PMC9777888",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36553646/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R25",
+    "type": "article-journal",
+    "title": "[Proteolysis of simple glyprolines by leucine aminopeptidase and enzymes from nasal slime, brain membranes, and rat blood].",
+    "author": [
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "V'iunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Nagaev",
+        "given": "I. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "320-325",
+    "DOI": "10.1134/s1068162013030151",
+    "PMID": "24397030",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24397030/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R26",
+    "type": "article-journal",
+    "title": "Protein isoaspartate methyltransferase-mediated 18O-labeling of isoaspartic acid for mass spectrometry analysis.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "M."
+      },
+      {
+        "family": "Cheetham",
+        "given": "J."
+      },
+      {
+        "family": "Cauchon",
+        "given": "N."
+      },
+      {
+        "family": "Ostovic",
+        "given": "J."
+      },
+      {
+        "family": "Ni",
+        "given": "W."
+      },
+      {
+        "family": "Ren",
+        "given": "D."
+      },
+      {
+        "family": "Zhou",
+        "given": "Z. S."
+      }
+    ],
+    "container-title": "Analytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "1056-1062",
+    "DOI": "10.1021/ac202652z",
+    "PMID": "22132761",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22132761/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R27",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R29",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R30",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R31",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R32",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search by intervention: Selank OR Semax OR emideltide",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?intr=Selank%20OR%20Semax%20OR%20emideltide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "selank-semax-dsip-blend_R33",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 155489759 (Selank acetate) and CID 155977617 (Semax acetate)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/155489759",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank-semax-dsip-blend",
+      "referenceId": "R33"
+    }
+  }
+]

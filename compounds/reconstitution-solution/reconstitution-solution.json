@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "reconstitution-solution_pubchem-244",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 244, Benzyl alcohol",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/244",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "reconstitution-solution",
+      "referenceId": "pubchem-244"
+    }
+  },
+  {
+    "id": "reconstitution-solution_pubchem-962",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 962, Water",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "reconstitution-solution",
+      "referenceId": "pubchem-962"
+    }
+  },
+  {
+    "id": "reconstitution-solution_dailymed-bwfi",
+    "type": "report",
+    "title": "[Reconstitution solution] injection, solution (structured product label, revised 08/2019)",
+    "author": [
+      {
+        "literal": "Hospira, Inc."
+      }
+    ],
+    "container-title": "DailyMed, U.S. National Library of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87d6e9dc-fe3b-4593-ac9a-d7493d1959c7",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "reconstitution-solution",
+      "referenceId": "dailymed-bwfi"
+    }
+  },
+  {
+    "id": "reconstitution-solution_mccloskey-1986",
+    "type": "article-journal",
+    "title": "Toxicity of benzyl alcohol in adult and neonatal mice.",
+    "author": [
+      {
+        "family": "McCloskey",
+        "given": "S. E."
+      },
+      {
+        "family": "Gershanik",
+        "given": "J. J."
+      },
+      {
+        "family": "Lertora",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "75",
+    "page": "702-5",
+    "DOI": "10.1002/jps.2600750718",
+    "PMID": "3761172",
+    "URL": "https://doi.org/10.1002/jps.2600750718",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "mccloskey-1986"
+    }
+  },
+  {
+    "id": "reconstitution-solution_zhang-2004",
+    "type": "article-journal",
+    "title": "Mechanism for benzyl alcohol-induced aggregation of recombinant human interleukin-1 receptor antagonist in aqueous solution.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Roy",
+        "given": "S."
+      },
+      {
+        "family": "Jones",
+        "given": "L. S."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "93",
+    "page": "3076-89",
+    "DOI": "10.1002/jps.20219",
+    "PMID": "15514986",
+    "URL": "https://doi.org/10.1002/jps.20219",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "zhang-2004"
+    }
+  },
+  {
+    "id": "reconstitution-solution_roy-2005",
+    "type": "article-journal",
+    "title": "Effects of benzyl alcohol on aggregation of recombinant human interleukin-1-receptor antagonist in reconstituted lyophilized formulations.",
+    "author": [
+      {
+        "family": "Roy",
+        "given": "S."
+      },
+      {
+        "family": "Jung",
+        "given": "R."
+      },
+      {
+        "family": "Kerwin",
+        "given": "B. A."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "94",
+    "page": "382-96",
+    "DOI": "10.1002/jps.20258",
+    "PMID": "15614819",
+    "URL": "https://doi.org/10.1002/jps.20258",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "roy-2005"
+    }
+  },
+  {
+    "id": "reconstitution-solution_roy-2006",
+    "type": "article-journal",
+    "title": "Temperature dependence of benzyl alcohol- and 8-anilinonaphthalene-1-sulfonate-induced aggregation of recombinant human interleukin-1 receptor antagonist.",
+    "author": [
+      {
+        "family": "Roy",
+        "given": "S."
+      },
+      {
+        "family": "Katayama",
+        "given": "D."
+      },
+      {
+        "family": "Dong",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "3898-911",
+    "DOI": "10.1021/bi052132g",
+    "PMID": "16548517",
+    "URL": "https://doi.org/10.1021/bi052132g",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "roy-2006"
+    }
+  },
+  {
+    "id": "reconstitution-solution_alford-2011",
+    "type": "article-journal",
+    "title": "Effect of benzyl alcohol on recombinant human interleukin-1 receptor antagonist structure and hydrogen-deuterium exchange.",
+    "author": [
+      {
+        "family": "Alford",
+        "given": "J. R."
+      },
+      {
+        "family": "Fowler",
+        "given": "A. C."
+      },
+      {
+        "family": "Wuttke",
+        "given": "D. S."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "4215-24",
+    "DOI": "10.1002/jps.22601",
+    "PMID": "21557223",
+    "PMCID": "PMC6261337",
+    "URL": "https://doi.org/10.1002/jps.22601",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "alford-2011"
+    }
+  },
+  {
+    "id": "reconstitution-solution_lam-1997",
+    "type": "article-journal",
+    "title": "The effect of benzyl alcohol on recombinant human interferon-gamma.",
+    "author": [
+      {
+        "family": "Lam",
+        "given": "X. M."
+      },
+      {
+        "family": "Patapoff",
+        "given": "T. W."
+      },
+      {
+        "family": "Nguyen",
+        "given": "T. H."
+      }
+    ],
+    "container-title": "Pharmaceutical research",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "725-9",
+    "DOI": "10.1023/a:1012190120061",
+    "PMID": "9210188",
+    "URL": "https://doi.org/10.1023/a:1012190120061",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "lam-1997"
+    }
+  },
+  {
+    "id": "reconstitution-solution_tobler-2004",
+    "type": "article-journal",
+    "title": "Benzyl alcohol-induced destabilization of interferon-gamma: a study by hydrogen-deuterium isotope exchange.",
+    "author": [
+      {
+        "family": "Tobler",
+        "given": "S. A."
+      },
+      {
+        "family": "Holmes",
+        "given": "B. W."
+      },
+      {
+        "family": "Cromwell",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "93",
+    "page": "1605-17",
+    "DOI": "10.1002/jps.10589",
+    "PMID": "15124217",
+    "URL": "https://doi.org/10.1002/jps.10589",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "tobler-2004"
+    }
+  },
+  {
+    "id": "reconstitution-solution_singh-2010",
+    "type": "article-journal",
+    "title": "Role of partial protein unfolding in alcohol-induced protein aggregation.",
+    "author": [
+      {
+        "family": "Singh",
+        "given": "S. M."
+      },
+      {
+        "family": "Cabello-Villegas",
+        "given": "J."
+      },
+      {
+        "family": "Hutchings",
+        "given": "R. L."
+      }
+    ],
+    "container-title": "Proteins",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "2625-37",
+    "DOI": "10.1002/prot.22778",
+    "PMID": "20597088",
+    "PMCID": "PMC2927387",
+    "URL": "https://doi.org/10.1002/prot.22778",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "singh-2010"
+    }
+  },
+  {
+    "id": "reconstitution-solution_hutchings-2013",
+    "type": "article-journal",
+    "title": "Effect of antimicrobial preservatives on partial protein unfolding and aggregation.",
+    "author": [
+      {
+        "family": "Hutchings",
+        "given": "R. L."
+      },
+      {
+        "family": "Singh",
+        "given": "S. M."
+      },
+      {
+        "family": "Cabello-Villegas",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "365-76",
+    "DOI": "10.1002/jps.23362",
+    "PMID": "23169345",
+    "PMCID": "PMC3990441",
+    "URL": "https://doi.org/10.1002/jps.23362",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "hutchings-2013"
+    }
+  },
+  {
+    "id": "reconstitution-solution_bis-2014",
+    "type": "article-journal",
+    "title": "Antimicrobial preservatives induce aggregation of interferon alpha-2a: the order in which preservatives induce protein aggregation is independent of the protein.",
+    "author": [
+      {
+        "family": "Bis",
+        "given": "R. L."
+      },
+      {
+        "family": "Mallela",
+        "given": "K. M."
+      }
+    ],
+    "container-title": "International journal of pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "472",
+    "page": "356-61",
+    "DOI": "10.1016/j.ijpharm.2014.06.044",
+    "PMID": "24974985",
+    "PMCID": "PMC4268133",
+    "URL": "https://doi.org/10.1016/j.ijpharm.2014.06.044",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "bis-2014"
+    }
+  },
+  {
+    "id": "reconstitution-solution_bis-2015",
+    "type": "article-journal",
+    "title": "Role of benzyl alcohol in the unfolding and aggregation of interferon α-2a.",
+    "author": [
+      {
+        "family": "Bis",
+        "given": "R. L."
+      },
+      {
+        "family": "Singh",
+        "given": "S. M."
+      },
+      {
+        "family": "Cabello-Villegas",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "407-15",
+    "DOI": "10.1002/jps.24105",
+    "PMID": "25100180",
+    "PMCID": "PMC4312256",
+    "URL": "https://doi.org/10.1002/jps.24105",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "bis-2015"
+    }
+  },
+  {
+    "id": "reconstitution-solution_arora-2017",
+    "type": "article-journal",
+    "title": "Correlating the Effects of Antimicrobial Preservatives on Conformational Stability, Aggregation Propensity, and Backbone Flexibility of an IgG1 mAb.",
+    "author": [
+      {
+        "family": "Arora",
+        "given": "J."
+      },
+      {
+        "family": "Joshi",
+        "given": "S. B."
+      },
+      {
+        "family": "Middaugh",
+        "given": "C. R."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "106",
+    "page": "1508-1518",
+    "DOI": "10.1016/j.xphs.2017.02.007",
+    "PMID": "28212986",
+    "URL": "https://doi.org/10.1016/j.xphs.2017.02.007",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "arora-2017"
+    }
+  },
+  {
+    "id": "reconstitution-solution_maharjan-2025",
+    "type": "article-journal",
+    "title": "Effects of antimicrobial preservatives on protein folding stability and subvisible particle formation in monoclonal antibody trastuzumab.",
+    "author": [
+      {
+        "family": "Maharjan",
+        "given": "R."
+      },
+      {
+        "family": "Hada",
+        "given": "S."
+      },
+      {
+        "family": "Shin",
+        "given": "I. J."
+      }
+    ],
+    "container-title": "European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "215",
+    "page": "114835",
+    "DOI": "10.1016/j.ejpb.2025.114835",
+    "PMID": "40754203",
+    "URL": "https://doi.org/10.1016/j.ejpb.2025.114835",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "maharjan-2025"
+    }
+  },
+  {
+    "id": "reconstitution-solution_xu-2026",
+    "type": "article-journal",
+    "title": "Benzyl alcohol exacerbates freeze-thaw-induced aggregation of trastuzumab: elucidating mechanisms and formulation implications for clinical practice.",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Z. T."
+      },
+      {
+        "family": "Yang",
+        "given": "C. H."
+      },
+      {
+        "family": "Liu",
+        "given": "W."
+      }
+    ],
+    "container-title": "International journal of pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "688",
+    "page": "126433",
+    "DOI": "10.1016/j.ijpharm.2025.126433",
+    "PMID": "41325828",
+    "URL": "https://doi.org/10.1016/j.ijpharm.2025.126433",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "xu-2026"
+    }
+  },
+  {
+    "id": "reconstitution-solution_xie-2025",
+    "type": "article-journal",
+    "title": "Characterization of Peptide-Preservative Interaction and Reversibility by NMR Spectroscopy.",
+    "author": [
+      {
+        "family": "Xie",
+        "given": "D."
+      },
+      {
+        "family": "Sibley",
+        "given": "S."
+      },
+      {
+        "family": "Arbogast",
+        "given": "L. W."
+      }
+    ],
+    "container-title": "Molecular pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "6588-6598",
+    "DOI": "10.1021/acs.molpharmaceut.5c00448",
+    "PMID": "41092029",
+    "URL": "https://doi.org/10.1021/acs.molpharmaceut.5c00448",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "xie-2025"
+    }
+  },
+  {
+    "id": "reconstitution-solution_martins-2026",
+    "type": "article-journal",
+    "title": "Characterization of Peptide-Preservative Interaction by AlphaFold, Molecular Dynamics Simulation, and NMR Spectroscopy.",
+    "author": [
+      {
+        "family": "Martins de Oliveira",
+        "given": "V."
+      },
+      {
+        "family": "Arbogast",
+        "given": "L."
+      },
+      {
+        "family": "Xie",
+        "given": "D."
+      }
+    ],
+    "container-title": "Molecular pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "1128-1139",
+    "DOI": "10.1021/acs.molpharmaceut.5c01527",
+    "PMID": "41429649",
+    "URL": "https://doi.org/10.1021/acs.molpharmaceut.5c01527",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "martins-2026"
+    }
+  },
+  {
+    "id": "reconstitution-solution_li-2022",
+    "type": "article-journal",
+    "title": "Molecular Mechanism of Antimicrobial Excipient-Induced Aggregation in Parenteral Formulations of Peptide Therapeutics.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "M."
+      },
+      {
+        "family": "Falk",
+        "given": "B. T."
+      },
+      {
+        "family": "Lu",
+        "given": "X."
+      }
+    ],
+    "container-title": "Molecular pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "3267-3278",
+    "DOI": "10.1021/acs.molpharmaceut.2c00449",
+    "PMID": "35917158",
+    "URL": "https://doi.org/10.1021/acs.molpharmaceut.2c00449",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "li-2022"
+    }
+  },
+  {
+    "id": "reconstitution-solution_daddio-2021",
+    "type": "article-journal",
+    "title": "Antimicrobial Excipient-Induced Reversible Association of Therapeutic Peptides in Parenteral Formulations.",
+    "author": [
+      {
+        "family": "D'Addio",
+        "given": "S. M."
+      },
+      {
+        "family": "Su",
+        "given": "Y."
+      },
+      {
+        "family": "Yin",
+        "given": "D."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "110",
+    "page": "850-859",
+    "DOI": "10.1016/j.xphs.2020.09.027",
+    "PMID": "32980392",
+    "URL": "https://doi.org/10.1016/j.xphs.2020.09.027",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "daddio-2021"
+    }
+  },
+  {
+    "id": "reconstitution-solution_heljo-2015",
+    "type": "article-journal",
+    "title": "Interactions Between Peptide and Preservatives: Effects on Peptide Self-Interactions and Antimicrobial Efficiency In Aqueous Multi-Dose Formulations.",
+    "author": [
+      {
+        "family": "Heljo",
+        "given": "P."
+      },
+      {
+        "family": "Ross",
+        "given": "A."
+      },
+      {
+        "family": "Zarraga",
+        "given": "I. E."
+      }
+    ],
+    "container-title": "Pharmaceutical research",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "3201-12",
+    "DOI": "10.1007/s11095-015-1697-z",
+    "PMID": "25893328",
+    "URL": "https://doi.org/10.1007/s11095-015-1697-z",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "heljo-2015"
+    }
+  },
+  {
+    "id": "reconstitution-solution_karabit-1986",
+    "type": "article-journal",
+    "title": "Studies on the evaluation of preservative efficacy--II. The determination of antimicrobial characteristics of benzylalcohol.",
+    "author": [
+      {
+        "family": "Karabit",
+        "given": "M. S."
+      },
+      {
+        "family": "Juneskans",
+        "given": "O. T."
+      },
+      {
+        "family": "Lundgren",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of clinical and hospital pharmacy",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "281-9",
+    "PMID": "3531242",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3531242/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "karabit-1986"
+    }
+  },
+  {
+    "id": "reconstitution-solution_lucchini-1990",
+    "type": "article-journal",
+    "title": "Antibacterial activity of phenolic compounds and aromatic alcohols.",
+    "author": [
+      {
+        "family": "Lucchini",
+        "given": "J. J."
+      },
+      {
+        "family": "Corre",
+        "given": "J."
+      },
+      {
+        "family": "Cremieux",
+        "given": "A."
+      }
+    ],
+    "container-title": "Research in microbiology",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "141",
+    "page": "499-510",
+    "DOI": "10.1016/0923-2508(90)90075-2",
+    "PMID": "1697976",
+    "URL": "https://doi.org/10.1016/0923-2508(90)90075-2",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "lucchini-1990"
+    }
+  },
+  {
+    "id": "reconstitution-solution_haeseler-2000",
+    "type": "article-journal",
+    "title": "Voltage-dependent blockade of normal and mutant muscle sodium channels by benzylalcohol.",
+    "author": [
+      {
+        "family": "Haeseler",
+        "given": "G."
+      },
+      {
+        "family": "Mamarvar",
+        "given": "M."
+      },
+      {
+        "family": "Bufler",
+        "given": "J."
+      }
+    ],
+    "container-title": "British journal of pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "130",
+    "page": "1321-30",
+    "DOI": "10.1038/sj.bjp.0703447",
+    "PMID": "10903972",
+    "PMCID": "PMC1572205",
+    "URL": "https://doi.org/10.1038/sj.bjp.0703447",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "haeseler-2000"
+    }
+  },
+  {
+    "id": "reconstitution-solution_goyal-2010",
+    "type": "article-journal",
+    "title": "Stabilization of lysozyme by benzyl alcohol: surface tension and thermodynamic parameters.",
+    "author": [
+      {
+        "family": "Goyal",
+        "given": "M. K."
+      },
+      {
+        "family": "Roy",
+        "given": "I."
+      },
+      {
+        "family": "Amin",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "99",
+    "page": "4149-61",
+    "DOI": "10.1002/jps.22129",
+    "PMID": "20310022",
+    "URL": "https://doi.org/10.1002/jps.22129",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "goyal-2010"
+    }
+  },
+  {
+    "id": "reconstitution-solution_rodriguez-2011",
+    "type": "article-journal",
+    "title": "Prevention of benzyl alcohol-induced aggregation of chymotrypsinogen by PEGylation.",
+    "author": [
+      {
+        "family": "Rodríguez-Martínez",
+        "given": "J. A."
+      },
+      {
+        "family": "Rivera-Rivera",
+        "given": "I."
+      },
+      {
+        "family": "Griebenow",
+        "given": "K."
+      }
+    ],
+    "container-title": "The Journal of pharmacy and pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "63",
+    "page": "800-5",
+    "DOI": "10.1111/j.2042-7158.2011.01288.x",
+    "PMID": "21585378",
+    "PMCID": "PMC3121166",
+    "URL": "https://doi.org/10.1111/j.2042-7158.2011.01288.x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "rodriguez-2011"
+    }
+  },
+  {
+    "id": "reconstitution-solution_yoshizawa-2018",
+    "type": "article-journal",
+    "title": "Trimethylamine N-oxide (TMAO) is a counteracting solute of benzyl alcohol for multi-dose formulation of immunoglobulin.",
+    "author": [
+      {
+        "family": "Yoshizawa",
+        "given": "S."
+      },
+      {
+        "family": "Oki",
+        "given": "S."
+      },
+      {
+        "family": "Arakawa",
+        "given": "T."
+      }
+    ],
+    "container-title": "International journal of biological macromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "107",
+    "page": "984-989",
+    "DOI": "10.1016/j.ijbiomac.2017.09.072",
+    "PMID": "28939518",
+    "URL": "https://doi.org/10.1016/j.ijbiomac.2017.09.072",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "yoshizawa-2018"
+    }
+  },
+  {
+    "id": "reconstitution-solution_meyer-2007",
+    "type": "article-journal",
+    "title": "Antimicrobial preservative use in parenteral products: past and present.",
+    "author": [
+      {
+        "family": "Meyer",
+        "given": "B. K."
+      },
+      {
+        "family": "Ni",
+        "given": "A."
+      },
+      {
+        "family": "Hu",
+        "given": "B."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "96",
+    "page": "3155-67",
+    "DOI": "10.1002/jps.20976",
+    "PMID": "17722087",
+    "URL": "https://doi.org/10.1002/jps.20976",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "meyer-2007"
+    }
+  },
+  {
+    "id": "reconstitution-solution_stroppel-2023",
+    "type": "article-journal",
+    "title": "Antimicrobial Preservatives for Protein and Peptide Formulations: An Overview.",
+    "author": [
+      {
+        "family": "Stroppel",
+        "given": "L."
+      },
+      {
+        "family": "Schultz-Fademrecht",
+        "given": "T."
+      },
+      {
+        "family": "Cebulla",
+        "given": "M."
+      }
+    ],
+    "container-title": "Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "15",
+    "DOI": "10.3390/pharmaceutics15020563",
+    "PMID": "36839885",
+    "PMCID": "PMC10217790",
+    "URL": "https://doi.org/10.3390/pharmaceutics15020563",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "reconstitution-solution",
+      "referenceId": "stroppel-2023"
+    }
+  },
+  {
+    "id": "reconstitution-solution_selaya-2025",
+    "type": "article-journal",
+    "title": "Development and Validation of a Headspace GC-MS Method for Simultaneous Quantification of Antimicrobial Preservatives in Biopharmaceutical Peptide Formulations.",
+    "author": [
+      {
+        "family": "Selaya",
+        "given": "S. D."
+      },
+      {
+        "family": "Abrigo",
+        "given": "N."
+      },
+      {
+        "family": "Jones",
+        "given": "C."
+      }
+    ],
+    "container-title": "Biomedical chromatography : BMC",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "e6045",
+    "DOI": "10.1002/bmc.6045",
+    "PMID": "39562523",
+    "URL": "https://doi.org/10.1002/bmc.6045",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "selaya-2025"
+    }
+  },
+  {
+    "id": "reconstitution-solution_sauerheber-1982",
+    "type": "article-journal",
+    "title": "Alcohols inhibit adipocyte basal and insulin-stimulated glucose uptake and increase the membrane lipid fluidity.",
+    "author": [
+      {
+        "family": "Sauerheber",
+        "given": "R. D."
+      },
+      {
+        "family": "Esgate",
+        "given": "J. A."
+      },
+      {
+        "family": "Kuhn",
+        "given": "C. E."
+      }
+    ],
+    "container-title": "Biochimica et biophysica acta",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "691",
+    "page": "115-24",
+    "DOI": "10.1016/0005-2736(82)90220-6",
+    "PMID": "6291605",
+    "URL": "https://doi.org/10.1016/0005-2736(82)90220-6",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "sauerheber-1982"
+    }
+  },
+  {
+    "id": "reconstitution-solution_thirumangalathu-2006",
+    "type": "article-journal",
+    "title": "Effects of pH, temperature, and sucrose on benzyl alcohol-induced aggregation of recombinant human granulocyte colony stimulating factor.",
+    "author": [
+      {
+        "family": "Thirumangalathu",
+        "given": "R."
+      },
+      {
+        "family": "Krishnan",
+        "given": "S."
+      },
+      {
+        "family": "Brems",
+        "given": "D. N."
+      }
+    ],
+    "container-title": "Journal of pharmaceutical sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "95",
+    "page": "1480-97",
+    "DOI": "10.1002/jps.20619",
+    "PMID": "16729274",
+    "URL": "https://doi.org/10.1002/jps.20619",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "thirumangalathu-2006"
+    }
+  },
+  {
+    "id": "reconstitution-solution_saller-2017",
+    "type": "article-journal",
+    "title": "Preservative loss from silicone tubing during filling processes.",
+    "author": [
+      {
+        "family": "Saller",
+        "given": "V."
+      },
+      {
+        "family": "Matilainen",
+        "given": "J."
+      },
+      {
+        "family": "Rothkopf",
+        "given": "C."
+      }
+    ],
+    "container-title": "European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "112",
+    "page": "109-118",
+    "DOI": "10.1016/j.ejpb.2016.11.021",
+    "PMID": "27890572",
+    "URL": "https://doi.org/10.1016/j.ejpb.2016.11.021",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "saller-2017"
+    }
+  },
+  {
+    "id": "reconstitution-solution_simm-2017",
+    "type": "article-journal",
+    "title": "Benzyl alcohol induces a reversible fragmentation of the Golgi apparatus and inhibits membrane trafficking between endosomes and the trans-Golgi network.",
+    "author": [
+      {
+        "family": "Simm",
+        "given": "R."
+      },
+      {
+        "family": "Kvalvaag",
+        "given": "A. S."
+      },
+      {
+        "family": "van Deurs",
+        "given": "B."
+      }
+    ],
+    "container-title": "Experimental cell research",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "357",
+    "page": "67-78",
+    "DOI": "10.1016/j.yexcr.2017.04.025",
+    "PMID": "28450044",
+    "URL": "https://doi.org/10.1016/j.yexcr.2017.04.025",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "reconstitution-solution",
+      "referenceId": "simm-2017"
+    }
+  },
+  {
+    "id": "reconstitution-solution_R36",
+    "type": "dataset",
+    "title": "Drugs@FDA: NDA 018802, [reconstitution solution] for injection in plastic container (Hospira), product overview",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018802",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "reconstitution-solution",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "reconstitution-solution_R37",
+    "type": "dataset",
+    "title": "Drug Product Database: [reconstitution solution] for injection USP (DIN 00038202), product information, status Marketed, schedule Ethical",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=117",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "reconstitution-solution",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "reconstitution-solution_R38",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "reconstitution-solution",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "reconstitution-solution_emc-bwfi",
+    "type": "report",
+    "title": "[Reconstitution solution] for Injections, summary of product characteristics (PL 00057/0934, text revised 09/2024)",
+    "author": [
+      {
+        "literal": "Pfizer Limited"
+      }
+    ],
+    "container-title": "electronic Medicines Compendium",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.medicines.org.uk/emc/product/6655/smpc",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "reconstitution-solution",
+      "referenceId": "emc-bwfi"
+    }
+  },
+  {
+    "id": "reconstitution-solution_cdc-mdv",
+    "type": "report",
+    "title": "Injection safety for healthcare providers: questions about multi-dose vials",
+    "author": [
+      {
+        "literal": "Centers for Disease Control and Prevention"
+      }
+    ],
+    "container-title": "Centers for Disease Control and Prevention",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.cdc.gov/injection-safety/hcp/clinical-safety/index.html",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "reconstitution-solution",
+      "referenceId": "cdc-mdv"
+    }
+  },
+  {
+    "id": "reconstitution-solution_wada-2026",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "reconstitution-solution",
+      "referenceId": "wada-2026"
+    }
+  },
+  {
+    "id": "reconstitution-solution_fda-bulk-risk",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "reconstitution-solution",
+      "referenceId": "fda-bulk-risk"
+    }
+  }
+]

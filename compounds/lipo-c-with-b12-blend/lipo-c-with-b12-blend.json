@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "lipo-c-with-b12-blend_R01",
+    "type": "report",
+    "title": "Drug enforcement report D-0477-2025: compounded solution declaring methionine, inositol, choline chloride, pyridoxine hydrochloride, dexpanthenol, cyanocobalamin, L-arginine hydrochloride, L-carnitine and lidocaine (Class II, lack of assurance of sterility)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement endpoint",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0477-2025%22",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R02",
+    "type": "report",
+    "title": "Drug enforcement reports D-0269-2017, D-1257-2019 and D-0322-2017: compounded solutions described as Lipo-C, as a methionine/inositol/choline chloride product with hydroxocobalamin and dexpanthenol, and as an amino-acid product with arginine hydrochloride and methylcobalamin",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement endpoint",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:(methionine+AND+dexpanthenol)",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R03",
+    "type": "report",
+    "title": "Drug enforcement report D-1832-2015: compounded methionine, inositol, choline chloride, pyridoxine hydrochloride and methylcobalamin solution, subpotent drug (trace methylcobalamin)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement endpoint",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-1832-2015%22",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R04",
+    "type": "article-journal",
+    "title": "A brief history of choline.",
+    "author": [
+      {
+        "family": "Zeisel",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Ann Nutr Metab",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "254-8",
+    "DOI": "10.1159/000343120",
+    "PMID": "23183298",
+    "PMCID": "PMC4422379",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23183298/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R05",
+    "type": "article-journal",
+    "title": "High resolution crystal structure of the methylcobalamin analogues ethylcobalamin and butylcobalamin by X-ray synchrotron diffraction.",
+    "author": [
+      {
+        "family": "Hannibal",
+        "given": "L."
+      },
+      {
+        "family": "Smith",
+        "given": "C. A."
+      },
+      {
+        "family": "Smith",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Inorg Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "6615-22",
+    "DOI": "10.1021/ic900590p",
+    "PMID": "19545130",
+    "PMCID": "PMC2878369",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19545130/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R06",
+    "type": "article-journal",
+    "title": "Processing of alkylcobalamins in mammalian cells: A role for the MMACHC (cblC) gene product.",
+    "author": [
+      {
+        "family": "Hannibal",
+        "given": "L."
+      },
+      {
+        "family": "Kim",
+        "given": "J."
+      },
+      {
+        "family": "Brasch",
+        "given": "N. E."
+      }
+    ],
+    "container-title": "Mol Genet Metab",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "260-6",
+    "DOI": "10.1016/j.ymgme.2009.04.005",
+    "PMID": "19447654",
+    "PMCID": "PMC2709701",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19447654/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R07",
+    "type": "article-journal",
+    "title": "Time-resolved spectroscopic studies of B(12) coenzymes: a comparison of the primary photolysis mechanism in methyl-, ethyl-, n-propyl-, and 5'-deoxyadenosylcobalamin.",
+    "author": [
+      {
+        "family": "Cole",
+        "given": "A. G."
+      },
+      {
+        "family": "Yoder",
+        "given": "L. M."
+      },
+      {
+        "family": "Shiang",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "J Am Chem Soc",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "124",
+    "page": "434-41",
+    "DOI": "10.1021/ja011628s",
+    "PMID": "11792214",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11792214/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R08",
+    "type": "article-journal",
+    "title": "Time-resolved spectroscopic studies of B12 coenzymes: comparison of the influence of solvent on the primary photolysis mechanism and geminate recombination of methyl-, ethyl-, n-propyl-, and 5'-deoxyadenosylcobalamin.",
+    "author": [
+      {
+        "family": "Sension",
+        "given": "R. J."
+      },
+      {
+        "family": "Harris",
+        "given": "D. A."
+      },
+      {
+        "family": "Cole",
+        "given": "A. G."
+      }
+    ],
+    "container-title": "J Phys Chem B",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "109",
+    "page": "21954-62",
+    "DOI": "10.1021/jp053202w",
+    "PMID": "16853853",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16853853/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R09",
+    "type": "article-journal",
+    "title": "Photodissociation of Co-C bond in methyl- and ethylcobalamin: an insight from TD-DFT calculations.",
+    "author": [
+      {
+        "family": "Lodowski",
+        "given": "P."
+      },
+      {
+        "family": "Jaworska",
+        "given": "M."
+      },
+      {
+        "family": "Andruniów",
+        "given": "T."
+      }
+    ],
+    "container-title": "J Phys Chem B",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "113",
+    "page": "6898-909",
+    "DOI": "10.1021/jp810223h",
+    "PMID": "19374399",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19374399/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R10",
+    "type": "article-journal",
+    "title": "Heterologous high level expression, purification, and enzymological properties of recombinant rat cobalamin-dependent methionine synthase.",
+    "author": [
+      {
+        "family": "Yamada",
+        "given": "K."
+      },
+      {
+        "family": "Yamada",
+        "given": "S."
+      },
+      {
+        "family": "Tobimatsu",
+        "given": "T."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "274",
+    "page": "35571-6",
+    "DOI": "10.1074/jbc.274.50.35571",
+    "PMID": "10585432",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10585432/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R11",
+    "type": "article-journal",
+    "title": "Content and stability of B complex vitamins in commercial cosmetic products.",
+    "author": [
+      {
+        "literal": "Temova Rakuša Ž"
+      },
+      {
+        "family": "Šenk",
+        "given": "A."
+      },
+      {
+        "family": "Roškar",
+        "given": "R."
+      }
+    ],
+    "container-title": "J Cosmet Dermatol",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "628-636",
+    "DOI": "10.1111/jocd.15321",
+    "PMID": "35997631",
+    "PMCID": "PMC10087468",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35997631/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R12",
+    "type": "document",
+    "title": "Allergic contact dermatitis from pantolactone and dexpanthenol in wound healing creams.",
+    "author": [
+      {
+        "family": "Blanchard",
+        "given": "G."
+      },
+      {
+        "family": "Kerre",
+        "given": "S."
+      },
+      {
+        "family": "Walker",
+        "given": "A."
+      }
+    ],
+    "container-title": "Contact Dermatitis",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "468-471",
+    "DOI": "10.1111/cod.14198",
+    "PMID": "35946606",
+    "PMCID": "PMC9805153",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35946606/",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R13",
+    "type": "article-journal",
+    "title": "Stability of cyanocobalamin in parenteral preparations.",
+    "author": [
+      {
+        "family": "Ahmad",
+        "given": "I."
+      },
+      {
+        "family": "Hussain",
+        "given": "W."
+      }
+    ],
+    "container-title": "Pak J Pharm Sci",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "53-9",
+    "PMID": "16414727",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16414727/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R14",
+    "type": "article-journal",
+    "title": "Effects of formulation variables and storage conditions on light protected vitamin B12 mixed parenteral formulations.",
+    "author": [
+      {
+        "family": "Monajjemzadeh",
+        "given": "F."
+      },
+      {
+        "family": "Ebrahimi",
+        "given": "F."
+      },
+      {
+        "family": "Zakeri-Milani",
+        "given": "P."
+      }
+    ],
+    "container-title": "Adv Pharm Bull",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "329-38",
+    "DOI": "10.5681/apb.2014.048",
+    "PMID": "25436187",
+    "PMCID": "PMC4137421",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25436187/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R15",
+    "type": "article-journal",
+    "title": "Presence and formation of cobalamin analogues in multivitamin-mineral pills.",
+    "author": [
+      {
+        "family": "Kondo",
+        "given": "H."
+      },
+      {
+        "family": "Binder",
+        "given": "M. J."
+      },
+      {
+        "family": "Kolhouse",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "J Clin Invest",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "889-98",
+    "DOI": "10.1172/jci110685",
+    "PMID": "6126492",
+    "PMCID": "PMC370297",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6126492/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R16",
+    "type": "article-journal",
+    "title": "Chromatographic study of photolysis of aqueous cyanocobalamin solution in presence of vitamins B and C.",
+    "author": [
+      {
+        "family": "Ansari",
+        "given": "I. A."
+      },
+      {
+        "family": "Vaid",
+        "given": "F. H."
+      },
+      {
+        "family": "Ahmad",
+        "given": "I."
+      }
+    ],
+    "container-title": "Pak J Pharm Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "19-24",
+    "PMID": "16414582",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16414582/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R17",
+    "type": "article-journal",
+    "title": "Spectral study of photolysis of aqueous cyanocobalamin solutions in presence of vitamins B and C.",
+    "author": [
+      {
+        "family": "Ansari",
+        "given": "I. A."
+      },
+      {
+        "family": "Vaid",
+        "given": "F. H."
+      },
+      {
+        "family": "Ahmad",
+        "given": "I."
+      }
+    ],
+    "container-title": "Pak J Pharm Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "93-9",
+    "PMID": "16414601",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16414601/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R18",
+    "type": "article-journal",
+    "title": "Physicochemical Stability of Extemporaneously Prepared Methylcobalamin Injections in the Presence and Absence of Preservative and the Impact of Light Exposure.",
+    "author": [
+      {
+        "family": "Ip",
+        "given": "K."
+      },
+      {
+        "family": "Banov",
+        "given": "D."
+      },
+      {
+        "family": "Bassani",
+        "given": "G."
+      }
+    ],
+    "container-title": "Int J Pharm Compd",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "167-175",
+    "PMID": "31085783",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31085783/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R19",
+    "type": "article-journal",
+    "title": "Stability indicating RP-HPLC method for methylcobalamin determination in different dosage forms: Application to photodegradation kinetics and pH rate profiling.",
+    "author": [
+      {
+        "family": "Amer",
+        "given": "M. M."
+      },
+      {
+        "family": "Kamal",
+        "given": "A. H."
+      },
+      {
+        "family": "Hammad",
+        "given": "S. F."
+      }
+    ],
+    "container-title": "J Sep Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "2877-2886",
+    "DOI": "10.1002/jssc.202200132",
+    "PMID": "35670513",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35670513/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R20",
+    "type": "article-journal",
+    "title": "Photodegradation of cobalamins in aqueous solutions and in human blood.",
+    "author": [
+      {
+        "family": "Juzeniene",
+        "given": "A."
+      },
+      {
+        "family": "Nizauskaite",
+        "given": "Z."
+      }
+    ],
+    "container-title": "J Photochem Photobiol B",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "7-14",
+    "DOI": "10.1016/j.jphotobiol.2013.03.001",
+    "PMID": "23558034",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23558034/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R21",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6322, L-arginine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6322",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R22",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 66250, L-arginine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/66250",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 131204, Dexpanthenol",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/131204",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R24",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 439368, (R)-pantolactone",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/439368",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R25",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 10917, L-carnitine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10917",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R26",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6137, L-methionine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6137",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R27",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 892, inositol",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/892",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R28",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6209, choline chloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6209",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R29",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6019, pyridoxine hydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6019",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R30",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 10898559, methylcobalamin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10898559",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R31",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 166596686, cyanocobalamin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/166596686",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R32",
+    "type": "report",
+    "title": "Drug enforcement reports for compounded products named Lipotropic (including recall numbers D-181-2014 and D-0270-2017), via the openFDA drug enforcement endpoint",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:lipotropic&limit=25",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R33",
+    "type": "report",
+    "title": "Drug enforcement reports D-172-2014 (Lipo C, within a firm-wide Class II recall prompted by reports of skin abscesses linked to another compounded product), D-1832-2015 (subpotent: trace methylcobalamin) and D-0477-2025 (lack of assurance of sterility), via the openFDA drug enforcement endpoint",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=recall_number:(%22D-172-2014%22+%22D-1832-2015%22+%22D-0477-2025%22)&limit=10",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): active ingredient search for levocarnitine, 15 applications, every product single-ingredient levocarnitine; no product combining levocarnitine with methionine",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LEVOCARNITINE%22&limit=20",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R35",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for carnitine, six products, every one single-ingredient levocarnitine",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=CARNITINE",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R36",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports for human and veterinary medicines (full list, JSON report)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R37",
+    "type": "report",
+    "title": "Compounding and the FDA: Questions and Answers",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R38",
+    "type": "article-journal",
+    "title": "Choline and the dietary production of fatty livers",
+    "author": [
+      {
+        "family": "Best",
+        "given": "C. H."
+      },
+      {
+        "family": "Channon",
+        "given": "H. J."
+      },
+      {
+        "family": "Ridout",
+        "given": "J. H."
+      }
+    ],
+    "container-title": "Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1934
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "409-421",
+    "DOI": "10.1113/jphysiol.1934.sp003144",
+    "PMID": "16994552",
+    "PMCID": "PMC1394147",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16994552/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R39",
+    "type": "article-journal",
+    "title": "The action of choline and other substances in the prevention and cure of fatty livers",
+    "author": [
+      {
+        "family": "Best",
+        "given": "C. H."
+      },
+      {
+        "family": "Channon",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1935
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "2651-2658",
+    "DOI": "10.1042/bj0292651",
+    "PMID": "16745949",
+    "PMCID": "PMC1266810",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16745949/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R40",
+    "type": "article-journal",
+    "title": "S-adenosylmethionine in liver health, injury, and cancer",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "S. C."
+      },
+      {
+        "family": "Mato",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Physiological Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "1515-1542",
+    "DOI": "10.1152/physrev.00047.2011",
+    "PMID": "23073625",
+    "PMCID": "PMC3698976",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23073625/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "lipo-c-with-b12-blend_R41",
+    "type": "article-journal",
+    "title": "Phosphatidylcholine and choline homeostasis",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Vance",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Journal of Lipid Research",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "49",
+    "page": "1187-1194",
+    "DOI": "10.1194/jlr.R700019-JLR200",
+    "PMID": "18204095",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18204095/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-with-b12-blend",
+      "referenceId": "R41"
+    }
+  }
+]

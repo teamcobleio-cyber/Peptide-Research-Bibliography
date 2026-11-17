@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "foxo4-dri_R01",
+    "type": "article-journal",
+    "title": "Targeted Apoptosis of Senescent Cells Restores Tissue Homeostasis in Response to Chemotoxicity and Aging.",
+    "author": [
+      {
+        "family": "Baar",
+        "given": "M. P."
+      },
+      {
+        "family": "Brandt",
+        "given": "R. M. C."
+      },
+      {
+        "family": "Putavet",
+        "given": "D. A."
+      },
+      {
+        "family": "Klein",
+        "given": "J. D. D."
+      },
+      {
+        "family": "Derks",
+        "given": "K. W. J."
+      },
+      {
+        "family": "Bourgeois",
+        "given": "B. R. M."
+      },
+      {
+        "family": "Stryeck",
+        "given": "S."
+      },
+      {
+        "family": "Rijksen",
+        "given": "Y."
+      },
+      {
+        "family": "van Willigenburg",
+        "given": "H."
+      },
+      {
+        "family": "Feijtel",
+        "given": "D. A."
+      },
+      {
+        "family": "van der Pluijm",
+        "given": "I."
+      },
+      {
+        "family": "Essers",
+        "given": "J."
+      },
+      {
+        "family": "van Cappellen",
+        "given": "W. A."
+      },
+      {
+        "family": "van IJcken",
+        "given": "W. F."
+      },
+      {
+        "family": "Houtsmuller",
+        "given": "A. B."
+      },
+      {
+        "family": "Pothof",
+        "given": "J."
+      },
+      {
+        "family": "de Bruin",
+        "given": "R. W. F."
+      },
+      {
+        "family": "Madl",
+        "given": "T."
+      },
+      {
+        "family": "Hoeijmakers",
+        "given": "J. H. J."
+      },
+      {
+        "family": "Campisi",
+        "given": "J."
+      },
+      {
+        "family": "de Keizer",
+        "given": "P. L. J."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "169",
+    "page": "132-147.e16",
+    "DOI": "10.1016/j.cell.2017.02.031",
+    "PMID": "28340339",
+    "PMCID": "PMC5556182",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28340339/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "foxo4-dri",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "foxo4-dri_R02",
+    "type": "article-journal",
+    "title": "The disordered p53 transactivation domain is the target of FOXO4 and the senolytic compound FOXO4-DRI.",
+    "author": [
+      {
+        "family": "Bourgeois",
+        "given": "B."
+      },
+      {
+        "family": "Spreitzer",
+        "given": "E."
+      },
+      {
+        "family": "Platero-Rochart",
+        "given": "D."
+      },
+      {
+        "family": "Paar",
+        "given": "M."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Usluer",
+        "given": "S."
+      },
+      {
+        "family": "de Keizer",
+        "given": "P. L. J."
+      },
+      {
+        "family": "Burgering",
+        "given": "B. M. T."
+      },
+      {
+        "family": "Sanchez-Murcia",
+        "given": "P. A."
+      },
+      {
+        "family": "Madl",
+        "given": "T."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "5672",
+    "DOI": "10.1038/s41467-025-60844-9",
+    "PMID": "40593617",
+    "PMCID": "PMC12216184",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40593617/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "foxo4-dri",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "foxo4-dri_R03",
+    "type": "article-journal",
+    "title": "Structure of the human FOXO4-DBD-DNA complex at 1.9 A resolution reveals new details of FOXO binding to the DNA.",
+    "author": [
+      {
+        "family": "Boura",
+        "given": "E."
+      },
+      {
+        "family": "Rezabkova",
+        "given": "L."
+      },
+      {
+        "family": "Brynda",
+        "given": "J."
+      },
+      {
+        "family": "Obsilova",
+        "given": "V."
+      },
+      {
+        "family": "Obsil",
+        "given": "T."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section D: Biological Crystallography",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "1351-7",
+    "DOI": "10.1107/S0907444910042228",
+    "PMID": "21123876",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21123876/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "foxo4-dri_R04",
+    "type": "article-journal",
+    "title": "Solution structure of the DNA binding domain of the human forkhead transcription factor AFX (FOXO4).",
+    "author": [
+      {
+        "family": "Weigelt",
+        "given": "J."
+      },
+      {
+        "family": "Climent",
+        "given": "I."
+      },
+      {
+        "family": "Dahlman-Wright",
+        "given": "K."
+      },
+      {
+        "family": "Wikstrom",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "5861-9",
+    "DOI": "10.1021/bi001663w",
+    "PMID": "11352721",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11352721/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "foxo4-dri_R05",
+    "type": "article-journal",
+    "title": "Rejuvenation by Therapeutic Elimination of Senescent Cells.",
+    "author": [
+      {
+        "family": "Krimpenfort",
+        "given": "P."
+      },
+      {
+        "family": "Berns",
+        "given": "A."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "169",
+    "page": "3-5",
+    "DOI": "10.1016/j.cell.2017.03.014",
+    "PMID": "28340347",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28340347/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "foxo4-dri_R06",
+    "type": "article-journal",
+    "title": "Regulation of cellular senescence via the FOXO4-p53 axis.",
+    "author": [
+      {
+        "family": "Bourgeois",
+        "given": "B."
+      },
+      {
+        "family": "Madl",
+        "given": "T."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "592",
+    "page": "2083-2097",
+    "DOI": "10.1002/1873-3468.13057",
+    "PMID": "29683489",
+    "PMCID": "PMC6033032",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29683489/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "foxo4-dri_R07",
+    "type": "article-journal",
+    "title": "Multiple regulatory intrinsically disordered motifs control FOXO4 transcription factor binding and function.",
+    "author": [
+      {
+        "family": "Bourgeois",
+        "given": "B."
+      },
+      {
+        "family": "Gui",
+        "given": "T."
+      },
+      {
+        "family": "Hoogeboom",
+        "given": "D."
+      },
+      {
+        "family": "Hocking",
+        "given": "H. G."
+      },
+      {
+        "family": "Richter",
+        "given": "G."
+      },
+      {
+        "family": "Spreitzer",
+        "given": "E."
+      },
+      {
+        "family": "Viertler",
+        "given": "M."
+      },
+      {
+        "family": "Richter",
+        "given": "K."
+      },
+      {
+        "family": "Madl",
+        "given": "T."
+      },
+      {
+        "family": "Burgering",
+        "given": "B. M. T."
+      }
+    ],
+    "container-title": "Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "109446",
+    "DOI": "10.1016/j.celrep.2021.109446",
+    "PMID": "34320339",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34320339/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "foxo4-dri_R08",
+    "type": "article-journal",
+    "title": "FOXO4 interacts with p53 TAD and CRD and inhibits its binding to DNA.",
+    "author": [
+      {
+        "family": "Mandal",
+        "given": "R."
+      },
+      {
+        "family": "Kohoutova",
+        "given": "K."
+      },
+      {
+        "family": "Petrvalska",
+        "given": "O."
+      },
+      {
+        "family": "Horvath",
+        "given": "M."
+      },
+      {
+        "family": "Srb",
+        "given": "P."
+      },
+      {
+        "family": "Veverka",
+        "given": "V."
+      },
+      {
+        "family": "Obsilova",
+        "given": "V."
+      },
+      {
+        "family": "Obsil",
+        "given": "T."
+      }
+    ],
+    "container-title": "Protein Science",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "e4287",
+    "DOI": "10.1002/pro.4287",
+    "PMID": "35481640",
+    "PMCID": "PMC8994487",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35481640/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "foxo4-dri_R09",
+    "type": "article-journal",
+    "title": "Biophysical investigation of the dual binding surfaces of human transcription factors FOXO4 and p53.",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "J."
+      },
+      {
+        "family": "Ahn",
+        "given": "D."
+      },
+      {
+        "family": "Park",
+        "given": "C. J."
+      }
+    ],
+    "container-title": "The FEBS Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "289",
+    "page": "3163-3182",
+    "DOI": "10.1111/febs.16333",
+    "PMID": "34954873",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34954873/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "foxo4-dri_R10",
+    "type": "article-journal",
+    "title": "Molecular modelling of the FOXO4-TP53 interaction to design senolytic peptides for the elimination of senescent cancer cells.",
+    "author": [
+      {
+        "family": "Le",
+        "given": "H. H."
+      },
+      {
+        "family": "Cinaroglu",
+        "given": "S. S."
+      },
+      {
+        "family": "Manalo",
+        "given": "E. C."
+      },
+      {
+        "family": "Ors",
+        "given": "A."
+      },
+      {
+        "family": "Gomes",
+        "given": "M. M."
+      },
+      {
+        "family": "Duan Sahbaz",
+        "given": "B."
+      },
+      {
+        "family": "Bonic",
+        "given": "K."
+      },
+      {
+        "family": "Origel Marmolejo",
+        "given": "C. A."
+      },
+      {
+        "family": "Quentel",
+        "given": "A."
+      },
+      {
+        "family": "Plaut",
+        "given": "J. S."
+      },
+      {
+        "family": "Kawashima",
+        "given": "T. E."
+      },
+      {
+        "family": "Ozdemir",
+        "given": "E. S."
+      },
+      {
+        "family": "Malhotra",
+        "given": "S. V."
+      },
+      {
+        "family": "Ahiska",
+        "given": "Y."
+      },
+      {
+        "family": "Sezerman",
+        "given": "U."
+      },
+      {
+        "family": "Bayram Akcapinar",
+        "given": "G."
+      },
+      {
+        "family": "Saldivar",
+        "given": "J. C."
+      },
+      {
+        "family": "Timucin",
+        "given": "E."
+      },
+      {
+        "family": "Fischer",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "EBioMedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "73",
+    "page": "103646",
+    "DOI": "10.1016/j.ebiom.2021.103646",
+    "PMID": "34689087",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34689087/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "foxo4-dri_R11",
+    "type": "article-journal",
+    "title": "FOXO4-DRI alleviates age-related [gonadal steroid] secretion insufficiency by targeting senescent Leydig cells in aged mice.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Xie",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "H."
+      },
+      {
+        "family": "Lv",
+        "given": "L."
+      },
+      {
+        "family": "Yao",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "M."
+      },
+      {
+        "family": "Xia",
+        "given": "K."
+      },
+      {
+        "family": "Feng",
+        "given": "X."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Liang",
+        "given": "X."
+      },
+      {
+        "family": "Sun",
+        "given": "X."
+      },
+      {
+        "family": "Deng",
+        "given": "C."
+      },
+      {
+        "family": "Liu",
+        "given": "G."
+      }
+    ],
+    "container-title": "Aging (Albany NY)",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1272-1284",
+    "DOI": "10.18632/aging.102682",
+    "PMID": "31959736",
+    "PMCID": "PMC7053614",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31959736/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "foxo4-dri_R12",
+    "type": "article-journal",
+    "title": "FOXO4-DRI improves spermatogenesis in aged mice through reducing senescence-associated secretory phenotype secretion from Leydig cells.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Cheng",
+        "given": "H."
+      },
+      {
+        "family": "Lv",
+        "given": "L."
+      },
+      {
+        "family": "Zhu",
+        "given": "X."
+      },
+      {
+        "family": "Ma",
+        "given": "M."
+      },
+      {
+        "family": "Xu",
+        "given": "Z."
+      },
+      {
+        "family": "He",
+        "given": "J."
+      },
+      {
+        "family": "Xie",
+        "given": "Y."
+      },
+      {
+        "family": "Yang",
+        "given": "X."
+      },
+      {
+        "family": "Liang",
+        "given": "X."
+      },
+      {
+        "family": "Deng",
+        "given": "C."
+      },
+      {
+        "family": "Liu",
+        "given": "G."
+      }
+    ],
+    "container-title": "Experimental Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "195",
+    "page": "112522",
+    "DOI": "10.1016/j.exger.2024.112522",
+    "PMID": "39025385",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39025385/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "foxo4-dri_R13",
+    "type": "article-journal",
+    "title": "Senolytic Peptide FOXO4-DRI Selectively Removes Senescent Cells From in vitro Expanded Human Chondrocytes.",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Y."
+      },
+      {
+        "family": "He",
+        "given": "Y."
+      },
+      {
+        "family": "Makarcyzk",
+        "given": "M. J."
+      },
+      {
+        "family": "Lin",
+        "given": "H."
+      }
+    ],
+    "container-title": "Frontiers in Bioengineering and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "677576",
+    "DOI": "10.3389/fbioe.2021.677576",
+    "PMID": "33996787",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33996787/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "foxo4-dri_R14",
+    "type": "article-journal",
+    "title": "Targeting senescence-like fibroblasts radiosensitizes non-small cell lung cancer and reduces radiation-induced pulmonary fibrosis.",
+    "author": [
+      {
+        "family": "Meng",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Wan",
+        "given": "C."
+      },
+      {
+        "family": "Sun",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "X."
+      },
+      {
+        "family": "Huang",
+        "given": "J."
+      },
+      {
+        "family": "Hu",
+        "given": "Y."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "B."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Jiang",
+        "given": "K."
+      },
+      {
+        "family": "Xu",
+        "given": "S."
+      },
+      {
+        "family": "Lovell",
+        "given": "J. F."
+      },
+      {
+        "family": "Hu",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "G."
+      },
+      {
+        "family": "Jin",
+        "given": "H."
+      },
+      {
+        "family": "Yang",
+        "given": "K."
+      }
+    ],
+    "container-title": "JCI Insight",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "e146334",
+    "DOI": "10.1172/jci.insight.146334",
+    "PMID": "34877934",
+    "PMCID": "PMC8675198",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34877934/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "foxo4-dri_R16",
+    "type": "article-journal",
+    "title": "FOXO4-D-Retro-Inverso targets extracellular matrix production in fibroblasts and ameliorates bleomycin-induced pulmonary fibrosis in mice.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Hou",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "R."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Cheng",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "396",
+    "page": "2393-2403",
+    "DOI": "10.1007/s00210-023-02452-2",
+    "PMID": "37074394",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37074394/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "foxo4-dri_R17",
+    "type": "article-journal",
+    "title": "Eliminating Senescent Cells Can Promote Pulmonary Hypertension Development and Progression.",
+    "author": [
+      {
+        "family": "Born",
+        "given": "E."
+      },
+      {
+        "family": "Lipskaia",
+        "given": "L."
+      },
+      {
+        "family": "Breau",
+        "given": "M."
+      },
+      {
+        "family": "Houssaini",
+        "given": "A."
+      },
+      {
+        "family": "Beaulieu",
+        "given": "D."
+      },
+      {
+        "family": "Marcos",
+        "given": "E."
+      },
+      {
+        "family": "Pierre",
+        "given": "R."
+      },
+      {
+        "family": "Do Cruzeiro",
+        "given": "M."
+      },
+      {
+        "family": "Lefevre",
+        "given": "M."
+      },
+      {
+        "family": "Derumeaux",
+        "given": "G."
+      },
+      {
+        "family": "Bulavin",
+        "given": "D. V."
+      },
+      {
+        "family": "Delcroix",
+        "given": "M."
+      },
+      {
+        "family": "Quarck",
+        "given": "R."
+      },
+      {
+        "family": "Reen",
+        "given": "V."
+      },
+      {
+        "family": "Gil",
+        "given": "J."
+      },
+      {
+        "family": "Bernard",
+        "given": "D."
+      },
+      {
+        "family": "Flaman",
+        "given": "J. M."
+      },
+      {
+        "family": "Adnot",
+        "given": "S."
+      },
+      {
+        "family": "Abid",
+        "given": "S."
+      }
+    ],
+    "container-title": "Circulation",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "147",
+    "page": "650-666",
+    "DOI": "10.1161/CIRCULATIONAHA.122.058794",
+    "PMID": "36515093",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36515093/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "foxo4-dri_R18",
+    "type": "article-journal",
+    "title": "Cellular Senescence Contributes to the Progression of Hyperoxic Bronchopulmonary Dysplasia.",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "X."
+      },
+      {
+        "family": "Jia",
+        "given": "S."
+      },
+      {
+        "family": "Teng",
+        "given": "M."
+      },
+      {
+        "family": "Day",
+        "given": "B. W."
+      },
+      {
+        "family": "Afolayan",
+        "given": "A. J."
+      },
+      {
+        "family": "Jarzembowski",
+        "given": "J. A."
+      },
+      {
+        "family": "Lin",
+        "given": "C. W."
+      },
+      {
+        "family": "Hessner",
+        "given": "M. J."
+      },
+      {
+        "family": "Pritchard KA",
+        "given": "J. r."
+      },
+      {
+        "family": "Naylor",
+        "given": "S."
+      },
+      {
+        "family": "Konduri",
+        "given": "G. G."
+      },
+      {
+        "family": "Teng",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "American Journal of Respiratory Cell and Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "94-109",
+    "DOI": "10.1165/rcmb.2023-0038OC",
+    "PMID": "37874230",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37874230/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "foxo4-dri_R19",
+    "type": "article-journal",
+    "title": "FOXO4-DRI induces keloid senescent fibroblast apoptosis by promoting nuclear exclusion of upregulated p53-serine 15 phosphorylation.",
+    "author": [
+      {
+        "family": "Kong",
+        "given": "Y. X."
+      },
+      {
+        "family": "Li",
+        "given": "Z. S."
+      },
+      {
+        "family": "Liu",
+        "given": "Y. B."
+      },
+      {
+        "family": "Pan",
+        "given": "B."
+      },
+      {
+        "family": "Fu",
+        "given": "X."
+      },
+      {
+        "family": "Xiao",
+        "given": "R."
+      },
+      {
+        "family": "Yan",
+        "given": "L."
+      }
+    ],
+    "container-title": "Communications Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "299",
+    "DOI": "10.1038/s42003-025-07738-0",
+    "PMID": "39994346",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39994346/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "foxo4-dri_R20",
+    "type": "dataset",
+    "title": "PubChem Compound Summary CID 168431240 and CID 167312269, FOXO4-DRI.",
+    "author": [
+      {
+        "literal": "PubChem (National Center for Biotechnology Information)"
+      }
+    ],
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/168431240",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "foxo4-dri_R21",
+    "type": "dataset",
+    "title": "BMRB entry 52457, p53 Transactivation Domain 2 bound to FOXO4-DRI; BMRB entry 52458, FOXO4-LRI.",
+    "author": [
+      {
+        "family": "Biological Magnetic Resonance Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://bmrb.io/data_library/summary/index.php?bmrbId=52457",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "foxo4-dri_R22",
+    "type": "article-journal",
+    "title": "FOXO4-DRI regulates endothelial cell senescence via the P53 signaling pathway.",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Z."
+      },
+      {
+        "family": "Li",
+        "given": "F."
+      },
+      {
+        "family": "Hu",
+        "given": "C."
+      },
+      {
+        "family": "Shan",
+        "given": "Q."
+      },
+      {
+        "family": "Tang",
+        "given": "Z."
+      },
+      {
+        "family": "Jiang",
+        "given": "M."
+      },
+      {
+        "family": "Yi",
+        "given": "X."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Jin",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Frontiers in Bioengineering and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1729166",
+    "DOI": "10.3389/fbioe.2025.1729166",
+    "PMID": "41625068",
+    "PMCID": "PMC12852416",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41625068/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "foxo4-dri_R23",
+    "type": "article-journal",
+    "title": "Acylglycerol Kinase Sensitizes Glioblastoma to Temozolomide via Limiting Mitochondrial Damage Related Cellular Senescence.",
+    "author": [
+      {
+        "family": "Ning",
+        "given": "N."
+      },
+      {
+        "family": "Wang",
+        "given": "C."
+      },
+      {
+        "family": "Gao",
+        "given": "T."
+      },
+      {
+        "family": "Ma",
+        "given": "J."
+      },
+      {
+        "family": "Ding",
+        "given": "M."
+      },
+      {
+        "family": "Zhang",
+        "given": "F."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Gong",
+        "given": "L."
+      }
+    ],
+    "container-title": "Molecular Carcinogenesis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "65",
+    "page": "1092-1104",
+    "DOI": "10.1002/mc.70134",
+    "PMID": "42391447",
+    "PMCID": "PMC13466165",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42391447/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "foxo4-dri_R24",
+    "type": "article-journal",
+    "title": "FOXO4 as a Redox-Sensitive Regulator of Antioxidant Defense and Cellular Senescence: Cysteine-Based Signaling, p53 Interaction, and Therapeutic Targeting.",
+    "author": [
+      {
+        "family": "Mateescu",
+        "given": "D. M."
+      },
+      {
+        "family": "Gavrilescu",
+        "given": "D. M."
+      },
+      {
+        "family": "Marinescu",
+        "given": "A. R."
+      },
+      {
+        "family": "Rosca",
+        "given": "O."
+      },
+      {
+        "family": "Lazureanu",
+        "given": "V. E."
+      },
+      {
+        "family": "Ilie",
+        "given": "A. C."
+      },
+      {
+        "family": "Muresan",
+        "given": "C. O."
+      },
+      {
+        "family": "Enache",
+        "given": "A."
+      }
+    ],
+    "container-title": "Antioxidants (Basel)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "842",
+    "DOI": "10.3390/antiox15070842",
+    "PMID": "42510573",
+    "PMCID": "PMC13404206",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42510573/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "foxo4-dri_R25",
+    "type": "article-journal",
+    "title": "Inspiration from the mirror: D-amino acid containing peptides in biomedical approaches.",
+    "author": [
+      {
+        "family": "Feng",
+        "given": "Z."
+      },
+      {
+        "family": "Xu",
+        "given": "B."
+      }
+    ],
+    "container-title": "Biomolecular Concepts",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "179-87",
+    "DOI": "10.1515/bmc-2015-0035",
+    "PMID": "27159920",
+    "PMCID": "PMC5316480",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27159920/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "foxo4-dri",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "foxo4-dri_R26",
+    "type": "dataset",
+    "title": "UniProtKB P98177 (FOXO4_HUMAN), Forkhead box protein O4.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "URL": "https://rest.uniprot.org/uniprotkb/P98177.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "foxo4-dri_R27",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for FOXO* (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:FOXO*",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "foxo4-dri_R28",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for FOXO4-DRI, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "foxo4-dri_R29",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for foxo (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=foxo",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "foxo4-dri_R30",
+    "type": "dataset",
+    "title": "Registry search for FOXO4-DRI (searched November 2026), no records returned",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.term=FOXO4-DRI",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "foxo4-dri_R31",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "foxo4-dri",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "foxo4-dri_R32",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "foxo4-dri",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "foxo4-dri_R33",
+    "type": "document",
+    "title": "FOXO4-DRI.",
+    "author": [
+      {
+        "literal": "Wikipedia contributors"
+      }
+    ],
+    "container-title": "Wikipedia",
+    "URL": "https://en.wikipedia.org/wiki/FOXO4-DRI",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "foxo4-dri",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "foxo4-dri_R34",
+    "type": "document",
+    "title": "Cleara Biotech, company site (read November 2026).",
+    "author": [
+      {
+        "literal": "Cleara Biotech B.V."
+      }
+    ],
+    "URL": "https://www.clearabiotech.com/",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "foxo4-dri",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "foxo4-dri_R35",
+    "type": "report",
+    "title": "Substance registry search for FOXO4 and for Proxofim (searched November 2026), no records returned.",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System (GSRS), National Center for Advancing Translational Sciences"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances/search?q=FOXO4",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "foxo4-dri_cs-129428086",
+    "type": "dataset",
+    "title": "ChemSpider record 129428086: FOXO4-DRI, C228H388N86O64",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.129428086.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "foxo4-dri",
+      "referenceId": "cs-129428086"
+    }
+  }
+]

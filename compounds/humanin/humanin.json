@@ -1,0 +1,2379 @@
+[
+  {
+    "id": "humanin_R02",
+    "type": "article-journal",
+    "title": "Detailed characterization of neuroprotection by a rescue factor humanin against various Alzheimer's disease-relevant insults",
+    "author": [
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Niikura",
+        "given": "T."
+      },
+      {
+        "family": "Ito",
+        "given": "Y."
+      },
+      {
+        "family": "Sudo",
+        "given": "H."
+      },
+      {
+        "family": "Hata",
+        "given": "M."
+      },
+      {
+        "family": "Arakawa",
+        "given": "E."
+      },
+      {
+        "family": "Abe",
+        "given": "Y."
+      },
+      {
+        "family": "Kita",
+        "given": "Y."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      }
+    ],
+    "container-title": "The Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "9235-9245",
+    "DOI": "10.1523/JNEUROSCI.21-23-09235.2001",
+    "PMID": "11717357",
+    "PMCID": "PMC6763898",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11717357/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "humanin_R03",
+    "type": "article-journal",
+    "title": "Evidence for in vivo production of Humanin peptide, a neuroprotective factor against Alzheimer's disease-related insults",
+    "author": [
+      {
+        "family": "Tajima",
+        "given": "H."
+      },
+      {
+        "family": "Niikura",
+        "given": "T."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Ito",
+        "given": "Y."
+      },
+      {
+        "family": "Kita",
+        "given": "Y."
+      },
+      {
+        "family": "Terashita",
+        "given": "K."
+      },
+      {
+        "family": "Yamazaki",
+        "given": "K."
+      },
+      {
+        "family": "Koto",
+        "given": "A."
+      },
+      {
+        "family": "Aiso",
+        "given": "S."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      }
+    ],
+    "container-title": "Neuroscience Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "324",
+    "page": "227-231",
+    "DOI": "10.1016/s0304-3940(02)00199-4",
+    "PMID": "12009529",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12009529/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "humanin_R04",
+    "type": "article-journal",
+    "title": "Humanin peptide suppresses apoptosis by interfering with Bax activation",
+    "author": [
+      {
+        "family": "Guo",
+        "given": "B."
+      },
+      {
+        "family": "Zhai",
+        "given": "D."
+      },
+      {
+        "family": "Cabezas",
+        "given": "E."
+      },
+      {
+        "family": "Welsh",
+        "given": "K."
+      },
+      {
+        "family": "Nouraini",
+        "given": "S."
+      },
+      {
+        "family": "Satterthwait",
+        "given": "A. C."
+      },
+      {
+        "family": "Reed",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "423",
+    "page": "456-461",
+    "DOI": "10.1038/nature01627",
+    "PMID": "12732850",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12732850/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "humanin_R05",
+    "type": "article-journal",
+    "title": "A tripartite motif protein TRIM11 binds and destabilizes Humanin, a neuroprotective peptide against Alzheimer's disease-relevant insults",
+    "author": [
+      {
+        "family": "Niikura",
+        "given": "T."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Tajima",
+        "given": "H."
+      },
+      {
+        "family": "Ishizaka",
+        "given": "M."
+      },
+      {
+        "family": "Yamagishi",
+        "given": "Y."
+      },
+      {
+        "family": "Kawasumi",
+        "given": "M."
+      },
+      {
+        "family": "Nawa",
+        "given": "M."
+      },
+      {
+        "family": "Terashita",
+        "given": "K."
+      },
+      {
+        "family": "Aiso",
+        "given": "S."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      }
+    ],
+    "container-title": "European Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1150-1158",
+    "DOI": "10.1046/j.1460-9568.2003.02553.x",
+    "PMID": "12670303",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12670303/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "humanin_R06",
+    "type": "article-journal",
+    "title": "Interaction between the Alzheimer's survival peptide humanin and insulin-like growth factor-binding protein 3 regulates cell survival and apoptosis",
+    "author": [
+      {
+        "family": "Ikonen",
+        "given": "M."
+      },
+      {
+        "family": "Liu",
+        "given": "B."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Ma",
+        "given": "L."
+      },
+      {
+        "family": "Lee",
+        "given": "K. W."
+      },
+      {
+        "family": "Niikura",
+        "given": "T."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "13042-13047",
+    "DOI": "10.1073/pnas.2135111100",
+    "PMID": "14561895",
+    "PMCID": "PMC240741",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14561895/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "humanin_R07",
+    "type": "article-journal",
+    "title": "Humanin, a newly identified neuroprotective factor, uses the G protein-coupled formylpeptide receptor-like-1 as a functional receptor",
+    "author": [
+      {
+        "family": "Ying",
+        "given": "G."
+      },
+      {
+        "family": "Iribarren",
+        "given": "P."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Gong",
+        "given": "W."
+      },
+      {
+        "family": "Zhang",
+        "given": "N."
+      },
+      {
+        "family": "Yu",
+        "given": "Z. X."
+      },
+      {
+        "family": "Le",
+        "given": "Y."
+      },
+      {
+        "family": "Cui",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "The Journal of Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "172",
+    "page": "7078-7085",
+    "DOI": "10.4049/jimmunol.172.11.7078",
+    "PMID": "15153530",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15153530/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "humanin_R08",
+    "type": "article-journal",
+    "title": "N-Formylated humanin activates both formyl peptide receptor-like 1 and 2",
+    "author": [
+      {
+        "family": "Harada",
+        "given": "M."
+      },
+      {
+        "family": "Habata",
+        "given": "Y."
+      },
+      {
+        "family": "Hosoya",
+        "given": "M."
+      },
+      {
+        "family": "Nishi",
+        "given": "K."
+      },
+      {
+        "family": "Fujii",
+        "given": "R."
+      },
+      {
+        "family": "Kobayashi",
+        "given": "M."
+      },
+      {
+        "family": "Hinuma",
+        "given": "S."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "324",
+    "page": "255-261",
+    "DOI": "10.1016/j.bbrc.2004.09.046",
+    "PMID": "15465011",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15465011/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "humanin_R09",
+    "type": "article-journal",
+    "title": "Humanin binds and nullifies Bid activity by blocking its activation of Bax and Bak",
+    "author": [
+      {
+        "family": "Zhai",
+        "given": "D."
+      },
+      {
+        "family": "Luciano",
+        "given": "F."
+      },
+      {
+        "family": "Zhu",
+        "given": "X."
+      },
+      {
+        "family": "Guo",
+        "given": "B."
+      },
+      {
+        "family": "Satterthwait",
+        "given": "A. C."
+      },
+      {
+        "family": "Reed",
+        "given": "J. C."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "15815-15824",
+    "DOI": "10.1074/jbc.M411902200",
+    "PMID": "15661737",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15661737/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "humanin_R10",
+    "type": "article-journal",
+    "title": "Solution structure of humanin, a peptide against Alzheimer's disease-related neurotoxicity",
+    "author": [
+      {
+        "family": "Benaki",
+        "given": "D."
+      },
+      {
+        "family": "Zikos",
+        "given": "C."
+      },
+      {
+        "family": "Evangelou",
+        "given": "A."
+      },
+      {
+        "family": "Livaniou",
+        "given": "E."
+      },
+      {
+        "family": "Vlassi",
+        "given": "M."
+      },
+      {
+        "family": "Mikros",
+        "given": "E."
+      },
+      {
+        "family": "Pelecanou",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "329",
+    "page": "152-160",
+    "DOI": "10.1016/j.bbrc.2005.01.100",
+    "PMID": "15721287",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15721287/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "humanin_R11",
+    "type": "article-journal",
+    "title": "Involvement of tyrosine kinases and STAT3 in Humanin-mediated neuroprotection",
+    "author": [
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Suzuki",
+        "given": "H."
+      },
+      {
+        "family": "Aiso",
+        "given": "S."
+      },
+      {
+        "family": "Niikura",
+        "given": "T."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "M."
+      }
+    ],
+    "container-title": "Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "3092-3104",
+    "DOI": "10.1016/j.lfs.2005.03.031",
+    "PMID": "16005025",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16005025/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "humanin_R12",
+    "type": "article-journal",
+    "title": "Solution structure of Ser14Gly-humanin, a potent rescue factor against neuronal cell death in Alzheimer's disease",
+    "author": [
+      {
+        "family": "Benaki",
+        "given": "D."
+      },
+      {
+        "family": "Zikos",
+        "given": "C."
+      },
+      {
+        "family": "Evangelou",
+        "given": "A."
+      },
+      {
+        "family": "Livaniou",
+        "given": "E."
+      },
+      {
+        "family": "Vlassi",
+        "given": "M."
+      },
+      {
+        "family": "Mikros",
+        "given": "E."
+      },
+      {
+        "family": "Pelecanou",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "349",
+    "page": "634-642",
+    "DOI": "10.1016/j.bbrc.2006.08.087",
+    "PMID": "16945331",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16945331/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "humanin_R13",
+    "type": "article-journal",
+    "title": "Humanin inhibits neuronal cell death by interacting with a cytokine receptor complex or complexes involving CNTF receptor alpha/WSX-1/gp130",
+    "author": [
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Kurita",
+        "given": "M."
+      },
+      {
+        "family": "Aiso",
+        "given": "S."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "M."
+      }
+    ],
+    "container-title": "Molecular Biology of the Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "2864-2873",
+    "DOI": "10.1091/mbc.e09-02-0168",
+    "PMID": "19386761",
+    "PMCID": "PMC2695794",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19386761/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "humanin_R14",
+    "type": "article-journal",
+    "title": "Identification of soluble WSX-1 not as a dominant-negative but as an alternative functional subunit of a receptor for an anti-Alzheimer's disease rescue factor Humanin",
+    "author": [
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Kurita",
+        "given": "M."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "389",
+    "page": "95-99",
+    "DOI": "10.1016/j.bbrc.2009.08.095",
+    "PMID": "19703422",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19703422/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "humanin_R15",
+    "type": "article-journal",
+    "title": "Evidence for potential functionality of nuclearly-encoded humanin isoforms",
+    "author": [
+      {
+        "family": "Bodzioch",
+        "given": "M."
+      },
+      {
+        "family": "Lapicka-Bodzioch",
+        "given": "K."
+      },
+      {
+        "family": "Zapala",
+        "given": "B."
+      },
+      {
+        "family": "Kamysz",
+        "given": "W."
+      },
+      {
+        "family": "Kiec-Wilk",
+        "given": "B."
+      },
+      {
+        "family": "Dembinska-Kiec",
+        "given": "A."
+      }
+    ],
+    "container-title": "Genomics",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "94",
+    "page": "247-256",
+    "DOI": "10.1016/j.ygeno.2009.05.006",
+    "PMID": "19477263",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19477263/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "humanin_R16",
+    "type": "article-journal",
+    "title": "Humanin: a novel central regulator of peripheral insulin action",
+    "author": [
+      {
+        "family": "Muzumdar",
+        "given": "R. H."
+      },
+      {
+        "family": "Huffman",
+        "given": "D. M."
+      },
+      {
+        "family": "Atzmon",
+        "given": "G."
+      },
+      {
+        "family": "Buettner",
+        "given": "C."
+      },
+      {
+        "family": "Cobb",
+        "given": "L. J."
+      },
+      {
+        "family": "Fishman",
+        "given": "S."
+      },
+      {
+        "family": "Budagov",
+        "given": "T."
+      },
+      {
+        "family": "Cui",
+        "given": "L."
+      },
+      {
+        "family": "Einstein",
+        "given": "F. H."
+      },
+      {
+        "family": "Poduval",
+        "given": "A."
+      },
+      {
+        "family": "Hwang",
+        "given": "D."
+      },
+      {
+        "family": "Barzilai",
+        "given": "N."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "e6334",
+    "DOI": "10.1371/journal.pone.0006334",
+    "PMID": "19623253",
+    "PMCID": "PMC2709436",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19623253/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "humanin_R17",
+    "type": "article-journal",
+    "title": "Formyl peptide receptor-like 2 is expressed and functional in plasmacytoid dendritic cells, tissue-specific macrophage subpopulations, and eosinophils",
+    "author": [
+      {
+        "family": "Devosse",
+        "given": "T."
+      },
+      {
+        "family": "Guillabert",
+        "given": "A."
+      },
+      {
+        "family": "D'Haene",
+        "given": "N."
+      },
+      {
+        "family": "Berton",
+        "given": "A."
+      },
+      {
+        "family": "De Nadai",
+        "given": "P."
+      },
+      {
+        "family": "Noel",
+        "given": "S."
+      },
+      {
+        "family": "Brait",
+        "given": "M."
+      },
+      {
+        "family": "Franssen",
+        "given": "J. D."
+      },
+      {
+        "family": "Sozzani",
+        "given": "S."
+      },
+      {
+        "family": "Salmon",
+        "given": "I."
+      },
+      {
+        "family": "Parmentier",
+        "given": "M."
+      }
+    ],
+    "container-title": "The Journal of Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "182",
+    "page": "4974-4984",
+    "DOI": "10.4049/jimmunol.0803128",
+    "PMID": "19342677",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19342677/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "humanin_R18",
+    "type": "article-journal",
+    "title": "VSTM2L is a novel secreted antagonist of the neuroprotective peptide Humanin",
+    "author": [
+      {
+        "family": "Rossini",
+        "given": "L."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Suzuki",
+        "given": "H."
+      },
+      {
+        "family": "Kurita",
+        "given": "M."
+      },
+      {
+        "family": "Gianfriddo",
+        "given": "M."
+      },
+      {
+        "family": "Scali",
+        "given": "C."
+      },
+      {
+        "family": "Roncarati",
+        "given": "R."
+      },
+      {
+        "family": "Franceschini",
+        "given": "D."
+      },
+      {
+        "family": "Pollio",
+        "given": "G."
+      },
+      {
+        "family": "Trabalzini",
+        "given": "L."
+      },
+      {
+        "family": "Terstappen",
+        "given": "G. C."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "M."
+      },
+      {
+        "family": "Caricasole",
+        "given": "A."
+      }
+    ],
+    "container-title": "The FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "1983-2000",
+    "DOI": "10.1096/fj.10-163535",
+    "PMID": "21393573",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21393573/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "humanin_R19",
+    "type": "article-journal",
+    "title": "Humanin: a harbinger of mitochondrial-derived peptides?",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Yen",
+        "given": "K."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Trends in Endocrinology and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "222-228",
+    "DOI": "10.1016/j.tem.2013.01.005",
+    "PMID": "23402768",
+    "PMCID": "PMC3641182",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23402768/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "humanin_R20",
+    "type": "article-journal",
+    "title": "Humanin Peptide Binds to Insulin-Like Growth Factor-Binding Protein 3 (IGFBP3) and Regulates Its Interaction with Importin-beta",
+    "author": [
+      {
+        "family": "Njomen",
+        "given": "E."
+      },
+      {
+        "family": "Evans",
+        "given": "H. G."
+      },
+      {
+        "family": "Gedara",
+        "given": "S. H."
+      },
+      {
+        "family": "Heyl",
+        "given": "D. L."
+      }
+    ],
+    "container-title": "Protein and Peptide Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "869-876",
+    "DOI": "10.2174/0929866522666150728114955",
+    "PMID": "26216267",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26216267/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "humanin_R21",
+    "type": "article-journal",
+    "title": "Naturally occurring mitochondrial-derived peptides are age-dependent regulators of apoptosis, insulin sensitivity, and inflammatory markers",
+    "author": [
+      {
+        "family": "Cobb",
+        "given": "L. J."
+      },
+      {
+        "family": "Lee",
+        "given": "C."
+      },
+      {
+        "family": "Xiao",
+        "given": "J."
+      },
+      {
+        "family": "Yen",
+        "given": "K."
+      },
+      {
+        "family": "Wong",
+        "given": "R. G."
+      },
+      {
+        "family": "Nakamura",
+        "given": "H. K."
+      },
+      {
+        "family": "Mehta",
+        "given": "H. H."
+      },
+      {
+        "family": "Gao",
+        "given": "Q."
+      },
+      {
+        "family": "Ashur",
+        "given": "C."
+      },
+      {
+        "family": "Huffman",
+        "given": "D. M."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Muzumdar",
+        "given": "R."
+      },
+      {
+        "family": "Barzilai",
+        "given": "N."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Aging (Albany NY)",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "796-809",
+    "DOI": "10.18632/aging.100943",
+    "PMID": "27070352",
+    "PMCID": "PMC4925829",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27070352/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "humanin_R22",
+    "type": "article-journal",
+    "title": "Solution NMR structure and inhibitory effect against amyloid-beta fibrillation of Humanin containing a d-isomerized serine residue",
+    "author": [
+      {
+        "family": "Alsanousi",
+        "given": "N."
+      },
+      {
+        "family": "Sugiki",
+        "given": "T."
+      },
+      {
+        "family": "Furuita",
+        "given": "K."
+      },
+      {
+        "family": "So",
+        "given": "M."
+      },
+      {
+        "family": "Lee",
+        "given": "Y. H."
+      },
+      {
+        "family": "Fujiwara",
+        "given": "T."
+      },
+      {
+        "family": "Kojima",
+        "given": "C."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "477",
+    "page": "647-653",
+    "DOI": "10.1016/j.bbrc.2016.06.114",
+    "PMID": "27349871",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27349871/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "humanin_R23",
+    "type": "article-journal",
+    "title": "Humanin Specifically Interacts with Amyloid-beta Oligomers and Counteracts Their in vivo Toxicity",
+    "author": [
+      {
+        "family": "Romeo",
+        "given": "M."
+      },
+      {
+        "family": "Stravalaci",
+        "given": "M."
+      },
+      {
+        "family": "Beeg",
+        "given": "M."
+      },
+      {
+        "family": "Rossi",
+        "given": "A."
+      },
+      {
+        "family": "Fiordaliso",
+        "given": "F."
+      },
+      {
+        "family": "Corbelli",
+        "given": "A."
+      },
+      {
+        "family": "Salmona",
+        "given": "M."
+      },
+      {
+        "family": "Gobbi",
+        "given": "M."
+      },
+      {
+        "family": "Cagnotto",
+        "given": "A."
+      },
+      {
+        "family": "Diomede",
+        "given": "L."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "57",
+    "page": "857-871",
+    "DOI": "10.3233/JAD-160951",
+    "PMID": "28282805",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28282805/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "humanin_R24",
+    "type": "article-journal",
+    "title": "Humanin induces conformational changes in the apoptosis regulator BAX and sequesters it into fibers, preventing mitochondrial outer-membrane permeabilization",
+    "author": [
+      {
+        "family": "Morris",
+        "given": "D. L."
+      },
+      {
+        "family": "Kastner",
+        "given": "D. W."
+      },
+      {
+        "family": "Johnson",
+        "given": "S."
+      },
+      {
+        "family": "Strub",
+        "given": "M. P."
+      },
+      {
+        "family": "He",
+        "given": "Y."
+      },
+      {
+        "family": "Bleck",
+        "given": "C. K. E."
+      },
+      {
+        "family": "Lee",
+        "given": "D. Y."
+      },
+      {
+        "family": "Tjandra",
+        "given": "N."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "294",
+    "page": "19055-19065",
+    "DOI": "10.1074/jbc.RA119.011297",
+    "PMID": "31690630",
+    "PMCID": "PMC6916494",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31690630/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "humanin_R25",
+    "type": "article-journal",
+    "title": "Humanin selectively prevents the activation of pro-apoptotic protein BID by sequestering it into fibers",
+    "author": [
+      {
+        "family": "Morris",
+        "given": "D. L."
+      },
+      {
+        "family": "Johnson",
+        "given": "S."
+      },
+      {
+        "family": "Bleck",
+        "given": "C. K. E."
+      },
+      {
+        "family": "Lee",
+        "given": "D. Y."
+      },
+      {
+        "family": "Tjandra",
+        "given": "N."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "18226-18238",
+    "DOI": "10.1074/jbc.RA120.013023",
+    "PMID": "33106313",
+    "PMCID": "PMC11843584",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33106313/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "humanin_R26",
+    "type": "article-journal",
+    "title": "Structural basis of FPR2 in recognition of Abeta42 and neuroprotection by humanin",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "Y."
+      },
+      {
+        "family": "Lin",
+        "given": "X."
+      },
+      {
+        "family": "Zong",
+        "given": "X."
+      },
+      {
+        "family": "Han",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "Su",
+        "given": "Y."
+      },
+      {
+        "family": "Ma",
+        "given": "L."
+      },
+      {
+        "family": "Chu",
+        "given": "X."
+      },
+      {
+        "family": "Yi",
+        "given": "C."
+      },
+      {
+        "family": "Zhao",
+        "given": "Q."
+      },
+      {
+        "family": "Wu",
+        "given": "B."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1775",
+    "DOI": "10.1038/s41467-022-29361-x",
+    "PMID": "35365641",
+    "PMCID": "PMC8976073",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35365641/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "humanin_R27",
+    "type": "article-journal",
+    "title": "The mitochondrial derived peptide humanin is a regulator of lifespan and healthspan",
+    "author": [
+      {
+        "family": "Yen",
+        "given": "K."
+      },
+      {
+        "family": "Mehta",
+        "given": "H. H."
+      },
+      {
+        "family": "Kim",
+        "given": "S. J."
+      },
+      {
+        "family": "Lue",
+        "given": "Y."
+      },
+      {
+        "family": "Hoang",
+        "given": "J."
+      },
+      {
+        "family": "Guerrero",
+        "given": "N."
+      },
+      {
+        "family": "Port",
+        "given": "J."
+      },
+      {
+        "family": "Bi",
+        "given": "Q."
+      },
+      {
+        "family": "Navarrete",
+        "given": "G."
+      },
+      {
+        "family": "Brandhorst",
+        "given": "S."
+      },
+      {
+        "family": "Lewis",
+        "given": "K. N."
+      },
+      {
+        "family": "Wan",
+        "given": "J."
+      },
+      {
+        "family": "Swerdloff",
+        "given": "R."
+      },
+      {
+        "family": "Mattison",
+        "given": "J. A."
+      },
+      {
+        "family": "Buffenstein",
+        "given": "R."
+      },
+      {
+        "family": "Breton",
+        "given": "C. V."
+      },
+      {
+        "family": "Wang",
+        "given": "C."
+      },
+      {
+        "family": "Longo",
+        "given": "V."
+      },
+      {
+        "family": "Atzmon",
+        "given": "G."
+      },
+      {
+        "family": "Wallace",
+        "given": "D."
+      },
+      {
+        "family": "Barzilai",
+        "given": "N."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      }
+    ],
+    "container-title": "Aging (Albany NY)",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "11185-11199",
+    "DOI": "10.18632/aging.103534",
+    "PMID": "32575074",
+    "PMCID": "PMC7343442",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32575074/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "humanin_R28",
+    "type": "article-journal",
+    "title": "Mitochondria-derived peptides in healthy ageing and therapy of age-related diseases",
+    "author": [
+      {
+        "family": "Dabravolski",
+        "given": "S. A."
+      }
+    ],
+    "container-title": "Advances in Protein Chemistry and Structural Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "136",
+    "page": "197-215",
+    "DOI": "10.1016/bs.apcsb.2023.02.015",
+    "PMID": "37437978",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37437978/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "humanin_R29",
+    "type": "dataset",
+    "title": "UniProtKB entry Q8IVG9 (HUNIN_HUMAN), Humanin, gene MT-RNR2",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB/Swiss-Prot",
+    "URL": "https://rest.uniprot.org/uniprotkb/search?query=accession:Q8IVG9",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "humanin_R30",
+    "type": "dataset",
+    "title": "PubChem Compound Summary CID 16131438, Humanin",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16131438",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "humanin_R31",
+    "type": "dataset",
+    "title": "NMR structure of humanin in 30% TFE solution",
+    "author": [
+      {
+        "family": "Benaki",
+        "given": "D."
+      },
+      {
+        "family": "Zikos",
+        "given": "C."
+      },
+      {
+        "family": "Evangelou",
+        "given": "A."
+      },
+      {
+        "family": "Livaniou",
+        "given": "E."
+      },
+      {
+        "family": "Vlassi",
+        "given": "M."
+      },
+      {
+        "family": "Mikros",
+        "given": "E."
+      },
+      {
+        "family": "Pelecanou",
+        "given": "M."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 1Y32",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1Y32/pdb",
+    "URL": "https://www.rcsb.org/structure/1Y32",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "humanin_R32",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the human formyl peptide receptor 2 in complex with fhumanin and Gi2",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "Y."
+      },
+      {
+        "family": "Lin",
+        "given": "X."
+      },
+      {
+        "family": "Zong",
+        "given": "X."
+      },
+      {
+        "family": "Han",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "Su",
+        "given": "Y."
+      },
+      {
+        "family": "Ma",
+        "given": "L."
+      },
+      {
+        "family": "Chu",
+        "given": "X."
+      },
+      {
+        "family": "Yi",
+        "given": "C."
+      },
+      {
+        "family": "Zhao",
+        "given": "Q."
+      },
+      {
+        "family": "Wu",
+        "given": "B."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 7WVX",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7WVX/pdb",
+    "URL": "https://www.rcsb.org/structure/7WVX",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "humanin_R33",
+    "type": "dataset",
+    "title": "NMR structure of S14G-humanin in 30% TFE solution",
+    "author": [
+      {
+        "family": "Benaki",
+        "given": "D."
+      },
+      {
+        "family": "Zikos",
+        "given": "C."
+      },
+      {
+        "family": "Evangelou",
+        "given": "A."
+      },
+      {
+        "family": "Livaniou",
+        "given": "E."
+      },
+      {
+        "family": "Vlassi",
+        "given": "M."
+      },
+      {
+        "family": "Mikros",
+        "given": "E."
+      },
+      {
+        "family": "Pelecanou",
+        "given": "M."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 2GD3",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb2GD3/pdb",
+    "URL": "https://www.rcsb.org/structure/2GD3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "humanin_R34",
+    "type": "dataset",
+    "title": "Solution NMR structure of Humanin containing a D-isomerized serine residue",
+    "author": [
+      {
+        "family": "Alsanousi",
+        "given": "N."
+      },
+      {
+        "family": "Sugiki",
+        "given": "T."
+      },
+      {
+        "family": "Furuita",
+        "given": "K."
+      },
+      {
+        "family": "So",
+        "given": "M."
+      },
+      {
+        "family": "Lee",
+        "given": "Y. H."
+      },
+      {
+        "family": "Fujiwara",
+        "given": "T."
+      },
+      {
+        "family": "Kojima",
+        "given": "C."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 5GIW",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5GIW/pdb",
+    "URL": "https://www.rcsb.org/structure/5GIW",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "humanin_R35",
+    "type": "dataset",
+    "title": "ChEBI ontology class CHEBI:80290, Humanin",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:80290",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "humanin_R36",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C16068, Humanin",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG COMPOUND",
+    "URL": "https://www.kegg.jp/entry/C16068",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "humanin_R37",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "humanin_R38",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "humanin_R39",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "humanin_R40",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "humanin_R41",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search: intervention \"humanin\"",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?intr=humanin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "humanin_R42",
+    "type": "article-journal",
+    "title": "Correction",
+    "author": [
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Niikura",
+        "given": "T."
+      },
+      {
+        "family": "Tajima",
+        "given": "H."
+      },
+      {
+        "family": "Yasukawa",
+        "given": "T."
+      },
+      {
+        "family": "Sudo",
+        "given": "H."
+      },
+      {
+        "family": "Ito",
+        "given": "Y."
+      },
+      {
+        "family": "Kita",
+        "given": "Y."
+      },
+      {
+        "family": "Kawasumi",
+        "given": "M."
+      },
+      {
+        "family": "Kouyama",
+        "given": "K."
+      },
+      {
+        "family": "Doyu",
+        "given": "M."
+      },
+      {
+        "family": "Sobue",
+        "given": "G."
+      },
+      {
+        "family": "Koide",
+        "given": "T."
+      },
+      {
+        "family": "Tsuji",
+        "given": "S."
+      },
+      {
+        "family": "Lang",
+        "given": "J."
+      },
+      {
+        "family": "Kurokawa",
+        "given": "K."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "98",
+    "page": "12854",
+    "PMCID": "PMC60143",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC60143/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "humanin_R43",
+    "type": "dataset",
+    "title": "Global Substance Registration System substance record, Humanin, UNII H975EUX36G",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/625c3f53-6384-46c7-9421-0a03aba06a64",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "humanin_R44",
+    "type": "dataset",
+    "title": "HGNC records: MT-RNR2 (HGNC:7471) and the MT-RNR2-like loci MTRNR2L1 to MTRNR2L13",
+    "author": [
+      {
+        "literal": "HUGO Gene Nomenclature Committee"
+      }
+    ],
+    "container-title": "HGNC, European Bioinformatics Institute",
+    "URL": "https://rest.genenames.org/fetch/hgnc_id/7471",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "humanin",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "humanin_R45",
+    "type": "article-journal",
+    "title": "A novel rat gene encoding a Humanin-like peptide endowed with broad neuroprotective activity",
+    "author": [
+      {
+        "family": "Caricasole",
+        "given": "A."
+      },
+      {
+        "family": "Bruno",
+        "given": "V."
+      },
+      {
+        "family": "Cappuccio",
+        "given": "I."
+      },
+      {
+        "family": "Melchiorri",
+        "given": "D."
+      },
+      {
+        "family": "Copani",
+        "given": "A."
+      },
+      {
+        "family": "Nicoletti",
+        "given": "F."
+      }
+    ],
+    "container-title": "The FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1331-1333",
+    "DOI": "10.1096/fj.02-0018fje",
+    "PMID": "12154011",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12154011/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "humanin_R46",
+    "type": "article-journal",
+    "title": "Rat Humanin is encoded and translated in mitochondria and is localized to the mitochondrial compartment where it regulates ROS production",
+    "author": [
+      {
+        "family": "Paharkova",
+        "given": "V."
+      },
+      {
+        "family": "Alvarez",
+        "given": "G."
+      },
+      {
+        "family": "Nakamura",
+        "given": "H."
+      },
+      {
+        "family": "Cohen",
+        "given": "P."
+      },
+      {
+        "family": "Lee",
+        "given": "K. W."
+      }
+    ],
+    "container-title": "Molecular and Cellular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "413",
+    "page": "96-100",
+    "DOI": "10.1016/j.mce.2015.06.015",
+    "PMID": "26116236",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26116236/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "humanin_R47",
+    "type": "article-journal",
+    "title": "Development of a femtomolar-acting humanin derivative named colivelin by attaching activity-dependent neurotrophic factor to its N terminus: characterization of colivelin-mediated neuroprotection against Alzheimer's disease-relevant insults in vitro and in vivo",
+    "author": [
+      {
+        "family": "Chiba",
+        "given": "T."
+      },
+      {
+        "family": "Yamada",
+        "given": "M."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "Y."
+      },
+      {
+        "family": "Sato",
+        "given": "M."
+      },
+      {
+        "family": "Sasabe",
+        "given": "J."
+      },
+      {
+        "family": "Kita",
+        "given": "Y."
+      },
+      {
+        "family": "Terashita",
+        "given": "K."
+      },
+      {
+        "family": "Aiso",
+        "given": "S."
+      },
+      {
+        "family": "Nishimoto",
+        "given": "I."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "M."
+      }
+    ],
+    "container-title": "The Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "10252-10261",
+    "DOI": "10.1523/JNEUROSCI.3348-05.2005",
+    "PMID": "16267233",
+    "PMCID": "PMC6725789",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16267233/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "humanin",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "humanin_R48",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "humanin",
+      "referenceId": "R48"
+    }
+  }
+]

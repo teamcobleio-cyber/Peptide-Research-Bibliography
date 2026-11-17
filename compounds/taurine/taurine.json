@@ -1,0 +1,2311 @@
+[
+  {
+    "id": "taurine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 1123, Taurine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1123",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "taurine_R02",
+    "type": "dataset",
+    "title": "ChEBI entries CHEBI:15891 (taurine) and CHEBI:507393 (taurine zwitterion)",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI, via the EBI Ontology Lookup Service",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15891",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "taurine_R03",
+    "type": "dataset",
+    "title": "Chemical component TAU: 2-aminoethanesulfonic acid",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/TAU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "taurine_R04",
+    "type": "dataset",
+    "title": "PDB 9L1B: Structure of taurine-bound human Taurine Transporter in the inward-occluded conformation",
+    "author": [
+      {
+        "family": "Qi",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "D."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Ji",
+        "given": "W."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "R."
+      },
+      {
+        "family": "Wu",
+        "given": "J. X."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/9L1B",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "taurine_R05",
+    "type": "article-journal",
+    "title": "Structural mechanism of substrate binding and inhibition of human taurine transporter.",
+    "author": [
+      {
+        "family": "Qi",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "D."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Ji",
+        "given": "W."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "R."
+      },
+      {
+        "family": "Wu",
+        "given": "J. X."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "4257",
+    "DOI": "10.1038/s41467-026-70772-x",
+    "PMID": "41857056",
+    "PMCID": "PMC13168702",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41857056/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "taurine_R06",
+    "type": "article-journal",
+    "title": "Molecular basis for substrate recognition and transport of mammalian taurine transporters.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "He",
+        "given": "J."
+      },
+      {
+        "family": "Cai",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "S. A."
+      },
+      {
+        "family": "She",
+        "given": "J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "e2425549122",
+    "DOI": "10.1073/pnas.2425549122",
+    "PMID": "40601627",
+    "PMCID": "PMC12260568",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40601627/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "taurine_R07",
+    "type": "article-journal",
+    "title": "Molecular basis of human taurine transporter uptake and inhibition.",
+    "author": [
+      {
+        "family": "Du",
+        "given": "B."
+      },
+      {
+        "family": "Cheng",
+        "given": "L."
+      },
+      {
+        "family": "Xie",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "L."
+      },
+      {
+        "family": "Yan",
+        "given": "K."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "7394",
+    "DOI": "10.1038/s41467-025-62857-w",
+    "PMID": "40789850",
+    "PMCID": "PMC12339982",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40789850/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "taurine_R08",
+    "type": "article-journal",
+    "title": "Structural characterization reveals substrate recognition by the taurine transporter TauT.",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "H."
+      },
+      {
+        "family": "Bai",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Zhao",
+        "given": "J."
+      },
+      {
+        "family": "Guo",
+        "given": "A."
+      },
+      {
+        "family": "Li",
+        "given": "R."
+      },
+      {
+        "family": "Chen",
+        "given": "Q."
+      },
+      {
+        "family": "Wei",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "N."
+      },
+      {
+        "family": "Huang",
+        "given": "Z."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Cell Discovery",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "28",
+    "DOI": "10.1038/s41421-025-00785-1",
+    "PMID": "40108165",
+    "PMCID": "PMC11923213",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40108165/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "taurine_R09",
+    "type": "article-journal",
+    "title": "Structural determination of the human taurine transporter TauT reveals the mechanism of substrate and inhibitor recognition.",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Y."
+      },
+      {
+        "family": "Ding",
+        "given": "D."
+      },
+      {
+        "family": "Chen",
+        "given": "H."
+      },
+      {
+        "family": "Jiang",
+        "given": "P."
+      },
+      {
+        "family": "Luo",
+        "given": "J."
+      },
+      {
+        "family": "Shan",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "G."
+      },
+      {
+        "family": "Luo",
+        "given": "J."
+      },
+      {
+        "family": "Yin",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "116591",
+    "DOI": "10.1016/j.celrep.2025.116591",
+    "PMID": "41269860",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41269860/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "taurine_R10",
+    "type": "article-journal",
+    "title": "Functional characterization and chromosomal localization of a cloned taurine transporter from human placenta.",
+    "author": [
+      {
+        "family": "Ramamoorthy",
+        "given": "S."
+      },
+      {
+        "family": "Leibach",
+        "given": "F. H."
+      },
+      {
+        "family": "Mahesh",
+        "given": "V. B."
+      },
+      {
+        "family": "Han",
+        "given": "H."
+      },
+      {
+        "family": "Yang-Feng",
+        "given": "T."
+      },
+      {
+        "family": "Blakely",
+        "given": "R. D."
+      },
+      {
+        "family": "Ganapathy",
+        "given": "V."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "300",
+    "page": "893-900",
+    "DOI": "10.1042/bj3000893",
+    "PMID": "8010975",
+    "PMCID": "PMC1138249",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8010975/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "taurine_R12",
+    "type": "article-journal",
+    "title": "Cloning and expression of a cDNA encoding the transporter of taurine and beta-alanine in mouse brain.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Q. R."
+      },
+      {
+        "family": "López-Corcuera",
+        "given": "B."
+      },
+      {
+        "family": "Nelson",
+        "given": "H."
+      },
+      {
+        "family": "Mandiyan",
+        "given": "S."
+      },
+      {
+        "family": "Nelson",
+        "given": "N."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "12145-12149",
+    "DOI": "10.1073/pnas.89.24.12145",
+    "PMID": "1465453",
+    "PMCID": "PMC50715",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1465453/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "taurine_R13",
+    "type": "article-journal",
+    "title": "Disruption of the taurine transporter gene (taut) leads to retinal degeneration in mice.",
+    "author": [
+      {
+        "family": "Heller-Stilb",
+        "given": "B."
+      },
+      {
+        "family": "van Roeyen",
+        "given": "C."
+      },
+      {
+        "family": "Rascher",
+        "given": "K."
+      },
+      {
+        "family": "Hartwig",
+        "given": "H. G."
+      },
+      {
+        "family": "Huth",
+        "given": "A."
+      },
+      {
+        "family": "Seeliger",
+        "given": "M. W."
+      },
+      {
+        "family": "Warskulat",
+        "given": "U."
+      },
+      {
+        "family": "Häussinger",
+        "given": "D."
+      }
+    ],
+    "container-title": "FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "231-233",
+    "DOI": "10.1096/fj.01-0691fje",
+    "PMID": "11772953",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11772953/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "taurine_R14",
+    "type": "article-journal",
+    "title": "Taurine depletion caused by knocking out the taurine transporter gene leads to cardiomyopathy with cardiac atrophy.",
+    "author": [
+      {
+        "family": "Ito",
+        "given": "T."
+      },
+      {
+        "family": "Kimura",
+        "given": "Y."
+      },
+      {
+        "family": "Uozumi",
+        "given": "Y."
+      },
+      {
+        "family": "Takai",
+        "given": "M."
+      },
+      {
+        "family": "Muraoka",
+        "given": "S."
+      },
+      {
+        "family": "Matsuda",
+        "given": "T."
+      },
+      {
+        "family": "Ueki",
+        "given": "K."
+      },
+      {
+        "family": "Yoshiyama",
+        "given": "M."
+      },
+      {
+        "family": "Ikawa",
+        "given": "M."
+      },
+      {
+        "family": "Okabe",
+        "given": "M."
+      },
+      {
+        "family": "Schaffer",
+        "given": "S. W."
+      },
+      {
+        "family": "Fujio",
+        "given": "Y."
+      },
+      {
+        "family": "Azuma",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Molecular and Cellular Cardiology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "927-937",
+    "DOI": "10.1016/j.yjmcc.2008.03.001",
+    "PMID": "18407290",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18407290/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "taurine_R15",
+    "type": "article-journal",
+    "title": "Biallelic mutation of human SLC6A6 encoding the taurine transporter TAUT is linked to early retinal degeneration.",
+    "author": [
+      {
+        "family": "Preising",
+        "given": "M. N."
+      },
+      {
+        "family": "Görg",
+        "given": "B."
+      },
+      {
+        "family": "Friedburg",
+        "given": "C."
+      },
+      {
+        "family": "Qvartskhava",
+        "given": "N."
+      },
+      {
+        "family": "Budde",
+        "given": "B. S."
+      },
+      {
+        "family": "Bonus",
+        "given": "M."
+      },
+      {
+        "family": "Toliat",
+        "given": "M. R."
+      },
+      {
+        "family": "Pfleger",
+        "given": "C."
+      },
+      {
+        "family": "Altmüller",
+        "given": "J."
+      },
+      {
+        "family": "Herebian",
+        "given": "D."
+      },
+      {
+        "family": "Beyer",
+        "given": "M."
+      },
+      {
+        "family": "Zöllner",
+        "given": "H. J."
+      },
+      {
+        "family": "Wittsack",
+        "given": "H. J."
+      },
+      {
+        "family": "Schaper",
+        "given": "J."
+      },
+      {
+        "family": "Klee",
+        "given": "D."
+      },
+      {
+        "family": "Zechner",
+        "given": "U."
+      },
+      {
+        "family": "Nürnberg",
+        "given": "P."
+      },
+      {
+        "family": "Schipper",
+        "given": "J."
+      },
+      {
+        "family": "Schnitzler",
+        "given": "A."
+      },
+      {
+        "family": "Gohlke",
+        "given": "H."
+      },
+      {
+        "family": "Lorenz",
+        "given": "B."
+      },
+      {
+        "family": "Häussinger",
+        "given": "D."
+      },
+      {
+        "family": "Bolz",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "11507-11527",
+    "DOI": "10.1096/fj.201900914RR",
+    "PMID": "31345061",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31345061/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "taurine_R16",
+    "type": "article-journal",
+    "title": "Taurine as a constituent of mitochondrial tRNAs: new insights into the functions of taurine and human mitochondrial diseases.",
+    "author": [
+      {
+        "family": "Suzuki",
+        "given": "T."
+      },
+      {
+        "family": "Suzuki",
+        "given": "T."
+      },
+      {
+        "family": "Wada",
+        "given": "T."
+      },
+      {
+        "family": "Saigo",
+        "given": "K."
+      },
+      {
+        "family": "Watanabe",
+        "given": "K."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "6581-6589",
+    "DOI": "10.1093/emboj/cdf656",
+    "PMID": "12456664",
+    "PMCID": "PMC136959",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12456664/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "taurine_R17",
+    "type": "article-journal",
+    "title": "Codon-specific translational defect caused by a wobble modification deficiency in mutant tRNA from a human mitochondrial disease.",
+    "author": [
+      {
+        "family": "Kirino",
+        "given": "Y."
+      },
+      {
+        "family": "Yasukawa",
+        "given": "T."
+      },
+      {
+        "family": "Ohta",
+        "given": "S."
+      },
+      {
+        "family": "Akira",
+        "given": "S."
+      },
+      {
+        "family": "Ishihara",
+        "given": "K."
+      },
+      {
+        "family": "Watanabe",
+        "given": "K."
+      },
+      {
+        "family": "Suzuki",
+        "given": "T."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "15070-15075",
+    "DOI": "10.1073/pnas.0405173101",
+    "PMID": "15477592",
+    "PMCID": "PMC524061",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15477592/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "taurine_R18",
+    "type": "article-journal",
+    "title": "Defective Mitochondrial tRNA Taurine Modification Activates Global Proteostress and Leads to Mitochondrial Disease.",
+    "author": [
+      {
+        "family": "Fakruddin",
+        "given": "M."
+      },
+      {
+        "family": "Wei",
+        "given": "F. Y."
+      },
+      {
+        "family": "Suzuki",
+        "given": "T."
+      },
+      {
+        "family": "Asano",
+        "given": "K."
+      },
+      {
+        "family": "Kaieda",
+        "given": "T."
+      },
+      {
+        "family": "Omori",
+        "given": "A."
+      },
+      {
+        "family": "Izumi",
+        "given": "R."
+      },
+      {
+        "family": "Fujimura",
+        "given": "A."
+      },
+      {
+        "family": "Kaitsuka",
+        "given": "T."
+      },
+      {
+        "family": "Miyata",
+        "given": "K."
+      },
+      {
+        "family": "Araki",
+        "given": "K."
+      },
+      {
+        "family": "Oike",
+        "given": "Y."
+      },
+      {
+        "family": "Scorrano",
+        "given": "L."
+      },
+      {
+        "family": "Suzuki",
+        "given": "T."
+      },
+      {
+        "family": "Tomizawa",
+        "given": "K."
+      }
+    ],
+    "container-title": "Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "482-496",
+    "DOI": "10.1016/j.celrep.2017.12.051",
+    "PMID": "29320742",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29320742/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "taurine_R19",
+    "type": "article-journal",
+    "title": "Flavin-Containing Monooxygenase 1 Catalyzes the Production of Taurine from Hypotaurine.",
+    "author": [
+      {
+        "family": "Veeravalli",
+        "given": "S."
+      },
+      {
+        "family": "Phillips",
+        "given": "I. R."
+      },
+      {
+        "family": "Freire",
+        "given": "R. T."
+      },
+      {
+        "family": "Varshavi",
+        "given": "D."
+      },
+      {
+        "family": "Everett",
+        "given": "J. R."
+      },
+      {
+        "family": "Shephard",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Drug Metabolism and Disposition",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "378-385",
+    "DOI": "10.1124/dmd.119.089995",
+    "PMID": "32156684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32156684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "taurine_R20",
+    "type": "article-journal",
+    "title": "Structure and mechanism of mouse cysteine dioxygenase.",
+    "author": [
+      {
+        "family": "McCoy",
+        "given": "J. G."
+      },
+      {
+        "family": "Bailey",
+        "given": "L. J."
+      },
+      {
+        "family": "Bitto",
+        "given": "E."
+      },
+      {
+        "family": "Bingman",
+        "given": "C. A."
+      },
+      {
+        "family": "Aceti",
+        "given": "D. J."
+      },
+      {
+        "family": "Fox",
+        "given": "B. G."
+      },
+      {
+        "family": "Phillips GN",
+        "given": "J. r."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "3084-3089",
+    "DOI": "10.1073/pnas.0509262103",
+    "PMID": "16492780",
+    "PMCID": "PMC1413891",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16492780/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "taurine_R21",
+    "type": "article-journal",
+    "title": "Molecular cloning and sequence analysis of the cDNA encoding rat liver cysteine sulfinate decarboxylase (CSD).",
+    "author": [
+      {
+        "family": "Reymond",
+        "given": "I."
+      },
+      {
+        "family": "Sergeant",
+        "given": "A."
+      },
+      {
+        "family": "Tappaz",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "1307",
+    "page": "152-156",
+    "DOI": "10.1016/0167-4781(96)00068-1",
+    "PMID": "8679699",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8679699/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "taurine_R22",
+    "type": "article-journal",
+    "title": "Glycine and taurine conjugation of bile acids by a single enzyme. Molecular cloning and expression of human liver bile acid CoA:amino acid N-acyltransferase.",
+    "author": [
+      {
+        "family": "Falany",
+        "given": "C. N."
+      },
+      {
+        "family": "Johnson",
+        "given": "M. R."
+      },
+      {
+        "family": "Barnes",
+        "given": "S."
+      },
+      {
+        "family": "Diasio",
+        "given": "R. B."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "269",
+    "page": "19375-19379",
+    "PMID": "8034703",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8034703/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "taurine_R23",
+    "type": "article-journal",
+    "title": "Characterization of alpha-ketoglutarate-dependent taurine dioxygenase from Escherichia coli.",
+    "author": [
+      {
+        "family": "Eichhorn",
+        "given": "E."
+      },
+      {
+        "family": "van der Ploeg",
+        "given": "J. R."
+      },
+      {
+        "family": "Kertesz",
+        "given": "M. A."
+      },
+      {
+        "family": "Leisinger",
+        "given": "T."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "272",
+    "page": "23031-23036",
+    "DOI": "10.1074/jbc.272.37.23031",
+    "PMID": "9287300",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9287300/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "taurine_R24",
+    "type": "article-journal",
+    "title": "X-ray crystal structure of Escherichia coli taurine/alpha-ketoglutarate dioxygenase complexed to ferrous iron and substrates.",
+    "author": [
+      {
+        "family": "Elkins",
+        "given": "J. M."
+      },
+      {
+        "family": "Ryle",
+        "given": "M. J."
+      },
+      {
+        "family": "Clifton",
+        "given": "I. J."
+      },
+      {
+        "family": "Dunning Hotopp",
+        "given": "J. C."
+      },
+      {
+        "family": "Lloyd",
+        "given": "J. S."
+      },
+      {
+        "family": "Burzlaff",
+        "given": "N. I."
+      },
+      {
+        "family": "Baldwin",
+        "given": "J. E."
+      },
+      {
+        "family": "Hausinger",
+        "given": "R. P."
+      },
+      {
+        "family": "Roach",
+        "given": "P. L."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "5185-5192",
+    "DOI": "10.1021/bi016014e",
+    "PMID": "11955067",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11955067/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "taurine_R25",
+    "type": "article-journal",
+    "title": "Desolvation of the substrate-binding protein TauA dictates ligand specificity for the alkanesulfonate ABC importer TauABC.",
+    "author": [
+      {
+        "family": "Qu",
+        "given": "F."
+      },
+      {
+        "family": "ElOmari",
+        "given": "K."
+      },
+      {
+        "family": "Wagner",
+        "given": "A."
+      },
+      {
+        "family": "De Simone",
+        "given": "A."
+      },
+      {
+        "family": "Beis",
+        "given": "K."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "476",
+    "page": "3649-3660",
+    "DOI": "10.1042/BCJ20190779",
+    "PMID": "31802112",
+    "PMCID": "PMC6906117",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31802112/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "taurine_R26",
+    "type": "article-journal",
+    "title": "Mechanism of gating and partial agonist action in the glycine receptor.",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "J."
+      },
+      {
+        "family": "Zhu",
+        "given": "H."
+      },
+      {
+        "family": "Lape",
+        "given": "R."
+      },
+      {
+        "family": "Greiner",
+        "given": "T."
+      },
+      {
+        "family": "Du",
+        "given": "J."
+      },
+      {
+        "family": "Lü",
+        "given": "W."
+      },
+      {
+        "family": "Sivilotti",
+        "given": "L."
+      },
+      {
+        "family": "Gouaux",
+        "given": "E."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "184",
+    "page": "957-968.e21",
+    "DOI": "10.1016/j.cell.2021.01.026",
+    "PMID": "33567265",
+    "PMCID": "PMC8115384",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33567265/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "taurine_R27",
+    "type": "article-journal",
+    "title": "Chlorination of taurine by human neutrophils. Evidence for hypochlorous acid generation.",
+    "author": [
+      {
+        "family": "Weiss",
+        "given": "S. J."
+      },
+      {
+        "family": "Klein",
+        "given": "R."
+      },
+      {
+        "family": "Slivka",
+        "given": "A."
+      },
+      {
+        "family": "Wei",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Clinical Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "598-607",
+    "DOI": "10.1172/jci110652",
+    "PMID": "6286728",
+    "PMCID": "PMC370261",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6286728/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "taurine_R28",
+    "type": "article-journal",
+    "title": "PTER is a N-acetyltaurine hydrolase that regulates feeding and obesity.",
+    "author": [
+      {
+        "family": "Wei",
+        "given": "W."
+      },
+      {
+        "family": "Lyu",
+        "given": "X."
+      },
+      {
+        "family": "Markhard",
+        "given": "A. L."
+      },
+      {
+        "family": "Fu",
+        "given": "S."
+      },
+      {
+        "family": "Mardjuki",
+        "given": "R. E."
+      },
+      {
+        "family": "Cavanagh",
+        "given": "P. E."
+      },
+      {
+        "family": "Zeng",
+        "given": "X."
+      },
+      {
+        "family": "Rajniak",
+        "given": "J."
+      },
+      {
+        "family": "Lu",
+        "given": "N."
+      },
+      {
+        "family": "Xiao",
+        "given": "S."
+      },
+      {
+        "family": "Zhao",
+        "given": "M."
+      },
+      {
+        "family": "Moya-Garzon",
+        "given": "M. D."
+      },
+      {
+        "family": "Truong",
+        "given": "S. D."
+      },
+      {
+        "family": "Chou",
+        "given": "J. C."
+      },
+      {
+        "family": "Wat",
+        "given": "L. W."
+      },
+      {
+        "family": "Chidambaranathan-Reghupaty",
+        "given": "S."
+      },
+      {
+        "family": "Coassolo",
+        "given": "L."
+      },
+      {
+        "family": "Xu",
+        "given": "D."
+      },
+      {
+        "family": "Shen",
+        "given": "F."
+      },
+      {
+        "family": "Huang",
+        "given": "W."
+      },
+      {
+        "family": "Ramirez",
+        "given": "C. B."
+      },
+      {
+        "family": "Jang",
+        "given": "C."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Svensson",
+        "given": "K. J."
+      },
+      {
+        "family": "Fischbach",
+        "given": "M. A."
+      },
+      {
+        "family": "Long",
+        "given": "J. Z."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "633",
+    "page": "182-188",
+    "DOI": "10.1038/s41586-024-07801-6",
+    "PMID": "39112712",
+    "PMCID": "PMC11374699",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39112712/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "taurine_R29",
+    "type": "article-journal",
+    "title": "Retinal degeneration associated with taurine deficiency in the cat.",
+    "author": [
+      {
+        "family": "Hayes",
+        "given": "K. C."
+      },
+      {
+        "family": "Carey",
+        "given": "R. E."
+      },
+      {
+        "family": "Schmidt",
+        "given": "S. Y."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "volume": "188",
+    "page": "949-951",
+    "DOI": "10.1126/science.1138364",
+    "PMID": "1138364",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1138364/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "taurine_R30",
+    "type": "article-journal",
+    "title": "Myocardial failure in cats associated with low plasma taurine: a reversible cardiomyopathy.",
+    "author": [
+      {
+        "family": "Pion",
+        "given": "P. D."
+      },
+      {
+        "family": "Kittleson",
+        "given": "M. D."
+      },
+      {
+        "family": "Rogers",
+        "given": "Q. R."
+      },
+      {
+        "family": "Morris",
+        "given": "J. G."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "237",
+    "page": "764-768",
+    "DOI": "10.1126/science.3616607",
+    "PMID": "3616607",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3616607/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "taurine_R31",
+    "type": "article-journal",
+    "title": "Taurine deficiency as a driver of aging.",
+    "author": [
+      {
+        "family": "Singh",
+        "given": "P."
+      },
+      {
+        "family": "Gollapalli",
+        "given": "K."
+      },
+      {
+        "family": "Mangiola",
+        "given": "S."
+      },
+      {
+        "family": "Schranner",
+        "given": "D."
+      },
+      {
+        "family": "Yusuf",
+        "given": "M. A."
+      },
+      {
+        "family": "Chamoli",
+        "given": "M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "380",
+    "page": "eabn9257",
+    "DOI": "10.1126/science.abn9257",
+    "PMID": "37289866",
+    "PMCID": "PMC10630957",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37289866/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "taurine_R32",
+    "type": "article-journal",
+    "title": "Is taurine an aging biomarker?",
+    "author": [
+      {
+        "family": "Fernandez",
+        "given": "M. E."
+      },
+      {
+        "family": "Bernier",
+        "given": "M."
+      },
+      {
+        "family": "Price",
+        "given": "N. L."
+      },
+      {
+        "family": "Camandola",
+        "given": "S."
+      },
+      {
+        "family": "Aon",
+        "given": "M. A."
+      },
+      {
+        "family": "Vaughan",
+        "given": "K."
+      },
+      {
+        "family": "Mattison",
+        "given": "J. A."
+      },
+      {
+        "family": "Preston",
+        "given": "J. D."
+      },
+      {
+        "family": "Jones",
+        "given": "D. P."
+      },
+      {
+        "family": "Tanaka",
+        "given": "T."
+      },
+      {
+        "family": "Tian",
+        "given": "Q."
+      },
+      {
+        "family": "González-Freire",
+        "given": "M."
+      },
+      {
+        "family": "Ferrucci",
+        "given": "L."
+      },
+      {
+        "family": "de Cabo",
+        "given": "R."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "388",
+    "page": "eadl2116",
+    "DOI": "10.1126/science.adl2116",
+    "PMID": "40472098",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40472098/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "taurine_R33",
+    "type": "dataset",
+    "title": "PubChem Compound records for hypotaurine (CID 107812), homotaurine (CID 1646), isethionic acid (CID 7866), 2-aminoethylphosphonic acid (CID 339) and N-acetyltaurine (CID 159864)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/107812",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "taurine_R34",
+    "type": "dataset",
+    "title": "Global Substance Registration System record 1EQV5MLY3D, taurine",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances(1EQV5MLY3D)",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "taurine_R35",
+    "type": "dataset",
+    "title": "Drugs@FDA: NDA 019018, amino acids (paediatric amino acid formulation listing taurine)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019018",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "taurine_R36",
+    "type": "report",
+    "title": "Prescribing information for the NDA 019018 amino acid formulation (DailyMed set id cb6d23ff-3ec5-445a-acbe-f88fd57949bf)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb6d23ff-3ec5-445a-acbe-f88fd57949bf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "taurine_R37",
+    "type": "report",
+    "title": "Agency Response Letter, GRAS Notice No. GRN 000586 (taurine)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA GRAS Notice Inventory",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/food/gras-notice-inventory/agency-response-letter-gras-notice-no-grn-000586",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "taurine_R38",
+    "type": "report",
+    "title": "European public assessment report: amino acid medicine for maple syrup urine disease (EMA product page)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "EMA medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/maapliv",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "taurine_R39",
+    "type": "dataset",
+    "title": "Drug Product Database: DIN 02440695, multi-ingredient clinical nutrition product listing taurine",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=92506",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "taurine_R40",
+    "type": "dataset",
+    "title": "Natural Health Products Ingredients Database: Taurine",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Natural Health Products Ingredients Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/singredReq?id=694",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "taurine_R41",
+    "type": "dataset",
+    "title": "Medicines data report (all EPAR medicines for human and veterinary use), searched for thiamine, cobalamin, cobamamide and taurine",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "EMA medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "taurine_R42",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 1123, Taurine: Experimental Properties section, with the handbook and agency records it cites (Merck Index 2013 p. 1679; CRC Handbook of Chemistry and Physics 94th edition p. 3-18; NTP Chemical Repository Database 1992; Yalkowsky, Handbook of Aqueous Solubility Data 2nd edition p. 41; EFSA Journal 10(6):2736, 2012; Dawson, Data for Biochemical Research 3rd edition, 1986). Read 3 November 2026.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1123#section=Experimental-Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "taurine",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "taurine_R43",
+    "type": "article-journal",
+    "title": "Hypochlorous Acid Chemistry in Mammalian Cells-Influence on Infection and Role in Various Pathologies.",
+    "author": [
+      {
+        "family": "Andres",
+        "given": "C. M. C."
+      },
+      {
+        "family": "Perez de la Lastra",
+        "given": "J. M."
+      },
+      {
+        "family": "Juan",
+        "given": "C. A."
+      },
+      {
+        "family": "Plou",
+        "given": "F. J."
+      },
+      {
+        "family": "Perez-Lebena",
+        "given": "E."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "10735",
+    "DOI": "10.3390/ijms231810735",
+    "PMID": "36142645",
+    "PMCID": "PMC9504810",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36142645/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "taurine_R44",
+    "type": "article-journal",
+    "title": "Review: taurine: a \"very essential\" amino acid.",
+    "author": [
+      {
+        "family": "Ripps",
+        "given": "H."
+      },
+      {
+        "family": "Shen",
+        "given": "W."
+      }
+    ],
+    "container-title": "Molecular Vision",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "2673-86",
+    "PMID": "23170060",
+    "PMCID": "PMC3501277",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23170060/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "taurine_R45",
+    "type": "article-journal",
+    "title": "Taurine: an essential nutrient for the cat.",
+    "author": [
+      {
+        "family": "Knopf",
+        "given": "K."
+      },
+      {
+        "family": "Sturman",
+        "given": "J. A."
+      },
+      {
+        "family": "Armstrong",
+        "given": "M."
+      },
+      {
+        "family": "Hayes",
+        "given": "K. C."
+      }
+    ],
+    "container-title": "The Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "773-8",
+    "DOI": "10.1093/jn/108.5.773",
+    "PMID": "641594",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/641594/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "taurine_R46",
+    "type": "article-journal",
+    "title": "Metabolism of cysteine and cysteinesulfinate in rat and cat hepatocytes.",
+    "author": [
+      {
+        "family": "de la Rosa",
+        "given": "J."
+      },
+      {
+        "family": "Drake",
+        "given": "M. R."
+      },
+      {
+        "family": "Stipanuk",
+        "given": "M. H."
+      }
+    ],
+    "container-title": "The Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "117",
+    "page": "549-58",
+    "DOI": "10.1093/jn/117.3.549",
+    "PMID": "3106599",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3106599/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "taurine",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "taurine_R47",
+    "type": "article-journal",
+    "title": "Diprotonation of taurine: 2-[dihydroxy(oxo)sulfanyliumyl]ethanaminium bis[hexafluoroarsenate(V)].",
+    "author": [
+      {
+        "family": "Bockmair",
+        "given": "V."
+      },
+      {
+        "family": "Klock",
+        "given": "A."
+      },
+      {
+        "family": "Hollenwager",
+        "given": "D."
+      },
+      {
+        "family": "Kornath",
+        "given": "A. J."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section C: Structural Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "80",
+    "page": "781-786",
+    "DOI": "10.1107/S2053229624010489",
+    "PMID": "39565051",
+    "PMCID": "PMC11619780",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39565051/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "taurine_R48",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "taurine_R49",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, and the table of nominations withdrawn by their nominators), content current as of 04/22/2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "taurine",
+      "referenceId": "R49"
+    }
+  }
+]

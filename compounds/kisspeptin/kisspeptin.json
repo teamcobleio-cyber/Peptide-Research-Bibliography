@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "kisspeptin_R02",
+    "type": "article-journal",
+    "title": "Metastasis suppressor gene KiSS-1 encodes peptide ligand of a G-protein-coupled receptor.",
+    "author": [
+      {
+        "family": "Ohtaki",
+        "given": "T."
+      },
+      {
+        "family": "Shintani",
+        "given": "Y."
+      },
+      {
+        "family": "Honda",
+        "given": "S."
+      },
+      {
+        "family": "Matsumoto",
+        "given": "H."
+      },
+      {
+        "family": "Hori",
+        "given": "A."
+      },
+      {
+        "family": "Kanehashi",
+        "given": "K."
+      },
+      {
+        "family": "Terao",
+        "given": "Y."
+      },
+      {
+        "family": "Kumano",
+        "given": "S."
+      },
+      {
+        "family": "Takatsu",
+        "given": "Y."
+      },
+      {
+        "family": "Masuda",
+        "given": "Y."
+      },
+      {
+        "family": "Ishibashi",
+        "given": "Y."
+      },
+      {
+        "family": "Watanabe",
+        "given": "T."
+      },
+      {
+        "family": "Asada",
+        "given": "M."
+      },
+      {
+        "family": "Yamada",
+        "given": "T."
+      },
+      {
+        "family": "Suenaga",
+        "given": "M."
+      },
+      {
+        "family": "Kitada",
+        "given": "C."
+      },
+      {
+        "family": "Usuki",
+        "given": "S."
+      },
+      {
+        "family": "Kurokawa",
+        "given": "T."
+      },
+      {
+        "family": "Onda",
+        "given": "H."
+      },
+      {
+        "family": "Nishimura",
+        "given": "O."
+      },
+      {
+        "family": "Fujino",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "411",
+    "page": "613-617",
+    "DOI": "10.1038/35079135",
+    "PMID": "11385580",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11385580/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "kisspeptin_R03",
+    "type": "article-journal",
+    "title": "The metastasis suppressor gene KiSS-1 encodes kisspeptins, the natural ligands of the orphan G protein-coupled receptor GPR54.",
+    "author": [
+      {
+        "family": "Kotani",
+        "given": "M."
+      },
+      {
+        "family": "Detheux",
+        "given": "M."
+      },
+      {
+        "family": "Vandenbogaerde",
+        "given": "A."
+      },
+      {
+        "family": "Communi",
+        "given": "D."
+      },
+      {
+        "family": "Vanderwinden",
+        "given": "J. M."
+      },
+      {
+        "family": "Le Poul",
+        "given": "E."
+      },
+      {
+        "family": "Brezillon",
+        "given": "S."
+      },
+      {
+        "family": "Tyldesley",
+        "given": "R."
+      },
+      {
+        "family": "Suarez-Huerta",
+        "given": "N."
+      },
+      {
+        "family": "Vandeput",
+        "given": "F."
+      },
+      {
+        "family": "Blanpain",
+        "given": "C."
+      },
+      {
+        "family": "Schiffmann",
+        "given": "S. N."
+      },
+      {
+        "family": "Vassart",
+        "given": "G."
+      },
+      {
+        "family": "Parmentier",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "276",
+    "page": "34631-34636",
+    "DOI": "10.1074/jbc.M104847200",
+    "PMID": "11457843",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11457843/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "kisspeptin_R04",
+    "type": "article-journal",
+    "title": "AXOR12, a novel human G protein-coupled receptor, activated by the peptide KiSS-1.",
+    "author": [
+      {
+        "family": "Muir",
+        "given": "A. I."
+      },
+      {
+        "family": "Chamberlain",
+        "given": "L."
+      },
+      {
+        "family": "Elshourbagy",
+        "given": "N. A."
+      },
+      {
+        "family": "Michalovich",
+        "given": "D."
+      },
+      {
+        "family": "Moore",
+        "given": "D. J."
+      },
+      {
+        "family": "Calamari",
+        "given": "A."
+      },
+      {
+        "family": "Szekeres",
+        "given": "P. G."
+      },
+      {
+        "family": "Sarau",
+        "given": "H. M."
+      },
+      {
+        "family": "Chambers",
+        "given": "J. K."
+      },
+      {
+        "family": "Murdock",
+        "given": "P."
+      },
+      {
+        "family": "Steplewski",
+        "given": "K."
+      },
+      {
+        "family": "Shabon",
+        "given": "U."
+      },
+      {
+        "family": "Miller",
+        "given": "J. E."
+      },
+      {
+        "family": "Middleton",
+        "given": "S. E."
+      },
+      {
+        "family": "Darker",
+        "given": "J. G."
+      },
+      {
+        "family": "Larminie",
+        "given": "C. G."
+      },
+      {
+        "family": "Wilson",
+        "given": "S."
+      },
+      {
+        "family": "Bergsma",
+        "given": "D. J."
+      },
+      {
+        "family": "Emson",
+        "given": "P."
+      },
+      {
+        "family": "Faull",
+        "given": "R."
+      },
+      {
+        "family": "Philpott",
+        "given": "K. L."
+      },
+      {
+        "family": "Harrison",
+        "given": "D. C."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "276",
+    "page": "28969-28975",
+    "DOI": "10.1074/jbc.M102743200",
+    "PMID": "11387329",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11387329/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "kisspeptin_R05",
+    "type": "article-journal",
+    "title": "FMRFamide-related neuropeptides are agonists of the orphan G-protein-coupled receptor GPR54.",
+    "author": [
+      {
+        "family": "Clements",
+        "given": "M. K."
+      },
+      {
+        "family": "McDonald",
+        "given": "T. P."
+      },
+      {
+        "family": "Wang",
+        "given": "R."
+      },
+      {
+        "family": "Xie",
+        "given": "G."
+      },
+      {
+        "family": "O'Dowd",
+        "given": "B. F."
+      },
+      {
+        "family": "George",
+        "given": "S. R."
+      },
+      {
+        "family": "Austin",
+        "given": "C. P."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "284",
+    "page": "1189-1193",
+    "DOI": "10.1006/bbrc.2001.5098",
+    "PMID": "11414709",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11414709/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "kisspeptin_R06",
+    "type": "article-journal",
+    "title": "Metastin suppresses the motility and growth of CHO cells transfected with its receptor.",
+    "author": [
+      {
+        "family": "Hori",
+        "given": "A."
+      },
+      {
+        "family": "Honda",
+        "given": "S."
+      },
+      {
+        "family": "Asada",
+        "given": "M."
+      },
+      {
+        "family": "Ohtaki",
+        "given": "T."
+      },
+      {
+        "family": "Oda",
+        "given": "K."
+      },
+      {
+        "family": "Watanabe",
+        "given": "T."
+      },
+      {
+        "family": "Shintani",
+        "given": "Y."
+      },
+      {
+        "family": "Yamada",
+        "given": "T."
+      },
+      {
+        "family": "Suenaga",
+        "given": "M."
+      },
+      {
+        "family": "Kitada",
+        "given": "C."
+      },
+      {
+        "family": "Onda",
+        "given": "H."
+      },
+      {
+        "family": "Kurokawa",
+        "given": "T."
+      },
+      {
+        "family": "Nishimura",
+        "given": "O."
+      },
+      {
+        "family": "Fujino",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "286",
+    "page": "958-963",
+    "DOI": "10.1006/bbrc.2001.5470",
+    "PMID": "11527393",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11527393/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "kisspeptin_R07",
+    "type": "article-journal",
+    "title": "Cleavage of metastasis suppressor gene product KiSS-1 protein/metastin by matrix metalloproteinases.",
+    "author": [
+      {
+        "family": "Takino",
+        "given": "T."
+      },
+      {
+        "family": "Koshikawa",
+        "given": "N."
+      },
+      {
+        "family": "Miyamori",
+        "given": "H."
+      },
+      {
+        "family": "Tanaka",
+        "given": "M."
+      },
+      {
+        "family": "Sasaki",
+        "given": "T."
+      },
+      {
+        "family": "Okada",
+        "given": "Y."
+      },
+      {
+        "family": "Seiki",
+        "given": "M."
+      },
+      {
+        "family": "Sato",
+        "given": "H."
+      }
+    ],
+    "container-title": "Oncogene",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "4617-4626",
+    "DOI": "10.1038/sj.onc.1206542",
+    "PMID": "12879005",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12879005/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "kisspeptin_R08",
+    "type": "article-journal",
+    "title": "Hypogonadotropic hypogonadism due to loss of function of the KiSS1-derived peptide receptor GPR54.",
+    "author": [
+      {
+        "family": "de Roux",
+        "given": "N."
+      },
+      {
+        "family": "Genin",
+        "given": "E."
+      },
+      {
+        "family": "Carel",
+        "given": "J. C."
+      },
+      {
+        "family": "Matsuda",
+        "given": "F."
+      },
+      {
+        "family": "Chaussain",
+        "given": "J. L."
+      },
+      {
+        "family": "Milgrom",
+        "given": "E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "10972-10976",
+    "DOI": "10.1073/pnas.1834399100",
+    "PMID": "12944565",
+    "PMCID": "PMC196911",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12944565/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "kisspeptin_R09",
+    "type": "article-journal",
+    "title": "The GPR54 gene as a regulator of puberty.",
+    "author": [
+      {
+        "family": "Seminara",
+        "given": "S. B."
+      },
+      {
+        "family": "Messager",
+        "given": "S."
+      },
+      {
+        "family": "Chatzidaki",
+        "given": "E. E."
+      },
+      {
+        "family": "Thresher",
+        "given": "R. R."
+      },
+      {
+        "family": "Acierno JS",
+        "given": "J. r."
+      },
+      {
+        "family": "Shagoury",
+        "given": "J. K."
+      },
+      {
+        "family": "Bo-Abbas",
+        "given": "Y."
+      },
+      {
+        "family": "Kuohung",
+        "given": "W."
+      },
+      {
+        "family": "Schwinof",
+        "given": "K. M."
+      },
+      {
+        "family": "Hendrick",
+        "given": "A. G."
+      },
+      {
+        "family": "Zahn",
+        "given": "D."
+      },
+      {
+        "family": "Dixon",
+        "given": "J."
+      },
+      {
+        "family": "Kaiser",
+        "given": "U. B."
+      },
+      {
+        "family": "Slaugenhaupt",
+        "given": "S. A."
+      },
+      {
+        "family": "Gusella",
+        "given": "J. F."
+      },
+      {
+        "family": "O'Rahilly",
+        "given": "S."
+      },
+      {
+        "family": "Carlton",
+        "given": "M. B."
+      },
+      {
+        "family": "Crowley WF",
+        "given": "J. r."
+      },
+      {
+        "family": "Aparicio",
+        "given": "S. A."
+      },
+      {
+        "family": "Colledge",
+        "given": "W. H."
+      }
+    ],
+    "container-title": "New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "349",
+    "page": "1614-1627",
+    "DOI": "10.1056/NEJMoa035322",
+    "PMID": "14573733",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14573733/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "kisspeptin_R10",
+    "type": "article-journal",
+    "title": "The KiSS-1 receptor GPR54 is essential for the development of the murine reproductive system.",
+    "author": [
+      {
+        "family": "Funes",
+        "given": "S."
+      },
+      {
+        "family": "Hedrick",
+        "given": "J. A."
+      },
+      {
+        "family": "Vassileva",
+        "given": "G."
+      },
+      {
+        "family": "Markowitz",
+        "given": "L."
+      },
+      {
+        "family": "Abbondanzo",
+        "given": "S."
+      },
+      {
+        "family": "Golovko",
+        "given": "A."
+      },
+      {
+        "family": "Yang",
+        "given": "S."
+      },
+      {
+        "family": "Monsma",
+        "given": "F. J."
+      },
+      {
+        "family": "Gustafson",
+        "given": "E. L."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "312",
+    "page": "1357-1363",
+    "DOI": "10.1016/j.bbrc.2003.11.066",
+    "PMID": "14652023",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14652023/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "kisspeptin_R11",
+    "type": "article-journal",
+    "title": "Kiss1-/- mice exhibit more variable hypogonadism than Gpr54-/- mice.",
+    "author": [
+      {
+        "family": "Lapatto",
+        "given": "R."
+      },
+      {
+        "family": "Pallais",
+        "given": "J. C."
+      },
+      {
+        "family": "Zhang",
+        "given": "D."
+      },
+      {
+        "family": "Chan",
+        "given": "Y. M."
+      },
+      {
+        "family": "Mahan",
+        "given": "A."
+      },
+      {
+        "family": "Cerrato",
+        "given": "F."
+      },
+      {
+        "family": "Le",
+        "given": "W. W."
+      },
+      {
+        "family": "Hoffman",
+        "given": "G. E."
+      },
+      {
+        "family": "Seminara",
+        "given": "S. B."
+      }
+    ],
+    "container-title": "Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "148",
+    "page": "4927-4936",
+    "DOI": "10.1210/en.2007-0078",
+    "PMID": "17595229",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17595229/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "kisspeptin_R12",
+    "type": "article-journal",
+    "title": "Design and synthesis of downsized metastin (45-54) analogs with maintenance of high GPR54 agonistic activity.",
+    "author": [
+      {
+        "family": "Niida",
+        "given": "A."
+      },
+      {
+        "family": "Wang",
+        "given": "Z."
+      },
+      {
+        "family": "Tomita",
+        "given": "K."
+      },
+      {
+        "family": "Oishi",
+        "given": "S."
+      },
+      {
+        "family": "Tamamura",
+        "given": "H."
+      },
+      {
+        "family": "Otaka",
+        "given": "A."
+      },
+      {
+        "family": "Navenot",
+        "given": "J. M."
+      },
+      {
+        "family": "Broach",
+        "given": "J. R."
+      },
+      {
+        "family": "Peiper",
+        "given": "S. C."
+      },
+      {
+        "family": "Fujii",
+        "given": "N."
+      }
+    ],
+    "container-title": "Bioorganic and Medicinal Chemistry Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "134-137",
+    "DOI": "10.1016/j.bmcl.2005.09.054",
+    "PMID": "16242330",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16242330/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "kisspeptin_R13",
+    "type": "article-journal",
+    "title": "In vivo and in vitro structure-activity relationships and structural conformation of Kisspeptin-10-related peptides.",
+    "author": [
+      {
+        "family": "Gutierrez-Pascual",
+        "given": "E."
+      },
+      {
+        "family": "Leprince",
+        "given": "J."
+      },
+      {
+        "family": "Martinez-Fuentes",
+        "given": "A. J."
+      },
+      {
+        "family": "Segalas-Milazzo",
+        "given": "I."
+      },
+      {
+        "family": "Pineda",
+        "given": "R."
+      },
+      {
+        "family": "Roa",
+        "given": "J."
+      },
+      {
+        "family": "Duran-Prado",
+        "given": "M."
+      },
+      {
+        "family": "Guilhaudis",
+        "given": "L."
+      },
+      {
+        "family": "Desperrois",
+        "given": "E."
+      },
+      {
+        "family": "Lebreton",
+        "given": "A."
+      },
+      {
+        "family": "Pinilla",
+        "given": "L."
+      },
+      {
+        "family": "Tonon",
+        "given": "M. C."
+      },
+      {
+        "family": "Malagon",
+        "given": "M. M."
+      },
+      {
+        "family": "Vaudry",
+        "given": "H."
+      },
+      {
+        "family": "Tena-Sempere",
+        "given": "M."
+      },
+      {
+        "family": "Castano",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Molecular Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "58-67",
+    "DOI": "10.1124/mol.108.053751",
+    "PMID": "19389922",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19389922/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "kisspeptin_R14",
+    "type": "article-journal",
+    "title": "Discovery of potent kisspeptin antagonists delineate physiological mechanisms of gonadotropin regulation.",
+    "author": [
+      {
+        "family": "Roseweir",
+        "given": "A. K."
+      },
+      {
+        "family": "Kauffman",
+        "given": "A. S."
+      },
+      {
+        "family": "Smith",
+        "given": "J. T."
+      },
+      {
+        "family": "Guerriero",
+        "given": "K. A."
+      },
+      {
+        "family": "Morgan",
+        "given": "K."
+      },
+      {
+        "family": "Pielecka-Fortuna",
+        "given": "J."
+      },
+      {
+        "family": "Pineda",
+        "given": "R."
+      },
+      {
+        "family": "Gottsch",
+        "given": "M. L."
+      },
+      {
+        "family": "Tena-Sempere",
+        "given": "M."
+      },
+      {
+        "family": "Moenter",
+        "given": "S. M."
+      },
+      {
+        "family": "Terasawa",
+        "given": "E."
+      },
+      {
+        "family": "Clarke",
+        "given": "I. J."
+      },
+      {
+        "family": "Steiner",
+        "given": "R. A."
+      },
+      {
+        "family": "Millar",
+        "given": "R. P."
+      }
+    ],
+    "container-title": "Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "3920-3929",
+    "DOI": "10.1523/JNEUROSCI.5740-08.2009",
+    "PMID": "19321788",
+    "PMCID": "PMC3035813",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19321788/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "kisspeptin_R15",
+    "type": "article-journal",
+    "title": "Design, synthesis, and biological evaluation of novel investigational nonapeptide KISS1R agonists with [gonadal steroid]-suppressive activity.",
+    "author": [
+      {
+        "family": "Asami",
+        "given": "T."
+      },
+      {
+        "family": "Nishizawa",
+        "given": "N."
+      },
+      {
+        "family": "Matsui",
+        "given": "H."
+      },
+      {
+        "family": "Nishibori",
+        "given": "K."
+      },
+      {
+        "family": "Ishibashi",
+        "given": "Y."
+      },
+      {
+        "family": "Horikoshi",
+        "given": "Y."
+      },
+      {
+        "family": "Nakayama",
+        "given": "M."
+      },
+      {
+        "family": "Matsumoto",
+        "given": "S."
+      },
+      {
+        "family": "Tarui",
+        "given": "N."
+      },
+      {
+        "family": "Yamaguchi",
+        "given": "M."
+      },
+      {
+        "family": "Matsumoto",
+        "given": "H."
+      },
+      {
+        "family": "Ohtaki",
+        "given": "T."
+      },
+      {
+        "family": "Kitada",
+        "given": "C."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "56",
+    "page": "8298-8307",
+    "DOI": "10.1021/jm401056w",
+    "PMID": "24047141",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24047141/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "kisspeptin_R16",
+    "type": "article-journal",
+    "title": "Regulation of GPR54 signaling by GRK2 and beta-arrestin.",
+    "author": [
+      {
+        "family": "Pampillo",
+        "given": "M."
+      },
+      {
+        "family": "Camuso",
+        "given": "N."
+      },
+      {
+        "family": "Taylor",
+        "given": "J. E."
+      },
+      {
+        "family": "Szereszewski",
+        "given": "J. M."
+      },
+      {
+        "family": "Ahow",
+        "given": "M. R."
+      },
+      {
+        "family": "Zajac",
+        "given": "M."
+      },
+      {
+        "family": "Millar",
+        "given": "R. P."
+      },
+      {
+        "family": "Bhattacharya",
+        "given": "M."
+      },
+      {
+        "family": "Babwah",
+        "given": "A. V."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "2060-2074",
+    "DOI": "10.1210/me.2009-0013",
+    "PMID": "19846537",
+    "PMCID": "PMC5419131",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19846537/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "kisspeptin_R17",
+    "type": "article-journal",
+    "title": "A GPR54-activating mutation in a patient with central precocious puberty.",
+    "author": [
+      {
+        "family": "Teles",
+        "given": "M. G."
+      },
+      {
+        "family": "Bianco",
+        "given": "S. D."
+      },
+      {
+        "family": "Brito",
+        "given": "V. N."
+      },
+      {
+        "family": "Trarbach",
+        "given": "E. B."
+      },
+      {
+        "family": "Kuohung",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "S."
+      },
+      {
+        "family": "Seminara",
+        "given": "S. B."
+      },
+      {
+        "family": "Mendonca",
+        "given": "B. B."
+      },
+      {
+        "family": "Kaiser",
+        "given": "U. B."
+      },
+      {
+        "family": "Latronico",
+        "given": "A. C."
+      }
+    ],
+    "container-title": "New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "358",
+    "page": "709-715",
+    "DOI": "10.1056/NEJMoa073443",
+    "PMID": "18272894",
+    "PMCID": "PMC2859966",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18272894/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "kisspeptin_R18",
+    "type": "article-journal",
+    "title": "Structural basis for hormone recognition and distinctive Gq protein coupling by the kisspeptin receptor.",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "D."
+      },
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Cao",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Duan",
+        "given": "J."
+      }
+    ],
+    "container-title": "Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "114389",
+    "DOI": "10.1016/j.celrep.2024.114389",
+    "PMID": "38935498",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38935498/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "kisspeptin_R19",
+    "type": "article-journal",
+    "title": "Structural basis for the ligand recognition and G protein subtype selectivity of kisspeptin receptor.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Chen",
+        "given": "G."
+      },
+      {
+        "family": "Qiu",
+        "given": "C."
+      },
+      {
+        "family": "Yan",
+        "given": "X."
+      },
+      {
+        "family": "Xu",
+        "given": "L."
+      },
+      {
+        "family": "Jiang",
+        "given": "S."
+      },
+      {
+        "family": "Xu",
+        "given": "J."
+      },
+      {
+        "family": "Han",
+        "given": "R."
+      },
+      {
+        "family": "Shi",
+        "given": "T."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Gao",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Ye",
+        "given": "F."
+      },
+      {
+        "family": "Pan",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Ning",
+        "given": "P."
+      },
+      {
+        "family": "Zhang",
+        "given": "B."
+      },
+      {
+        "family": "Chen",
+        "given": "J."
+      },
+      {
+        "family": "Du",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Science Advances",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "eadn7771",
+    "DOI": "10.1126/sciadv.adn7771",
+    "PMID": "39151001",
+    "PMCID": "PMC11328905",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39151001/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "kisspeptin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "kisspeptin_R20",
+    "type": "dataset",
+    "title": "UniProtKB entry Q15726 (KISS1_HUMAN), Metastasis-suppressor KiSS-1.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/Q15726.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "kisspeptin_R21",
+    "type": "dataset",
+    "title": "UniProtKB entry Q969F8 (KISSR_HUMAN), KiSS-1 receptor.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/Q969F8.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "kisspeptin_R22",
+    "type": "dataset",
+    "title": "UniProtKB entry Q7TSB7 (KISS1_RAT), Metastasis-suppressor KiSS-1.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/Q7TSB7.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "kisspeptin_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 25240297, Kisspeptin-10 (human).",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/25240297",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "kisspeptin_R24",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 71306396, Kisspeptin (metastin is a synonym on this record).",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/71306396",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "kisspeptin_R25",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 101134421, Kisspeptin-13.",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/101134421",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "kisspeptin_R26",
+    "type": "dataset",
+    "title": "Cryo-EM structure of kisspeptin receptor bound to KP-10.",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "D."
+      },
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Cao",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "J."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Duan",
+        "given": "J."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 8ZJD",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb8ZJD/pdb",
+    "URL": "https://www.rcsb.org/structure/8ZJD",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "kisspeptin_R27",
+    "type": "dataset",
+    "title": "PDB 8XGS: a peptide receptor complex structure (title as deposited).",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Z."
+      },
+      {
+        "family": "Chen",
+        "given": "G."
+      },
+      {
+        "family": "Qiu",
+        "given": "C."
+      },
+      {
+        "family": "Du",
+        "given": "Y."
+      },
+      {
+        "literal": "and co-authors of the deposition"
+      }
+    ],
+    "container-title": "Protein Data Bank entry 8XGS",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb8XGS/pdb",
+    "URL": "https://www.rcsb.org/structure/8XGS",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "kisspeptin_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): approved-product active ingredient search for kisspeptin or metastin, no matches",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:(%22KISSPEPTIN%22+%22METASTIN%22)",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "kisspeptin_R29",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports for human and veterinary medicines (full list, JSON report)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "kisspeptin_R30",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for kisspeptin, no records",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=KISSPEPTIN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "kisspeptin_R31",
+    "type": "report",
+    "title": "NCT03286517: Link Between the Sensitivity of Kisspeptin Signalling and Pubertal Onset in Boys (phase 3, completed)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT03286517",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "kisspeptin_R32",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "kisspeptin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "kisspeptin_R33",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "kisspeptin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "kisspeptin_R34",
+    "type": "dataset",
+    "title": "Global Substance Registration System substance record, KISSPEPTIN-10, UNII FS1N52VS3S",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances?q=FS1N52VS3S",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "kisspeptin_R35",
+    "type": "dataset",
+    "title": "Global Substance Registration System substance record, KISSPEPTIN, UNII 2VG74ZW2K5",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances?q=2VG74ZW2K5",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "kisspeptin_R36",
+    "type": "dataset",
+    "title": "HGNC records: KISS1 (HGNC:6341) and KISS1R (HGNC:4510)",
+    "author": [
+      {
+        "literal": "HUGO Gene Nomenclature Committee"
+      }
+    ],
+    "container-title": "HGNC, European Bioinformatics Institute",
+    "URL": "https://rest.genenames.org/fetch/symbol/KISS1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "kisspeptin_R37",
+    "type": "dataset",
+    "title": "ChEBI ontology class CHEBI:80304, kisspeptin-54",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:80304",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "kisspeptin_R38",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search: intervention \"kisspeptin\"",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.intr=kisspeptin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "kisspeptin",
+      "referenceId": "R38"
+    }
+  }
+]

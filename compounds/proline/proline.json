@@ -1,0 +1,1521 @@
+[
+  {
+    "id": "proline_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 145742, L-Proline (with CID 8988, D-proline, and CID 5810, trans-4-hydroxy-L-proline)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/145742",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "proline_R02",
+    "type": "dataset",
+    "title": "CHEBI:17203 L-proline",
+    "author": [
+      {
+        "literal": "EMBL-EBI"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17203",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "proline_R03",
+    "type": "dataset",
+    "title": "Chemical Component Dictionary entry PRO (proline)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "URL": "https://www.rcsb.org/ligand/PRO",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "proline_R04",
+    "type": "dataset",
+    "title": "PDB 5UAU: Structure of human PYCR-1 complexed with proline",
+    "author": [
+      {
+        "family": "Christensen",
+        "given": "E. M."
+      },
+      {
+        "family": "Patel",
+        "given": "S. M."
+      },
+      {
+        "family": "Korasick",
+        "given": "D. A."
+      },
+      {
+        "family": "Campbell",
+        "given": "A. C."
+      },
+      {
+        "family": "Krause",
+        "given": "K. L."
+      },
+      {
+        "family": "Becker",
+        "given": "D. F."
+      },
+      {
+        "family": "Tanner",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb5UAU/pdb",
+    "URL": "https://www.rcsb.org/structure/5UAU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "proline_R05",
+    "type": "article-journal",
+    "title": "Resolving the cofactor-binding site in the proline biosynthetic enzyme human pyrroline-5-carboxylate reductase 1.",
+    "author": [
+      {
+        "family": "Christensen",
+        "given": "E. M."
+      },
+      {
+        "family": "Patel",
+        "given": "S. M."
+      },
+      {
+        "family": "Korasick",
+        "given": "D. A."
+      },
+      {
+        "family": "Campbell",
+        "given": "A. C."
+      },
+      {
+        "family": "Krause",
+        "given": "K. L."
+      },
+      {
+        "family": "Becker",
+        "given": "D. F."
+      },
+      {
+        "family": "Tanner",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "292",
+    "page": "7233-7243",
+    "DOI": "10.1074/jbc.M117.780288",
+    "PMID": "28258219",
+    "PMCID": "PMC5409489",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28258219/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "proline",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "proline_R06",
+    "type": "article-journal",
+    "title": "In crystallo screening for proline analog inhibitors of the proline cycle enzyme PYCR1.",
+    "author": [
+      {
+        "family": "Christensen",
+        "given": "E. M."
+      },
+      {
+        "family": "Bogner",
+        "given": "A. N."
+      },
+      {
+        "family": "Vandekeere",
+        "given": "A."
+      },
+      {
+        "family": "Tam",
+        "given": "G. S."
+      },
+      {
+        "family": "Patel",
+        "given": "S. M."
+      },
+      {
+        "family": "Becker",
+        "given": "D. F."
+      },
+      {
+        "family": "Fendt",
+        "given": "S. M."
+      },
+      {
+        "family": "Tanner",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "18316-18327",
+    "DOI": "10.1074/jbc.RA120.016106",
+    "PMID": "33109600",
+    "PMCID": "PMC7939384",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33109600/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "proline_R07",
+    "type": "article-journal",
+    "title": "The structure of Medicago truncatula δ(1)-pyrroline-5-carboxylate reductase provides new insights into regulation of proline biosynthesis in plants.",
+    "author": [
+      {
+        "family": "Ruszkowski",
+        "given": "M."
+      },
+      {
+        "family": "Nocek",
+        "given": "B."
+      },
+      {
+        "family": "Forlani",
+        "given": "G."
+      },
+      {
+        "family": "Dauter",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Front Plant Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "869",
+    "DOI": "10.3389/fpls.2015.00869",
+    "PMID": "26579138",
+    "PMCID": "PMC4626632",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26579138/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "proline_R08",
+    "type": "article-journal",
+    "title": "A succession of substrate induced conformational changes ensures the amino acid specificity of Thermus thermophilus prolyl-tRNA synthetase: comparison with histidyl-tRNA synthetase.",
+    "author": [
+      {
+        "family": "Yaremchuk",
+        "given": "A."
+      },
+      {
+        "family": "Tukalo",
+        "given": "M."
+      },
+      {
+        "family": "Grøtli",
+        "given": "M."
+      },
+      {
+        "family": "Cusack",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "309",
+    "page": "989-1002",
+    "DOI": "10.1006/jmbi.2001.4712",
+    "PMID": "11399074",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11399074/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "proline_R09",
+    "type": "article-journal",
+    "title": "ATP-directed capture of bioactive herbal-based medicine on human tRNA synthetase.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "H."
+      },
+      {
+        "family": "Sun",
+        "given": "L."
+      },
+      {
+        "family": "Yang",
+        "given": "X. L."
+      },
+      {
+        "family": "Schimmel",
+        "given": "P."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "494",
+    "page": "121-124",
+    "DOI": "10.1038/nature11774",
+    "PMID": "23263184",
+    "PMCID": "PMC3569068",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23263184/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "proline_R10",
+    "type": "article-journal",
+    "title": "Structural insight into the substrate recognition and transport mechanism of amino acid transporter complex ACE2-B(0)AT1 and ACE2-SIT1.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Shen",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "K."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Z."
+      },
+      {
+        "family": "Yan",
+        "given": "R."
+      }
+    ],
+    "container-title": "Cell Discov",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "93",
+    "DOI": "10.1038/s41421-023-00596-2",
+    "PMID": "37684251",
+    "PMCID": "PMC10491607",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37684251/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "proline",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "proline_R11",
+    "type": "article-journal",
+    "title": "Identification of mammalian proline transporter SIT1 (SLC6A20) with characteristics of classical system imino.",
+    "author": [
+      {
+        "family": "Takanaga",
+        "given": "H."
+      },
+      {
+        "family": "Mackenzie",
+        "given": "B."
+      },
+      {
+        "family": "Suzuki",
+        "given": "Y."
+      },
+      {
+        "family": "Hediger",
+        "given": "M. A."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "8974-8984",
+    "DOI": "10.1074/jbc.M413027200",
+    "PMID": "15632147",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15632147/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "proline_R12",
+    "type": "article-journal",
+    "title": "Sodium translocation by the iminoglycinuria associated imino transporter (SLC6A20).",
+    "author": [
+      {
+        "family": "Bröer",
+        "given": "A."
+      },
+      {
+        "family": "Balkrishna",
+        "given": "S."
+      },
+      {
+        "family": "Kottra",
+        "given": "G."
+      },
+      {
+        "family": "Davis",
+        "given": "S."
+      },
+      {
+        "family": "Oakley",
+        "given": "A."
+      },
+      {
+        "family": "Bröer",
+        "given": "S."
+      }
+    ],
+    "container-title": "Mol Membr Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "333-346",
+    "DOI": "10.1080/09687680903150027",
+    "PMID": "19657969",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19657969/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "proline_R13",
+    "type": "article-journal",
+    "title": "Cryo-EM structure of ACE2-SIT1 in complex with tiagabine.",
+    "author": [
+      {
+        "family": "Bröer",
+        "given": "A."
+      },
+      {
+        "family": "Hu",
+        "given": "Z."
+      },
+      {
+        "family": "Kukułowicz",
+        "given": "J."
+      },
+      {
+        "family": "Yadav",
+        "given": "A."
+      },
+      {
+        "family": "Zhang",
+        "given": "T."
+      },
+      {
+        "family": "Dai",
+        "given": "L."
+      },
+      {
+        "family": "Bajda",
+        "given": "M."
+      },
+      {
+        "family": "Yan",
+        "given": "R."
+      },
+      {
+        "family": "Bröer",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "300",
+    "page": "107687",
+    "DOI": "10.1016/j.jbc.2024.107687",
+    "PMID": "39159813",
+    "PMCID": "PMC11414674",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39159813/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "proline_R14",
+    "type": "article-journal",
+    "title": "Sites important for Na+ and substrate binding in the Na+/proline transporter of Escherichia coli, a member of the Na+/solute symporter family.",
+    "author": [
+      {
+        "family": "Pirch",
+        "given": "T."
+      },
+      {
+        "family": "Quick",
+        "given": "M."
+      },
+      {
+        "family": "Nietschke",
+        "given": "M."
+      },
+      {
+        "family": "Langkamp",
+        "given": "M."
+      },
+      {
+        "family": "Jung",
+        "given": "H."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "8790-8796",
+    "DOI": "10.1074/jbc.M111008200",
+    "PMID": "11756453",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11756453/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "proline_R15",
+    "type": "article-journal",
+    "title": "Transmembrane domain II of the Na+/proline transporter PutP of Escherichia coli forms part of a conformationally flexible, cytoplasmic exposed aqueous cavity within the membrane.",
+    "author": [
+      {
+        "family": "Pirch",
+        "given": "T."
+      },
+      {
+        "family": "Landmeier",
+        "given": "S."
+      },
+      {
+        "family": "Jung",
+        "given": "H."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "42942-42949",
+    "DOI": "10.1074/jbc.M308253200",
+    "PMID": "12923181",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12923181/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "proline_R16",
+    "type": "article-journal",
+    "title": "Structure of the proline dehydrogenase domain of the multifunctional PutA flavoprotein.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Y. H."
+      },
+      {
+        "family": "Nadaraia",
+        "given": "S."
+      },
+      {
+        "family": "Gu",
+        "given": "D."
+      },
+      {
+        "family": "Becker",
+        "given": "D. F."
+      },
+      {
+        "family": "Tanner",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Nat Struct Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "109-114",
+    "DOI": "10.1038/nsb885",
+    "PMID": "12514740",
+    "PMCID": "PMC3727246",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12514740/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "proline_R17",
+    "type": "article-journal",
+    "title": "Structural biology of proline catabolism.",
+    "author": [
+      {
+        "family": "Tanner",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "719-730",
+    "DOI": "10.1007/s00726-008-0062-5",
+    "PMID": "18369526",
+    "PMCID": "PMC2664619",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18369526/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "proline_R18",
+    "type": "article-journal",
+    "title": "Refined regio- and stereoselective hydroxylation of L-pipecolic acid by protein engineering of L-proline cis-4-hydroxylase based on the X-ray crystal structure.",
+    "author": [
+      {
+        "family": "Koketsu",
+        "given": "K."
+      },
+      {
+        "family": "Shomura",
+        "given": "Y."
+      },
+      {
+        "family": "Moriwaki",
+        "given": "K."
+      },
+      {
+        "family": "Hayashi",
+        "given": "M."
+      },
+      {
+        "family": "Mitsuhashi",
+        "given": "S."
+      },
+      {
+        "family": "Hara",
+        "given": "R."
+      },
+      {
+        "family": "Kino",
+        "given": "K."
+      },
+      {
+        "family": "Higuchi",
+        "given": "Y."
+      }
+    ],
+    "container-title": "ACS Synth Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "383-392",
+    "DOI": "10.1021/sb500247a",
+    "PMID": "25171735",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25171735/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "proline_R19",
+    "type": "article-journal",
+    "title": "Influence of proline residues on protein conformation.",
+    "author": [
+      {
+        "family": "MacArthur",
+        "given": "M. W."
+      },
+      {
+        "family": "Thornton",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "J Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "218",
+    "page": "397-412",
+    "DOI": "10.1016/0022-2836(91)90721-h",
+    "PMID": "2010917",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2010917/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "proline_R20",
+    "type": "article-journal",
+    "title": "The flexibility in the proline ring couples to the protein backbone.",
+    "author": [
+      {
+        "family": "Ho",
+        "given": "B. K."
+      },
+      {
+        "family": "Coutsias",
+        "given": "E. A."
+      },
+      {
+        "family": "Seok",
+        "given": "C."
+      },
+      {
+        "family": "Dill",
+        "given": "K. A."
+      }
+    ],
+    "container-title": "Protein Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1011-1018",
+    "DOI": "10.1110/ps.041156905",
+    "PMID": "15772308",
+    "PMCID": "PMC2253451",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15772308/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "proline_R21",
+    "type": "article-journal",
+    "title": "Consideration of the Possibility that the slow step in protein denaturation reactions is due to cis-trans isomerism of proline residues.",
+    "author": [
+      {
+        "family": "Brandts",
+        "given": "J. F."
+      },
+      {
+        "family": "Halvorson",
+        "given": "H. R."
+      },
+      {
+        "family": "Brennan",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "4953-4963",
+    "DOI": "10.1021/bi00693a026",
+    "PMID": "241393",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/241393/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "proline_R22",
+    "type": "article-journal",
+    "title": "Cyclophilin and peptidyl-prolyl cis-trans isomerase are probably identical proteins.",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "G."
+      },
+      {
+        "family": "Wittmann-Liebold",
+        "given": "B."
+      },
+      {
+        "family": "Lang",
+        "given": "K."
+      },
+      {
+        "family": "Kiefhaber",
+        "given": "T."
+      },
+      {
+        "family": "Schmid",
+        "given": "F. X."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "337",
+    "page": "476-478",
+    "DOI": "10.1038/337476a0",
+    "PMID": "2492638",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2492638/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "proline_R23",
+    "type": "article-journal",
+    "title": "Structural and functional analysis of the mitotic rotamase Pin1 suggests substrate recognition is phosphorylation dependent.",
+    "author": [
+      {
+        "family": "Ranganathan",
+        "given": "R."
+      },
+      {
+        "family": "Lu",
+        "given": "K. P."
+      },
+      {
+        "family": "Hunter",
+        "given": "T."
+      },
+      {
+        "family": "Noel",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "875-886",
+    "DOI": "10.1016/s0092-8674(00)80273-1",
+    "PMID": "9200606",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9200606/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "proline_R24",
+    "type": "article-journal",
+    "title": "Proline inhibits aggregation during protein refolding.",
+    "author": [
+      {
+        "family": "Samuel",
+        "given": "D."
+      },
+      {
+        "family": "Kumar",
+        "given": "T. K."
+      },
+      {
+        "family": "Ganesh",
+        "given": "G."
+      },
+      {
+        "family": "Jayaraman",
+        "given": "G."
+      },
+      {
+        "family": "Yang",
+        "given": "P. W."
+      },
+      {
+        "family": "Chang",
+        "given": "M. M."
+      },
+      {
+        "family": "Trivedi",
+        "given": "V. D."
+      },
+      {
+        "family": "Wang",
+        "given": "S. L."
+      },
+      {
+        "family": "Hwang",
+        "given": "K. C."
+      },
+      {
+        "family": "Chang",
+        "given": "D. K."
+      },
+      {
+        "family": "Yu",
+        "given": "C."
+      }
+    ],
+    "container-title": "Protein Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "344-352",
+    "DOI": "10.1110/ps.9.2.344",
+    "PMID": "10716186",
+    "PMCID": "PMC2144545",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10716186/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "proline_R25",
+    "type": "article-journal",
+    "title": "Inhibition of protein aggregation in vitro and in vivo by a natural osmoprotectant.",
+    "author": [
+      {
+        "family": "Ignatova",
+        "given": "Z."
+      },
+      {
+        "family": "Gierasch",
+        "given": "L. M."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "13357-13361",
+    "DOI": "10.1073/pnas.0603772103",
+    "PMID": "16899544",
+    "PMCID": "PMC1569168",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16899544/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "proline_R26",
+    "type": "article-journal",
+    "title": "Kinetic and stereochemical evidence for the involvement of only one proline molecule in the transition states of proline-catalyzed intra- and intermolecular aldol reactions.",
+    "author": [
+      {
+        "family": "Hoang",
+        "given": "L."
+      },
+      {
+        "family": "Bahmanyar",
+        "given": "S."
+      },
+      {
+        "family": "Houk",
+        "given": "K. N."
+      },
+      {
+        "family": "List",
+        "given": "B."
+      }
+    ],
+    "container-title": "J Am Chem Soc",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "125",
+    "page": "16-17",
+    "DOI": "10.1021/ja028634o",
+    "PMID": "12515489",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12515489/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "proline_R27",
+    "type": "article-journal",
+    "title": "Removal of feedback inhibition of delta(1)-pyrroline-5-carboxylate synthetase results in increased proline accumulation and protection of plants from osmotic stress.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "Z."
+      },
+      {
+        "family": "Lakkineni",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Verma",
+        "given": "D. P."
+      }
+    ],
+    "container-title": "Plant Physiol",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "1129-1136",
+    "DOI": "10.1104/pp.122.4.1129",
+    "PMID": "10759508",
+    "PMCID": "PMC58947",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10759508/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "proline_R28",
+    "type": "article-journal",
+    "title": "Proline mechanisms of stress survival.",
+    "author": [
+      {
+        "family": "Liang",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Natarajan",
+        "given": "S. K."
+      },
+      {
+        "family": "Becker",
+        "given": "D. F."
+      }
+    ],
+    "container-title": "Antioxid Redox Signal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "998-1011",
+    "DOI": "10.1089/ars.2012.5074",
+    "PMID": "23581681",
+    "PMCID": "PMC3763223",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23581681/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "proline_R29",
+    "type": "article-journal",
+    "title": "Molecular enzymology of mammalian Delta1-pyrroline-5-carboxylate synthase. Alternative splice donor utilization generates isoforms with different sensitivity to ornithine inhibition.",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "C. A."
+      },
+      {
+        "family": "Lin",
+        "given": "W. W."
+      },
+      {
+        "family": "Obie",
+        "given": "C."
+      },
+      {
+        "family": "Valle",
+        "given": "D."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "274",
+    "page": "6754-6762",
+    "DOI": "10.1074/jbc.274.10.6754",
+    "PMID": "10037775",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10037775/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "proline_R30",
+    "type": "report",
+    "title": "21 CFR 172.320 Amino acids (food additives permitted for direct addition to food for human consumption)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations, Title 21",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-172/subpart-D/section-172.320",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "proline",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "proline_R31",
+    "type": "dataset",
+    "title": "Drugs@FDA: application NDA 019398 (amino acids, pediatric formula)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019398",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "proline_R32",
+    "type": "report",
+    "title": "Maapliv (amino acids): EPAR medicine overview",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/maapliv",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "proline",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "proline_R33",
+    "type": "dataset",
+    "title": "Drug Product Database: amino acid product, DIN 02236875 (status: marketed)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=60165",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "proline_R34",
+    "type": "article-journal",
+    "title": "Redetermination of the solvent-free crystal structure of L-proline.",
+    "author": [
+      {
+        "family": "Koenig",
+        "given": "J. J."
+      },
+      {
+        "family": "Neudörfl",
+        "given": "J. M."
+      },
+      {
+        "family": "Hansen",
+        "given": "A."
+      },
+      {
+        "family": "Breugst",
+        "given": "M."
+      }
+    ],
+    "container-title": "Acta Crystallogr E Crystallogr Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "74",
+    "page": "1067-1070",
+    "DOI": "10.1107/S2056989018009490",
+    "PMID": "30116563",
+    "PMCID": "PMC6072995",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30116563/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "proline",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "proline_R35",
+    "type": "dataset",
+    "title": "Experimental Properties, Compound Summary CID 145742 (L-proline)",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Library of Medicine",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/145742#section=Experimental-Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "proline_R36",
+    "type": "dataset",
+    "title": "Proline, MeSH descriptor D011392",
+    "author": [
+      {
+        "literal": "National Library of Medicine"
+      }
+    ],
+    "container-title": "Medical Subject Headings, National Library of Medicine",
+    "URL": "https://meshb.nlm.nih.gov/record/ui?ui=D011392",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "proline",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "proline_R37",
+    "type": "article-journal",
+    "title": "Crystal and molecular structure of a collagen-like peptide at 1.9 A resolution",
+    "author": [
+      {
+        "family": "Bella",
+        "given": "J."
+      },
+      {
+        "family": "Eaton",
+        "given": "M."
+      },
+      {
+        "family": "Brodsky",
+        "given": "B."
+      },
+      {
+        "family": "Berman",
+        "given": "H. M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "266",
+    "page": "75-81",
+    "DOI": "10.1126/science.7695699",
+    "PMID": "7695699",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7695699/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "proline",
+      "referenceId": "R37"
+    }
+  }
+]

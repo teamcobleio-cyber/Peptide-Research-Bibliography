@@ -1,0 +1,2376 @@
+[
+  {
+    "id": "selank_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 11765600, Selank",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/11765600",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "selank_R02",
+    "type": "dataset",
+    "title": "Substance record SELANK, UNII TS9JR8EP1G",
+    "author": [
+      {
+        "literal": "United States Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/TS9JR8EP1G",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "selank_R03",
+    "type": "article-journal",
+    "title": "Peptide-based Anxiolytics: The Molecular Aspects of Heptapeptide Selank Biological Activity.",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "K."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N."
+      }
+    ],
+    "container-title": "Protein and Peptide Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "25(10)",
+    "page": "914-923",
+    "DOI": "10.2174/0929866525666180925144642",
+    "PMID": "30255741",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30255741/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "selank_R04",
+    "type": "article-journal",
+    "title": "Selank Administration Affects the Expression of Some Genes Involved in GABAergic Neurotransmission.",
+    "author": [
+      {
+        "family": "Volkova",
+        "given": "A."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M."
+      },
+      {
+        "family": "Kolomin",
+        "given": "T."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L."
+      },
+      {
+        "family": "Limborska",
+        "given": "S."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "31",
+    "DOI": "10.3389/fphar.2016.00031",
+    "PMID": "26924987",
+    "PMCID": "PMC4757669",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4757669/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "selank_R05",
+    "type": "article-journal",
+    "title": "GABA, Selank, and Olanzapine Affect the Expression of Genes Involved in GABAergic Neurotransmission in IMR-32 Cells.",
+    "author": [
+      {
+        "family": "Filatova",
+        "given": "E."
+      },
+      {
+        "family": "Kasian",
+        "given": "A."
+      },
+      {
+        "family": "Kolomin",
+        "given": "T."
+      },
+      {
+        "family": "Rybalkina",
+        "given": "E."
+      },
+      {
+        "family": "Alieva",
+        "given": "A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L."
+      },
+      {
+        "family": "Limborska",
+        "given": "S."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N."
+      },
+      {
+        "family": "Pavlova",
+        "given": "G."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "89",
+    "DOI": "10.3389/fphar.2017.00089",
+    "PMID": "28293190",
+    "PMCID": "PMC5328971",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5328971/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "selank_R06",
+    "type": "article-journal",
+    "title": "[Transcriptome alteration in hippocampus under the treatment of tuftsin analog Selank].",
+    "author": [
+      {
+        "family": "Kolomin",
+        "given": "T. A."
+      },
+      {
+        "family": "Agapova",
+        "given": "T. I. u."
+      },
+      {
+        "family": "Agniullin",
+        "given": "I. a. V."
+      },
+      {
+        "family": "Shram",
+        "given": "S. I."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M. I."
+      },
+      {
+        "family": "Slominskii",
+        "given": "P. A."
+      },
+      {
+        "family": "Limborskaia",
+        "given": "S. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "I. F."
+      }
+    ],
+    "container-title": "Zhurnal Vysshei Nervnoi Deiatelnosti Imeni I P Pavlova",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "63(3)",
+    "page": "365-374",
+    "DOI": "10.7868/s0044467713030052",
+    "PMID": "24450168",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24450168/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "selank_R07",
+    "type": "article-journal",
+    "title": "Expression of inflammation-related genes in mouse spleen under tuftsin analog Selank.",
+    "author": [
+      {
+        "family": "Kolomin",
+        "given": "T."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P."
+      },
+      {
+        "family": "Limborska",
+        "given": "S."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N."
+      }
+    ],
+    "container-title": "Regulatory Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "170(1-3)",
+    "page": "18-23",
+    "DOI": "10.1016/j.regpep.2011.05.001",
+    "PMID": "21609736",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21609736/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "selank_R08",
+    "type": "article-journal",
+    "title": "The temporary dynamics of inflammation-related genes expression under tuftsin analog Selank action.",
+    "author": [
+      {
+        "family": "Kolomin",
+        "given": "T."
+      },
+      {
+        "family": "Morozova",
+        "given": "M."
+      },
+      {
+        "family": "Volkova",
+        "given": "A."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P."
+      },
+      {
+        "family": "Limborska",
+        "given": "S."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N."
+      }
+    ],
+    "container-title": "Molecular Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "58(1)",
+    "page": "50-55",
+    "DOI": "10.1016/j.molimm.2013.11.002",
+    "PMID": "24291245",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24291245/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "selank_R09",
+    "type": "article-journal",
+    "title": "[Changes in expression of the genes for chemokines, cytokines, and their receptors in response to selank and its fragments].",
+    "author": [
+      {
+        "family": "Kolomin",
+        "given": "T. A."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M. I."
+      },
+      {
+        "family": "Slominskii",
+        "given": "P. A."
+      },
+      {
+        "family": "Limborskaia",
+        "given": "S."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Genetika",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "47(5)",
+    "page": "711-714",
+    "PMID": "21786679",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21786679/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "selank_R10",
+    "type": "article-journal",
+    "title": "The inhibitory effect of Selank on enkephalin-degrading enzymes as a possible mechanism of its anxiolytic activity.",
+    "author": [
+      {
+        "family": "Zozulya",
+        "given": "A. A."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. Y."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. N."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Ivanov",
+        "given": "S. V."
+      },
+      {
+        "family": "Andryushchenko",
+        "given": "A. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Smulevich",
+        "given": "A. B."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "131(4)",
+    "page": "315-317",
+    "DOI": "10.1023/a:1017979514274",
+    "PMID": "11550013",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11550013/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "selank_R11",
+    "type": "article-journal",
+    "title": "[Semax and selank inhibit the enkephalin-degrading enzymes from human serum].",
+    "author": [
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "27(3)",
+    "page": "180-183",
+    "DOI": "10.1023/a:1011373002885",
+    "PMID": "11443939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11443939/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "selank_R12",
+    "type": "article-journal",
+    "title": "[Leu-enkephalin homogeneously labeled with tritium in studying the Selank inhibiting effect on the enkephalin-degrading enzymes of human plasma].",
+    "author": [
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Vaskovskii",
+        "given": "B. V."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "30(3)",
+    "page": "234-240",
+    "DOI": "10.1023/b:rubi.0000030126.09208.c3",
+    "PMID": "15344652",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15344652/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "selank_R13",
+    "type": "article-journal",
+    "title": "Effects of Selank on behavioral reactions and activities of plasma enkephalin-degrading enzymes in mice with different phenotypes of emotional and stress reactions.",
+    "author": [
+      {
+        "family": "Sokolov",
+        "given": "O. Y."
+      },
+      {
+        "family": "Meshavkin",
+        "given": "V. K."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Zozulya",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "133(2)",
+    "page": "133-135",
+    "DOI": "10.1023/a:1015582302311",
+    "PMID": "12432865",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12432865/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "selank_R14",
+    "type": "article-journal",
+    "title": "[Evenly tritium-labeled peptides and their in vivo and in vitro biodegradation].",
+    "author": [
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Dadaian",
+        "given": "A. K."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Kozik",
+        "given": "V. S."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Meshavkin",
+        "given": "V. K."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "literal": "and others"
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "32(2)",
+    "page": "183-191",
+    "PMID": "16637290",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16637290/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "selank_R15",
+    "type": "article-journal",
+    "title": "[A comparative analysis of distribution of glyprolines administered by various routes].",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Baglikova",
+        "given": "K. E."
+      },
+      {
+        "family": "Edeeva",
+        "given": "S. E."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Kozik",
+        "given": "V. S."
+      },
+      {
+        "family": "Dadaian",
+        "given": "A. K."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Kopylova",
+        "given": "G. N."
+      },
+      {
+        "literal": "and others"
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "34(4)",
+    "page": "464-470",
+    "DOI": "10.1134/s1068162008040043",
+    "PMID": "18695718",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18695718/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "selank_R16",
+    "type": "article-journal",
+    "title": "[Effect of selank on the main carboxypeptidases in the rat nervous tissue].",
+    "author": [
+      {
+        "family": "Soloviev",
+        "given": "V. B."
+      },
+      {
+        "family": "Gengin",
+        "given": "M. T."
+      },
+      {
+        "family": "Sollertinskaia",
+        "given": "T. N."
+      },
+      {
+        "family": "Latynova",
+        "given": "I. V."
+      },
+      {
+        "family": "Zhivaeva",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Zhurnal Evoliutsionnoi Biokhimii i Fiziologii",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "48(3)",
+    "page": "254-257",
+    "PMID": "22827026",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22827026/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "selank_R17",
+    "type": "article-journal",
+    "title": "Effect of Selank on Spontaneous Synaptic Activity of Rat Hippocampal CA1 Neurons.",
+    "author": [
+      {
+        "family": "Povarov",
+        "given": "I. S."
+      },
+      {
+        "family": "Kondratenko",
+        "given": "R. V."
+      },
+      {
+        "family": "Derevyagin",
+        "given": "V. I."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Skrebitsky",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "162(5)",
+    "page": "640-642",
+    "DOI": "10.1007/s10517-017-3676-3",
+    "PMID": "28361410",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28361410/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "selank_R18",
+    "type": "article-journal",
+    "title": "[Peptidergic modulation of the hippocampus synaptic activity].",
+    "author": [
+      {
+        "family": "Skrebitskii",
+        "given": "V. G."
+      },
+      {
+        "family": "Kondratenko",
+        "given": "R. V."
+      },
+      {
+        "family": "Povarov",
+        "given": "I. S."
+      },
+      {
+        "family": "Dereviagin",
+        "given": "V. I."
+      }
+    ],
+    "container-title": "Rossiiskii Fiziologicheskii Zhurnal Imeni I M Sechenova",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "97(11)",
+    "page": "1169-1178",
+    "PMID": "22390072",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22390072/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "selank_R19",
+    "type": "article-journal",
+    "title": "[COMPARISON OF PHARMACOLOGICAL EFFECTS OF HEPTAPEPTIDE SELANK AFTER INTRANASAL AND INTRAPERITONEAL ADMINISTRATION TO BALB/c AND C57BL/6 MICE.].",
+    "author": [
+      {
+        "family": "Vasileva",
+        "given": "E. V."
+      },
+      {
+        "family": "Kondrakhin",
+        "given": "E. A."
+      },
+      {
+        "family": "Salimov",
+        "given": "R. M."
+      },
+      {
+        "family": "Kovalev",
+        "given": "G. I."
+      }
+    ],
+    "container-title": "Eksperimentalnaia i Klinicheskaia Farmakologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "79(9)",
+    "page": "3-11",
+    "PMID": "29787664",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29787664/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "selank_R20",
+    "type": "article-journal",
+    "title": "Naloxone-blocked depriming effect of anxiolytic selank on apomorphine-induced behavioral manifestations of hyperfunction of dopamine system.",
+    "author": [
+      {
+        "family": "Meshavkin",
+        "given": "V. K."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. Y."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Zozulya",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "142(5)",
+    "page": "598-600",
+    "DOI": "10.1007/s10517-006-0428-1",
+    "PMID": "17415472",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17415472/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "selank_R21",
+    "type": "article-journal",
+    "title": "[The role of opioid system in peculiarities of anti-anxiety effect of peptide anxiolytic selank].",
+    "author": [
+      {
+        "family": "Kozlovskii",
+        "given": "I. I."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Kozlovskaia",
+        "given": "M. M."
+      },
+      {
+        "family": "Nadorova",
+        "given": "A. V."
+      },
+      {
+        "family": "Kolik",
+        "given": "L. G."
+      }
+    ],
+    "container-title": "Eksperimentalnaia i Klinicheskaia Farmakologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "75(2)",
+    "page": "10-13",
+    "PMID": "22550852",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22550852/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "selank_R22",
+    "type": "article-journal",
+    "title": "[Comparison of the effects of selank and tuftsin on the metabolism of serotonin in the brain of rats pretreated with PCPA].",
+    "author": [
+      {
+        "family": "Semenova",
+        "given": "T. P."
+      },
+      {
+        "family": "Kozlovskii",
+        "given": "I. I."
+      },
+      {
+        "family": "Zakharova",
+        "given": "N. M."
+      },
+      {
+        "family": "Kozlovskaia",
+        "given": "M. M."
+      }
+    ],
+    "container-title": "Eksperimentalnaia i Klinicheskaia Farmakologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "72(4)",
+    "page": "6-8",
+    "PMID": "19803361",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19803361/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "selank_R23",
+    "type": "article-journal",
+    "title": "[The characteristics of the anxiolytic action of taftsin and its analog TP-7 on behavior and serotonin metabolism in the brain of rats with chronic deprivation of serotoninergic system activity].",
+    "author": [
+      {
+        "family": "Seredenin",
+        "given": "S. B."
+      },
+      {
+        "family": "Semenova",
+        "given": "T. P."
+      },
+      {
+        "family": "Kozlovskaia",
+        "given": "M. M."
+      },
+      {
+        "family": "Medvinskaia",
+        "given": "N. I."
+      },
+      {
+        "family": "Nezovibatko",
+        "given": "V. N."
+      }
+    ],
+    "container-title": "Eksperimentalnaia i Klinicheskaia Farmakologiia",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "58(6)",
+    "page": "3-6",
+    "PMID": "8704608",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8704608/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "selank_R24",
+    "type": "article-journal",
+    "title": "Influence of long-term treatment with tuftsin analogue TP-7 on the anxiety-phobic states and body weight.",
+    "author": [
+      {
+        "family": "Czabak-Garbacz",
+        "given": "R."
+      },
+      {
+        "family": "Cygan",
+        "given": "B."
+      },
+      {
+        "family": "Wolanski",
+        "given": "L."
+      },
+      {
+        "family": "Kozlovsky",
+        "given": "I."
+      }
+    ],
+    "container-title": "Pharmacological Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "58(4)",
+    "page": "562-567",
+    "PMID": "16963804",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16963804/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "selank_R25",
+    "type": "article-journal",
+    "title": "Selank and short peptides of the tuftsin family in the regulation of adaptive behavior in stress.",
+    "author": [
+      {
+        "family": "Kozlovskaya",
+        "given": "M. M."
+      },
+      {
+        "family": "Kozlovskii",
+        "given": "I. I."
+      },
+      {
+        "family": "Valdman",
+        "given": "E. A."
+      },
+      {
+        "family": "Seredenin",
+        "given": "S. B."
+      }
+    ],
+    "container-title": "Neuroscience and Behavioral Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "33(9)",
+    "page": "853-860",
+    "DOI": "10.1023/a:1025988519919",
+    "PMID": "14969422",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14969422/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "selank_R26",
+    "type": "article-journal",
+    "title": "Selank, Peptide Analogue of Tuftsin, Protects Against Ethanol-Induced Memory Impairment by Regulating of BDNF Content in the Hippocampus and Prefrontal Cortex in Rats.",
+    "author": [
+      {
+        "family": "Kolik",
+        "given": "L. G."
+      },
+      {
+        "family": "Nadorova",
+        "given": "A. V."
+      },
+      {
+        "family": "Antipova",
+        "given": "T. A."
+      },
+      {
+        "family": "Kruglov",
+        "given": "S. V."
+      },
+      {
+        "family": "Kudrin",
+        "given": "V. S."
+      },
+      {
+        "family": "Durnev",
+        "given": "A. D."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "167(5)",
+    "page": "641-644",
+    "DOI": "10.1007/s10517-019-04588-9",
+    "PMID": "31625062",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31625062/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "selank_R27",
+    "type": "article-journal",
+    "title": "Peptide Selank Enhances the Effect of Diazepam in Reducing Anxiety in Unpredictable Chronic Mild Stress Conditions in Rats.",
+    "author": [
+      {
+        "family": "Kasian",
+        "given": "A."
+      },
+      {
+        "family": "Kolomin",
+        "given": "T."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L."
+      },
+      {
+        "family": "Bondarenko",
+        "given": "E."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M."
+      }
+    ],
+    "container-title": "Behavioural Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "2017",
+    "page": "5091027",
+    "DOI": "10.1155/2017/5091027",
+    "PMID": "28280289",
+    "PMCID": "PMC5322660",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5322660/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "selank_R28",
+    "type": "article-journal",
+    "title": "Studying the Toxic Effects of Some Biologically Active Peptides on the Model of Mouse Embryonic Stem Cells.",
+    "author": [
+      {
+        "family": "Kobylyanskii",
+        "given": "A. G."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "163(6)",
+    "page": "731-736",
+    "DOI": "10.1007/s10517-017-3891-y",
+    "PMID": "29063333",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29063333/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "selank_R29",
+    "type": "article-journal",
+    "title": "The occurrence of putative cognitive enhancing research peptides in seized pharmaceutical preparations: An incentive for controlling agencies to prepare for future encounters of the kind.",
+    "author": [
+      {
+        "family": "Vanhee",
+        "given": "C."
+      },
+      {
+        "family": "Francotte",
+        "given": "A."
+      },
+      {
+        "family": "Janvier",
+        "given": "S."
+      },
+      {
+        "family": "Deconinck",
+        "given": "E."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12(3)",
+    "page": "371-381",
+    "DOI": "10.1002/dta.2717",
+    "PMID": "31667971",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31667971/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "selank_R30",
+    "type": "article-journal",
+    "title": "Anticoagulant Effects of Arginine-Containing Peptides of the Glyproline Family (His-Phe-Arg-Trp-Pro-Gly-Pro and Thr-Lys-Pro-Arg-Pro-Gly-Pro) Revealed by Thromboelastography.",
+    "author": [
+      {
+        "family": "Rogozinskaya",
+        "given": "E. Y."
+      },
+      {
+        "family": "Lyapina",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "164(2)",
+    "page": "170-172",
+    "DOI": "10.1007/s10517-017-3950-4",
+    "PMID": "29181670",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29181670/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "selank_R31",
+    "type": "article-journal",
+    "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides.",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Lyapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Kamenskii",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Pathophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "11(4)",
+    "page": "179-185",
+    "DOI": "10.1016/j.pathophys.2004.10.001",
+    "PMID": "15837162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15837162/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "selank_R32",
+    "type": "article-journal",
+    "title": "[Tuftsin--new analogues and properties].",
+    "author": [
+      {
+        "family": "Wardowska",
+        "given": "A."
+      },
+      {
+        "family": "Dzierzbicka",
+        "given": "K."
+      },
+      {
+        "family": "Mysliwski",
+        "given": "A."
+      }
+    ],
+    "container-title": "Postepy Biochemii",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "53(1)",
+    "page": "60-65",
+    "PMID": "17718389",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17718389/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "selank_R33",
+    "type": "article-journal",
+    "title": "Tuftsin binds neuropilin-1 through a sequence similar to that encoded by exon 8 of vascular endothelial growth factor.",
+    "author": [
+      {
+        "family": "von Wronski",
+        "given": "M. A."
+      },
+      {
+        "family": "Raju",
+        "given": "N."
+      },
+      {
+        "family": "Pillai",
+        "given": "R."
+      },
+      {
+        "family": "Bogdan",
+        "given": "N. J."
+      },
+      {
+        "family": "Marinelli",
+        "given": "E. R."
+      },
+      {
+        "family": "Nanjappan",
+        "given": "P."
+      },
+      {
+        "family": "Ramalingam",
+        "given": "K."
+      },
+      {
+        "family": "Arunachalam",
+        "given": "T."
+      },
+      {
+        "family": "Eaton",
+        "given": "S."
+      },
+      {
+        "family": "Linder",
+        "given": "K. E."
+      },
+      {
+        "family": "Yan",
+        "given": "F."
+      },
+      {
+        "family": "Pochon",
+        "given": "S."
+      },
+      {
+        "family": "Tweedle",
+        "given": "M. F."
+      },
+      {
+        "family": "Nunn",
+        "given": "A. D."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "281(9)",
+    "page": "5702-5710",
+    "DOI": "10.1074/jbc.M511941200",
+    "PMID": "16371354",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16371354/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "selank_R34",
+    "type": "article-journal",
+    "title": "Structural basis for ligand and heparin binding to neuropilin B domains.",
+    "author": [
+      {
+        "family": "Vander Kooi",
+        "given": "C. W."
+      },
+      {
+        "family": "Jusino",
+        "given": "M. A."
+      },
+      {
+        "family": "Perman",
+        "given": "B."
+      },
+      {
+        "family": "Neau",
+        "given": "D. B."
+      },
+      {
+        "family": "Bellamy",
+        "given": "H. D."
+      },
+      {
+        "family": "Leahy",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104(15)",
+    "page": "6152-6157",
+    "DOI": "10.1073/pnas.0700043104",
+    "PMID": "17405859",
+    "PMCID": "PMC1851056",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17405859/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "selank_R35",
+    "type": "dataset",
+    "title": "RCSB PDB entry 2ORZ: Structural Basis for Ligand Binding and Heparin Mediated Activation of Neuropilin",
+    "author": [
+      {
+        "family": "Vander Kooi",
+        "given": "C. W."
+      },
+      {
+        "family": "Jusino",
+        "given": "M. A."
+      },
+      {
+        "family": "Perman",
+        "given": "B."
+      },
+      {
+        "family": "Neau",
+        "given": "D. B."
+      },
+      {
+        "family": "Bellamy",
+        "given": "H. D."
+      },
+      {
+        "family": "Leahy",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb2ORZ/pdb",
+    "URL": "https://www.rcsb.org/structure/2ORZ",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "selank_R36",
+    "type": "article-journal",
+    "title": "Screening of 109 neuropeptides on ASICs reveals no direct agonists and dynorphin A, YFMRFamide and endomorphin-1 as modulators.",
+    "author": [
+      {
+        "family": "Vyvers",
+        "given": "A."
+      },
+      {
+        "family": "Schmidt",
+        "given": "A."
+      },
+      {
+        "family": "Wiemuth",
+        "given": "D."
+      },
+      {
+        "family": "Grunder",
+        "given": "S."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "8(1)",
+    "page": "18000",
+    "DOI": "10.1038/s41598-018-36125-5",
+    "PMID": "30573735",
+    "PMCID": "PMC6301962",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6301962/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "selank_R37",
+    "type": "article-journal",
+    "title": "Effect of a neurostimulator on postnatal neurogenesis in rodent olfactory bulbs.",
+    "author": [
+      {
+        "family": "Varentsov",
+        "given": "V. E."
+      },
+      {
+        "family": "Rumyanceva",
+        "given": "T. A."
+      },
+      {
+        "family": "Verzilina",
+        "given": "A. D."
+      },
+      {
+        "family": "Pshenisnov",
+        "given": "K. K."
+      },
+      {
+        "family": "Rudenko",
+        "given": "E. E."
+      },
+      {
+        "family": "Nikolenko",
+        "given": "V. N."
+      },
+      {
+        "family": "Shevchuk",
+        "given": "I. V."
+      },
+      {
+        "family": "Sinelnikov",
+        "given": "M. Y."
+      }
+    ],
+    "container-title": "Neuropeptides",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "102181",
+    "DOI": "10.1016/j.npep.2021.102181",
+    "PMID": "34271452",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34271452/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "selank_R38",
+    "type": "article-journal",
+    "title": "[Antiviral activity of immunomodulator Selank in experimental influenza infection].",
+    "author": [
+      {
+        "family": "Ershov",
+        "given": "F. I."
+      },
+      {
+        "family": "Uchakin",
+        "given": "P. N."
+      },
+      {
+        "family": "Uchakina",
+        "given": "O. N."
+      },
+      {
+        "family": "Mezentseva",
+        "given": "M. V."
+      },
+      {
+        "family": "Alekseeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Voprosy Virusologii",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "54(5)",
+    "page": "19-24",
+    "PMID": "19882898",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19882898/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "selank_R39",
+    "type": "article-journal",
+    "title": "The Influence of Selank on the Level of Cytokines Under the Conditions of \"Social\" Stress.",
+    "author": [
+      {
+        "family": "Leonidovna",
+        "given": "Y. A."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "S. M."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "T. A."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "B. O."
+      },
+      {
+        "family": "Fedorovich",
+        "given": "M. N."
+      },
+      {
+        "family": "Aleksandrovna",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "Current Reviews in Clinical and Experimental Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "16(2)",
+    "page": "162-167",
+    "DOI": "10.2174/1574884715666200704152810",
+    "PMID": "32621722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32621722/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "selank_R40",
+    "type": "article-journal",
+    "title": "Functional Connectomic Approach to Studying Selank and Semax Effects.",
+    "author": [
+      {
+        "family": "Panikratova",
+        "given": "Y. R."
+      },
+      {
+        "family": "Lebedeva",
+        "given": "I. S."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. Y."
+      },
+      {
+        "family": "Rumshiskaya",
+        "given": "A. D."
+      },
+      {
+        "family": "Kupriyanov",
+        "given": "D. A."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Doklady Biological Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "490(1)",
+    "page": "9-11",
+    "DOI": "10.1134/S001249662001007X",
+    "PMID": "32342318",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32342318/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "selank_R41",
+    "type": "article-journal",
+    "title": "Development of Peptide Biopharmaceuticals in Russia.",
+    "author": [
+      {
+        "family": "Deigin",
+        "given": "V. I."
+      },
+      {
+        "family": "Poluektova",
+        "given": "E. A."
+      },
+      {
+        "family": "Beniashvili",
+        "given": "A. G."
+      },
+      {
+        "family": "Kozin",
+        "given": "S. A."
+      },
+      {
+        "family": "Poluektov",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "14(4)",
+    "page": "716",
+    "DOI": "10.3390/pharmaceutics14040716",
+    "PMID": "35456550",
+    "PMCID": "PMC9030433",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9030433/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "selank_R42",
+    "type": "article-journal",
+    "title": "Sedative-Hypnotic Agents That Impact Gamma-Aminobutyric Acid Receptors: Focus on Flunitrazepam, Gamma-Hydroxybutyric Acid, Phenibut, and Selank.",
+    "author": [
+      {
+        "family": "Doyno",
+        "given": "C. R."
+      },
+      {
+        "family": "White",
+        "given": "C. M."
+      }
+    ],
+    "container-title": "Journal of Clinical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "61 Suppl 2",
+    "page": "S114-S128",
+    "DOI": "10.1002/jcph.1922",
+    "PMID": "34396551",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34396551/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "selank_R43",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "selank_R44",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "selank_R45",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "selank_R46",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "selank_R47",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "selank",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "selank_R48",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search by intervention: Selank",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?intr=Selank",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "selank_R49",
+    "type": "article-journal",
+    "title": "[Efficacy and possible mechanisms of action of a new peptide anxiolytic selank in the therapy of generalized anxiety disorders and neurasthenia].",
+    "author": [
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      },
+      {
+        "family": "Neznamov",
+        "given": "G. G."
+      },
+      {
+        "family": "Siuniakov",
+        "given": "T. S."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      }
+    ],
+    "container-title": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "38-48",
+    "PMID": "18454096",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18454096/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R49"
+    }
+  },
+  {
+    "id": "selank_R50",
+    "type": "article-journal",
+    "title": "[Immunomodulatory effects of selank in patients with anxiety-asthenic disorders].",
+    "author": [
+      {
+        "family": "Uchakina",
+        "given": "O. N."
+      },
+      {
+        "family": "Uchakin",
+        "given": "P. N."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Shcherbenko",
+        "given": "V. E."
+      },
+      {
+        "family": "Mezentseva",
+        "given": "M. V."
+      }
+    ],
+    "container-title": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "71-5",
+    "PMID": "18577961",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18577961/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "selank",
+      "referenceId": "R50"
+    }
+  },
+  {
+    "id": "selank_R51",
+    "type": "dataset",
+    "title": "ChemSpider record 9940290",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.9940290.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "selank",
+      "referenceId": "R51"
+    }
+  }
+]

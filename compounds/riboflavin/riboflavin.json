@@ -1,0 +1,1531 @@
+[
+  {
+    "id": "riboflavin_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 493570, Riboflavin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/493570",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "riboflavin_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 643976 (flavin mononucleotide), CID 23687712 (riboflavin 5'-phosphate sodium), CID 643975 (flavin adenine dinucleotide), CID 66184 (lumiflavin) and CID 5326566 (lumichrome)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/643976",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "riboflavin_R03",
+    "type": "dataset",
+    "title": "Chemical component RBF (riboflavin) and the PDB entries that contain it",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/RBF",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "riboflavin_R04",
+    "type": "dataset",
+    "title": "PDB 1NB9: Crystal Structure of Riboflavin Kinase",
+    "author": [
+      {
+        "family": "Karthikeyan",
+        "given": "S."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Mseeh",
+        "given": "F."
+      },
+      {
+        "family": "Grishin",
+        "given": "N. V."
+      },
+      {
+        "family": "Osterman",
+        "given": "A. L."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1NB9",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "riboflavin_R05",
+    "type": "dataset",
+    "title": "UniProtKB Q969G6, Riboflavin kinase (RFK), Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.uniprot.org/uniprotkb/Q969G6.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "riboflavin_R06",
+    "type": "article-journal",
+    "title": "Crystal structure of human riboflavin kinase reveals a beta barrel fold and a novel active site arch.",
+    "author": [
+      {
+        "family": "Karthikeyan",
+        "given": "S."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "literal": "Mseeh F et al."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "265-73",
+    "DOI": "10.1016/s0969-2126(03)00024-8",
+    "PMID": "12623014",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12623014/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "riboflavin_R07",
+    "type": "article-journal",
+    "title": "Identification and functional characterization of a novel human and rat riboflavin transporter, RFT1.",
+    "author": [
+      {
+        "family": "Yonezawa",
+        "given": "A."
+      },
+      {
+        "family": "Masuda",
+        "given": "S."
+      },
+      {
+        "literal": "Katsura T et al."
+      }
+    ],
+    "container-title": "American journal of physiology. Cell physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "C632-41",
+    "DOI": "10.1152/ajpcell.00019.2008",
+    "PMID": "18632736",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18632736/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "riboflavin_R08",
+    "type": "article-journal",
+    "title": "Novel riboflavin transporter family RFVT/SLC52: identification, nomenclature, functional characterization and genetic diseases of RFVT/SLC52.",
+    "author": [
+      {
+        "family": "Yonezawa",
+        "given": "A."
+      },
+      {
+        "family": "Inui",
+        "given": "K."
+      }
+    ],
+    "container-title": "Molecular aspects of medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "693-701",
+    "DOI": "10.1016/j.mam.2012.07.014",
+    "PMID": "23506902",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23506902/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "riboflavin_R09",
+    "type": "article-journal",
+    "title": "Exome sequencing reveals riboflavin transporter mutations as a cause of motor neuron disease.",
+    "author": [
+      {
+        "family": "Johnson",
+        "given": "J. O."
+      },
+      {
+        "family": "Gibbs",
+        "given": "J. R."
+      },
+      {
+        "literal": "Megarbane A et al."
+      }
+    ],
+    "container-title": "Brain : a journal of neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "135",
+    "page": "2875-82",
+    "DOI": "10.1093/brain/aws161",
+    "PMID": "22740598",
+    "PMCID": "PMC3437022",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22740598/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "riboflavin_R10",
+    "type": "article-journal",
+    "title": "Effect of clinical mutations on functionality of the human riboflavin transporter-2 (hRFT-2).",
+    "author": [
+      {
+        "family": "Nabokina",
+        "given": "S. M."
+      },
+      {
+        "family": "Subramanian",
+        "given": "V. S."
+      },
+      {
+        "family": "Said",
+        "given": "H. M."
+      }
+    ],
+    "container-title": "Molecular genetics and metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "105",
+    "page": "652-7",
+    "DOI": "10.1016/j.ymgme.2011.12.021",
+    "PMID": "22273710",
+    "PMCID": "PMC3309148",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22273710/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "riboflavin_R11",
+    "type": "article-journal",
+    "title": "Structure and mechanism of the S component of a bacterial ECF transporter.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "P."
+      },
+      {
+        "family": "Wang",
+        "given": "J."
+      },
+      {
+        "family": "Shi",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "468",
+    "page": "717-20",
+    "DOI": "10.1038/nature09488",
+    "PMID": "20972419",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20972419/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "riboflavin_R12",
+    "type": "article-journal",
+    "title": "Coenzyme recognition and gene regulation by a flavin mononucleotide riboswitch.",
+    "author": [
+      {
+        "family": "Serganov",
+        "given": "A."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Patel",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "458",
+    "page": "233-7",
+    "DOI": "10.1038/nature07642",
+    "PMID": "19169240",
+    "PMCID": "PMC3726715",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19169240/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "riboflavin_R13",
+    "type": "article-journal",
+    "title": "Evidence for an ABC-type riboflavin transporter system in pathogenic spirochetes.",
+    "author": [
+      {
+        "family": "Deka",
+        "given": "R. K."
+      },
+      {
+        "family": "Brautigam",
+        "given": "C. A."
+      },
+      {
+        "literal": "Biddy BA et al."
+      }
+    ],
+    "container-title": "mBio",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "e00615-12",
+    "DOI": "10.1128/mBio.00615-12",
+    "PMID": "23404400",
+    "PMCID": "PMC3573665",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23404400/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "riboflavin_R14",
+    "type": "article-journal",
+    "title": "The antigen-presenting molecule MR1 binds host-generated riboflavin catabolites.",
+    "author": [
+      {
+        "family": "Abdelaal",
+        "given": "M. R."
+      },
+      {
+        "family": "Deng",
+        "given": "J."
+      },
+      {
+        "literal": "McInerney MP et al."
+      }
+    ],
+    "container-title": "The Journal of experimental medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "223",
+    "DOI": "10.1084/jem.20250711",
+    "PMID": "41295949",
+    "PMCID": "PMC12650265",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41295949/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "riboflavin_R15",
+    "type": "article-journal",
+    "title": "Biosynthesis of riboflavin. Studies on the reaction mechanism of 6,7-dimethyl-8-ribityllumazine synthase.",
+    "author": [
+      {
+        "family": "Kis",
+        "given": "K."
+      },
+      {
+        "family": "Volk",
+        "given": "R."
+      },
+      {
+        "family": "Bacher",
+        "given": "A."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "2883-92",
+    "DOI": "10.1021/bi00009a019",
+    "PMID": "7893702",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7893702/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "riboflavin_R16",
+    "type": "article-journal",
+    "title": "Biosynthesis of flavocoenzymes.",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "M."
+      },
+      {
+        "family": "Bacher",
+        "given": "A."
+      }
+    ],
+    "container-title": "Natural product reports",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "324-50",
+    "DOI": "10.1039/b210142b",
+    "PMID": "16010344",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16010344/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "riboflavin_R17",
+    "type": "article-journal",
+    "title": "Biosynthesis of vitamin B2: Structure and mechanism of riboflavin synthase.",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "M."
+      },
+      {
+        "family": "Bacher",
+        "given": "A."
+      }
+    ],
+    "container-title": "Archives of biochemistry and biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "474",
+    "page": "252-65",
+    "DOI": "10.1016/j.abb.2008.02.008",
+    "PMID": "18298940",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18298940/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "riboflavin_R18",
+    "type": "article-journal",
+    "title": "Biosynthesis of vitamin B2: a unique way to assemble a xylene ring.",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "M."
+      },
+      {
+        "family": "Bacher",
+        "given": "A."
+      }
+    ],
+    "container-title": "Chembiochem : a European journal of chemical biology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "670-80",
+    "DOI": "10.1002/cbic.201000681",
+    "PMID": "21404408",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21404408/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "riboflavin_R19",
+    "type": "article-journal",
+    "title": "Brown-Vialetto-Van Laere syndrome, a ponto-bulbar palsy with deafness, is caused by mutations in c20orf54.",
+    "author": [
+      {
+        "family": "Green",
+        "given": "P."
+      },
+      {
+        "family": "Wiseman",
+        "given": "M."
+      },
+      {
+        "literal": "Crow YJ et al."
+      }
+    ],
+    "container-title": "American journal of human genetics",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "485-9",
+    "DOI": "10.1016/j.ajhg.2010.02.006",
+    "PMID": "20206331",
+    "PMCID": "PMC2833371",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20206331/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "riboflavin_R20",
+    "type": "article-journal",
+    "title": "Identification and functional characterization of rat riboflavin transporter 2.",
+    "author": [
+      {
+        "family": "Yamamoto",
+        "given": "S."
+      },
+      {
+        "family": "Inoue",
+        "given": "K."
+      },
+      {
+        "literal": "Ohta KY et al."
+      }
+    ],
+    "container-title": "Journal of biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "145",
+    "page": "437-43",
+    "DOI": "10.1093/jb/mvn181",
+    "PMID": "19122205",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19122205/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "riboflavin_R21",
+    "type": "article-journal",
+    "title": "T-cell activation by transitory neo-antigens derived from distinct microbial pathways.",
+    "author": [
+      {
+        "family": "Corbett",
+        "given": "A. J."
+      },
+      {
+        "family": "Eckle",
+        "given": "S. B."
+      },
+      {
+        "literal": "Birkinshaw RW et al."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "509",
+    "page": "361-5",
+    "DOI": "10.1038/nature13160",
+    "PMID": "24695216",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24695216/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "riboflavin_R22",
+    "type": "article-journal",
+    "title": "MR1 presents microbial vitamin B metabolites to MAIT cells.",
+    "author": [
+      {
+        "family": "Kjer-Nielsen",
+        "given": "L."
+      },
+      {
+        "family": "Patel",
+        "given": "O."
+      },
+      {
+        "literal": "Corbett AJ et al."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "491",
+    "page": "717-23",
+    "DOI": "10.1038/nature11605",
+    "PMID": "23051753",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23051753/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "riboflavin_R23",
+    "type": "article-journal",
+    "title": "Crystal structure of Schizosaccharomyces pombe riboflavin kinase reveals a novel ATP and riboflavin-binding fold.",
+    "author": [
+      {
+        "family": "Bauer",
+        "given": "S."
+      },
+      {
+        "family": "Kemter",
+        "given": "K."
+      },
+      {
+        "literal": "Bacher A et al."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "326",
+    "page": "1463-73",
+    "DOI": "10.1016/s0022-2836(03)00059-7",
+    "PMID": "12595258",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12595258/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "riboflavin_R24",
+    "type": "article-journal",
+    "title": "Roseoflavin is a natural antibacterial compound that binds to FMN riboswitches and regulates gene expression.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "E. R."
+      },
+      {
+        "family": "Blount",
+        "given": "K. F."
+      },
+      {
+        "family": "Breaker",
+        "given": "R. R."
+      }
+    ],
+    "container-title": "RNA biology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "187-94",
+    "DOI": "10.4161/rna.6.2.7727",
+    "PMID": "19246992",
+    "PMCID": "PMC5340298",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19246992/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "riboflavin_R25",
+    "type": "article-journal",
+    "title": "Singlet oxygen generation by UVA light exposure of endogenous photosensitizers.",
+    "author": [
+      {
+        "family": "Baier",
+        "given": "J."
+      },
+      {
+        "family": "Maisch",
+        "given": "T."
+      },
+      {
+        "literal": "Maier M et al."
+      }
+    ],
+    "container-title": "Biophysical journal",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "91",
+    "page": "1452-9",
+    "DOI": "10.1529/biophysj.106.082388",
+    "PMID": "16751234",
+    "PMCID": "PMC1518628",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16751234/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "riboflavin_R26",
+    "type": "article-journal",
+    "title": "Crystal structure of chicken riboflavin-binding protein.",
+    "author": [
+      {
+        "family": "Monaco",
+        "given": "H. L."
+      }
+    ],
+    "container-title": "The EMBO journal",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "1475-83",
+    "DOI": "10.1093/emboj/16.7.1475",
+    "PMID": "9130692",
+    "PMCID": "PMC1169751",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9130692/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "riboflavin_R27",
+    "type": "article-journal",
+    "title": "Photo, thermal and chemical degradation of riboflavin.",
+    "author": [
+      {
+        "family": "Sheraz",
+        "given": "M. A."
+      },
+      {
+        "family": "Kazi",
+        "given": "S. H."
+      },
+      {
+        "literal": "Ahmed S et al."
+      }
+    ],
+    "container-title": "Beilstein journal of organic chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "1999-2012",
+    "DOI": "10.3762/bjoc.10.208",
+    "PMID": "25246959",
+    "PMCID": "PMC4168737",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25246959/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "riboflavin_R28",
+    "type": "article-journal",
+    "title": "Flavoenzymes: versatile catalysts in biosynthetic pathways.",
+    "author": [
+      {
+        "family": "Walsh",
+        "given": "C. T."
+      },
+      {
+        "family": "Wencewicz",
+        "given": "T. A."
+      }
+    ],
+    "container-title": "Natural product reports",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "175-200",
+    "DOI": "10.1039/c2np20069d",
+    "PMID": "23051833",
+    "PMCID": "PMC3518583",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23051833/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "riboflavin_R29",
+    "type": "article-journal",
+    "title": "Dodecin is the key player in flavin homeostasis of archaea.",
+    "author": [
+      {
+        "family": "Grininger",
+        "given": "M."
+      },
+      {
+        "family": "Staudt",
+        "given": "H."
+      },
+      {
+        "literal": "Johansson P et al."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "284",
+    "page": "13068-76",
+    "DOI": "10.1074/jbc.M808063200",
+    "PMID": "19224924",
+    "PMCID": "PMC2676039",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19224924/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "riboflavin_R30",
+    "type": "article-journal",
+    "title": "The chemical and biological versatility of riboflavin.",
+    "author": [
+      {
+        "family": "Massey",
+        "given": "V."
+      }
+    ],
+    "container-title": "Biochemical Society transactions",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "283-96",
+    "PMID": "10961912",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10961912/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "riboflavin_R31",
+    "type": "article-journal",
+    "title": "Effect of Nicotinamide on the Photolysis of Riboflavin in Aqueous Solution.",
+    "author": [
+      {
+        "family": "Ahmad",
+        "given": "I."
+      },
+      {
+        "family": "Ahmed",
+        "given": "S."
+      },
+      {
+        "literal": "Sheraz MA et al."
+      }
+    ],
+    "container-title": "Scientia pharmaceutica",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "289-303",
+    "DOI": "10.3797/scipharm.1507-04",
+    "PMID": "27222605",
+    "PMCID": "PMC4871182",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27222605/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "riboflavin_R32",
+    "type": "dataset",
+    "title": "KEGG DRUG: D00050, riboflavin",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D00050",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "riboflavin_R33",
+    "type": "report",
+    "title": "21 CFR 184.1695, Riboflavin (direct food substances affirmed as generally recognized as safe)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184/subpart-B/section-184.1695",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "riboflavin_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: generic-name search for riboflavin (multiple-vitamin products and one riboflavin 5'-phosphate product)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22riboflavin%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "riboflavin_R35",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for riboflavin (vitamin B2 entries, mostly riboflavin 5'-phosphate sodium)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=riboflavin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "riboflavin_R36",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "riboflavin_R37",
+    "type": "report",
+    "title": "INFUVITE ADULT (multiple vitamins injection) kit, structured product label: composition of Vial 1",
+    "author": [
+      {
+        "literal": "Sandoz Inc."
+      }
+    ],
+    "container-title": "DailyMed, U.S. National Library of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14c7bfc5-07e8-400f-b8ff-5e4794dd2805",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "riboflavin_R38",
+    "type": "report",
+    "title": "USP-NF monograph: Riboflavin 5'-Phosphate Sodium (M73550)",
+    "author": [
+      {
+        "literal": "United States Pharmacopeial Convention"
+      }
+    ],
+    "container-title": "USP-NF",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.usp.org/USPNF/USPNF_M73550_01_01.html",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "riboflavin_R39",
+    "type": "report",
+    "title": "Scientific Opinion on the re-evaluation of riboflavin (E 101(i)) and riboflavin-5'-phosphate sodium (E 101(ii)) as food additives",
+    "author": [
+      {
+        "literal": "EFSA Panel on Food Additives and Nutrient Sources added to Food (ANS)"
+      }
+    ],
+    "container-title": "EFSA Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "3357",
+    "DOI": "10.2903/j.efsa.2013.3357",
+    "URL": "https://www.efsa.europa.eu/en/efsajournal/pub/3357",
+    "note": "Source type: regulatory-document. Access: abstract-only.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "riboflavin_R40",
+    "type": "dataset",
+    "title": "ChemSpider record 431981, Riboflavin",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.431981.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "riboflavin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "riboflavin_R41",
+    "type": "article-journal",
+    "title": "The effects of pH and semiquinone formation on the oxidation-reduction potentials of flavin mononucleotide. A reappraisal.",
+    "author": [
+      {
+        "family": "Mayhew",
+        "given": "S. G."
+      }
+    ],
+    "container-title": "European journal of biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "265",
+    "page": "698-702",
+    "DOI": "10.1046/j.1432-1327.1999.00767.x",
+    "PMID": "10504402",
+    "URL": "https://doi.org/10.1046/j.1432-1327.1999.00767.x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "riboflavin_R42",
+    "type": "article-journal",
+    "title": "The discovery and characterization of riboflavin.",
+    "author": [
+      {
+        "family": "Northrop-Clewes",
+        "given": "C. A."
+      },
+      {
+        "family": "Thurnham",
+        "given": "D. I."
+      }
+    ],
+    "container-title": "Annals of nutrition & metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "224-30",
+    "DOI": "10.1159/000343111",
+    "PMID": "23183293",
+    "URL": "https://doi.org/10.1159/000343111",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "riboflavin_R43",
+    "type": "article-journal",
+    "title": "Biotechnology of riboflavin.",
+    "author": [
+      {
+        "family": "Schwechheimer",
+        "given": "S. K."
+      },
+      {
+        "family": "Park",
+        "given": "E. Y."
+      },
+      {
+        "family": "Revuelta",
+        "given": "J. L."
+      },
+      {
+        "family": "Becker",
+        "given": "J."
+      },
+      {
+        "family": "Wittmann",
+        "given": "C."
+      }
+    ],
+    "container-title": "Applied microbiology and biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "2107-19",
+    "DOI": "10.1007/s00253-015-7256-z",
+    "PMID": "26758294",
+    "URL": "https://doi.org/10.1007/s00253-015-7256-z",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "riboflavin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "riboflavin_R44",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "riboflavin_R45",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "riboflavin",
+      "referenceId": "R45"
+    }
+  }
+]

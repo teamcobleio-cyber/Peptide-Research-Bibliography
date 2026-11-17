@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R01",
+    "type": "article-journal",
+    "title": "Structural insights into the triple agonism at GLP-1R, GIPR and GCGR manifested by [GLP-3 RT].",
+    "author": [
+      {
+        "family": "Li",
+        "given": "W."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "W."
+      },
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Cell Discovery",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "77",
+    "DOI": "10.1038/s41421-024-00700-0",
+    "PMID": "39019866",
+    "PMCID": "PMC11255275",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39019866/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R02",
+    "type": "article-journal",
+    "title": "Structural insights into multiplexed pharmacological actions of [GLP-2 TZ] and peptide 20 at the GIP, GLP-1 or glucagon receptors.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Hang",
+        "given": "K."
+      },
+      {
+        "family": "Zou",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Liang",
+        "given": "A."
+      },
+      {
+        "family": "Ming",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "M."
+      },
+      {
+        "family": "Chen",
+        "given": "L. N."
+      },
+      {
+        "family": "Xu",
+        "given": "P."
+      },
+      {
+        "family": "Chang",
+        "given": "R."
+      },
+      {
+        "family": "Feng",
+        "given": "W."
+      },
+      {
+        "family": "Xia",
+        "given": "T."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "B."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Zhao",
+        "given": "L."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1057",
+    "DOI": "10.1038/s41467-022-28683-0",
+    "PMID": "35217653",
+    "PMCID": "PMC8881610",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35217653/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R03",
+    "type": "article-journal",
+    "title": "Structural determinants of dual incretin receptor agonism by [GLP-2 TZ].",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "B."
+      },
+      {
+        "family": "Willard",
+        "given": "F. S."
+      },
+      {
+        "family": "Feng",
+        "given": "D."
+      },
+      {
+        "family": "Alsina-Fernandez",
+        "given": "J."
+      },
+      {
+        "family": "Chen",
+        "given": "Q."
+      },
+      {
+        "family": "Vieth",
+        "given": "M."
+      },
+      {
+        "family": "Ho",
+        "given": "J. D."
+      },
+      {
+        "family": "Showalter",
+        "given": "A. D."
+      },
+      {
+        "family": "Stutsman",
+        "given": "C."
+      },
+      {
+        "family": "Ding",
+        "given": "L."
+      },
+      {
+        "family": "Suter",
+        "given": "T. M."
+      },
+      {
+        "family": "Dunbar",
+        "given": "J. D."
+      },
+      {
+        "family": "Carpenter",
+        "given": "J. W."
+      },
+      {
+        "family": "Mohammed",
+        "given": "F. A."
+      },
+      {
+        "family": "Aihara",
+        "given": "E."
+      },
+      {
+        "family": "Brown",
+        "given": "R. A."
+      },
+      {
+        "family": "Bueno",
+        "given": "A. B."
+      },
+      {
+        "family": "Emmerson",
+        "given": "P. J."
+      },
+      {
+        "family": "Moyers",
+        "given": "J. S."
+      },
+      {
+        "family": "Kobilka",
+        "given": "T. S."
+      },
+      {
+        "family": "Coghlan",
+        "given": "M. P."
+      },
+      {
+        "family": "Kobilka",
+        "given": "B. K."
+      },
+      {
+        "family": "Sloop",
+        "given": "K. W."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "119",
+    "page": "e2116506119",
+    "DOI": "10.1073/pnas.2116506119",
+    "PMID": "35333651",
+    "PMCID": "PMC9060465",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35333651/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R04",
+    "type": "article-journal",
+    "title": "LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss: From discovery to clinical proof of concept.",
+    "author": [
+      {
+        "family": "Coskun",
+        "given": "T."
+      },
+      {
+        "family": "Urva",
+        "given": "S."
+      },
+      {
+        "family": "Roell",
+        "given": "W. C."
+      },
+      {
+        "family": "Qu",
+        "given": "H."
+      },
+      {
+        "family": "Loghin",
+        "given": "C."
+      },
+      {
+        "family": "Moyers",
+        "given": "J. S."
+      },
+      {
+        "family": "O'Farrell",
+        "given": "L. S."
+      },
+      {
+        "family": "Briere",
+        "given": "D. A."
+      },
+      {
+        "family": "Sloop",
+        "given": "K. W."
+      },
+      {
+        "family": "Thomas",
+        "given": "M. K."
+      },
+      {
+        "family": "Pirro",
+        "given": "V."
+      },
+      {
+        "family": "Wainscott",
+        "given": "D. B."
+      },
+      {
+        "family": "Willard",
+        "given": "F. S."
+      },
+      {
+        "family": "Abernathy",
+        "given": "M."
+      },
+      {
+        "family": "Morford",
+        "given": "L."
+      },
+      {
+        "family": "Du",
+        "given": "Y."
+      },
+      {
+        "family": "Benson",
+        "given": "C."
+      },
+      {
+        "family": "Gimeno",
+        "given": "R. E."
+      },
+      {
+        "family": "Haupt",
+        "given": "A."
+      },
+      {
+        "family": "Milicevic",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Cell Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "1234-1247.e9",
+    "DOI": "10.1016/j.cmet.2022.07.013",
+    "PMID": "35985340",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35985340/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R05",
+    "type": "article-journal",
+    "title": "LY3298176, a novel dual GIP and GLP-1 receptor agonist for the treatment of type 2 diabetes mellitus: From discovery to clinical proof of concept.",
+    "author": [
+      {
+        "family": "Coskun",
+        "given": "T."
+      },
+      {
+        "family": "Sloop",
+        "given": "K. W."
+      },
+      {
+        "family": "Loghin",
+        "given": "C."
+      },
+      {
+        "family": "Alsina-Fernandez",
+        "given": "J."
+      },
+      {
+        "family": "Urva",
+        "given": "S."
+      },
+      {
+        "family": "Bokvist",
+        "given": "K. B."
+      },
+      {
+        "family": "Cui",
+        "given": "X."
+      },
+      {
+        "family": "Briere",
+        "given": "D. A."
+      },
+      {
+        "family": "Cabrera",
+        "given": "O."
+      },
+      {
+        "family": "Roell",
+        "given": "W. C."
+      },
+      {
+        "family": "Kuchibhotla",
+        "given": "U."
+      },
+      {
+        "family": "Moyers",
+        "given": "J. S."
+      },
+      {
+        "family": "Benson",
+        "given": "C. T."
+      },
+      {
+        "family": "Gimeno",
+        "given": "R. E."
+      },
+      {
+        "family": "D'Alessio",
+        "given": "D. A."
+      },
+      {
+        "family": "Haupt",
+        "given": "A."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "3-14",
+    "DOI": "10.1016/j.molmet.2018.09.009",
+    "PMID": "30473097",
+    "PMCID": "PMC6308032",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30473097/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R06",
+    "type": "article-journal",
+    "title": "[GLP-2 TZ] is an imbalanced and biased dual GIP and GLP-1 receptor agonist.",
+    "author": [
+      {
+        "family": "Willard",
+        "given": "F. S."
+      },
+      {
+        "family": "Douros",
+        "given": "J. D."
+      },
+      {
+        "family": "Gabe",
+        "given": "M. B."
+      },
+      {
+        "family": "Showalter",
+        "given": "A. D."
+      },
+      {
+        "family": "Wainscott",
+        "given": "D. B."
+      },
+      {
+        "family": "Suter",
+        "given": "T. M."
+      },
+      {
+        "family": "Capozzi",
+        "given": "M. E."
+      },
+      {
+        "family": "van der Velden",
+        "given": "W. J."
+      },
+      {
+        "family": "Stutsman",
+        "given": "C."
+      },
+      {
+        "family": "Cardona",
+        "given": "G. R."
+      },
+      {
+        "family": "Urva",
+        "given": "S."
+      },
+      {
+        "family": "Emmerson",
+        "given": "P. J."
+      },
+      {
+        "family": "Holst",
+        "given": "J. J."
+      },
+      {
+        "family": "D'Alessio",
+        "given": "D. A."
+      },
+      {
+        "family": "Coghlan",
+        "given": "M. P."
+      },
+      {
+        "family": "Rosenkilde",
+        "given": "M. M."
+      },
+      {
+        "family": "Campbell",
+        "given": "J. E."
+      },
+      {
+        "family": "Sloop",
+        "given": "K. W."
+      }
+    ],
+    "container-title": "JCI Insight",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "e140532",
+    "DOI": "10.1172/jci.insight.140532",
+    "PMID": "32730231",
+    "PMCID": "PMC7526454",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32730231/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R07",
+    "type": "article-journal",
+    "title": "Development and validation of a multiplexed LC-HRMS method for nine GLP-1 receptor agonists and its pharmaceutical application.",
+    "author": [
+      {
+        "family": "Tong",
+        "given": "L. H."
+      },
+      {
+        "family": "Leung",
+        "given": "K. K."
+      },
+      {
+        "family": "Hung",
+        "given": "C. T."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1786",
+    "page": "467288",
+    "DOI": "10.1016/j.chroma.2026.467288",
+    "PMID": "42603384",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42603384/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R08",
+    "type": "article-journal",
+    "title": "Detection and Excretion Profile of [GLP-3 RT] in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
+    "author": [
+      {
+        "family": "Carneiro",
+        "given": "G. R. A."
+      },
+      {
+        "family": "da Costa Nunes",
+        "given": "I. K."
+      },
+      {
+        "family": "Dos Santos Cardoso",
+        "given": "G. R."
+      },
+      {
+        "family": "Dos Santos",
+        "given": "P. F."
+      },
+      {
+        "family": "Padilha",
+        "given": "M. C."
+      },
+      {
+        "family": "Nogueira",
+        "given": "F. C. S."
+      },
+      {
+        "family": "Pereira",
+        "given": "H. M. G."
+      }
+    ],
+    "container-title": "Rapid Communications in Mass Spectrometry",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "40",
+    "page": "e70179",
+    "DOI": "10.1002/rcm.70179",
+    "PMID": "42745421",
+    "PMCID": "PMC13578828",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42745421/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R09",
+    "type": "article-journal",
+    "title": "Development and validation of qualitative methods for the detection of GLP-1 receptor agonists in serum and dried blood spots by LC-HRMS/MS for doping control purposes.",
+    "author": [
+      {
+        "family": "Borschel",
+        "given": "L."
+      },
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Studer",
+        "given": "D."
+      },
+      {
+        "family": "Penlioglou",
+        "given": "T."
+      },
+      {
+        "family": "Efthymiou",
+        "given": "V."
+      },
+      {
+        "family": "Bally",
+        "given": "L."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Chromatography B",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1285",
+    "page": "125326",
+    "DOI": "10.1016/j.jchromb.2026.125326",
+    "PMID": "42874322",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42874322/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R10",
+    "type": "article-journal",
+    "title": "A novel, widespread impurity in mass-compounded [GLP-2 TZ]/B12 products: potential patient safety implications.",
+    "author": [
+      {
+        "family": "Jordan",
+        "given": "B."
+      },
+      {
+        "family": "Arbogast",
+        "given": "L."
+      },
+      {
+        "family": "Clemens",
+        "given": "M."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Snyder",
+        "given": "M."
+      }
+    ],
+    "container-title": "Expert Opinion on Drug Safety",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "837-845",
+    "DOI": "10.1080/14740338.2026.2663185",
+    "PMID": "42010938",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42010938/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R11",
+    "type": "article-journal",
+    "title": "Pharmaceutical Analysis of Protein-Peptide Coformulations and the Influence of Polysorbates.",
+    "author": [
+      {
+        "family": "Whiteley",
+        "given": "J."
+      },
+      {
+        "family": "Abrahmsen-Alami",
+        "given": "S."
+      },
+      {
+        "family": "Booth",
+        "given": "J."
+      },
+      {
+        "family": "Mellor",
+        "given": "S."
+      },
+      {
+        "family": "Humphrey",
+        "given": "J."
+      },
+      {
+        "family": "Waters",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "Molecular Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "3189-3197",
+    "DOI": "10.1021/acs.molpharmaceut.5c00119",
+    "PMID": "40304029",
+    "PMCID": "PMC12135063",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40304029/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R12",
+    "type": "article-journal",
+    "title": "Effect of Lipidation on the Structure, Oligomerization, and Aggregation of Glucagon-like Peptide 1.",
+    "author": [
+      {
+        "family": "Prada Brichtova",
+        "given": "E."
+      },
+      {
+        "family": "Edu",
+        "given": "I. A."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Becher",
+        "given": "F."
+      },
+      {
+        "family": "Gomes Dos Santos",
+        "given": "A. L."
+      },
+      {
+        "family": "Jackson",
+        "given": "S. E."
+      }
+    ],
+    "container-title": "Bioconjugate Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "401-414",
+    "DOI": "10.1021/acs.bioconjchem.4c00484",
+    "PMID": "39841169",
+    "PMCID": "PMC11926786",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39841169/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R13",
+    "type": "article-journal",
+    "title": "[GLP-1 SM] Aggregates into Oligomeric Micelles and Short Fibrils in Aqueous Solution.",
+    "author": [
+      {
+        "family": "Hamley",
+        "given": "I. W."
+      },
+      {
+        "family": "de Mello",
+        "given": "L. R."
+      },
+      {
+        "family": "Castelletto",
+        "given": "V."
+      },
+      {
+        "family": "Zinn",
+        "given": "T."
+      },
+      {
+        "family": "Cowieson",
+        "given": "N."
+      },
+      {
+        "family": "Seitsonen",
+        "given": "J."
+      },
+      {
+        "family": "Bizien",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biomacromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "3786-3794",
+    "DOI": "10.1021/acs.biomac.5c00342",
+    "PMID": "40355389",
+    "PMCID": "PMC12152837",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40355389/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R14",
+    "type": "article-journal",
+    "title": "Observation of unique stable nano-assemblies of a lipidated glucagon-like peptide 1 analogue.",
+    "author": [
+      {
+        "family": "Prada Brichtova",
+        "given": "E."
+      },
+      {
+        "family": "Gomes Dos Santos",
+        "given": "A. L."
+      },
+      {
+        "family": "Jackson",
+        "given": "S. E."
+      }
+    ],
+    "container-title": "Soft Matter",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "9152-9161",
+    "DOI": "10.1039/d5sm00801h",
+    "PMID": "41251522",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41251522/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R15",
+    "type": "article-journal",
+    "title": "Multifactor Quality and Safety Analysis of [GLP-1 SM] Products Sold by Online Sellers Without a Prescription: Market Surveillance, Content Analysis, and Product Purchase Evaluation Study.",
+    "author": [
+      {
+        "family": "Ashraf",
+        "given": "A. R."
+      },
+      {
+        "family": "Mackey",
+        "given": "T. K."
+      },
+      {
+        "family": "Vida",
+        "given": "R. G."
+      },
+      {
+        "family": "Kulcsar",
+        "given": "G."
+      },
+      {
+        "family": "Schmidt",
+        "given": "J."
+      },
+      {
+        "family": "Balazs",
+        "given": "O."
+      },
+      {
+        "family": "Domian",
+        "given": "B. M."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Csako",
+        "given": "I."
+      },
+      {
+        "family": "Fittler",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Medical Internet Research",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "e65440",
+    "DOI": "10.2196/65440",
+    "PMID": "39509151",
+    "PMCID": "PMC11582493",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39509151/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R16",
+    "type": "document",
+    "title": "Pulsatile [GLP-1 LR] on a biased [GLP-2 TZ] background: a hypothesis.",
+    "author": [
+      {
+        "family": "Kopitovic",
+        "given": "I."
+      }
+    ],
+    "container-title": "Frontiers in Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "1922908",
+    "DOI": "10.3389/fendo.2026.1922908",
+    "PMID": "42787169",
+    "PMCID": "PMC13600978",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42787169/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R17",
+    "type": "article-journal",
+    "title": "A rationally designed monomeric peptide triagonist corrects obesity and diabetes in rodents.",
+    "author": [
+      {
+        "family": "Finan",
+        "given": "B."
+      },
+      {
+        "family": "Yang",
+        "given": "B."
+      },
+      {
+        "family": "Ottaway",
+        "given": "N."
+      },
+      {
+        "family": "Smiley",
+        "given": "D. L."
+      },
+      {
+        "family": "Ma",
+        "given": "T."
+      },
+      {
+        "family": "Clemmensen",
+        "given": "C."
+      },
+      {
+        "family": "Chabenne",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Habegger",
+        "given": "K. M."
+      },
+      {
+        "family": "Fischer",
+        "given": "K."
+      },
+      {
+        "family": "Campbell",
+        "given": "J. E."
+      },
+      {
+        "family": "Sandoval",
+        "given": "D."
+      },
+      {
+        "family": "Seeley",
+        "given": "R. J."
+      },
+      {
+        "family": "Bleicher",
+        "given": "K."
+      },
+      {
+        "family": "Uhles",
+        "given": "S."
+      },
+      {
+        "family": "Riboulet",
+        "given": "W."
+      },
+      {
+        "family": "Funk",
+        "given": "J."
+      },
+      {
+        "family": "Hertel",
+        "given": "C."
+      },
+      {
+        "family": "Belli",
+        "given": "S."
+      },
+      {
+        "family": "Sebokova",
+        "given": "E."
+      },
+      {
+        "family": "Conde-Knape",
+        "given": "K."
+      },
+      {
+        "family": "Konkar",
+        "given": "A."
+      },
+      {
+        "family": "Drucker",
+        "given": "D. J."
+      },
+      {
+        "family": "Gelfanov",
+        "given": "V."
+      },
+      {
+        "family": "Pfluger",
+        "given": "P. T."
+      },
+      {
+        "family": "Muller",
+        "given": "T. D."
+      },
+      {
+        "family": "Perez-Tilve",
+        "given": "D."
+      },
+      {
+        "family": "DiMarchi",
+        "given": "R. D."
+      },
+      {
+        "family": "Tschop",
+        "given": "M. H."
+      }
+    ],
+    "container-title": "Nature Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "27-36",
+    "DOI": "10.1038/nm.3761",
+    "PMID": "25485909",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25485909/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R18",
+    "type": "article-journal",
+    "title": "Unimolecular dual incretins maximize metabolic benefits in rodents, monkeys, and humans.",
+    "author": [
+      {
+        "family": "Finan",
+        "given": "B."
+      },
+      {
+        "family": "Ma",
+        "given": "T."
+      },
+      {
+        "family": "Ottaway",
+        "given": "N."
+      },
+      {
+        "family": "Muller",
+        "given": "T. D."
+      },
+      {
+        "family": "Habegger",
+        "given": "K. M."
+      },
+      {
+        "family": "Heppner",
+        "given": "K. M."
+      },
+      {
+        "family": "Kirchner",
+        "given": "H."
+      },
+      {
+        "family": "Holland",
+        "given": "J."
+      },
+      {
+        "family": "Hembree",
+        "given": "J."
+      },
+      {
+        "family": "Raver",
+        "given": "C."
+      },
+      {
+        "family": "Lockie",
+        "given": "S. H."
+      },
+      {
+        "family": "Smiley",
+        "given": "D. L."
+      },
+      {
+        "family": "Gelfanov",
+        "given": "V."
+      },
+      {
+        "family": "Yang",
+        "given": "B."
+      },
+      {
+        "family": "Hofmann",
+        "given": "S."
+      },
+      {
+        "family": "Bruemmer",
+        "given": "D."
+      },
+      {
+        "family": "Drucker",
+        "given": "D. J."
+      },
+      {
+        "family": "Pfluger",
+        "given": "P. T."
+      },
+      {
+        "family": "Perez-Tilve",
+        "given": "D."
+      },
+      {
+        "family": "Gidda",
+        "given": "J."
+      },
+      {
+        "family": "Vignati",
+        "given": "L."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Hauptman",
+        "given": "J. B."
+      },
+      {
+        "family": "Lau",
+        "given": "M."
+      },
+      {
+        "family": "Brecheisen",
+        "given": "M."
+      },
+      {
+        "family": "Uhles",
+        "given": "S."
+      },
+      {
+        "family": "Riboulet",
+        "given": "W."
+      },
+      {
+        "family": "Hainaut",
+        "given": "E."
+      },
+      {
+        "family": "Sebokova",
+        "given": "E."
+      },
+      {
+        "family": "Conde-Knape",
+        "given": "K."
+      },
+      {
+        "family": "Konkar",
+        "given": "A."
+      },
+      {
+        "family": "DiMarchi",
+        "given": "R. D."
+      },
+      {
+        "family": "Tschop",
+        "given": "M. H."
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "209ra151",
+    "DOI": "10.1126/scitranslmed.3007218",
+    "PMID": "24174327",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24174327/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R19",
+    "type": "article-journal",
+    "title": "Selection and progression of unimolecular agonists at the GIP, GLP-1, and glucagon receptors as drug candidates.",
+    "author": [
+      {
+        "family": "Knerr",
+        "given": "P. J."
+      },
+      {
+        "family": "Mowery",
+        "given": "S. A."
+      },
+      {
+        "family": "Finan",
+        "given": "B."
+      },
+      {
+        "family": "Perez-Tilve",
+        "given": "D."
+      },
+      {
+        "family": "Tschop",
+        "given": "M. H."
+      },
+      {
+        "family": "DiMarchi",
+        "given": "R. D."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "125",
+    "page": "170225",
+    "DOI": "10.1016/j.peptides.2019.170225",
+    "PMID": "31786282",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31786282/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R20",
+    "type": "document",
+    "title": "Emerging risks of health optimisation: refractory nausea associated with peptide injections reported to contain [GLP-3 RT].",
+    "author": [
+      {
+        "family": "Buzzi",
+        "given": "R. M."
+      },
+      {
+        "family": "Huber",
+        "given": "L. C."
+      }
+    ],
+    "container-title": "BMJ Case Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "e276106",
+    "DOI": "10.1136/bcr-2026-276106",
+    "PMID": "42843917",
+    "PMCID": "PMC13646524",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42843917/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R21",
+    "type": "document",
+    "title": "Online-Sourced [GLP-3 RT] Complicating Impending Diabetic Ketoacidosis in a Patient With Type 1 Diabetes and Concurrent Shigella Gastroenteritis.",
+    "author": [
+      {
+        "family": "Branine",
+        "given": "N."
+      }
+    ],
+    "container-title": "Cureus",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "e115260",
+    "DOI": "10.7759/cureus.115260",
+    "PMID": "42669023",
+    "PMCID": "PMC13525912",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42669023/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R22",
+    "type": "document",
+    "title": "Unapproved GLP-1 Drugs [GLP-3 RT] and Zenagamtide Sold Online Are No Bargain.",
+    "author": [
+      {
+        "family": "Rubin",
+        "given": "R."
+      }
+    ],
+    "container-title": "JAMA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1001/jama.2026.20514",
+    "PMID": "42853576",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42853576/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R23",
+    "type": "dataset",
+    "title": "Compound summary for CID 171390338 ([GLP-3 RT]; record title \"Triple G\").",
+    "author": [
+      {
+        "literal": "PubChem (National Center for Biotechnology Information)"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/171390338",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R24",
+    "type": "dataset",
+    "title": "Compound summary for CID 163285897 ([GLP-2 TZ]).",
+    "author": [
+      {
+        "literal": "PubChem (National Center for Biotechnology Information)"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/163285897",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R25",
+    "type": "report",
+    "title": "Substance records: [GLP-3 RT], UNII NOP2Y096GV; [GLP-3 RT] sodium, UNII LQ42M82ZU6.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/NOP2Y096GV",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R26",
+    "type": "report",
+    "title": "Substance record: [GLP-2 TZ], UNII OYN3CCI6QE.",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/OYN3CCI6QE",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R27",
+    "type": "dataset",
+    "title": "Cryo-EM structure of the [GLP-3 RT]-bound human GLP-1R-Gs complex.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "W."
+      },
+      {
+        "family": "Zhou",
+        "given": "Q."
+      },
+      {
+        "family": "Cong",
+        "given": "Z."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "W."
+      },
+      {
+        "family": "Zhao",
+        "given": "F."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 8YW3",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb8YW3/pdb",
+    "URL": "https://www.rcsb.org/structure/8YW3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R28",
+    "type": "dataset",
+    "title": "cryo-EM of human Glucagon-like peptide 1 receptor GLP-1R bound to [GLP-2 TZ].",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "B."
+      },
+      {
+        "family": "Feng",
+        "given": "D."
+      },
+      {
+        "family": "Kobilka",
+        "given": "T. S."
+      },
+      {
+        "family": "Kobilka",
+        "given": "B. K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 7RGP",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7RGP/pdb",
+    "URL": "https://www.rcsb.org/structure/7RGP",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): approved-product active ingredient search for [GLP-3 RT], no matches",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22retatrutide%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA: NDA 215866, [GLP-2 TZ] (type 2 diabetes product)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R31",
+    "type": "dataset",
+    "title": "Drugs@FDA: NDA 217806, [GLP-2 TZ] (weight management and obstructive sleep apnoea product)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R32",
+    "type": "report",
+    "title": "Prescribing information for NDA 215866 ([GLP-2 TZ]), indications and usage (structured product label, openFDA)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug label endpoint",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:NDA215866&limit=1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R33",
+    "type": "report",
+    "title": "Prescribing information for NDA 217806 ([GLP-2 TZ]), indications and usage (structured product label, openFDA)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug label endpoint",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:NDA217806&limit=1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R34",
+    "type": "report",
+    "title": "[GLP-2 TZ]: EPAR medicine overview (authorised 15 September 2022; type 2 diabetes and weight management)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R35",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports for human and veterinary medicines (full list, JSON report), searched for the component substances",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R36",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for [GLP-2 TZ]",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=tirzepatide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R37",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for [GLP-3 RT], no records",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=retatrutide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R38",
+    "type": "report",
+    "title": "NCT05929066: A Study of [GLP-3 RT] (LY3437943) in Participants Who Have Obesity or Overweight (phase 3)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT05929066",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "glp-3-rt-glp-2-tz-blend_R39",
+    "type": "report",
+    "title": "NCT06662383: A Study of [GLP-3 RT] (LY3437943) Compared to [GLP-2 TZ] (LY3298176) in Adults Who Have Obesity (phase 3)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT06662383",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "glp-3-rt-glp-2-tz-blend",
+      "referenceId": "R39"
+    }
+  }
+]

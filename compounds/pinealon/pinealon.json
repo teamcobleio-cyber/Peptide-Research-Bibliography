@@ -1,0 +1,1684 @@
+[
+  {
+    "id": "pinealon_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 10273502, Glu-Asp-Arg.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10273502",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "pinealon_R02",
+    "type": "dataset",
+    "title": "Glu-Asp-Arg, CHEBI:156374.",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:156374",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "pinealon_R03",
+    "type": "patent",
+    "title": "Peptide stimulating regeneration of central nervous system neurons, pharmaceutical composition based on thereof and method for its using.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Grigoriev",
+        "given": "E. I."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Russian patent RU2301678C1 (applicant Sia Peptides)",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/RU2301678C1/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "pinealon_R04",
+    "type": "article-journal",
+    "title": "EDR Peptide: Possible Mechanism of Gene Expression and Protein Synthesis Regulation Involved in the Pathogenesis of Alzheimer's Disease.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Kozhevnikova",
+        "given": "E."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "159",
+    "DOI": "10.3390/molecules26010159",
+    "PMID": "33396470",
+    "PMCID": "PMC7795577",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7795577/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "pinealon_R05",
+    "type": "article-journal",
+    "title": "Role of Mono- and Divalent Ions in Peptide Glu-Asp-Arg-DNA Interaction.",
+    "author": [
+      {
+        "family": "Silanteva",
+        "given": "I. A."
+      },
+      {
+        "family": "Komolkin",
+        "given": "A. V."
+      },
+      {
+        "family": "Morozova",
+        "given": "E. A."
+      },
+      {
+        "family": "Vorontsov-Velyaminov",
+        "given": "P. N."
+      },
+      {
+        "family": "Kasyanenko",
+        "given": "N. A."
+      }
+    ],
+    "container-title": "The Journal of Physical Chemistry B",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "123",
+    "page": "1896-1902",
+    "DOI": "10.1021/acs.jpcb.8b10359",
+    "PMID": "30762356",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30762356/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "pinealon_R08",
+    "type": "article-journal",
+    "title": "Short Peptides Protect Fibroblast-Derived Induced Neurons from Age-Related Changes.",
+    "author": [
+      {
+        "family": "Kraskovskaya",
+        "given": "N."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Sakhenberg",
+        "given": "E."
+      },
+      {
+        "family": "Krieger",
+        "given": "D."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V."
+      },
+      {
+        "family": "Medvedev",
+        "given": "D."
+      },
+      {
+        "family": "Krasichkov",
+        "given": "A."
+      },
+      {
+        "family": "Khotin",
+        "given": "M."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "11363",
+    "DOI": "10.3390/ijms252111363",
+    "PMID": "39518916",
+    "PMCID": "PMC11546785",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11546785/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "pinealon_R09",
+    "type": "article-journal",
+    "title": "Feasibility of Transport of 26 Biologically Active Ultrashort Peptides via LAT and PEPT Family Transporters.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Rudskoy",
+        "given": "A. I."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "552",
+    "DOI": "10.3390/biom13030552",
+    "PMID": "36979488",
+    "PMCID": "PMC10046148",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10046148/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "pinealon_R10",
+    "type": "article-journal",
+    "title": "Penetration of short fluorescence-labeled peptides into the nucleus in HeLa cells and in vitro specific interaction of the peptides with deoxyribooligonucleotides and DNA.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Kireev",
+        "given": "I. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "1210-1219",
+    "DOI": "10.1134/S0006297911110022",
+    "PMID": "22117547",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22117547/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "pinealon_R11",
+    "type": "article-journal",
+    "title": "Interaction of short peptides with FITC-labeled wheat histones and their complexes with deoxyribooligonucleotides.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Smirnova",
+        "given": "T. A."
+      },
+      {
+        "family": "Kolomijtseva",
+        "given": "G. Y."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "166-175",
+    "DOI": "10.1134/S0006297913020053",
+    "PMID": "23581987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23581987/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "pinealon_R12",
+    "type": "article-journal",
+    "title": "Site-specific binding of short peptides with DNA modulated eukaryotic endonuclease activity.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "66-70",
+    "DOI": "10.1007/s10517-011-1261-8",
+    "PMID": "22442805",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22442805/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "pinealon_R13",
+    "type": "article-journal",
+    "title": "Pinealon increases cell viability by suppression of free radical levels and activating proliferative processes.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Ribakova",
+        "given": "Y."
+      },
+      {
+        "family": "Kulebiakin",
+        "given": "K."
+      },
+      {
+        "family": "Vladychenskaya",
+        "given": "E."
+      },
+      {
+        "family": "Kozina",
+        "given": "L."
+      },
+      {
+        "family": "Arutjunyan",
+        "given": "A."
+      },
+      {
+        "family": "Boldyrev",
+        "given": "A."
+      }
+    ],
+    "container-title": "Rejuvenation Research",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "535-541",
+    "DOI": "10.1089/rej.2011.1172",
+    "PMID": "21978084",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21978084/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "pinealon_R14",
+    "type": "article-journal",
+    "title": "Pinealon protects the rat offspring from prenatal hyperhomocysteinemia.",
+    "author": [
+      {
+        "family": "Arutjunyan",
+        "given": "A."
+      },
+      {
+        "family": "Kozina",
+        "given": "L."
+      },
+      {
+        "family": "Stvolinskiy",
+        "given": "S."
+      },
+      {
+        "family": "Bulygina",
+        "given": "Y."
+      },
+      {
+        "family": "Mashkina",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      }
+    ],
+    "container-title": "International Journal of Clinical and Experimental Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "179-185",
+    "PMID": "22567179",
+    "PMCID": "PMC3342713",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342713/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "pinealon_R15",
+    "type": "article-journal",
+    "title": "Short peptides stimulate serotonin expression in cells of brain cortex.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Umnov",
+        "given": "R. S."
+      },
+      {
+        "family": "Elashkina",
+        "given": "E. V."
+      },
+      {
+        "family": "Durnova",
+        "given": "A. O."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "157",
+    "page": "77-80",
+    "DOI": "10.1007/s10517-014-2496-y",
+    "PMID": "24909721",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24909721/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "pinealon_R16",
+    "type": "article-journal",
+    "title": "Effect of short peptides on expression of signaling molecules in organotypic pineal cell culture.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Dudkov",
+        "given": "A. V."
+      },
+      {
+        "family": "Koncevaya",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "152",
+    "page": "138-141",
+    "DOI": "10.1007/s10517-011-1473-y",
+    "PMID": "22803060",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22803060/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "pinealon_R17",
+    "type": "article-journal",
+    "title": "Effect of bioregulatory tripeptides on the culture of skin cells from young and old rats.",
+    "author": [
+      {
+        "family": "Voicekhovskaya",
+        "given": "M. A."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Kontsevaya",
+        "given": "E. A."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "152",
+    "page": "357-359",
+    "DOI": "10.1007/s10517-012-1527-9",
+    "PMID": "22803085",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22803085/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "pinealon_R18",
+    "type": "article-journal",
+    "title": "[Regulation of content of cytokines in blood serum and of caspase-3 activity in brains of old rats in model of sharp hypoxic hypoxia with Cortexin and Pinealon].",
+    "author": [
+      {
+        "family": "Mendzheritskii",
+        "given": "A. M."
+      },
+      {
+        "family": "Karantysh",
+        "given": "G. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Dem'ianenko",
+        "given": "S. V."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "94-97",
+    "PMID": "25051764",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25051764/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "pinealon_R19",
+    "type": "article-journal",
+    "title": "[Effect of peptide geroprotectors on the navigation system learning and caspase-3 in brain structures in rats of different age].",
+    "author": [
+      {
+        "family": "Mendzheritski",
+        "given": "A. M."
+      },
+      {
+        "family": "Karantysh",
+        "given": "G. V."
+      },
+      {
+        "family": "Abramchuk",
+        "given": "V. A."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "252-257",
+    "PMID": "28976148",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28976148/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "pinealon_R20",
+    "type": "article-journal",
+    "title": "[Effects of introduction of short peptides before carotid artery occlusion on behaviour and caspase-3 activity in the brain of old rats].",
+    "author": [
+      {
+        "family": "Mendzheritskii",
+        "given": "A. M."
+      },
+      {
+        "family": "Karantysh",
+        "given": "G. V."
+      },
+      {
+        "family": "Ivonina",
+        "given": "K. O."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "74-79",
+    "PMID": "21809624",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21809624/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "pinealon_R21",
+    "type": "article-journal",
+    "title": "[Investigation of antihypoxic properties of short peptides].",
+    "author": [
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "61-67",
+    "PMID": "18546825",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18546825/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "pinealon_R22",
+    "type": "article-journal",
+    "title": "[Biological activity of regulatory peptides in model experiments in vitro].",
+    "author": [
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Arutiunian",
+        "given": "A. V."
+      },
+      {
+        "family": "Stvolinskii",
+        "given": "S. L."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "68-73",
+    "PMID": "18546826",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18546826/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "pinealon_R23",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Gene Expression: A Systematic Review.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Ilina",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7053",
+    "DOI": "10.3390/molecules26227053",
+    "PMID": "34834147",
+    "PMCID": "PMC8619776",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8619776/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "pinealon_R24",
+    "type": "article-journal",
+    "title": "Neuroepigenetic Mechanisms of Action of Ultrashort Peptides in Alzheimer's Disease.",
+    "author": [
+      {
+        "family": "Ilina",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "4259",
+    "DOI": "10.3390/ijms23084259",
+    "PMID": "35457077",
+    "PMCID": "PMC9032300",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9032300/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "pinealon_R25",
+    "type": "article-journal",
+    "title": "[Epigenetic Mechanisms of Peptide-Driven Regulation and Neuroprotective Protein FKBP1b].",
+    "author": [
+      {
+        "family": "Kuznik",
+        "given": "B. I."
+      },
+      {
+        "family": "Davydov",
+        "given": "S. O."
+      },
+      {
+        "family": "Popravka",
+        "given": "E. S."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Molekuliarnaia Biologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "339-348",
+    "DOI": "10.1134/S0026898419020095",
+    "PMID": "31099784",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31099784/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "pinealon_R26",
+    "type": "article-journal",
+    "title": "Neuroprotective Effect of EDR Peptide in Mouse Model of Huntington's Disease.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Kukanova",
+        "given": "E."
+      },
+      {
+        "family": "Bolshakova",
+        "given": "A."
+      },
+      {
+        "family": "Gainullina",
+        "given": "A."
+      },
+      {
+        "family": "Tendler",
+        "given": "S."
+      },
+      {
+        "family": "Morozova",
+        "given": "E."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S."
+      },
+      {
+        "family": "Vinski",
+        "given": "D. S. P."
+      },
+      {
+        "family": "Bakulev",
+        "given": "V."
+      }
+    ],
+    "container-title": "Journal of Neurology and Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "166",
+    "DOI": "10.21767/2171-6625.1000166",
+    "URL": "https://www.itmedicalteam.pl/articles/neuroprotective-effect-of-edr-peptide-in-mouse-model-of-huntingtons-disease-107492.html",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "pinealon_R27",
+    "type": "article-journal",
+    "title": "Short Peptides Regulate Gene Expression.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "162",
+    "page": "288-292",
+    "DOI": "10.1007/s10517-016-3596-7",
+    "PMID": "27909961",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27909961/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "pinealon_R28",
+    "type": "article-journal",
+    "title": "[Pinealon and Cortexin influence on behavior and neurochemical processes in 18-month aged rats within hypoxia and hypothermia].",
+    "author": [
+      {
+        "family": "Mendzheritsky",
+        "given": "A. M."
+      },
+      {
+        "family": "Karantysh",
+        "given": "G. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Prokofiev",
+        "given": "V. N."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "532-539",
+    "PMID": "28509493",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28509493/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "pinealon_R29",
+    "type": "article-journal",
+    "title": "Peptides stimulate expression of signal molecules in neuronal cultures from animals of different age.",
+    "author": [
+      {
+        "family": "Umnov",
+        "given": "R. S."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "157",
+    "page": "701-704",
+    "DOI": "10.1007/s10517-014-2646-2",
+    "PMID": "25257443",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25257443/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "pinealon_R30",
+    "type": "dataset",
+    "title": "Full-text search of the Protein Data Bank for 'pinealon' and 'Glu-Asp-Arg tripeptide'.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB search API",
+    "URL": "https://search.rcsb.org/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "pinealon_R31",
+    "type": "article-journal",
+    "title": "Short Peptides and Telomere Length Regulator Hormone Irisin.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Kuznik",
+        "given": "B. I."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "160",
+    "page": "347-349",
+    "DOI": "10.1007/s10517-016-3167-y",
+    "PMID": "26742748",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26742748/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "pinealon_R32",
+    "type": "article-journal",
+    "title": "The interaction of amino acids, peptides, and proteins with DNA.",
+    "author": [
+      {
+        "family": "Solovyev",
+        "given": "A. Y."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Chernova",
+        "given": "I. A."
+      },
+      {
+        "family": "Shataeva",
+        "given": "L. K."
+      },
+      {
+        "family": "Skorik",
+        "given": "Y. A."
+      }
+    ],
+    "container-title": "International Journal of Biological Macromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "39-45",
+    "DOI": "10.1016/j.ijbiomac.2015.03.054",
+    "PMID": "25841380",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25841380/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "pinealon_R33",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "pinealon_R34",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "pinealon_R35",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "pinealon_R36",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov study search",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "pinealon_R37",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "pinealon_R38",
+    "type": "dataset",
+    "title": "Glu-Asp-Arg, ChemSpider record 8448980",
+    "author": [
+      {
+        "literal": "ChemSpider"
+      }
+    ],
+    "container-title": "ChemSpider, Royal Society of Chemistry",
+    "URL": "https://www.chemspider.com/Chemical-Structure.8448980.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pinealon",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "pinealon_R39",
+    "type": "article-journal",
+    "title": "[Analysis of some parameters of biological age and adaptation possibilities of workers of locomotive brigades]",
+    "author": [
+      {
+        "family": "Nazimko",
+        "given": "V. A."
+      },
+      {
+        "family": "Morgul",
+        "given": "E. V."
+      },
+      {
+        "family": "Petrova",
+        "given": "O. A."
+      },
+      {
+        "family": "Sheikhova",
+        "given": "R. G."
+      },
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Savenko",
+        "given": "M. A."
+      },
+      {
+        "family": "Lysenko",
+        "given": "D. S."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "57-62",
+    "PMID": "22708445",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22708445/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "pinealon_R40",
+    "type": "article-journal",
+    "title": "[Effect of synthetic peptides on aging of patients with chronic polymorbidity and organic brain syndrome of the central nervous system in remission]",
+    "author": [
+      {
+        "family": "Meshchaninov",
+        "given": "V. N."
+      },
+      {
+        "family": "Tkachenko",
+        "given": "E. L."
+      },
+      {
+        "family": "Zharkov",
+        "given": "S. V."
+      },
+      {
+        "family": "Gavrilov",
+        "given": "I. V."
+      },
+      {
+        "family": "Katyreva",
+        "given": "I. u. E."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "62-67",
+    "PMID": "26390612",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26390612/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "pinealon_R41",
+    "type": "article-journal",
+    "title": "[Comparative analysis of different methods of geroprotective]",
+    "author": [
+      {
+        "family": "Myakotnykh",
+        "given": "V. S."
+      },
+      {
+        "family": "Torgashov",
+        "given": "M. N."
+      },
+      {
+        "family": "Egorin",
+        "given": "K. V."
+      },
+      {
+        "family": "Meshchaninov",
+        "given": "V. N."
+      },
+      {
+        "family": "Gavrilov",
+        "given": "V. I."
+      },
+      {
+        "family": "Borovkova",
+        "given": "T. A."
+      },
+      {
+        "family": "Zvezdina",
+        "given": "E. M."
+      },
+      {
+        "family": "Verzhbitskaya",
+        "given": "T. Y."
+      },
+      {
+        "family": "Tkachenko",
+        "given": "E. L."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "594-601",
+    "PMID": "28539017",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28539017/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "pinealon_R42",
+    "type": "article-journal",
+    "title": "[The peptide correction of neurotic disorders among professional truck-drivers]",
+    "author": [
+      {
+        "family": "Bashkireva",
+        "given": "A. S."
+      },
+      {
+        "family": "Artamonova",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Advances in Gerontology (Uspekhi Gerontologii)",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "718-728",
+    "PMID": "23734521",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23734521/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pinealon",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "pinealon_R43",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "pinealon_R44",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pinealon",
+      "referenceId": "R44"
+    }
+  }
+]

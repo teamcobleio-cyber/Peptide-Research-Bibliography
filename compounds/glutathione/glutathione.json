@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "glutathione_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 124886, Glutathione",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/124886",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "glutathione_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 65359, Glutathione disulfide",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/65359",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "glutathione_R03",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:16856, glutathione",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16856",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "glutathione_R04",
+    "type": "dataset",
+    "title": "Crystal structure of Human PS-1",
+    "author": [
+      {
+        "family": "Sjogren",
+        "given": "T."
+      },
+      {
+        "family": "Nord",
+        "given": "J."
+      },
+      {
+        "family": "Ek",
+        "given": "M."
+      },
+      {
+        "family": "Johansson",
+        "given": "P."
+      },
+      {
+        "family": "Liu",
+        "given": "G."
+      },
+      {
+        "family": "Geschwindner",
+        "given": "S."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 4AL0",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb4al0/pdb",
+    "URL": "https://www.rcsb.org/structure/4AL0",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "glutathione_R05",
+    "type": "article-journal",
+    "title": "Catalytic cycle of human glutathione reductase near 1 A resolution.",
+    "author": [
+      {
+        "family": "Berkholz",
+        "given": "D. S."
+      },
+      {
+        "family": "Faber",
+        "given": "H. R."
+      },
+      {
+        "family": "Savvides",
+        "given": "S. N."
+      },
+      {
+        "family": "Karplus",
+        "given": "P. A."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "382",
+    "page": "371-384",
+    "DOI": "10.1016/j.jmb.2008.06.083",
+    "PMID": "18638483",
+    "PMCID": "PMC2593804",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18638483/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "glutathione",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "glutathione_R06",
+    "type": "article-journal",
+    "title": "Real-time imaging of the intracellular glutathione redox potential.",
+    "author": [
+      {
+        "family": "Gutscher",
+        "given": "M."
+      },
+      {
+        "family": "Pauleau",
+        "given": "A. L."
+      },
+      {
+        "family": "Marty",
+        "given": "L."
+      },
+      {
+        "family": "Brach",
+        "given": "T."
+      },
+      {
+        "family": "Wabnitz",
+        "given": "G. H."
+      },
+      {
+        "family": "Samstag",
+        "given": "Y."
+      },
+      {
+        "family": "Meyer",
+        "given": "A. J."
+      },
+      {
+        "family": "Dick",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "Nature Methods",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "553-559",
+    "DOI": "10.1038/nmeth.1212",
+    "PMID": "18469822",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18469822/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "glutathione_R07",
+    "type": "article-journal",
+    "title": "Oxidized redox state of glutathione in the endoplasmic reticulum.",
+    "author": [
+      {
+        "family": "Hwang",
+        "given": "C."
+      },
+      {
+        "family": "Sinskey",
+        "given": "A. J."
+      },
+      {
+        "family": "Lodish",
+        "given": "H. F."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "257",
+    "page": "1496-1502",
+    "DOI": "10.1126/science.1523409",
+    "PMID": "1523409",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1523409/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "glutathione_R08",
+    "type": "article-journal",
+    "title": "SLC25A39 is necessary for mitochondrial glutathione import in mammalian cells.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Yen",
+        "given": "F. S."
+      },
+      {
+        "family": "Zhu",
+        "given": "X. G."
+      },
+      {
+        "family": "Timson",
+        "given": "R. C."
+      },
+      {
+        "family": "Weber",
+        "given": "R."
+      },
+      {
+        "family": "Xing",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "599",
+    "page": "136-140",
+    "DOI": "10.1038/s41586-021-04025-w",
+    "PMID": "34707288",
+    "PMCID": "PMC10981497",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34707288/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "glutathione_R10",
+    "type": "article-journal",
+    "title": "Regulation of gamma-glutamyl-cysteine synthetase by nonallosteric feedback inhibition by glutathione.",
+    "author": [
+      {
+        "family": "Richman",
+        "given": "P. G."
+      },
+      {
+        "family": "Meister",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "volume": "250",
+    "page": "1422-1426",
+    "PMID": "1112810",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1112810/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "glutathione_R11",
+    "type": "article-journal",
+    "title": "Molecular basis of glutathione synthetase deficiency and a rare gene permutation event.",
+    "author": [
+      {
+        "family": "Polekhina",
+        "given": "G."
+      },
+      {
+        "family": "Board",
+        "given": "P. G."
+      },
+      {
+        "family": "Gali",
+        "given": "R. R."
+      },
+      {
+        "family": "Rossjohn",
+        "given": "J."
+      },
+      {
+        "family": "Parker",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "3204-3213",
+    "DOI": "10.1093/emboj/18.12.3204",
+    "PMID": "10369661",
+    "PMCID": "PMC1171401",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10369661/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "glutathione_R12",
+    "type": "article-journal",
+    "title": "Intracellular glutathione pools are heterogeneously concentrated.",
+    "author": [
+      {
+        "family": "Montero",
+        "given": "D."
+      },
+      {
+        "family": "Tachibana",
+        "given": "C."
+      },
+      {
+        "family": "Rahr Winther",
+        "given": "J."
+      },
+      {
+        "family": "Appenzeller-Herzog",
+        "given": "C."
+      }
+    ],
+    "container-title": "Redox Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "1",
+    "page": "508-513",
+    "DOI": "10.1016/j.redox.2013.10.005",
+    "PMID": "24251119",
+    "PMCID": "PMC3830055",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24251119/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "glutathione",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "glutathione_R13",
+    "type": "article-journal",
+    "title": "Regulation of ferroptotic cancer cell death by GPX4.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "W. S."
+      },
+      {
+        "family": "SriRamaratnam",
+        "given": "R."
+      },
+      {
+        "family": "Welsch",
+        "given": "M. E."
+      },
+      {
+        "family": "Shimada",
+        "given": "K."
+      },
+      {
+        "family": "Skouta",
+        "given": "R."
+      },
+      {
+        "family": "Viswanathan",
+        "given": "V. S."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "156",
+    "page": "317-331",
+    "DOI": "10.1016/j.cell.2013.12.010",
+    "PMID": "24439385",
+    "PMCID": "PMC4076414",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24439385/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "glutathione_R15",
+    "type": "article-journal",
+    "title": "Mutational substitution of residues implicated by crystal structure in binding the substrate glutathione to human glutathione S-transferase pi.",
+    "author": [
+      {
+        "family": "Manoharan",
+        "given": "T. H."
+      },
+      {
+        "family": "Gulick",
+        "given": "A. M."
+      },
+      {
+        "family": "Reinemer",
+        "given": "P."
+      },
+      {
+        "family": "Dirr",
+        "given": "H. W."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      },
+      {
+        "family": "Fahl",
+        "given": "W. E."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "226",
+    "page": "319-322",
+    "DOI": "10.1016/0022-2836(92)90949-k",
+    "PMID": "1640452",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1640452/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "glutathione_R16",
+    "type": "article-journal",
+    "title": "Selenium: biochemical role as a component of glutathione peroxidase.",
+    "author": [
+      {
+        "family": "Rotruck",
+        "given": "J. T."
+      },
+      {
+        "family": "Pope",
+        "given": "A. L."
+      },
+      {
+        "family": "Ganther",
+        "given": "H. E."
+      },
+      {
+        "family": "Swanson",
+        "given": "A. B."
+      },
+      {
+        "family": "Hafeman",
+        "given": "D. G."
+      },
+      {
+        "family": "Hoekstra",
+        "given": "W. G."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "volume": "179",
+    "page": "588-590",
+    "DOI": "10.1126/science.179.4073.588",
+    "PMID": "4686466",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4686466/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "glutathione_R17",
+    "type": "article-journal",
+    "title": "Redox environment of the cell as viewed through the redox state of the glutathione disulfide/glutathione couple.",
+    "author": [
+      {
+        "family": "Schafer",
+        "given": "F. Q."
+      },
+      {
+        "family": "Buettner",
+        "given": "G. R."
+      }
+    ],
+    "container-title": "Free Radical Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "1191-1212",
+    "DOI": "10.1016/s0891-5849(01)00480-4",
+    "PMID": "11368918",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11368918/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "glutathione_R18",
+    "type": "article-journal",
+    "title": "Redox potentials of glutaredoxins and other thiol-disulfide oxidoreductases of the thioredoxin superfamily determined by direct protein-protein redox equilibria.",
+    "author": [
+      {
+        "family": "Aslund",
+        "given": "F."
+      },
+      {
+        "family": "Berndt",
+        "given": "K. D."
+      },
+      {
+        "family": "Holmgren",
+        "given": "A."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "272",
+    "page": "30780-30786",
+    "DOI": "10.1074/jbc.272.49.30780",
+    "PMID": "9388218",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9388218/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "glutathione_R19",
+    "type": "article-journal",
+    "title": "Blood glutathione disulfide: in vivo factor or in vitro artifact?",
+    "author": [
+      {
+        "family": "Rossi",
+        "given": "R."
+      },
+      {
+        "family": "Milzani",
+        "given": "A."
+      },
+      {
+        "family": "Dalle-Donne",
+        "given": "I."
+      },
+      {
+        "family": "Giustarini",
+        "given": "D."
+      },
+      {
+        "family": "Lusini",
+        "given": "L."
+      },
+      {
+        "family": "Colombo",
+        "given": "R."
+      },
+      {
+        "family": "Di Simplicio",
+        "given": "P."
+      }
+    ],
+    "container-title": "Clinical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "742-753",
+    "PMID": "11978601",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11978601/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "glutathione_R20",
+    "type": "article-journal",
+    "title": "Glutathione, glutathione disulfide, and S-glutathionylated proteins in cell cultures.",
+    "author": [
+      {
+        "family": "Giustarini",
+        "given": "D."
+      },
+      {
+        "family": "Galvagni",
+        "given": "F."
+      },
+      {
+        "family": "Tesei",
+        "given": "A."
+      },
+      {
+        "family": "Farolfi",
+        "given": "A."
+      },
+      {
+        "family": "Zanoni",
+        "given": "M."
+      },
+      {
+        "family": "Pignatta",
+        "given": "S."
+      }
+    ],
+    "container-title": "Free Radical Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "972-981",
+    "DOI": "10.1016/j.freeradbiomed.2015.10.410",
+    "PMID": "26476010",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26476010/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "glutathione_R22",
+    "type": "article-journal",
+    "title": "Deciphering the Conformations of Glutathione Oxidized Peptide: A Comparative NMR Study in Solution and Solid-State Environments.",
+    "author": [
+      {
+        "family": "Senapati",
+        "given": "D. K."
+      },
+      {
+        "family": "Yarava",
+        "given": "J. R."
+      },
+      {
+        "family": "Ramanathan",
+        "given": "K. V."
+      },
+      {
+        "family": "Raghothama",
+        "given": "S."
+      }
+    ],
+    "container-title": "Magnetic Resonance in Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "63",
+    "page": "24-35",
+    "DOI": "10.1002/mrc.5486",
+    "PMID": "39415464",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39415464/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "glutathione_R23",
+    "type": "article-journal",
+    "title": "Functional, structural, and spectroscopic characterization of a glutathione-ligated [2Fe-2S] cluster in poplar glutaredoxin C1.",
+    "author": [
+      {
+        "family": "Rouhier",
+        "given": "N."
+      },
+      {
+        "family": "Unno",
+        "given": "H."
+      },
+      {
+        "family": "Bandyopadhyay",
+        "given": "S."
+      },
+      {
+        "family": "Masip",
+        "given": "L."
+      },
+      {
+        "family": "Kim",
+        "given": "S. K."
+      },
+      {
+        "family": "Hirasawa",
+        "given": "M."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the USA",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "7379-7384",
+    "DOI": "10.1073/pnas.0702268104",
+    "PMID": "17460036",
+    "PMCID": "PMC1863468",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17460036/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "glutathione_R24",
+    "type": "article-journal",
+    "title": "pH profiles indicative of rate-limiting nucleophilic displacement in thioltransferase catalysis.",
+    "author": [
+      {
+        "family": "Srinivasan",
+        "given": "U."
+      },
+      {
+        "family": "Mieyal",
+        "given": "P. A."
+      },
+      {
+        "family": "Mieyal",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "3199-3206",
+    "DOI": "10.1021/bi962017t",
+    "PMID": "9115997",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9115997/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "glutathione_R25",
+    "type": "article-journal",
+    "title": "Three-dimensional structure of class pi glutathione S-transferase from human placenta in complex with S-hexylglutathione at 2.8 A resolution.",
+    "author": [
+      {
+        "family": "Reinemer",
+        "given": "P."
+      },
+      {
+        "family": "Dirr",
+        "given": "H. W."
+      },
+      {
+        "family": "Ladenstein",
+        "given": "R."
+      },
+      {
+        "family": "Huber",
+        "given": "R."
+      },
+      {
+        "family": "Lo Bello",
+        "given": "M."
+      },
+      {
+        "family": "Federici",
+        "given": "G."
+      },
+      {
+        "family": "Parker",
+        "given": "M. W."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "227",
+    "page": "214-226",
+    "DOI": "10.1016/0022-2836(92)90692-d",
+    "PMID": "1522586",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1522586/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "glutathione_R26",
+    "type": "article-journal",
+    "title": "Crystal structure of microsomal prostaglandin E2 synthase provides insight into diversity in the MAPEG superfamily.",
+    "author": [
+      {
+        "family": "Sjögren",
+        "given": "T."
+      },
+      {
+        "family": "Nord",
+        "given": "J."
+      },
+      {
+        "family": "Ek",
+        "given": "M."
+      },
+      {
+        "family": "Johansson",
+        "given": "P."
+      },
+      {
+        "family": "Liu",
+        "given": "G."
+      },
+      {
+        "family": "Geschwindner",
+        "given": "S."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the USA",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "110",
+    "page": "3806-3811",
+    "DOI": "10.1073/pnas.1218504110",
+    "PMID": "23431194",
+    "PMCID": "PMC3593876",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23431194/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "glutathione_R27",
+    "type": "dataset",
+    "title": "Catalytic cycle of human glutathione reductase near 1 A resolution",
+    "author": [
+      {
+        "family": "Berkholz",
+        "given": "D. S."
+      },
+      {
+        "family": "Faber",
+        "given": "H. R."
+      },
+      {
+        "family": "Savvides",
+        "given": "S. N."
+      },
+      {
+        "family": "Karplus",
+        "given": "P. A."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entries 3DK8 and 3DK4",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb3dk8/pdb",
+    "URL": "https://www.rcsb.org/structure/3DK8",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "glutathione_R28",
+    "type": "dataset",
+    "title": "openFDA drugsfda endpoint, query for active ingredients matching GLUTATHIONE",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:GLUTATHIONE*&limit=20",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "glutathione_R29",
+    "type": "dataset",
+    "title": "Medicines output: medicines report (JSON), all EPARs for human and veterinary medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "glutathione_R30",
+    "type": "dataset",
+    "title": "Drug Product Database API, active ingredient search: GLUTATHIONE",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=GLUTATHIONE",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "glutathione_R31",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act (updated May 14, 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutathione",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "glutathione_R32",
+    "type": "article-journal",
+    "title": "Pressure induced phase transitions in the tripeptide glutathione to 5.24 GPa: the crystal structure of glutathione-II at 2.94 GPa and glutathione-III at 3.70 GPa",
+    "author": [
+      {
+        "family": "Moggach",
+        "given": "S. A."
+      },
+      {
+        "family": "Lennie",
+        "given": "A. R."
+      },
+      {
+        "family": "Morrison",
+        "given": "C. A."
+      },
+      {
+        "family": "Richardson",
+        "given": "P."
+      },
+      {
+        "family": "Stefanowicz",
+        "given": "F. A."
+      },
+      {
+        "family": "Warren",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "CrystEngComm",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "2587",
+    "DOI": "10.1039/c001254h",
+    "URL": "https://doi.org/10.1039/c001254h",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "glutathione_R33",
+    "type": "article-journal",
+    "title": "Glutathione: overview of its protective roles, measurement, and biosynthesis",
+    "author": [
+      {
+        "family": "Forman",
+        "given": "H. J."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Rinna",
+        "given": "A."
+      }
+    ],
+    "container-title": "Molecular aspects of medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "1-12",
+    "DOI": "10.1016/j.mam.2008.08.006",
+    "PMID": "18796312",
+    "PMCID": "PMC2696075",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18796312/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "glutathione",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "glutathione_R34",
+    "type": "article-journal",
+    "title": "Regulation of glutathione synthesis",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "Molecular aspects of medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "42-59",
+    "DOI": "10.1016/j.mam.2008.05.005",
+    "PMID": "18601945",
+    "PMCID": "PMC2704241",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18601945/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "glutathione_R35",
+    "type": "dataset",
+    "title": "COD entry 7212513, L-glutamyl-L-cysteinylglycine, ambient pressure",
+    "author": [
+      {
+        "literal": "Crystallography Open Database"
+      }
+    ],
+    "container-title": "Crystallography Open Database",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://www.crystallography.net/cod/7212513.cif",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "glutathione_R36",
+    "type": "article-journal",
+    "title": "A Redetermination of the Crystal and Molecular Structure of Glutathione (gamma-L-Glutamyl-L-cysteinylglycine) at 120 K",
+    "author": [
+      {
+        "family": "Goerbitz",
+        "given": "C. H."
+      }
+    ],
+    "container-title": "Acta Chemica Scandinavica",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "41b",
+    "page": "362-366",
+    "DOI": "10.3891/acta.chem.scand.41b-0362",
+    "URL": "https://doi.org/10.3891/acta.chem.scand.41b-0362",
+    "note": "Source type: structure-paper. Access: citation-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "citation-only",
+      "compound": "glutathione",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "glutathione_R37",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 124886, Glutathione: Experimental Properties",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/124886#section=Experimental-Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "glutathione",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "glutathione_R38",
+    "type": "article-journal",
+    "title": "Structural basis for synthesis of inflammatory mediators by human leukotriene C4 synthase",
+    "author": [
+      {
+        "family": "Martinez Molina",
+        "given": "D."
+      },
+      {
+        "family": "Wetterholm",
+        "given": "A."
+      },
+      {
+        "family": "Kohl",
+        "given": "A."
+      },
+      {
+        "family": "McCarthy",
+        "given": "A. A."
+      },
+      {
+        "family": "Niegowski",
+        "given": "D."
+      },
+      {
+        "family": "Ohlson",
+        "given": "E."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "448",
+    "page": "613-6",
+    "DOI": "10.1038/nature06009",
+    "PMID": "17632546",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17632546/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "glutathione_R39",
+    "type": "article-journal",
+    "title": "Glyoxalase I: structure, function and a critical role in the enzymatic defence against glycation",
+    "author": [
+      {
+        "family": "Thornalley",
+        "given": "P. J."
+      }
+    ],
+    "container-title": "Biochemical Society transactions",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1343-8",
+    "DOI": "10.1042/bst0311343",
+    "PMID": "14641060",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14641060/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "glutathione",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "glutathione_R40",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutathione",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "glutathione_R41",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "glutathione",
+      "referenceId": "R41"
+    }
+  }
+]

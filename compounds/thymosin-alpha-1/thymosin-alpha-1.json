@@ -1,0 +1,1720 @@
+[
+  {
+    "id": "thymosin-alpha-1_R01",
+    "type": "article-journal",
+    "title": "Thymosin alpha1: isolation and sequence analysis of an immunologically active thymic polypeptide.",
+    "author": [
+      {
+        "family": "Goldstein",
+        "given": "A. L."
+      },
+      {
+        "family": "Low",
+        "given": "T. L."
+      },
+      {
+        "family": "McAdoo",
+        "given": "M."
+      },
+      {
+        "family": "McClure",
+        "given": "J."
+      },
+      {
+        "family": "Thurman",
+        "given": "G. B."
+      },
+      {
+        "family": "Rossio",
+        "given": "J."
+      },
+      {
+        "family": "Lai",
+        "given": "C. Y."
+      },
+      {
+        "family": "Chang",
+        "given": "D."
+      },
+      {
+        "family": "Wang",
+        "given": "S. S."
+      },
+      {
+        "family": "Harvey",
+        "given": "C."
+      },
+      {
+        "family": "Ramel",
+        "given": "A. H."
+      },
+      {
+        "family": "Meienhofer",
+        "given": "J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "volume": "74",
+    "page": "725-729",
+    "DOI": "10.1073/pnas.74.2.725",
+    "PMID": "265536",
+    "PMCID": "PMC392366",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/265536/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R02",
+    "type": "article-journal",
+    "title": "The chemistry and biology of thymosin. II. Amino acid sequence analysis of thymosin alpha1 and polypeptide beta1.",
+    "author": [
+      {
+        "family": "Low",
+        "given": "T. L."
+      },
+      {
+        "family": "Goldstein",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "volume": "254",
+    "page": "987-995",
+    "PMID": "762108",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/762108/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R03",
+    "type": "article-journal",
+    "title": "The chemistry and biology of thymosin. I. Isolation, characterization, and biological activities of thymosin alpha1 and polypeptide beta1 from calf thymus.",
+    "author": [
+      {
+        "family": "Low",
+        "given": "T. L."
+      },
+      {
+        "family": "Thurman",
+        "given": "G. B."
+      },
+      {
+        "family": "McAdoo",
+        "given": "M."
+      },
+      {
+        "family": "McClure",
+        "given": "J."
+      },
+      {
+        "family": "Rossio",
+        "given": "J. L."
+      },
+      {
+        "family": "Naylor",
+        "given": "P. H."
+      },
+      {
+        "family": "Goldstein",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "volume": "254",
+    "page": "981-986",
+    "PMID": "216684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/216684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R04",
+    "type": "article-journal",
+    "title": "NMR structure of human thymosin alpha-1.",
+    "author": [
+      {
+        "family": "Elizondo-Riojas",
+        "given": "M. A."
+      },
+      {
+        "family": "Chamow",
+        "given": "S. M."
+      },
+      {
+        "family": "Tuthill",
+        "given": "C. W."
+      },
+      {
+        "family": "Gorenstein",
+        "given": "D. G."
+      },
+      {
+        "family": "Volk",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "416",
+    "page": "356-361",
+    "DOI": "10.1016/j.bbrc.2011.11.041",
+    "PMID": "22115779",
+    "PMCID": "PMC3419376",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22115779/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R05",
+    "type": "dataset",
+    "title": "NMR structure of thymosin alpha-1",
+    "author": [
+      {
+        "family": "Elizondo-Riojas",
+        "given": "M. A."
+      },
+      {
+        "family": "Volk",
+        "given": "D. E."
+      },
+      {
+        "family": "Gorenstein",
+        "given": "D. G."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 2L9I",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb2L9I/pdb",
+    "URL": "https://www.rcsb.org/structure/2L9I",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R06",
+    "type": "article-journal",
+    "title": "Thymosin α1 inserts N terminus into model membranes assuming a helical conformation.",
+    "author": [
+      {
+        "family": "Nepravishta",
+        "given": "R."
+      },
+      {
+        "family": "Mandaliti",
+        "given": "W."
+      },
+      {
+        "family": "Eliseo",
+        "given": "T."
+      },
+      {
+        "family": "Sinibaldi Vallebona",
+        "given": "P."
+      },
+      {
+        "family": "Pica",
+        "given": "F."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "Expert Opinion on Biological Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "15 Suppl 1",
+    "page": "S71-S81",
+    "DOI": "10.1517/14712598.2015.1009034",
+    "PMID": "25642593",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25642593/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R07",
+    "type": "dataset",
+    "title": "1H, 13C, and 15N Chemical Shift Assignments for Thymosin alpha 1",
+    "author": [
+      {
+        "family": "Nepravishta",
+        "given": "R."
+      },
+      {
+        "family": "Mandaliti",
+        "given": "W."
+      },
+      {
+        "family": "Eliseo",
+        "given": "T."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 2MNQ",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb2MNQ/pdb",
+    "URL": "https://www.rcsb.org/structure/2MNQ",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R08",
+    "type": "article-journal",
+    "title": "The conformation of peptide thymosin alpha 1 in solution and in a membrane-like environment by circular dichroism and NMR spectroscopy. A possible model for its interaction with the lymphocyte membrane.",
+    "author": [
+      {
+        "family": "Grottesi",
+        "given": "A."
+      },
+      {
+        "family": "Sette",
+        "given": "M."
+      },
+      {
+        "family": "Palamara",
+        "given": "T."
+      },
+      {
+        "family": "Rotilio",
+        "given": "G."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "1731-1738",
+    "DOI": "10.1016/s0196-9781(98)00132-6",
+    "PMID": "9880079",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9880079/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R09",
+    "type": "article-journal",
+    "title": "New studies about the insertion mechanism of Thymosin α1 in negative regions of model membranes as starting point of the bioactivity.",
+    "author": [
+      {
+        "family": "Mandaliti",
+        "given": "W."
+      },
+      {
+        "family": "Nepravishta",
+        "given": "R."
+      },
+      {
+        "family": "Sinibaldi Vallebona",
+        "given": "P."
+      },
+      {
+        "family": "Pica",
+        "given": "F."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "1231-1239",
+    "DOI": "10.1007/s00726-016-2169-4",
+    "PMID": "26801937",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26801937/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R10",
+    "type": "article-journal",
+    "title": "Thymosin α1 Interacts with Exposed Phosphatidylserine in Membrane Models and in Cells and Uses Serum Albumin as a Carrier.",
+    "author": [
+      {
+        "family": "Mandaliti",
+        "given": "W."
+      },
+      {
+        "family": "Nepravishta",
+        "given": "R."
+      },
+      {
+        "family": "Sinibaldi Vallebona",
+        "given": "P."
+      },
+      {
+        "family": "Pica",
+        "given": "F."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "1462-1472",
+    "DOI": "10.1021/acs.biochem.5b01345",
+    "PMID": "26909491",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26909491/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R11",
+    "type": "article-journal",
+    "title": "Thymosin α1 Interacts with Hyaluronic Acid Electrostatically by Its Terminal Sequence LKEKK.",
+    "author": [
+      {
+        "family": "Mandaliti",
+        "given": "W."
+      },
+      {
+        "family": "Nepravishta",
+        "given": "R."
+      },
+      {
+        "family": "Pica",
+        "given": "F."
+      },
+      {
+        "family": "Sinibaldi Vallebona",
+        "given": "P."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "1843",
+    "DOI": "10.3390/molecules22111843",
+    "PMID": "29077041",
+    "PMCID": "PMC6150299",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29077041/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R12",
+    "type": "article-journal",
+    "title": "Interaction of Cholera Toxin B-subunit with Human T-lymphocytes.",
+    "author": [
+      {
+        "family": "Navolotskaya",
+        "given": "E. V."
+      },
+      {
+        "family": "Sadovnikov",
+        "given": "V. B."
+      },
+      {
+        "family": "Zinchenko",
+        "given": "D. V."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Lipkin",
+        "given": "V. M."
+      },
+      {
+        "family": "Zav'yalov",
+        "given": "V. P."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "82",
+    "page": "1036-1041",
+    "DOI": "10.1134/S0006297917090061",
+    "PMID": "28988532",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28988532/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R13",
+    "type": "article-journal",
+    "title": "The in vivo immunomodulatory and synergistic anti-tumor activity of thymosin α1-thymopentin fusion peptide and its binding to TLR2.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "J."
+      },
+      {
+        "family": "Cheng",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Zheng",
+        "given": "L."
+      },
+      {
+        "family": "Han",
+        "given": "Z."
+      },
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Xiao",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "F."
+      }
+    ],
+    "container-title": "Cancer Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "337",
+    "page": "237-247",
+    "DOI": "10.1016/j.canlet.2013.05.006",
+    "PMID": "23684552",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23684552/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R14",
+    "type": "article-journal",
+    "title": "Prothymosin alpha is processed to thymosin alpha 1 and thymosin alpha 11 by a lysosomal asparaginyl endopeptidase.",
+    "author": [
+      {
+        "family": "Sarandeses",
+        "given": "C. S."
+      },
+      {
+        "family": "Covelo",
+        "given": "G."
+      },
+      {
+        "family": "Díaz-Jullien",
+        "given": "C."
+      },
+      {
+        "family": "Freire",
+        "given": "M."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "13286-13293",
+    "DOI": "10.1074/jbc.M213005200",
+    "PMID": "12554742",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12554742/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R15",
+    "type": "article-journal",
+    "title": "Thymosin alpha 1 activates dendritic cells for antifungal Th1 resistance through toll-like receptor signaling.",
+    "author": [
+      {
+        "family": "Romani",
+        "given": "L."
+      },
+      {
+        "family": "Bistoni",
+        "given": "F."
+      },
+      {
+        "family": "Gaziano",
+        "given": "R."
+      },
+      {
+        "family": "Bozza",
+        "given": "S."
+      },
+      {
+        "family": "Montagnoli",
+        "given": "C."
+      },
+      {
+        "family": "Perruccio",
+        "given": "K."
+      },
+      {
+        "family": "Pitzurra",
+        "given": "L."
+      },
+      {
+        "family": "Bellocchio",
+        "given": "S."
+      },
+      {
+        "family": "Velardi",
+        "given": "A."
+      },
+      {
+        "family": "Rasi",
+        "given": "G."
+      },
+      {
+        "family": "Di Francesco",
+        "given": "P."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      }
+    ],
+    "container-title": "Blood",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "4232-4239",
+    "DOI": "10.1182/blood-2003-11-4036",
+    "PMID": "14982877",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14982877/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R16",
+    "type": "article-journal",
+    "title": "Thymosin alpha1 activates dendritic cell tryptophan catabolism and establishes a regulatory environment for balance of inflammation and tolerance.",
+    "author": [
+      {
+        "family": "Romani",
+        "given": "L."
+      },
+      {
+        "family": "Bistoni",
+        "given": "F."
+      },
+      {
+        "family": "Perruccio",
+        "given": "K."
+      },
+      {
+        "family": "Montagnoli",
+        "given": "C."
+      },
+      {
+        "family": "Gaziano",
+        "given": "R."
+      },
+      {
+        "family": "Bozza",
+        "given": "S."
+      },
+      {
+        "family": "Bonifazi",
+        "given": "P."
+      },
+      {
+        "family": "Bistoni",
+        "given": "G."
+      },
+      {
+        "family": "Rasi",
+        "given": "G."
+      },
+      {
+        "family": "Velardi",
+        "given": "A."
+      },
+      {
+        "family": "Fallarino",
+        "given": "F."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Puccetti",
+        "given": "P."
+      }
+    ],
+    "container-title": "Blood",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "108",
+    "page": "2265-2274",
+    "DOI": "10.1182/blood-2006-02-004762",
+    "PMID": "16741252",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16741252/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R17",
+    "type": "article-journal",
+    "title": "Dual effect of Thymosin α 1 on human monocyte-derived dendritic cell in vitro stimulated with viral and bacterial toll-like receptor agonists.",
+    "author": [
+      {
+        "family": "Giacomini",
+        "given": "E."
+      },
+      {
+        "family": "Severa",
+        "given": "M."
+      },
+      {
+        "family": "Cruciani",
+        "given": "M."
+      },
+      {
+        "family": "Etna",
+        "given": "M. P."
+      },
+      {
+        "family": "Rizzo",
+        "given": "F."
+      },
+      {
+        "family": "Pardini",
+        "given": "M."
+      },
+      {
+        "family": "Scagnolari",
+        "given": "C."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Coccia",
+        "given": "E. M."
+      }
+    ],
+    "container-title": "Expert Opinion on Biological Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "15 Suppl 1",
+    "page": "S59-S70",
+    "DOI": "10.1517/14712598.2015.1019460",
+    "PMID": "26096650",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26096650/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R18",
+    "type": "article-journal",
+    "title": "Antioxidant and angiotensin-converting enzyme (ACE) inhibitory activity of thymosin alpha-1 (Thα1) peptide.",
+    "author": [
+      {
+        "family": "Kharazmi-Khorassani",
+        "given": "J."
+      },
+      {
+        "family": "Asoodeh",
+        "given": "A."
+      },
+      {
+        "family": "Tanzadehpanah",
+        "given": "H."
+      }
+    ],
+    "container-title": "Bioorganic Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "743-752",
+    "DOI": "10.1016/j.bioorg.2019.04.003",
+    "PMID": "30974297",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30974297/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R19",
+    "type": "article-journal",
+    "title": "Optimized Fmoc solid-phase synthesis of Thymosin alpha1 by side-chain anchoring onto a PEG resin.",
+    "author": [
+      {
+        "family": "García-Ramos",
+        "given": "Y."
+      },
+      {
+        "family": "Giraud",
+        "given": "M."
+      },
+      {
+        "family": "Tulla-Puche",
+        "given": "J."
+      },
+      {
+        "family": "Albericio",
+        "given": "F."
+      }
+    ],
+    "container-title": "Biopolymers",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "565-572",
+    "DOI": "10.1002/bip.21317",
+    "PMID": "19802821",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19802821/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R20",
+    "type": "article-journal",
+    "title": "Identification and determination of structurally related peptide impurities in thymalfasin by liquid chromatography-high-resolution mass spectrometry.",
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Y."
+      },
+      {
+        "family": "Wu",
+        "given": "P."
+      },
+      {
+        "family": "Kan",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "M."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      }
+    ],
+    "container-title": "Analytical and Bioanalytical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "414",
+    "page": "8035-8045",
+    "DOI": "10.1007/s00216-022-04336-5",
+    "PMID": "36207535",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36207535/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R21",
+    "type": "dataset",
+    "title": "Compound Summary: Thymalfasin, CID 16130571",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16130571",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R22",
+    "type": "dataset",
+    "title": "UniProtKB P06454 (PTMA_HUMAN): Prothymosin alpha",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P06454/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R23",
+    "type": "article-journal",
+    "title": "Structures of Thymosin Proteins.",
+    "author": [
+      {
+        "family": "Hoch",
+        "given": "K."
+      },
+      {
+        "family": "Volk",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Vitamins and Hormones",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "1-24",
+    "DOI": "10.1016/bs.vh.2016.04.009",
+    "PMID": "27450728",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27450728/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R24",
+    "type": "article-journal",
+    "title": "The thymosins. Prothymosin alpha, parathymosin, and beta-thymosins: structure and function.",
+    "author": [
+      {
+        "family": "Hannappel",
+        "given": "E."
+      },
+      {
+        "family": "Huff",
+        "given": "T."
+      }
+    ],
+    "container-title": "Vitamins and Hormones",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "66",
+    "page": "257-296",
+    "DOI": "10.1016/s0083-6729(03)01007-0",
+    "PMID": "12852257",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12852257/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R25",
+    "type": "article-journal",
+    "title": "Thymosin α1 and Its Role in Viral Infectious Diseases: The Mechanism and Clinical Application.",
+    "author": [
+      {
+        "family": "Tao",
+        "given": "N."
+      },
+      {
+        "family": "Xu",
+        "given": "X."
+      },
+      {
+        "family": "Ying",
+        "given": "Y."
+      },
+      {
+        "family": "Hu",
+        "given": "S."
+      },
+      {
+        "family": "Sun",
+        "given": "Q."
+      },
+      {
+        "family": "Lv",
+        "given": "G."
+      },
+      {
+        "family": "Gao",
+        "given": "J."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "3539",
+    "DOI": "10.3390/molecules28083539",
+    "PMID": "37110771",
+    "PMCID": "PMC10144173",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37110771/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R26",
+    "type": "article-journal",
+    "title": "Mechanism of Action of Thymosinα1: Does It Interact with Membrane by Recognition of Exposed Phosphatidylserine on Cell Surface? A Structural Approach.",
+    "author": [
+      {
+        "family": "Nepravishta",
+        "given": "R."
+      },
+      {
+        "family": "Mandaliti",
+        "given": "W."
+      },
+      {
+        "family": "Sinibaldi Vallebona",
+        "given": "P."
+      },
+      {
+        "family": "Pica",
+        "given": "F."
+      },
+      {
+        "family": "Garaci",
+        "given": "E."
+      },
+      {
+        "family": "Paci",
+        "given": "M."
+      }
+    ],
+    "container-title": "Vitamins and Hormones",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "101-119",
+    "DOI": "10.1016/bs.vh.2016.04.002",
+    "PMID": "27450732",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27450732/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R27",
+    "type": "article-journal",
+    "title": "Immunomodulatory and enhanced antitumor activity of a modified thymosin α1 in melanoma and lung cancer.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "F."
+      },
+      {
+        "family": "Li",
+        "given": "B."
+      },
+      {
+        "family": "Fu",
+        "given": "P."
+      },
+      {
+        "family": "Li",
+        "given": "Q."
+      },
+      {
+        "family": "Zheng",
+        "given": "H."
+      },
+      {
+        "family": "Lao",
+        "given": "X."
+      }
+    ],
+    "container-title": "International Journal of Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "547",
+    "page": "611-620",
+    "DOI": "10.1016/j.ijpharm.2018.06.041",
+    "PMID": "29933059",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29933059/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R28",
+    "type": "article-journal",
+    "title": "Design and Development of a Novel Peptide for Treating Intestinal Inflammation.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Wei",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "R."
+      },
+      {
+        "family": "Petitte",
+        "given": "J. N."
+      },
+      {
+        "family": "Si",
+        "given": "D."
+      },
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Cheng",
+        "given": "J."
+      },
+      {
+        "family": "Du",
+        "given": "M."
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "1841",
+    "DOI": "10.3389/fimmu.2019.01841",
+    "PMID": "31447849",
+    "PMCID": "PMC6691347",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31447849/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R29",
+    "type": "article-journal",
+    "title": "[Regulatory effect of thymosin α1 on expression of tlr9/ido mRNA in bone marrow mesenchymal stem cells from children with aplastic anemia].",
+    "author": [
+      {
+        "family": "Hou",
+        "given": "F."
+      },
+      {
+        "family": "Huang",
+        "given": "J. M."
+      },
+      {
+        "family": "Li",
+        "given": "G."
+      }
+    ],
+    "container-title": "Zhongguo Shi Yan Xue Ye Xue Za Zhi",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "1564-1567",
+    "PMID": "21176371",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21176371/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R30",
+    "type": "dataset",
+    "title": "thymalfasin (CHEBI:135915)",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:135915",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R31",
+    "type": "dataset",
+    "title": "Global Substance Registration System record for thymalfasin (UNII W0B22ISQ1C), registry codes",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances(W0B22ISQ1C)/codes",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R32",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for THYM* (thymalfasin, thymosin) (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:THYM*",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R33",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R34",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for thym (thymalfasin, thymosin) (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=thym",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R35",
+    "type": "dataset",
+    "title": "NCT02867267: The efficacy and safety of thymosin alpha 1 for sepsis: a multicenter, double-blinded, randomized and controlled clinical trial",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT02867267",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R36",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R37",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R38",
+    "type": "article-journal",
+    "title": "Pharmacokinetics of thymosin alpha1 after subcutaneous injection of three different formulations in healthy volunteers.",
+    "author": [
+      {
+        "family": "Rost",
+        "given": "K. L."
+      },
+      {
+        "family": "Wierich",
+        "given": "W."
+      },
+      {
+        "family": "Masayuki",
+        "given": "F."
+      },
+      {
+        "family": "Tuthill",
+        "given": "C. W."
+      },
+      {
+        "family": "Horwitz",
+        "given": "D. L."
+      },
+      {
+        "family": "Herrmann",
+        "given": "W. M."
+      }
+    ],
+    "container-title": "International journal of clinical pharmacology and therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "37",
+    "page": "51-7",
+    "PMID": "10027483",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10027483/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R39",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov registered studies with thymalfasin or thymosin alpha 1 as an intervention",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.intr=thymalfasin+OR+%22thymosin+alpha+1%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "thymosin-alpha-1_R40",
+    "type": "dataset",
+    "title": "Gene record 5757, PTMA, prothymosin alpha (Homo sapiens)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "NCBI Gene",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ncbi.nlm.nih.gov/gene/5757",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thymosin-alpha-1",
+      "referenceId": "R40"
+    }
+  }
+]

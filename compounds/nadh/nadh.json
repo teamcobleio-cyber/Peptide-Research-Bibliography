@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "nadh_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 439153, NADH",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/439153",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "nadh_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 2724710, dihydronicotinamide-adenine dinucleotide, disodium salt",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/2724710",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "nadh_R03",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:16908, NADH",
+    "author": [
+      {
+        "literal": "EMBL-EBI"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16908",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "nadh_R04",
+    "type": "dataset",
+    "title": "Chemical component NAI: 1,4-dihydronicotinamide adenine dinucleotide",
+    "author": [
+      {
+        "literal": "wwPDB"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/NAI",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "nadh_R05",
+    "type": "dataset",
+    "title": "X-ray crystal structure of the T66V mutant b5R co-crystallized with NADH",
+    "author": [
+      {
+        "family": "Hirano",
+        "given": "Y."
+      },
+      {
+        "family": "Kurihara",
+        "given": "K."
+      },
+      {
+        "family": "Kusaka",
+        "given": "K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank (PDB 9V6A)",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9v6a/pdb",
+    "URL": "https://www.rcsb.org/structure/9V6A",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "nadh_R06",
+    "type": "article-journal",
+    "title": "Structural basis of hydride and proton transfer reactions revealed by the detection of hydrogen atoms in mammalian NADH-cytochrome b(5) reductase.",
+    "author": [
+      {
+        "family": "Hirano",
+        "given": "Y."
+      },
+      {
+        "family": "Kurihara",
+        "given": "K."
+      },
+      {
+        "family": "Kusaka",
+        "given": "K."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "76-86.e3",
+    "DOI": "10.1016/j.str.2025.10.006",
+    "PMID": "41172987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41172987/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "nadh_R07",
+    "type": "article-journal",
+    "title": "Elucidations of the catalytic cycle of NADH-cytochrome b5 reductase by X-ray crystallography: new insights into regulation of efficient electron transfer.",
+    "author": [
+      {
+        "family": "Yamada",
+        "given": "M."
+      },
+      {
+        "family": "Tamada",
+        "given": "T."
+      },
+      {
+        "family": "Takeda",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "425",
+    "page": "4295-306",
+    "DOI": "10.1016/j.jmb.2013.06.010",
+    "PMID": "23831226",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23831226/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "nadh_R08",
+    "type": "article-journal",
+    "title": "Structural evidence for a ligand coordination switch in liver alcohol dehydrogenase.",
+    "author": [
+      {
+        "family": "Meijers",
+        "given": "R."
+      },
+      {
+        "family": "Adolph",
+        "given": "H. W."
+      },
+      {
+        "family": "Dauter",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "5446-54",
+    "DOI": "10.1021/bi6023594",
+    "PMID": "17429946",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17429946/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "nadh_R09",
+    "type": "article-journal",
+    "title": "The stereospecificity of oxidation of alpha-[4R-2H]NADH by dehydrogenases.",
+    "author": [
+      {
+        "family": "Oppenheimer",
+        "given": "N. J."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "261",
+    "page": "12209-12",
+    "PMID": "2943736",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2943736/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "nadh_R10",
+    "type": "article-journal",
+    "title": "Investigation of NADH binding, hydride transfer, and NAD(+) dissociation during NADH oxidation by mitochondrial complex I using modified nicotinamide nucleotides.",
+    "author": [
+      {
+        "family": "Birrell",
+        "given": "J. A."
+      },
+      {
+        "family": "Hirst",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "52",
+    "page": "4048-55",
+    "DOI": "10.1021/bi3016873",
+    "PMID": "23683271",
+    "PMCID": "PMC3680915",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23683271/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nadh",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "nadh_R11",
+    "type": "article-journal",
+    "title": "Structural basis for the mechanism of respiratory complex I.",
+    "author": [
+      {
+        "family": "Berrisford",
+        "given": "J. M."
+      },
+      {
+        "family": "Sazanov",
+        "given": "L. A."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "284",
+    "page": "29773-83",
+    "DOI": "10.1074/jbc.M109.032144",
+    "PMID": "19635800",
+    "PMCID": "PMC2785608",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19635800/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "nadh_R12",
+    "type": "article-journal",
+    "title": "Conformation of NADH studied by fluorescence excitation transfer spectroscopy.",
+    "author": [
+      {
+        "family": "Hull",
+        "given": "R. V."
+      },
+      {
+        "literal": "Conger PS 3rd"
+      },
+      {
+        "family": "Hoobler",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "Biophysical chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "9-16",
+    "DOI": "10.1016/s0301-4622(00)00239-8",
+    "PMID": "11321678",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11321678/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "nadh_R13",
+    "type": "article-journal",
+    "title": "Fluorescence lifetime imaging of free and protein-bound NADH.",
+    "author": [
+      {
+        "family": "Lakowicz",
+        "given": "J. R."
+      },
+      {
+        "family": "Szmacinski",
+        "given": "H."
+      },
+      {
+        "family": "Nowaczyk",
+        "given": "K."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "1271-5",
+    "DOI": "10.1073/pnas.89.4.1271",
+    "PMID": "1741380",
+    "PMCID": "PMC48431",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1741380/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "nadh_R14",
+    "type": "article-journal",
+    "title": "Separating NADH and NADPH fluorescence in live cells and tissues using FLIM.",
+    "author": [
+      {
+        "family": "Blacker",
+        "given": "T. S."
+      },
+      {
+        "family": "Mann",
+        "given": "Z. F."
+      },
+      {
+        "family": "Gale",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "3936",
+    "DOI": "10.1038/ncomms4936",
+    "PMID": "24874098",
+    "PMCID": "PMC4046109",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24874098/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "nadh_R15",
+    "type": "article-journal",
+    "title": "Two-photon autofluorescence dynamics imaging reveals sensitivity of intracellular NADH concentration and conformation to cell physiology at the single-cell level.",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Q."
+      },
+      {
+        "family": "Heikal",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Journal of photochemistry and photobiology. B, Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "95",
+    "page": "46-57",
+    "DOI": "10.1016/j.jphotobiol.2008.12.010",
+    "PMID": "19179090",
+    "PMCID": "PMC2739809",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19179090/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "nadh_R16",
+    "type": "article-journal",
+    "title": "The redox state of free nicotinamide-adenine dinucleotide in the cytoplasm and mitochondria of rat liver.",
+    "author": [
+      {
+        "family": "Williamson",
+        "given": "D. H."
+      },
+      {
+        "family": "Lund",
+        "given": "P."
+      },
+      {
+        "family": "Krebs",
+        "given": "H. A."
+      }
+    ],
+    "container-title": "The Biochemical journal",
+    "issued": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    },
+    "volume": "103",
+    "page": "514-27",
+    "DOI": "10.1042/bj1030514",
+    "PMID": "4291787",
+    "PMCID": "PMC1270436",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4291787/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "nadh_R17",
+    "type": "article-journal",
+    "title": "Imaging cytosolic NADH-NAD(+) redox state with a genetically encoded fluorescent biosensor.",
+    "author": [
+      {
+        "family": "Hung",
+        "given": "Y. P."
+      },
+      {
+        "family": "Albeck",
+        "given": "J. G."
+      },
+      {
+        "family": "Tantama",
+        "given": "M."
+      }
+    ],
+    "container-title": "Cell metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "545-54",
+    "DOI": "10.1016/j.cmet.2011.08.012",
+    "PMID": "21982714",
+    "PMCID": "PMC3190165",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21982714/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "nadh_R18",
+    "type": "article-journal",
+    "title": "SoNar, a Highly Responsive NAD+/NADH Sensor, Allows High-Throughput Metabolic Screening of Anti-tumor Agents.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Hu",
+        "given": "Q."
+      },
+      {
+        "family": "Cheng",
+        "given": "F."
+      }
+    ],
+    "container-title": "Cell metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "777-89",
+    "DOI": "10.1016/j.cmet.2015.04.009",
+    "PMID": "25955212",
+    "PMCID": "PMC4427571",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25955212/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "nadh_R19",
+    "type": "article-journal",
+    "title": "X-ray structure of a Rex-family repressor/NADH complex insights into the mechanism of redox sensing.",
+    "author": [
+      {
+        "family": "Sickmier",
+        "given": "E. A."
+      },
+      {
+        "family": "Brekasis",
+        "given": "D."
+      },
+      {
+        "family": "Paranawithana",
+        "given": "S."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "43-54",
+    "DOI": "10.1016/j.str.2004.10.012",
+    "PMID": "15642260",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15642260/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "nadh_R20",
+    "type": "article-journal",
+    "title": "Structure and functional properties of the Bacillus subtilis transcriptional repressor Rex.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "E."
+      },
+      {
+        "family": "Bauer",
+        "given": "M. C."
+      },
+      {
+        "family": "Rogstam",
+        "given": "A."
+      }
+    ],
+    "container-title": "Molecular microbiology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "69",
+    "page": "466-78",
+    "DOI": "10.1111/j.1365-2958.2008.06295.x",
+    "PMID": "18485070",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18485070/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "nadh_R21",
+    "type": "article-journal",
+    "title": "Small-angle X-ray scattering study of a Rex family repressor: conformational response to NADH and NAD+ binding in solution.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "E."
+      },
+      {
+        "family": "Ikonen",
+        "given": "T. P."
+      },
+      {
+        "family": "Knaapila",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "408",
+    "page": "670-83",
+    "DOI": "10.1016/j.jmb.2011.02.050",
+    "PMID": "21402078",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21402078/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "nadh_R22",
+    "type": "article-journal",
+    "title": "Regulation of corepressor function by nuclear NADH.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Q."
+      },
+      {
+        "family": "Piston",
+        "given": "D. W."
+      },
+      {
+        "family": "Goodman",
+        "given": "R. H."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "1895-7",
+    "DOI": "10.1126/science.1069300",
+    "PMID": "11847309",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11847309/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "nadh_R23",
+    "type": "article-journal",
+    "title": "Differential binding of NAD+ and NADH allows the transcriptional corepressor carboxyl-terminal binding protein to serve as a metabolic sensor.",
+    "author": [
+      {
+        "family": "Fjeld",
+        "given": "C. C."
+      },
+      {
+        "family": "Birdsong",
+        "given": "W. T."
+      },
+      {
+        "family": "Goodman",
+        "given": "R. H."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "100",
+    "page": "9202-7",
+    "DOI": "10.1073/pnas.1633591100",
+    "PMID": "12872005",
+    "PMCID": "PMC170896",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12872005/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "nadh_R24",
+    "type": "article-journal",
+    "title": "Transcription corepressor CtBP is an NAD(+)-regulated dehydrogenase.",
+    "author": [
+      {
+        "family": "Kumar",
+        "given": "V."
+      },
+      {
+        "family": "Carlson",
+        "given": "J. E."
+      },
+      {
+        "family": "Ohgi",
+        "given": "K. A."
+      }
+    ],
+    "container-title": "Molecular cell",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "857-69",
+    "DOI": "10.1016/s1097-2765(02)00650-0",
+    "PMID": "12419229",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12419229/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "nadh_R25",
+    "type": "article-journal",
+    "title": "Extremely conserved ATP- or ADP-dependent enzymatic system for nicotinamide nucleotide repair.",
+    "author": [
+      {
+        "family": "Marbaix",
+        "given": "A. Y."
+      },
+      {
+        "family": "Noël",
+        "given": "G."
+      },
+      {
+        "family": "Detroux",
+        "given": "A. M."
+      }
+    ],
+    "container-title": "The Journal of biological chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "286",
+    "page": "41246-41252",
+    "DOI": "10.1074/jbc.C111.310847",
+    "PMID": "21994945",
+    "PMCID": "PMC3308837",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21994945/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "nadh_R26",
+    "type": "article-journal",
+    "title": "NAXE Mutations Disrupt the Cellular NAD(P)HX Repair System and Cause a Lethal Neurometabolic Disorder of Early Childhood.",
+    "author": [
+      {
+        "family": "Kremer",
+        "given": "L. S."
+      },
+      {
+        "family": "Danhauser",
+        "given": "K."
+      },
+      {
+        "family": "Herebian",
+        "given": "D."
+      }
+    ],
+    "container-title": "American journal of human genetics",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "99",
+    "page": "894-902",
+    "DOI": "10.1016/j.ajhg.2016.07.018",
+    "PMID": "27616477",
+    "PMCID": "PMC5065653",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27616477/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "nadh_R27",
+    "type": "article-journal",
+    "title": "Study of NADH stability using ultraviolet-visible spectrophotometric analysis and factorial design.",
+    "author": [
+      {
+        "family": "Rover Júnior",
+        "given": "L."
+      },
+      {
+        "family": "Fernandes",
+        "given": "J. C."
+      },
+      {
+        "family": "de Oliveira Neto",
+        "given": "G."
+      }
+    ],
+    "container-title": "Analytical biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "260",
+    "page": "50-5",
+    "DOI": "10.1006/abio.1998.2656",
+    "PMID": "9648652",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9648652/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "nadh_R28",
+    "type": "article-journal",
+    "title": "Extraction and Quantitation of Nicotinamide Adenine Dinucleotide Redox Cofactors.",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Chen",
+        "given": "L."
+      }
+    ],
+    "container-title": "Antioxidants & redox signaling",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "167-179",
+    "DOI": "10.1089/ars.2017.7014",
+    "PMID": "28497978",
+    "PMCID": "PMC5737638",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28497978/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "nadh_R29",
+    "type": "dataset",
+    "title": "X-ray crystal structure of the two-electron reduced form of wild type b5R",
+    "author": [
+      {
+        "family": "Hirano",
+        "given": "Y."
+      },
+      {
+        "family": "Kurihara",
+        "given": "K."
+      },
+      {
+        "family": "Kusaka",
+        "given": "K."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank (PDB 9V69)",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9v69/pdb",
+    "URL": "https://www.rcsb.org/structure/9V69",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "nadh_R30",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"NADH\", \"nicotinamide adenine dinucleotide\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22NADH%22+openfda.generic_name:%22NADH%22+products.active_ingredients.name:%22nicotinamide%20adenine%20dinucleotide%22+openfda.generic_name:%22nicotinamide%20adenine%20dinucleotide%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "nadh_R31",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "nadh_R32",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"nadh\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nadh",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "nadh_R33",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"nicotinamide adenine\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=nicotinamide%20adenine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "nadh_R34",
+    "type": "article-journal",
+    "title": "Reversible enzyme-catalysed NAD(+)/NADH electrochemistry.",
+    "author": [
+      {
+        "family": "Giang",
+        "given": "P. D."
+      },
+      {
+        "family": "Niks",
+        "given": "D."
+      },
+      {
+        "family": "Hakopian",
+        "given": "S."
+      },
+      {
+        "family": "Hille",
+        "given": "R."
+      },
+      {
+        "family": "Bernhardt",
+        "given": "P. V."
+      }
+    ],
+    "container-title": "Chemical Science",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "6035-6049",
+    "DOI": "10.1039/d5sc00570a",
+    "PMID": "40070472",
+    "PMCID": "PMC11891784",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40070472/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "nadh",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "nadh_R35",
+    "type": "article-journal",
+    "title": "Molar absorptivities of beta-NADH and beta-NADPH.",
+    "author": [
+      {
+        "family": "Ziegenhorn",
+        "given": "J."
+      },
+      {
+        "family": "Senn",
+        "given": "M."
+      },
+      {
+        "family": "Bücher",
+        "given": "T."
+      }
+    ],
+    "container-title": "Clinical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "151-160",
+    "PMID": "2389",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2389/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "nadh",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "nadh_R36",
+    "type": "article-journal",
+    "title": "Development of a Spectrometric Enzyme-Coupled Assay for 11-Aminoundecanoic Acid Transaminase and Its Detection in Pseudomonas Strain JG-B Cell Lysate.",
+    "author": [
+      {
+        "family": "Yager-Motl",
+        "given": "S."
+      },
+      {
+        "family": "Segizbayeva",
+        "given": "L."
+      },
+      {
+        "family": "Masuda",
+        "given": "H."
+      }
+    ],
+    "container-title": "microPublication Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.17912/micropub.biology.002133",
+    "PMID": "42318155",
+    "PMCID": "PMC13273738",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42318155/",
+    "note": "Source type: methods. Access: full-text.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "full-text",
+      "compound": "nadh",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "nadh_R37",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C00004 (NADH) and the reaction records R01061 (glyceraldehyde-3-phosphate dehydrogenase), R00709 (NAD-dependent isocitrate dehydrogenase), R08549 (2-oxoglutarate dehydrogenase complex) and R00342 (malate dehydrogenase), queried November 2026",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.kegg.jp/get/cpd:C00004",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "nadh",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "nadh_R38",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nadh",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "nadh_R39",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "nadh",
+      "referenceId": "R39"
+    }
+  }
+]

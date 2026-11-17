@@ -1,0 +1,1574 @@
+[
+  {
+    "id": "ss-31_R01",
+    "type": "article-journal",
+    "title": "Structure-activity relationships of mitochondria-targeted tetrapeptide pharmacological compounds.",
+    "author": [
+      {
+        "family": "Mitchell",
+        "given": "W."
+      },
+      {
+        "family": "Tamucci",
+        "given": "J. D."
+      },
+      {
+        "family": "Ng",
+        "given": "E. L."
+      },
+      {
+        "family": "Liu",
+        "given": "S."
+      },
+      {
+        "family": "Birk",
+        "given": "A. V."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      },
+      {
+        "family": "May",
+        "given": "E. R."
+      },
+      {
+        "family": "Alexandrescu",
+        "given": "A. T."
+      },
+      {
+        "family": "Alder",
+        "given": "N. N."
+      }
+    ],
+    "container-title": "eLife",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "e75531",
+    "DOI": "10.7554/eLife.75531",
+    "PMID": "35913044",
+    "PMCID": "PMC9342957",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35913044/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "ss-31",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "ss-31_R02",
+    "type": "article-journal",
+    "title": "The mitochondrial-targeted compound SS-31 re-energizes ischemic mitochondria by interacting with cardiolipin.",
+    "author": [
+      {
+        "family": "Birk",
+        "given": "A. V."
+      },
+      {
+        "family": "Liu",
+        "given": "S."
+      },
+      {
+        "family": "Soong",
+        "given": "Y."
+      },
+      {
+        "family": "Mills",
+        "given": "W."
+      },
+      {
+        "family": "Singh",
+        "given": "P."
+      },
+      {
+        "family": "Warren",
+        "given": "J. D."
+      },
+      {
+        "family": "Seshan",
+        "given": "S. V."
+      },
+      {
+        "family": "Pardee",
+        "given": "J. D."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Journal of the American Society of Nephrology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "1250-61",
+    "DOI": "10.1681/ASN.2012121216",
+    "PMID": "23813215",
+    "PMCID": "PMC3736700",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23813215/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "ss-31_R03",
+    "type": "article-journal",
+    "title": "Targeting mitochondrial cardiolipin and the cytochrome c/cardiolipin complex to promote electron transport and optimize mitochondrial ATP synthesis.",
+    "author": [
+      {
+        "family": "Birk",
+        "given": "A. V."
+      },
+      {
+        "family": "Chao",
+        "given": "W. M."
+      },
+      {
+        "family": "Bracken",
+        "given": "C."
+      },
+      {
+        "family": "Warren",
+        "given": "J. D."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "171",
+    "page": "2017-28",
+    "DOI": "10.1111/bph.12468",
+    "PMID": "24134698",
+    "PMCID": "PMC3976619",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24134698/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "ss-31_R04",
+    "type": "article-journal",
+    "title": "The mitochondria-targeted peptide SS-31 binds lipid bilayers and modulates surface electrostatics as a key component of its mechanism of action.",
+    "author": [
+      {
+        "family": "Mitchell",
+        "given": "W."
+      },
+      {
+        "family": "Ng",
+        "given": "E. A."
+      },
+      {
+        "family": "Tamucci",
+        "given": "J. D."
+      },
+      {
+        "family": "Boyd",
+        "given": "K. J."
+      },
+      {
+        "family": "Sathappa",
+        "given": "M."
+      },
+      {
+        "family": "Coscia",
+        "given": "A."
+      },
+      {
+        "family": "Pan",
+        "given": "M."
+      },
+      {
+        "family": "Han",
+        "given": "X."
+      },
+      {
+        "family": "Eddy",
+        "given": "N. A."
+      },
+      {
+        "family": "May",
+        "given": "E. R."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      },
+      {
+        "family": "Alder",
+        "given": "N. N."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "295",
+    "page": "7452-7469",
+    "DOI": "10.1074/jbc.RA119.012094",
+    "PMID": "32273339",
+    "PMCID": "PMC7247319",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32273339/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ss-31",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "ss-31_R05",
+    "type": "article-journal",
+    "title": "Mitochondrial protein interaction landscape of SS-31.",
+    "author": [
+      {
+        "family": "Chavez",
+        "given": "J. D."
+      },
+      {
+        "family": "Tang",
+        "given": "X."
+      },
+      {
+        "family": "Campbell",
+        "given": "M. D."
+      },
+      {
+        "family": "Reyes",
+        "given": "G."
+      },
+      {
+        "family": "Kramer",
+        "given": "P. A."
+      },
+      {
+        "family": "Stuppard",
+        "given": "R."
+      },
+      {
+        "family": "Keller",
+        "given": "A."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Rabinovitch",
+        "given": "P. S."
+      },
+      {
+        "family": "Marcinek",
+        "given": "D. J."
+      },
+      {
+        "family": "Bruce",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "117",
+    "page": "15363-15373",
+    "DOI": "10.1073/pnas.2002250117",
+    "PMID": "32554501",
+    "PMCID": "PMC7334473",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32554501/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "ss-31_R06",
+    "type": "article-journal",
+    "title": "Peptide Power: Mechanistic Insights into the Effect of Mitochondria-Targeted Tetrapeptides on Membrane Electrostatics from Molecular Simulations.",
+    "author": [
+      {
+        "family": "Tamucci",
+        "given": "J. D."
+      },
+      {
+        "family": "Alder",
+        "given": "N. N."
+      },
+      {
+        "family": "May",
+        "given": "E. R."
+      }
+    ],
+    "container-title": "Molecular Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "6114-6129",
+    "DOI": "10.1021/acs.molpharmaceut.3c00480",
+    "PMID": "37904323",
+    "PMCID": "PMC10841697",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37904323/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "ss-31_R07",
+    "type": "article-journal",
+    "title": "The mitochondrially targeted peptide elamipretide (SS-31) improves ADP sensitivity in aged mitochondria by increasing uptake through the adenine nucleotide translocator (ANT).",
+    "author": [
+      {
+        "family": "Pharaoh",
+        "given": "G."
+      },
+      {
+        "family": "Kamat",
+        "given": "V."
+      },
+      {
+        "family": "Kannan",
+        "given": "S."
+      },
+      {
+        "family": "Stuppard",
+        "given": "R. S."
+      },
+      {
+        "family": "Whitson",
+        "given": "J."
+      },
+      {
+        "family": "Martin-Perez",
+        "given": "M."
+      },
+      {
+        "family": "Qian",
+        "given": "W. J."
+      },
+      {
+        "family": "MacCoss",
+        "given": "M. J."
+      },
+      {
+        "family": "Villen",
+        "given": "J."
+      },
+      {
+        "family": "Rabinovitch",
+        "given": "P."
+      },
+      {
+        "family": "Campbell",
+        "given": "M. D."
+      },
+      {
+        "family": "Sweet",
+        "given": "I. R."
+      },
+      {
+        "family": "Marcinek",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "GeroScience",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "3529-3548",
+    "DOI": "10.1007/s11357-023-00861-y",
+    "PMID": "37462785",
+    "PMCID": "PMC10643647",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37462785/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "ss-31",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "ss-31_R08",
+    "type": "article-journal",
+    "title": "The cardiolipin-binding peptide elamipretide mitigates fragmentation of cristae networks following cardiac ischemia reperfusion in rats.",
+    "author": [
+      {
+        "family": "Allen",
+        "given": "M. E."
+      },
+      {
+        "family": "Pennington",
+        "given": "E. R."
+      },
+      {
+        "family": "Perry",
+        "given": "J. B."
+      },
+      {
+        "family": "Dadoo",
+        "given": "S."
+      },
+      {
+        "family": "Makrecka-Kuka",
+        "given": "M."
+      },
+      {
+        "family": "Dambrova",
+        "given": "M."
+      },
+      {
+        "family": "Moukdar",
+        "given": "F."
+      },
+      {
+        "family": "Patel",
+        "given": "H. D."
+      },
+      {
+        "family": "Han",
+        "given": "X."
+      },
+      {
+        "family": "Kidd",
+        "given": "G. K."
+      },
+      {
+        "family": "Benson",
+        "given": "E. K."
+      },
+      {
+        "family": "Raisch",
+        "given": "T. B."
+      },
+      {
+        "family": "Poelzing",
+        "given": "S."
+      },
+      {
+        "family": "Brown",
+        "given": "D. A."
+      },
+      {
+        "family": "Shaikh",
+        "given": "S. R."
+      }
+    ],
+    "container-title": "Communications Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "389",
+    "DOI": "10.1038/s42003-020-1101-3",
+    "PMID": "32680996",
+    "PMCID": "PMC7368046",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32680996/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "ss-31_R09",
+    "type": "article-journal",
+    "title": "Mitochondria-targeted peptide prevents mitochondrial depolarization and apoptosis induced by tert-butyl hydroperoxide in neuronal cell lines.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "K."
+      },
+      {
+        "family": "Luo",
+        "given": "G."
+      },
+      {
+        "family": "Giannelli",
+        "given": "S."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Biochemical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "70",
+    "page": "1796-806",
+    "DOI": "10.1016/j.bcp.2005.08.022",
+    "PMID": "16216225",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16216225/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "ss-31_R10",
+    "type": "article-journal",
+    "title": "Cell-permeable peptide antioxidants targeted to inner mitochondrial membrane inhibit mitochondrial swelling, oxidative cell death, and reperfusion injury.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "K."
+      },
+      {
+        "family": "Zhao",
+        "given": "G. M."
+      },
+      {
+        "family": "Wu",
+        "given": "D."
+      },
+      {
+        "family": "Soong",
+        "given": "Y."
+      },
+      {
+        "family": "Birk",
+        "given": "A. V."
+      },
+      {
+        "family": "Schiller",
+        "given": "P. W."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "34682-90",
+    "DOI": "10.1074/jbc.M402999200",
+    "PMID": "15178689",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15178689/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "ss-31_R11",
+    "type": "article-journal",
+    "title": "Fluorescent dyes alter intracellular targeting and function of cell-penetrating tetrapeptides.",
+    "author": [
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      },
+      {
+        "family": "Schiller",
+        "given": "P. W."
+      },
+      {
+        "family": "Zhao",
+        "given": "K."
+      },
+      {
+        "family": "Luo",
+        "given": "G."
+      }
+    ],
+    "container-title": "FASEB Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "118-20",
+    "DOI": "10.1096/fj.04-1982fje",
+    "PMID": "15489247",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15489247/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "ss-31_R12",
+    "type": "article-journal",
+    "title": "Potent mitochondria-targeted peptides reduce myocardial infarction in rats.",
+    "author": [
+      {
+        "family": "Cho",
+        "given": "J."
+      },
+      {
+        "family": "Won",
+        "given": "K."
+      },
+      {
+        "family": "Wu",
+        "given": "D."
+      },
+      {
+        "family": "Soong",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "S."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      },
+      {
+        "family": "Hong",
+        "given": "M. K."
+      }
+    ],
+    "container-title": "Coronary Artery Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "215-20",
+    "DOI": "10.1097/01.mca.0000236285.71683.b6",
+    "PMID": "17429296",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17429296/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "ss-31_R13",
+    "type": "article-journal",
+    "title": "Comparison of [Dmt1]DALDA and DAMGO in binding and G protein activation at mu, delta, and kappa opioid receptors.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "G. M."
+      },
+      {
+        "family": "Qian",
+        "given": "X."
+      },
+      {
+        "family": "Schiller",
+        "given": "P. W."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "307",
+    "page": "947-54",
+    "DOI": "10.1124/jpet.103.054775",
+    "PMID": "14534366",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14534366/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "ss-31_R14",
+    "type": "article-journal",
+    "title": "Transcellular transport of a highly polar 3+ net charge opioid tetrapeptide.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "K."
+      },
+      {
+        "family": "Luo",
+        "given": "G."
+      },
+      {
+        "family": "Zhao",
+        "given": "G. M."
+      },
+      {
+        "family": "Schiller",
+        "given": "P. W."
+      },
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "304",
+    "page": "425-32",
+    "DOI": "10.1124/jpet.102.040147",
+    "PMID": "12490619",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12490619/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "ss-31_R15",
+    "type": "article-journal",
+    "title": "First-in-class cardiolipin-protective compound as a therapeutic agent to restore mitochondrial bioenergetics.",
+    "author": [
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "171",
+    "page": "2029-50",
+    "DOI": "10.1111/bph.12461",
+    "PMID": "24117165",
+    "PMCID": "PMC3976620",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24117165/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "ss-31_R16",
+    "type": "article-journal",
+    "title": "Novel therapies targeting inner mitochondrial membrane--from discovery to clinical development.",
+    "author": [
+      {
+        "family": "Szeto",
+        "given": "H. H."
+      },
+      {
+        "family": "Schiller",
+        "given": "P. W."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "2669-79",
+    "DOI": "10.1007/s11095-011-0476-8",
+    "PMID": "21638136",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21638136/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "ss-31_R17",
+    "type": "article-journal",
+    "title": "Elamipretide: A Review of Its Structure, Mechanism of Action, and Therapeutic Potential.",
+    "author": [
+      {
+        "family": "Tung",
+        "given": "C."
+      },
+      {
+        "family": "Varzideh",
+        "given": "F."
+      },
+      {
+        "family": "Farroni",
+        "given": "E."
+      },
+      {
+        "family": "Mone",
+        "given": "P."
+      },
+      {
+        "family": "Kansakar",
+        "given": "U."
+      },
+      {
+        "family": "Jankauskas",
+        "given": "S. S."
+      },
+      {
+        "family": "Santulli",
+        "given": "G."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "944",
+    "DOI": "10.3390/ijms26030944",
+    "PMID": "39940712",
+    "PMCID": "PMC11816484",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39940712/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "ss-31_R18",
+    "type": "article-journal",
+    "title": "Elamipretide: First Approval.",
+    "author": [
+      {
+        "family": "Shirley",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "377-383",
+    "DOI": "10.1007/s40265-025-02269-8",
+    "PMID": "41335372",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41335372/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "ss-31_R19",
+    "type": "article-journal",
+    "title": "SS-31 treatment ameliorates cardiac mitochondrial morphology and defective mitophagy in a murine model of Barth syndrome.",
+    "author": [
+      {
+        "family": "Russo",
+        "given": "S."
+      },
+      {
+        "family": "De Rasmo",
+        "given": "D."
+      },
+      {
+        "family": "Rossi",
+        "given": "R."
+      },
+      {
+        "family": "Signorile",
+        "given": "A."
+      },
+      {
+        "family": "Lobasso",
+        "given": "S."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "13655",
+    "DOI": "10.1038/s41598-024-64368-y",
+    "PMID": "38871974",
+    "PMCID": "PMC11176169",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38871974/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "ss-31_R20",
+    "type": "article-journal",
+    "title": "Diverse mitochondrial abnormalities in a new cellular model of TAFFAZZIN deficiency are remediated by cardiolipin-interacting small molecules.",
+    "author": [
+      {
+        "family": "Anzmann",
+        "given": "A. F."
+      },
+      {
+        "family": "Sniezek",
+        "given": "O. L."
+      },
+      {
+        "family": "Pado",
+        "given": "A."
+      },
+      {
+        "family": "Busa",
+        "given": "V."
+      },
+      {
+        "family": "Vaz",
+        "given": "F. M."
+      },
+      {
+        "family": "Kreimer",
+        "given": "S. D."
+      },
+      {
+        "family": "DeVine",
+        "given": "L. R."
+      },
+      {
+        "family": "Cole",
+        "given": "R. N."
+      },
+      {
+        "family": "Le",
+        "given": "A."
+      },
+      {
+        "family": "Kirsch",
+        "given": "B. J."
+      },
+      {
+        "family": "Claypool",
+        "given": "S. M."
+      },
+      {
+        "family": "Vernon",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "297",
+    "page": "101005",
+    "DOI": "10.1016/j.jbc.2021.101005",
+    "PMID": "34314685",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34314685/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "ss-31_R21",
+    "type": "article-journal",
+    "title": "Discovery of novel SS-31 (d-Arg-dimethylTyr-Lys-Phe-NH2) derivatives as potent agents to ameliorate inflammation and increase mitochondrial ATP synthesis.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "M."
+      },
+      {
+        "family": "Kong",
+        "given": "D."
+      },
+      {
+        "family": "Meng",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "Z."
+      },
+      {
+        "family": "Bai",
+        "given": "Z."
+      },
+      {
+        "family": "Wu",
+        "given": "G."
+      }
+    ],
+    "container-title": "RSC Advances",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "29789-29799",
+    "DOI": "10.1039/d4ra05517a",
+    "PMID": "39301232",
+    "PMCID": "PMC11409442",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39301232/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "ss-31_R22",
+    "type": "article-journal",
+    "title": "Efficacy and Safety of Elamipretide in Individuals With Primary Mitochondrial Myopathy: The MMPOWER-3 Randomized Clinical Trial.",
+    "author": [
+      {
+        "family": "Karaa",
+        "given": "A."
+      },
+      {
+        "family": "Bertini",
+        "given": "E."
+      },
+      {
+        "family": "Carelli",
+        "given": "V."
+      },
+      {
+        "family": "Cohen",
+        "given": "B. H."
+      },
+      {
+        "family": "Enns",
+        "given": "G. M."
+      },
+      {
+        "family": "Falk",
+        "given": "M. J."
+      },
+      {
+        "family": "Goldstein",
+        "given": "A."
+      },
+      {
+        "family": "Gorman",
+        "given": "G. S."
+      },
+      {
+        "family": "Haas",
+        "given": "R."
+      },
+      {
+        "family": "Hirano",
+        "given": "M."
+      },
+      {
+        "family": "Klopstock",
+        "given": "T."
+      },
+      {
+        "family": "Koenig",
+        "given": "M. K."
+      },
+      {
+        "family": "Kornblum",
+        "given": "C."
+      },
+      {
+        "family": "Lamperti",
+        "given": "C."
+      },
+      {
+        "family": "Lehman",
+        "given": "A."
+      },
+      {
+        "family": "Longo",
+        "given": "N."
+      },
+      {
+        "family": "Molnar",
+        "given": "M. J."
+      },
+      {
+        "family": "Parikh",
+        "given": "S."
+      },
+      {
+        "family": "Phan",
+        "given": "H."
+      },
+      {
+        "family": "Pitceathly",
+        "given": "R. D. S."
+      },
+      {
+        "family": "Saneto",
+        "given": "R."
+      },
+      {
+        "family": "Scaglia",
+        "given": "F."
+      },
+      {
+        "family": "Servidei",
+        "given": "S."
+      },
+      {
+        "family": "Tarnopolsky",
+        "given": "M."
+      },
+      {
+        "family": "Toscano",
+        "given": "A."
+      },
+      {
+        "family": "Van Hove",
+        "given": "J. L. K."
+      },
+      {
+        "family": "Vissing",
+        "given": "J."
+      },
+      {
+        "family": "Vockley",
+        "given": "J."
+      },
+      {
+        "family": "Finman",
+        "given": "J. S."
+      },
+      {
+        "family": "Brown",
+        "given": "D. A."
+      },
+      {
+        "family": "Shiffer",
+        "given": "J. A."
+      },
+      {
+        "literal": "Mancuso M; MMPOWER-3 Trial Investigators"
+      }
+    ],
+    "container-title": "Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "e238-e252",
+    "DOI": "10.1212/WNL.0000000000207402",
+    "PMID": "37268435",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37268435/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ss-31",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "ss-31_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 11764719, Elamipretide.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/11764719",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "ss-31_R24",
+    "type": "dataset",
+    "title": "Substance records ELAMIPRETIDE (UNII 87GWG91S09) and ELAMIPRETIDE HYDROCHLORIDE (UNII E40WZ3BK2D).",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/87GWG91S09",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "ss-31_R25",
+    "type": "dataset",
+    "title": "Full-text and chemical descriptor searches for elamipretide, SS-31 and Szeto-Schiller, returning no entry containing this molecule.",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB search service",
+    "URL": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "ss-31_R26",
+    "type": "dataset",
+    "title": "Drugs@FDA: elamipretide hydrochloride, NDA 215244",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215244",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "ss-31_R27",
+    "type": "report",
+    "title": "DailyMed: elamipretide hydrochloride (Stealth BioTherapeutics Inc.) prescribing information, Indications and Usage",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146bf34c-76f2-48db-ac07-fb29cce2cd75",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ss-31",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "ss-31_R28",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "ss-31_R29",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "ss-31_R30",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ss-31",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "ss-31_R31",
+    "type": "dataset",
+    "title": "KEGG DRUG entry D10925, Elamipretide (USAN/INN).",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "URL": "https://www.kegg.jp/entry/D10925",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "ss-31_R32",
+    "type": "dataset",
+    "title": "KEGG DRUG entry D11542, Elamipretide hydrochloride (USAN).",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "URL": "https://www.kegg.jp/entry/D11542",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "ss-31_R33",
+    "type": "dataset",
+    "title": "CHEBI:233331, elamipretide.",
+    "author": [
+      {
+        "literal": "ChEBI, European Molecular Biology Laboratory European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI, read through the EBI Ontology Lookup Service",
+    "URL": "https://www.ebi.ac.uk/ols4/ontologies/chebi/classes?obo_id=CHEBI%3A233331",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ss-31",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "ss-31_R34",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA human drug compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ss-31",
+      "referenceId": "R34"
+    }
+  }
+]

@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "pantothenic-acid_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6613, Pantothenic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6613",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:46905, (R)-pantothenic acid",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:46905",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R03",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C00864, Pantothenate",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.genome.jp/entry/C00864",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R04",
+    "type": "dataset",
+    "title": "Chemical Component Dictionary entry PAU, PANTOTHENOIC ACID",
+    "author": [
+      {
+        "family": "wwPDB / RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/PAU",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R05",
+    "type": "dataset",
+    "title": "PDB 5KPR: PANK3-AMPPNP-Pantothenate complex",
+    "author": [
+      {
+        "family": "Subramanian",
+        "given": "C."
+      },
+      {
+        "family": "Yun",
+        "given": "M. K."
+      },
+      {
+        "family": "Yao",
+        "given": "J."
+      },
+      {
+        "family": "Sharma",
+        "given": "L. K."
+      },
+      {
+        "family": "Lee",
+        "given": "R. E."
+      },
+      {
+        "family": "White",
+        "given": "S. W."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Rock CO (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/5KPR",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R06",
+    "type": "article-journal",
+    "title": "The structure of the pantothenate kinase.ADP.pantothenate ternary complex reveals the relationship between the binding sites for substrate, allosteric regulator, and antimetabolites.",
+    "author": [
+      {
+        "family": "Ivey",
+        "given": "R. A."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y. M."
+      },
+      {
+        "family": "Virga",
+        "given": "K. G."
+      },
+      {
+        "family": "Hevener",
+        "given": "K."
+      },
+      {
+        "family": "Lee",
+        "given": "R. E."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Park",
+        "given": "H. W."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "35622-9",
+    "DOI": "10.1074/jbc.M403152200",
+    "PMID": "15136582",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15136582/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R07",
+    "type": "article-journal",
+    "title": "Crystal structures of human pantothenate kinases. Insights into allosteric regulation and mutations linked to a neurodegeneration disorder.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "B. S."
+      },
+      {
+        "family": "Senisterra",
+        "given": "G."
+      },
+      {
+        "family": "Rabeh",
+        "given": "W. M."
+      },
+      {
+        "family": "Vedadi",
+        "given": "M."
+      },
+      {
+        "family": "Leonardi",
+        "given": "R."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y. M."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Park",
+        "given": "H. W."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "282",
+    "page": "27984-93",
+    "DOI": "10.1074/jbc.M701915200",
+    "PMID": "17631502",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17631502/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R08",
+    "type": "article-journal",
+    "title": "Allosteric Regulation of Mammalian Pantothenate Kinase.",
+    "author": [
+      {
+        "family": "Subramanian",
+        "given": "C."
+      },
+      {
+        "family": "Yun",
+        "given": "M. K."
+      },
+      {
+        "family": "Yao",
+        "given": "J."
+      },
+      {
+        "family": "Sharma",
+        "given": "L. K."
+      },
+      {
+        "family": "Lee",
+        "given": "R. E."
+      },
+      {
+        "family": "White",
+        "given": "S. W."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "291",
+    "page": "22302-22314",
+    "DOI": "10.1074/jbc.M116.748061",
+    "PMID": "27555321",
+    "PMCID": "PMC5064008",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27555321/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R09",
+    "type": "article-journal",
+    "title": "Structural basis for substrate binding and the catalytic mechanism of type III pantothenate kinase.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "K."
+      },
+      {
+        "family": "Strauss",
+        "given": "E."
+      },
+      {
+        "family": "Huerta",
+        "given": "C."
+      },
+      {
+        "family": "Zhang",
+        "given": "H."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "1369-80",
+    "DOI": "10.1021/bi7018578",
+    "PMID": "18186650",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18186650/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R10",
+    "type": "article-journal",
+    "title": "Prokaryotic type II and type III pantothenate kinases: The same monomer fold creates dimers with distinct catalytic properties.",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "B. S."
+      },
+      {
+        "family": "Yun",
+        "given": "M. K."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y. M."
+      },
+      {
+        "family": "Chohnan",
+        "given": "S."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "White",
+        "given": "S. W."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Park",
+        "given": "H. W."
+      },
+      {
+        "family": "Leonardi",
+        "given": "R."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1251-61",
+    "DOI": "10.1016/j.str.2006.06.008",
+    "PMID": "16905099",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16905099/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R11",
+    "type": "article-journal",
+    "title": "Role of feedback regulation of pantothenate kinase (CoaA) in control of coenzyme A levels in Escherichia coli.",
+    "author": [
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Park",
+        "given": "H. W."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Bacteriol",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "185",
+    "page": "3410-5",
+    "DOI": "10.1128/JB.185.11.3410-3415.2003",
+    "PMID": "12754240",
+    "PMCID": "PMC155388",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12754240/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R12",
+    "type": "article-journal",
+    "title": "Cloning and functional expression of a cDNA encoding a mammalian sodium-dependent vitamin transporter mediating the uptake of pantothenate, biotin, and lipoate.",
+    "author": [
+      {
+        "family": "Prasad",
+        "given": "P. D."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Kekuda",
+        "given": "R."
+      },
+      {
+        "family": "Fujita",
+        "given": "T."
+      },
+      {
+        "family": "Fei",
+        "given": "Y. J."
+      },
+      {
+        "family": "Devoe",
+        "given": "L. D."
+      },
+      {
+        "family": "Leibach",
+        "given": "F. H."
+      },
+      {
+        "family": "Ganapathy",
+        "given": "V."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "273",
+    "page": "7501-6",
+    "DOI": "10.1074/jbc.273.13.7501",
+    "PMID": "9516450",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9516450/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R13",
+    "type": "article-journal",
+    "title": "Complete reconstitution of the human coenzyme A biosynthetic pathway via comparative genomics.",
+    "author": [
+      {
+        "family": "Daugherty",
+        "given": "M."
+      },
+      {
+        "family": "Polanuyer",
+        "given": "B."
+      },
+      {
+        "family": "Farrell",
+        "given": "M."
+      },
+      {
+        "family": "Scholle",
+        "given": "M."
+      },
+      {
+        "family": "Lykidis",
+        "given": "A."
+      },
+      {
+        "family": "de Crécy-Lagard",
+        "given": "V."
+      },
+      {
+        "family": "Osterman",
+        "given": "A."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "21431-9",
+    "DOI": "10.1074/jbc.M201708200",
+    "PMID": "11923312",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11923312/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R14",
+    "type": "article-journal",
+    "title": "The antibiotic activity of N-pentylpantothenamide results from its conversion to ethyldethia-coenzyme a, a coenzyme a antimetabolite.",
+    "author": [
+      {
+        "family": "Strauss",
+        "given": "E."
+      },
+      {
+        "family": "Begley",
+        "given": "T. P."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "48205-9",
+    "DOI": "10.1074/jbc.M204560200",
+    "PMID": "12372838",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12372838/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R15",
+    "type": "article-journal",
+    "title": "Characterization of a new pantothenate kinase isoform from Helicobacter pylori.",
+    "author": [
+      {
+        "family": "Brand",
+        "given": "L. A."
+      },
+      {
+        "family": "Strauss",
+        "given": "E."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "20185-8",
+    "DOI": "10.1074/jbc.C500044200",
+    "PMID": "15795230",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15795230/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R16",
+    "type": "article-journal",
+    "title": "Crystal structures of a pantothenate synthetase from M. tuberculosis and its complexes with substrates and a reaction intermediate.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "S."
+      },
+      {
+        "family": "Eisenberg",
+        "given": "D."
+      }
+    ],
+    "container-title": "Protein Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1097-108",
+    "DOI": "10.1110/ps.0241803",
+    "PMID": "12717031",
+    "PMCID": "PMC2323879",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12717031/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R17",
+    "type": "article-journal",
+    "title": "A novel pantothenate kinase gene (PANK2) is defective in Hallervorden-Spatz syndrome.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "B."
+      },
+      {
+        "family": "Westaway",
+        "given": "S. K."
+      },
+      {
+        "family": "Levinson",
+        "given": "B."
+      },
+      {
+        "family": "Johnson",
+        "given": "M. A."
+      },
+      {
+        "family": "Gitschier",
+        "given": "J."
+      },
+      {
+        "family": "Hayflick",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Nat Genet",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "345-9",
+    "DOI": "10.1038/ng572",
+    "PMID": "11479594",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11479594/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R18",
+    "type": "article-journal",
+    "title": "A therapeutic approach to pantothenate kinase associated neurodegeneration.",
+    "author": [
+      {
+        "family": "Sharma",
+        "given": "L. K."
+      },
+      {
+        "family": "Subramanian",
+        "given": "C."
+      },
+      {
+        "family": "Yun",
+        "given": "M. K."
+      },
+      {
+        "family": "Frank",
+        "given": "M. W."
+      },
+      {
+        "family": "White",
+        "given": "S. W."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Lee",
+        "given": "R. E."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "4399",
+    "DOI": "10.1038/s41467-018-06703-2",
+    "PMID": "30352999",
+    "PMCID": "PMC6199309",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30352999/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "pantothenic-acid",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R19",
+    "type": "article-journal",
+    "title": "Transport and metabolism of the essential vitamin pantothenic acid in human erythrocytes infected with the malaria parasite Plasmodium falciparum.",
+    "author": [
+      {
+        "family": "Saliba",
+        "given": "K. J."
+      },
+      {
+        "family": "Horner",
+        "given": "H. A."
+      },
+      {
+        "family": "Kirk",
+        "given": "K."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "273",
+    "page": "10190-5",
+    "DOI": "10.1074/jbc.273.17.10190",
+    "PMID": "9553068",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9553068/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R20",
+    "type": "article-journal",
+    "title": "Provitamin B5 (pantothenol) inhibits growth of the intraerythrocytic malaria parasite.",
+    "author": [
+      {
+        "family": "Saliba",
+        "given": "K. J."
+      },
+      {
+        "family": "Ferru",
+        "given": "I."
+      },
+      {
+        "family": "Kirk",
+        "given": "K."
+      }
+    ],
+    "container-title": "Antimicrob Agents Chemother",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "49",
+    "page": "632-7",
+    "DOI": "10.1128/AAC.49.2.632-637.2005",
+    "PMID": "15673744",
+    "PMCID": "PMC547364",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15673744/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R21",
+    "type": "article-journal",
+    "title": "H+-coupled pantothenate transport in the intracellular malaria parasite.",
+    "author": [
+      {
+        "family": "Saliba",
+        "given": "K. J."
+      },
+      {
+        "family": "Kirk",
+        "given": "K."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "276",
+    "page": "18115-21",
+    "DOI": "10.1074/jbc.M010942200",
+    "PMID": "11278793",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11278793/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R22",
+    "type": "article-journal",
+    "title": "Feedback inhibition of pantothenate kinase regulates pantothenol uptake by the malaria parasite.",
+    "author": [
+      {
+        "family": "Lehane",
+        "given": "A. M."
+      },
+      {
+        "family": "Marchetti",
+        "given": "R. V."
+      },
+      {
+        "family": "Spry",
+        "given": "C."
+      },
+      {
+        "family": "van Schalkwyk",
+        "given": "D. A."
+      },
+      {
+        "family": "Teng",
+        "given": "R."
+      },
+      {
+        "family": "Kirk",
+        "given": "K."
+      },
+      {
+        "family": "Saliba",
+        "given": "K. J."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "282",
+    "page": "25395-405",
+    "DOI": "10.1074/jbc.M704610200",
+    "PMID": "17581817",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17581817/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R23",
+    "type": "article-journal",
+    "title": "Regulation of pantothenate kinase by coenzyme A and its thioesters.",
+    "author": [
+      {
+        "family": "Vallari",
+        "given": "D. S."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "262",
+    "page": "2468-71",
+    "PMID": "3029083",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3029083/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R24",
+    "type": "article-journal",
+    "title": "Regulation of coenzyme A biosynthesis.",
+    "author": [
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      }
+    ],
+    "container-title": "J Bacteriol",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "148",
+    "page": "926-32",
+    "DOI": "10.1128/jb.148.3.926-932.1981",
+    "PMID": "6796563",
+    "PMCID": "PMC216294",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6796563/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R25",
+    "type": "article-journal",
+    "title": "Activation of human mitochondrial pantothenate kinase 2 by palmitoylcarnitine.",
+    "author": [
+      {
+        "family": "Leonardi",
+        "given": "R."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "1494-9",
+    "DOI": "10.1073/pnas.0607621104",
+    "PMID": "17242360",
+    "PMCID": "PMC1785270",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17242360/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R26",
+    "type": "article-journal",
+    "title": "Crystal structure of aspartate decarboxylase at 2.2 A resolution provides evidence for an ester in protein self-processing.",
+    "author": [
+      {
+        "family": "Albert",
+        "given": "A."
+      },
+      {
+        "family": "Dhanaraj",
+        "given": "V."
+      },
+      {
+        "family": "Genschel",
+        "given": "U."
+      },
+      {
+        "family": "Khan",
+        "given": "G."
+      },
+      {
+        "family": "Ramjee",
+        "given": "M. K."
+      },
+      {
+        "family": "Pulido",
+        "given": "R."
+      },
+      {
+        "family": "Sibanda",
+        "given": "B. L."
+      },
+      {
+        "family": "von Delft",
+        "given": "F."
+      },
+      {
+        "family": "Witty",
+        "given": "M."
+      },
+      {
+        "family": "Blundell",
+        "given": "T. L."
+      },
+      {
+        "family": "Smith",
+        "given": "A. G."
+      },
+      {
+        "family": "Abell",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nat Struct Biol",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "289-93",
+    "DOI": "10.1038/nsb0498-289",
+    "PMID": "9546220",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9546220/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R27",
+    "type": "article-journal",
+    "title": "Feedback regulation of murine pantothenate kinase 3 by coenzyme A and coenzyme A thioesters.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Y. M."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "32594-601",
+    "DOI": "10.1074/jbc.M506275200",
+    "PMID": "16040613",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16040613/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R28",
+    "type": "article-journal",
+    "title": "Pantetheinase activity of membrane-bound Vanin-1: lack of free cysteamine in tissues of Vanin-1 deficient mice.",
+    "author": [
+      {
+        "family": "Pitari",
+        "given": "G."
+      },
+      {
+        "family": "Malergue",
+        "given": "F."
+      },
+      {
+        "family": "Martin",
+        "given": "F."
+      },
+      {
+        "family": "Philippe",
+        "given": "J. M."
+      },
+      {
+        "family": "Massucci",
+        "given": "M. T."
+      },
+      {
+        "family": "Chabret",
+        "given": "C."
+      },
+      {
+        "family": "Maras",
+        "given": "B."
+      },
+      {
+        "family": "Duprè",
+        "given": "S."
+      },
+      {
+        "family": "Naquet",
+        "given": "P."
+      },
+      {
+        "family": "Galland",
+        "given": "F."
+      }
+    ],
+    "container-title": "FEBS Lett",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "483",
+    "page": "149-54",
+    "DOI": "10.1016/s0014-5793(00)02110-4",
+    "PMID": "11042271",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11042271/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R29",
+    "type": "article-journal",
+    "title": "PANTOTHENIC ACID AND THE UTILIZATION OF GLUCOSE BY LIVING AND CELL-FREE SYSTEMS.",
+    "author": [
+      {
+        "family": "Teague",
+        "given": "P. C."
+      },
+      {
+        "family": "Williams",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "J Gen Physiol",
+    "issued": {
+      "date-parts": [
+        [
+          1942
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "777-83",
+    "DOI": "10.1085/jgp.25.6.777",
+    "PMID": "19873313",
+    "PMCID": "PMC2142550",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19873313/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pantothenic-acid",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R30",
+    "type": "article-journal",
+    "title": "Coenzyme A: back in action.",
+    "author": [
+      {
+        "family": "Leonardi",
+        "given": "R."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y. M."
+      },
+      {
+        "family": "Rock",
+        "given": "C. O."
+      },
+      {
+        "family": "Jackowski",
+        "given": "S."
+      }
+    ],
+    "container-title": "Prog Lipid Res",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "125-53",
+    "DOI": "10.1016/j.plipres.2005.04.001",
+    "PMID": "15893380",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15893380/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R31",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 443753, Calcium pantothenate",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/443753",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R32",
+    "type": "report",
+    "title": "21 CFR 184.1212, Calcium pantothenate (direct food substances affirmed as generally recognized as safe)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184/subpart-B/section-184.1212",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pantothenic-acid",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R33",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for pantothenic (no matches)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:PANTOTHENIC&limit=50",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for pantothenate (no matches)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:PANTOTHENATE&limit=50",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R35",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for pantothenic (D-pantothenic acid entries, mostly calcium D-pantothenate)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=pantothenic",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R36",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R37",
+    "type": "dataset",
+    "title": "Global Substance Registration System: PANTOTHENIC ACID, UNII 19F5HK2737 (substance record with CAS, PubChem, ChEBI and DrugBank codes)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/api/v1/substances(19F5HK2737)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R38",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6613, Pantothenic acid: Experimental Properties section",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6613/JSON?heading=Experimental+Properties",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R39",
+    "type": "report",
+    "title": "The Japanese Pharmacopoeia, Eighteenth Edition: Official Monographs, Calcium Pantothenate",
+    "author": [
+      {
+        "literal": "Ministry of Health, Labour and Welfare, Japan"
+      }
+    ],
+    "container-title": "Japanese Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18th edition",
+    "URL": "https://jpdb.nihs.go.jp/kyokuhou/files/000904440.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pantothenic-acid",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R40",
+    "type": "dataset",
+    "title": "Global Substance Registration System: PANTOTHENIC ACID, UNII 19F5HK2737 (full substance record with cross-codes)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances(19F5HK2737)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R41",
+    "type": "dataset",
+    "title": "PubChem registry-identifier cross-references for CID 6613",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6613/xrefs/RegistryID/JSON",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R42",
+    "type": "article-journal",
+    "title": "Biosynthesis of pantothenate.",
+    "author": [
+      {
+        "family": "Webb",
+        "given": "M. E."
+      },
+      {
+        "family": "Smith",
+        "given": "A. G."
+      },
+      {
+        "family": "Abell",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nat Prod Rep",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "695-721",
+    "DOI": "10.1039/b316419p",
+    "PMID": "15565250",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15565250/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R43",
+    "type": "article-journal",
+    "title": "Pantothenic acid - a scoping review for Nordic Nutrition Recommendations 2023.",
+    "author": [
+      {
+        "family": "Freese",
+        "given": "R."
+      },
+      {
+        "family": "Aarsland",
+        "given": "T. E."
+      },
+      {
+        "family": "Bjørkevoll",
+        "given": "M."
+      }
+    ],
+    "container-title": "Food Nutr Res",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "67",
+    "page": "10255",
+    "DOI": "10.29219/fnr.v67.10255",
+    "PMID": "38187802",
+    "PMCID": "PMC10770646",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38187802/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pantothenic-acid",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R44",
+    "type": "dataset",
+    "title": "ATC/DDD Index 2026: group A11HA, other plain vitamin preparations",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=A11HA&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pantothenic-acid",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R45",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pantothenic-acid",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "pantothenic-acid_R46",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, with the withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pantothenic-acid",
+      "referenceId": "R46"
+    }
+  }
+]

@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "dihexa_R03",
+    "type": "article-journal",
+    "title": "Facilitation of hippocampal synaptogenesis and spatial memory by C-terminal truncated Nle1-angiotensin IV analogs.",
+    "author": [
+      {
+        "family": "Benoist",
+        "given": "C. C."
+      },
+      {
+        "family": "Wright",
+        "given": "J. W."
+      },
+      {
+        "family": "Zhu",
+        "given": "M."
+      },
+      {
+        "family": "Appleyard",
+        "given": "S. M."
+      },
+      {
+        "family": "Wayman",
+        "given": "G. A."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "The Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "339",
+    "page": "35-44",
+    "DOI": "10.1124/jpet.111.182220",
+    "PMID": "21719467",
+    "PMCID": "PMC3186286",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21719467/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "dihexa_R07",
+    "type": "article-journal",
+    "title": "Hepatocyte growth factor mimetic protects lateral line hair cells from aminoglycoside exposure.",
+    "author": [
+      {
+        "family": "Uribe",
+        "given": "P. M."
+      },
+      {
+        "family": "Kawas",
+        "given": "L. H."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      },
+      {
+        "family": "Coffin",
+        "given": "A. B."
+      }
+    ],
+    "container-title": "Frontiers in Cellular Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "3",
+    "DOI": "10.3389/fncel.2015.00003",
+    "PMID": "25674052",
+    "PMCID": "PMC4309183",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4309183/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "dihexa_R08",
+    "type": "article-journal",
+    "title": "AngIV-Analog Dihexa Rescues Cognitive Impairment and Recovers Memory in the APP/PS1 Mouse via the PI3K/AKT Signaling Pathway.",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "X."
+      },
+      {
+        "family": "Deng",
+        "given": "Y."
+      },
+      {
+        "family": "Fu",
+        "given": "X."
+      },
+      {
+        "family": "Wang",
+        "given": "S."
+      },
+      {
+        "family": "Duan",
+        "given": "R."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Brain Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "1487",
+    "DOI": "10.3390/brainsci11111487",
+    "PMID": "34827486",
+    "PMCID": "PMC8615599",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8615599/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "dihexa_R09",
+    "type": "article-journal",
+    "title": "Effects of an Angiotensin IV Analog on 3-Nitropropionic Acid-Induced Huntington's Disease-Like Symptoms in Rats.",
+    "author": [
+      {
+        "family": "Wells",
+        "given": "R. G."
+      },
+      {
+        "family": "Azzam",
+        "given": "A. F."
+      },
+      {
+        "family": "Hiller",
+        "given": "A. L."
+      },
+      {
+        "family": "Sardinia",
+        "given": "M. F."
+      }
+    ],
+    "container-title": "Journal of Huntington's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "55-66",
+    "DOI": "10.3233/JHD-231507",
+    "PMID": "38489193",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38489193/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "dihexa_R10",
+    "type": "article-journal",
+    "title": "Stem cell, Granulocyte-Colony Stimulating Factor and/or Dihexa to promote limb function recovery in a rat sciatic nerve damage-repair model: Experimental animal studies.",
+    "author": [
+      {
+        "family": "Weiss",
+        "given": "J. B."
+      },
+      {
+        "family": "Phillips",
+        "given": "C. J."
+      },
+      {
+        "family": "Malin",
+        "given": "E. W."
+      },
+      {
+        "family": "Gorantla",
+        "given": "V. S."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      },
+      {
+        "family": "Salgar",
+        "given": "S. K."
+      }
+    ],
+    "container-title": "Annals of Medicine and Surgery",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "102917",
+    "DOI": "10.1016/j.amsu.2021.102917",
+    "PMID": "34703584",
+    "PMCID": "PMC8524106",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8524106/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "dihexa_R11",
+    "type": "article-journal",
+    "title": "Small-molecule-driven hepatocyte differentiation of human pluripotent stem cells.",
+    "author": [
+      {
+        "family": "Siller",
+        "given": "R."
+      },
+      {
+        "family": "Greenhough",
+        "given": "S."
+      },
+      {
+        "family": "Naumovska",
+        "given": "E."
+      },
+      {
+        "family": "Sullivan",
+        "given": "G. J."
+      }
+    ],
+    "container-title": "Stem Cell Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "939-952",
+    "DOI": "10.1016/j.stemcr.2015.04.001",
+    "PMID": "25937370",
+    "PMCID": "PMC4437467",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4437467/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "dihexa_R12",
+    "type": "article-journal",
+    "title": "Efficiently generate functional hepatic cells from human pluripotent stem cells by complete small-molecule strategy.",
+    "author": [
+      {
+        "family": "Pan",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "N."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Yang",
+        "given": "F."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Zhuang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "Y."
+      },
+      {
+        "family": "Fang",
+        "given": "J."
+      },
+      {
+        "family": "You",
+        "given": "K."
+      },
+      {
+        "family": "Lin",
+        "given": "X."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Liang",
+        "given": "K."
+      },
+      {
+        "family": "Li",
+        "given": "Y. X."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Stem Cell Research & Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "159",
+    "DOI": "10.1186/s13287-022-02831-1",
+    "PMID": "35410439",
+    "PMCID": "PMC8996222",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8996222/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "dihexa_R13",
+    "type": "article-journal",
+    "title": "Small-Molecule-Directed Hepatocyte-Like Cell Differentiation of Human Pluripotent Stem Cells.",
+    "author": [
+      {
+        "family": "Mathapati",
+        "given": "S."
+      },
+      {
+        "family": "Siller",
+        "given": "R."
+      },
+      {
+        "family": "Impellizzeri",
+        "given": "A. A."
+      },
+      {
+        "family": "Lycke",
+        "given": "M."
+      },
+      {
+        "family": "Vegheim",
+        "given": "K."
+      },
+      {
+        "family": "Almaas",
+        "given": "R."
+      },
+      {
+        "family": "Sullivan",
+        "given": "G. J."
+      }
+    ],
+    "container-title": "Current Protocols in Stem Cell Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "1G.6.1-1G.6.18",
+    "DOI": "10.1002/cpsc.13",
+    "PMID": "27532814",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27532814/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "dihexa_R14",
+    "type": "article-journal",
+    "title": "Fosgonimeton, a Novel Positive Modulator of the HGF/MET System, Promotes Neurotrophic and Procognitive Effects in Models of Dementia.",
+    "author": [
+      {
+        "family": "Johnston",
+        "given": "J. L."
+      },
+      {
+        "family": "Reda",
+        "given": "S. M."
+      },
+      {
+        "family": "Setti",
+        "given": "S. E."
+      },
+      {
+        "family": "Taylor",
+        "given": "R. W."
+      },
+      {
+        "family": "Berthiaume",
+        "given": "A. A."
+      },
+      {
+        "family": "Walker",
+        "given": "W. E."
+      },
+      {
+        "family": "Wu",
+        "given": "W."
+      },
+      {
+        "family": "Moebius",
+        "given": "H. J."
+      },
+      {
+        "family": "Church",
+        "given": "K. J."
+      }
+    ],
+    "container-title": "Neurotherapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "431-451",
+    "DOI": "10.1007/s13311-022-01325-5",
+    "PMID": "36538176",
+    "PMCID": "PMC10121968",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121968/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "dihexa_R15",
+    "type": "article-journal",
+    "title": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the Positive Modulator of HGF/MET, Fosgonimeton, in Healthy Volunteers and Subjects with Alzheimer's Disease: Randomized, Placebo-Controlled, Double-Blind, Phase I Clinical Trial.",
+    "author": [
+      {
+        "family": "Hua",
+        "given": "X."
+      },
+      {
+        "family": "Church",
+        "given": "K."
+      },
+      {
+        "family": "Walker",
+        "given": "W."
+      },
+      {
+        "family": "L'Hostis",
+        "given": "P."
+      },
+      {
+        "family": "Viardot",
+        "given": "G."
+      },
+      {
+        "family": "Danjou",
+        "given": "P."
+      },
+      {
+        "family": "Hendrix",
+        "given": "S."
+      },
+      {
+        "family": "Moebius",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "1399-1413",
+    "DOI": "10.3233/JAD-215511",
+    "PMID": "35180125",
+    "PMCID": "PMC9108585",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35180125/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "dihexa_R16",
+    "type": "article-journal",
+    "title": "Fosgonimeton attenuates amyloid-beta toxicity in preclinical models of Alzheimer's disease.",
+    "author": [
+      {
+        "family": "Reda",
+        "given": "S. M."
+      },
+      {
+        "family": "Setti",
+        "given": "S. E."
+      },
+      {
+        "family": "Berthiaume",
+        "given": "A. A."
+      },
+      {
+        "family": "Wu",
+        "given": "W."
+      },
+      {
+        "family": "Taylor",
+        "given": "R. W."
+      },
+      {
+        "family": "Johnston",
+        "given": "J. L."
+      },
+      {
+        "family": "Stein",
+        "given": "L. R."
+      },
+      {
+        "family": "Moebius",
+        "given": "H. J."
+      },
+      {
+        "family": "Church",
+        "given": "K. J."
+      }
+    ],
+    "container-title": "Neurotherapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "e00350",
+    "DOI": "10.1016/j.neurot.2024.e00350",
+    "PMID": "38599894",
+    "PMCID": "PMC11067346",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38599894/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "dihexa_R17",
+    "type": "article-journal",
+    "title": "Fosgonimeton in mild-to-moderate Alzheimer's disease.",
+    "author": [
+      {
+        "family": "Porsteinsson",
+        "given": "A. P."
+      },
+      {
+        "family": "Sabbagh",
+        "given": "M."
+      },
+      {
+        "family": "Tariot",
+        "given": "P. N."
+      },
+      {
+        "family": "Church",
+        "given": "K. J."
+      },
+      {
+        "family": "San Martin",
+        "given": "J."
+      },
+      {
+        "family": "Ooi",
+        "given": "K. C."
+      },
+      {
+        "family": "Daggett",
+        "given": "S."
+      },
+      {
+        "family": "Hale",
+        "given": "M. D."
+      },
+      {
+        "family": "Holub",
+        "given": "R."
+      },
+      {
+        "family": "Moebius",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "25424823251405817",
+    "DOI": "10.1177/25424823251405817",
+    "PMID": "41393340",
+    "PMCID": "PMC12701236",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12701236/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "dihexa_R18",
+    "type": "article-journal",
+    "title": "Hepatocyte Growth Factor/MET Activator Rescues Working Memory Deficits after Repeated Mild Traumatic Brain Injury.",
+    "author": [
+      {
+        "family": "Martino",
+        "given": "K. A."
+      },
+      {
+        "family": "Nakhre",
+        "given": "A."
+      },
+      {
+        "family": "Demarest",
+        "given": "R. M."
+      },
+      {
+        "family": "Devilbiss",
+        "given": "D. M."
+      }
+    ],
+    "container-title": "Neurotrauma Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "991-998",
+    "DOI": "10.1177/2689288X251392851",
+    "PMID": "42825082",
+    "PMCID": "PMC13629188",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13629188/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "dihexa_R19",
+    "type": "article-journal",
+    "title": "Cognitive benefits of angiotensin IV and angiotensin-(1-7): A systematic review of experimental studies.",
+    "author": [
+      {
+        "family": "Ho",
+        "given": "J. K."
+      },
+      {
+        "family": "Nation",
+        "given": "D. A."
+      }
+    ],
+    "container-title": "Neuroscience and Biobehavioral Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "209-225",
+    "DOI": "10.1016/j.neubiorev.2018.05.005",
+    "PMID": "29733881",
+    "PMCID": "PMC8916541",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29733881/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "dihexa_R20",
+    "type": "article-journal",
+    "title": "The Brain Hepatocyte Growth Factor/c-Met Receptor System: A New Target for the Treatment of Alzheimer's Disease.",
+    "author": [
+      {
+        "family": "Wright",
+        "given": "J. W."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "45",
+    "page": "985-1000",
+    "DOI": "10.3233/JAD-142814",
+    "PMID": "25649658",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25649658/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "dihexa_R21",
+    "type": "article-journal",
+    "title": "The development of small molecule angiotensin IV analogs to treat Alzheimer's and Parkinson's diseases.",
+    "author": [
+      {
+        "family": "Wright",
+        "given": "J. W."
+      },
+      {
+        "family": "Kawas",
+        "given": "L. H."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Progress in Neurobiology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "125",
+    "page": "26-46",
+    "DOI": "10.1016/j.pneurobio.2014.11.004",
+    "PMID": "25455861",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25455861/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "dihexa_R22",
+    "type": "article-journal",
+    "title": "Nanoscale mapping of the Met receptor on hippocampal neurons by AFM and confocal microscopy.",
+    "author": [
+      {
+        "family": "Kawas",
+        "given": "L. H."
+      },
+      {
+        "family": "Benoist",
+        "given": "C. C."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      },
+      {
+        "family": "Wayman",
+        "given": "G. A."
+      },
+      {
+        "family": "Abu-Lail",
+        "given": "N. I."
+      }
+    ],
+    "container-title": "Nanomedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "428-438",
+    "DOI": "10.1016/j.nano.2012.08.008",
+    "PMID": "22960190",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22960190/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "dihexa_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 129010512, Dihexa",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/129010512",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "dihexa_R24",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 156596375, Fosgonimeton",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/156596375",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "dihexa_R25",
+    "type": "report",
+    "title": "Notice of Concern: Benoist CC, Kawas LH, Zhu M, Tyson KA, Stillmaker L, Appleyard SM, Wright JW, Wayman GA, and Harding JW (2014) The Procognitive and Synaptogenic Effects of Angiotensin IV-Derived Peptides Are Dependent on Activation of the Hepatocyte Growth Factor/c-Met System, J Pharmacol Exp Ther, 351: 390-402.",
+    "author": [
+      {
+        "literal": "Journal of Pharmacology and Experimental Therapeutics editors"
+      }
+    ],
+    "container-title": "The Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "378",
+    "page": "311",
+    "DOI": "10.1124/jpet.114.218735concern",
+    "PMID": "34551987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34551987/",
+    "note": "Source type: regulatory-document. Access: abstract-only.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "dihexa_R26",
+    "type": "report",
+    "title": "Retraction notice to \"The Procognitive and Synaptogenic Effects of Angiotensin IV-Derived Peptides Are Dependent on Activation of the Hepatocyte Growth Factor/c-Met System\" [J Pharmacol Exp Ther 351 (2014) 390-402]",
+    "author": [
+      {
+        "family": "Benoist",
+        "given": "C. C."
+      },
+      {
+        "family": "Kawas",
+        "given": "L. H."
+      },
+      {
+        "family": "Zhu",
+        "given": "M."
+      },
+      {
+        "family": "Tyson",
+        "given": "K. A."
+      },
+      {
+        "family": "Stillmaker",
+        "given": "L."
+      },
+      {
+        "family": "Appleyard",
+        "given": "S. M."
+      },
+      {
+        "family": "Wright",
+        "given": "J. W."
+      },
+      {
+        "family": "Wayman",
+        "given": "G. A."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "The Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "392",
+    "page": "103567",
+    "DOI": "10.1016/j.jpet.2025.103567",
+    "PMID": "40312093",
+    "PMCID": "PMC13095468",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13095468/",
+    "note": "Source type: regulatory-document. Access: abstract-only.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "dihexa_R27",
+    "type": "document",
+    "title": "Four papers by Athira CEO earn expressions of concern",
+    "author": [
+      {
+        "literal": "Retraction Watch"
+      }
+    ],
+    "container-title": "Retraction Watch",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://retractionwatch.com/?p=123159",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "dihexa_R28",
+    "type": "dataset",
+    "title": "RCSB search API: chemical descriptor query on InChIKey XEUVNVNAVKZSPT-JTJYXVOQSA-N and full-text query on the compound name",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "URL": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "dihexa_R29",
+    "type": "article-journal",
+    "title": "Structural Basis of Inhibition of Insulin-Regulated Aminopeptidase by a Macrocyclic Peptidic Inhibitor.",
+    "author": [
+      {
+        "family": "Mpakali",
+        "given": "A."
+      },
+      {
+        "family": "Saridakis",
+        "given": "E."
+      },
+      {
+        "family": "Giastas",
+        "given": "P."
+      },
+      {
+        "family": "Maben",
+        "given": "Z."
+      },
+      {
+        "family": "Stern",
+        "given": "L. J."
+      },
+      {
+        "family": "Larhed",
+        "given": "M."
+      },
+      {
+        "family": "Hallberg",
+        "given": "M."
+      },
+      {
+        "family": "Stratikos",
+        "given": "E."
+      }
+    ],
+    "container-title": "ACS Medicinal Chemistry Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "1429-1434",
+    "DOI": "10.1021/acsmedchemlett.0c00172",
+    "PMID": "32676150",
+    "PMCID": "PMC7357224",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32676150/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "dihexa_R30",
+    "type": "article-journal",
+    "title": "Structural basis of MET receptor dimerization by the bacterial invasion protein InlB and the HGF/SF splice variant NK1.",
+    "author": [
+      {
+        "family": "Niemann",
+        "given": "H. H."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "1834",
+    "page": "2195-2204",
+    "DOI": "10.1016/j.bbapap.2012.10.012",
+    "PMID": "23123275",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23123275/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "dihexa_R31",
+    "type": "article-journal",
+    "title": "Identification and dynamics of a heparin-binding site in hepatocyte growth factor.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "H."
+      },
+      {
+        "family": "Casas-Finet",
+        "given": "J. R."
+      },
+      {
+        "family": "Heath Coats",
+        "given": "R."
+      },
+      {
+        "family": "Kaufman",
+        "given": "J. D."
+      },
+      {
+        "family": "Stahl",
+        "given": "S. J."
+      },
+      {
+        "family": "Wingfield",
+        "given": "P. T."
+      },
+      {
+        "family": "Rubin",
+        "given": "J. S."
+      },
+      {
+        "family": "Bottaro",
+        "given": "D. P."
+      },
+      {
+        "family": "Byrd",
+        "given": "R. A."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "14793-14802",
+    "DOI": "10.1021/bi9908641",
+    "PMID": "10555961",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10555961/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "dihexa_R32",
+    "type": "article-journal",
+    "title": "The adipose tissue stromal vascular fraction secretome enhances the proliferation but inhibits the differentiation of myoblasts.",
+    "author": [
+      {
+        "family": "El-Habta",
+        "given": "R."
+      },
+      {
+        "family": "Sloniecka",
+        "given": "M."
+      },
+      {
+        "family": "Kingham",
+        "given": "P. J."
+      },
+      {
+        "family": "Backman",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "Stem Cell Research & Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "352",
+    "DOI": "10.1186/s13287-018-1096-6",
+    "PMID": "30572954",
+    "PMCID": "PMC6302486",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30572954/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "dihexa_R33",
+    "type": "article-journal",
+    "title": "Norleual, a hepatocyte growth factor and macrophage stimulating protein dual antagonist, increases pancreatic cancer sensitivity to gemcitabine.",
+    "author": [
+      {
+        "family": "Church",
+        "given": "K. J."
+      },
+      {
+        "family": "Vanderwerff",
+        "given": "B. R."
+      },
+      {
+        "family": "Riggers",
+        "given": "R. R."
+      },
+      {
+        "family": "Mateo-Victoriano",
+        "given": "B."
+      },
+      {
+        "family": "Fagnan",
+        "given": "M."
+      },
+      {
+        "family": "Harris",
+        "given": "P. H."
+      },
+      {
+        "family": "LeValley",
+        "given": "J. C."
+      },
+      {
+        "family": "Harding",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Anti-Cancer Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "295-306",
+    "DOI": "10.1097/CAD.0000000000000598",
+    "PMID": "29389804",
+    "PMCID": "PMC5847467",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29389804/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "dihexa_R34",
+    "type": "article-journal",
+    "title": "Identification of modulating residues defining the catalytic cleft of insulin-regulated aminopeptidase.",
+    "author": [
+      {
+        "family": "Ye",
+        "given": "S."
+      },
+      {
+        "family": "Chai",
+        "given": "S. Y."
+      },
+      {
+        "family": "Lew",
+        "given": "R. A."
+      },
+      {
+        "family": "Ascher",
+        "given": "D. B."
+      },
+      {
+        "family": "Morton",
+        "given": "C. J."
+      },
+      {
+        "family": "Parker",
+        "given": "M. W."
+      },
+      {
+        "family": "Albiston",
+        "given": "A. L."
+      }
+    ],
+    "container-title": "Biochemistry and Cell Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "86",
+    "page": "251-261",
+    "DOI": "10.1139/o08-037",
+    "PMID": "18523486",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18523486/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "dihexa_R35",
+    "type": "document",
+    "title": "Athira chief executive resigns as company confirms she altered research",
+    "author": [
+      {
+        "family": "Goldhill",
+        "given": "O."
+      }
+    ],
+    "container-title": "STAT",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://www.statnews.com/2021/10/21/athira-chief-executive-resigns-as-company-confirms-she-altered-research/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "dihexa_R36",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for DIHEXA and FOSGONIMETON (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:DIHEXA",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "dihexa_R37",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for dihexa and fosgonimeton, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "dihexa_R38",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for dihexa and fosgonimeton (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=dihexa",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "dihexa_R39",
+    "type": "dataset",
+    "title": "NCT04488419 (LIFT-AD): A randomized, placebo-controlled, double-blind study of ATH-1017 treatment in subjects with mild to moderate Alzheimer's disease, Phase 2/Phase 3, completed",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT04488419",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "dihexa_R40",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "dihexa_R41",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "dihexa",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "dihexa_R42",
+    "type": "dataset",
+    "title": "Global Substance Registration System record UNII 9WYX65A5C2, DIHEXA",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/9WYX65A5C2",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "dihexa_R43",
+    "type": "dataset",
+    "title": "ChemSpider record 57582587, Dihexa",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.57582587.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "dihexa",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "dihexa_R44",
+    "type": "article-journal",
+    "title": "Known and novel roles of the MET oncogene in cancer: a coherent approach to targeted therapy.",
+    "author": [
+      {
+        "family": "Comoglio",
+        "given": "P. M."
+      },
+      {
+        "family": "Trusolino",
+        "given": "L."
+      },
+      {
+        "family": "Boccaccio",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature Reviews Cancer",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "341-358",
+    "DOI": "10.1038/s41568-018-0002-y",
+    "PMID": "29674709",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29674709/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "dihexa_R45",
+    "type": "article-journal",
+    "title": "Phase segregation of polymerizable lipids to construct filters for separating lipid-membrane-embedded species.",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "S. K."
+      },
+      {
+        "family": "Chen",
+        "given": "Y. M."
+      },
+      {
+        "family": "Chao",
+        "given": "L."
+      }
+    ],
+    "container-title": "Biomicrofluidics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "052005",
+    "DOI": "10.1063/1.4895570",
+    "PMID": "25332729",
+    "PMCID": "PMC4189399",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25332729/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "dihexa_R46",
+    "type": "article-journal",
+    "title": "Dimeric DOTA-alpha-melanocyte-stimulating hormone analogs: synthesis and in vivo characteristics of radiopeptides with high in vitro activity.",
+    "author": [
+      {
+        "family": "Bapst",
+        "given": "J. P."
+      },
+      {
+        "family": "Froidevaux",
+        "given": "S."
+      },
+      {
+        "family": "Calame",
+        "given": "M."
+      },
+      {
+        "family": "Tanner",
+        "given": "H."
+      },
+      {
+        "family": "Eberle",
+        "given": "A. N."
+      }
+    ],
+    "container-title": "Journal of Receptor and Signal Transduction Research",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "383-409",
+    "DOI": "10.1080/10799890701723528",
+    "PMID": "18097939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18097939/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "dihexa_R47",
+    "type": "article-journal",
+    "title": "Studies on the subcellular localization of the porphycene CPO.",
+    "author": [
+      {
+        "family": "Kessel",
+        "given": "D."
+      },
+      {
+        "family": "Conley",
+        "given": "M."
+      },
+      {
+        "family": "Vicente",
+        "given": "M. G."
+      },
+      {
+        "family": "Reiners",
+        "given": "J. J."
+      }
+    ],
+    "container-title": "Photochemistry and Photobiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "569-572",
+    "DOI": "10.1562/2004-12-16-RA-403",
+    "PMID": "15745423",
+    "PMCID": "PMC2972548",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15745423/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "dihexa_R48",
+    "type": "report",
+    "title": "Notice of Concern: McCoy AT, Benoist CC, Wright JW, Kawas LH, Bule-Ghogare JM, Zhu M, Appleyard SM, Wayman GA, and Harding JW (2013) Evaluation of Metabolically Stabilized Angiotensin IV Analogs as Procognitive/Antidementia Agents, J Pharmacol Exp Ther, 344: 141-154.",
+    "author": [
+      {
+        "literal": "Journal of Pharmacology and Experimental Therapeutics editors"
+      }
+    ],
+    "container-title": "The Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "378",
+    "page": "313",
+    "DOI": "10.1124/jpet.112.199497concern",
+    "PMID": "34551989",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34551989/",
+    "note": "Source type: regulatory-document. Access: abstract-only.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "abstract-only",
+      "compound": "dihexa",
+      "referenceId": "R48"
+    }
+  }
+]

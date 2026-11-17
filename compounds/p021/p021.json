@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "p021_R01",
+    "type": "article-journal",
+    "title": "Enhancement of dentate gyrus neurogenesis, dendritic and synaptic plasticity and memory by a neurotrophic peptide",
+    "author": [
+      {
+        "family": "Chohan",
+        "given": "M. O."
+      },
+      {
+        "family": "Li",
+        "given": "B."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "Heaney",
+        "given": "A. T."
+      },
+      {
+        "family": "Rabe",
+        "given": "A."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Grundke-Iqbal",
+        "given": "I."
+      }
+    ],
+    "container-title": "Neurobiology of Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "1420-1434",
+    "DOI": "10.1016/j.neurobiolaging.2009.08.008",
+    "PMID": "19767127",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19767127/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "p021_R02",
+    "type": "article-journal",
+    "title": "Pharmacologic reversal of neurogenic and neuroplastic abnormalities and cognitive impairments without affecting Abeta and tau pathologies in 3xTg-AD mice",
+    "author": [
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Wanka",
+        "given": "L."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "Cardenas-Aguayo",
+        "given": "M. C."
+      },
+      {
+        "family": "LaFerla",
+        "given": "F. M."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Grundke-Iqbal",
+        "given": "I."
+      }
+    ],
+    "container-title": "Acta Neuropathologica",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "120",
+    "page": "605-621",
+    "DOI": "10.1007/s00401-010-0734-6",
+    "PMID": "20697724",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20697724/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "p021_R03",
+    "type": "article-journal",
+    "title": "Beneficial effect of a CNTF tetrapeptide on adult hippocampal neurogenesis, neuronal plasticity, and spatial memory in mice",
+    "author": [
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Chohan",
+        "given": "M. O."
+      },
+      {
+        "family": "Li",
+        "given": "B."
+      },
+      {
+        "family": "Liu",
+        "given": "F."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Grundke-Iqbal",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "1185-1195",
+    "DOI": "10.3233/JAD-2010-1000069",
+    "PMID": "20952820",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20952820/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "p021_R04",
+    "type": "article-journal",
+    "title": "Neurotrophic peptides incorporating adamantane improve learning and memory, promote neurogenesis and synaptic plasticity in mice",
+    "author": [
+      {
+        "family": "Li",
+        "given": "B."
+      },
+      {
+        "family": "Wanka",
+        "given": "L."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Liu",
+        "given": "F."
+      },
+      {
+        "family": "Chohan",
+        "given": "M. O."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Grundke-Iqbal",
+        "given": "I."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "584",
+    "page": "3359-3365",
+    "DOI": "10.1016/j.febslet.2010.06.025",
+    "PMID": "20600002",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20600002/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "p021_R05",
+    "type": "article-journal",
+    "title": "An experimental rat model of sporadic Alzheimer's disease and rescue of cognitive impairment with a neurotrophic peptide",
+    "author": [
+      {
+        "family": "Bolognin",
+        "given": "S."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Basurto-Islas",
+        "given": "G."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "Kohlbrenner",
+        "given": "E."
+      },
+      {
+        "family": "Grundke-Iqbal",
+        "given": "I."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Acta Neuropathologica",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "123",
+    "page": "133-151",
+    "DOI": "10.1007/s00401-011-0908-x",
+    "PMID": "22083255",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22083255/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "p021_R06",
+    "type": "article-journal",
+    "title": "Rescue of cognitive-aging by administration of a neurogenic and/or neurotrophic compound",
+    "author": [
+      {
+        "family": "Bolognin",
+        "given": "S."
+      },
+      {
+        "family": "Buffelli",
+        "given": "M."
+      },
+      {
+        "family": "Puolivali",
+        "given": "J."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Neurobiology of Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "2134-2146",
+    "DOI": "10.1016/j.neurobiolaging.2014.02.017",
+    "PMID": "24702821",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24702821/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "p021_R07",
+    "type": "article-journal",
+    "title": "Disease modifying effect of chronic oral treatment with a neurotrophic peptidergic compound in a triple transgenic mouse model of Alzheimer's disease",
+    "author": [
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Dai",
+        "given": "C. L."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "LaFerla",
+        "given": "F. M."
+      },
+      {
+        "family": "Iqbal",
+        "given": "I. G."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Neurobiology of Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "110-130",
+    "DOI": "10.1016/j.nbd.2014.07.001",
+    "PMID": "25046994",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25046994/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "p021_R08",
+    "type": "article-journal",
+    "title": "Enhancement of neurogenesis and memory by a neurotrophic peptide in mild to moderate traumatic brain injury",
+    "author": [
+      {
+        "family": "Chohan",
+        "given": "M. O."
+      },
+      {
+        "family": "Bragina",
+        "given": "O."
+      },
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Statom",
+        "given": "G."
+      },
+      {
+        "family": "Baazaoui",
+        "given": "N."
+      },
+      {
+        "family": "Bragin",
+        "given": "D."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Nemoto",
+        "given": "E."
+      },
+      {
+        "family": "Yonas",
+        "given": "H."
+      }
+    ],
+    "container-title": "Neurosurgery",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "201-214",
+    "DOI": "10.1227/NEU.0000000000000577",
+    "PMID": "25255260",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25255260/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "p021_R09",
+    "type": "article-journal",
+    "title": "Elevated Tau Level in Aged Rat Cerebrospinal Fluid Reduced by Treatment with a Neurotrophic Compound",
+    "author": [
+      {
+        "family": "Khatoon",
+        "given": "S."
+      },
+      {
+        "family": "Chalbot",
+        "given": "S."
+      },
+      {
+        "family": "Bolognin",
+        "given": "S."
+      },
+      {
+        "family": "Puolivali",
+        "given": "J."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "557-564",
+    "DOI": "10.3233/JAD-142799",
+    "PMID": "26401692",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26401692/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "p021_R10",
+    "type": "article-journal",
+    "title": "Neurotrophic factor small-molecule mimetics mediated neuroregeneration and synaptic repair: emerging therapeutic modality for Alzheimer's disease",
+    "author": [
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Molecular Neurodegeneration",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "50",
+    "DOI": "10.1186/s13024-016-0119-y",
+    "PMID": "27400746",
+    "PMCID": "PMC4940708",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27400746/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "p021",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "p021_R11",
+    "type": "article-journal",
+    "title": "Early neurotrophic pharmacotherapy rescues developmental delay and Alzheimer's-like memory deficits in the Ts65Dn mouse model of Down syndrome",
+    "author": [
+      {
+        "family": "Kazim",
+        "given": "S. F."
+      },
+      {
+        "family": "Blanchard",
+        "given": "J."
+      },
+      {
+        "family": "Bianchi",
+        "given": "R."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "45561",
+    "DOI": "10.1038/srep45561",
+    "PMID": "28368015",
+    "PMCID": "PMC5377379",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28368015/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "p021_R12",
+    "type": "article-journal",
+    "title": "Prevention of Amyloid-beta and Tau Pathologies, Associated Neurodegeneration, and Cognitive Deficit by Early Treatment with a Neurotrophic Compound",
+    "author": [
+      {
+        "family": "Baazaoui",
+        "given": "N."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "215-230",
+    "DOI": "10.3233/JAD-170075",
+    "PMID": "28387677",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28387677/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "p021_R13",
+    "type": "article-journal",
+    "title": "Prevention of dendritic and synaptic deficits and cognitive impairment with a neurotrophic compound",
+    "author": [
+      {
+        "family": "Baazaoui",
+        "given": "N."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Alzheimer's Research & Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "45",
+    "DOI": "10.1186/s13195-017-0273-7",
+    "PMID": "28655344",
+    "PMCID": "PMC5488423",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28655344/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "p021_R14",
+    "type": "article-journal",
+    "title": "Inhibition of AMD-Like Pathology With a Neurotrophic Compound in Aged Rats and 3xTg-AD Mice",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Wei",
+        "given": "W."
+      },
+      {
+        "family": "Baazaoui",
+        "given": "N."
+      },
+      {
+        "family": "Liu",
+        "given": "F."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Frontiers in Aging Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "309",
+    "DOI": "10.3389/fnagi.2019.00309",
+    "PMID": "31803044",
+    "PMCID": "PMC6877482",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31803044/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "p021_R15",
+    "type": "article-journal",
+    "title": "Prenatal to early postnatal neurotrophic treatment prevents Alzheimer-like behavior and pathology in mice",
+    "author": [
+      {
+        "family": "Wei",
+        "given": "W."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "C. L."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "Liu",
+        "given": "F."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Alzheimer's Research & Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "102",
+    "DOI": "10.1186/s13195-020-00666-7",
+    "PMID": "32854771",
+    "PMCID": "PMC7450938",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32854771/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "p021_R16",
+    "type": "article-journal",
+    "title": "Neurotrophic Treatment Initiated During Early Postnatal Development Prevents the Alzheimer-Like Behavior and Synaptic Dysfunction",
+    "author": [
+      {
+        "family": "Wei",
+        "given": "W."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "C. L."
+      },
+      {
+        "family": "Baazaoui",
+        "given": "N."
+      },
+      {
+        "family": "Tung",
+        "given": "Y. C."
+      },
+      {
+        "family": "Liu",
+        "given": "F."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "82",
+    "page": "631-646",
+    "DOI": "10.3233/JAD-201599",
+    "PMID": "34057082",
+    "PMCID": "PMC8385525",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34057082/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "p021_R17",
+    "type": "article-journal",
+    "title": "Alzheimer's Disease: Challenges and a Therapeutic Opportunity to Treat It with a Neurotrophic Compound",
+    "author": [
+      {
+        "family": "Baazaoui",
+        "given": "N."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "1409",
+    "DOI": "10.3390/biom12101409",
+    "PMID": "36291618",
+    "PMCID": "PMC9599095",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36291618/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "p021_R18",
+    "type": "article-journal",
+    "title": "The development of peptide- and oligonucleotide-based drugs to prevent the formation of abnormal tau in tauopathies",
+    "author": [
+      {
+        "family": "Lozupone",
+        "given": "M."
+      },
+      {
+        "family": "Dibello",
+        "given": "V."
+      },
+      {
+        "family": "Sardone",
+        "given": "R."
+      },
+      {
+        "family": "Castellana",
+        "given": "F."
+      },
+      {
+        "family": "Zupo",
+        "given": "R."
+      },
+      {
+        "family": "Lampignano",
+        "given": "L."
+      },
+      {
+        "family": "Bortone",
+        "given": "I."
+      },
+      {
+        "family": "Stallone",
+        "given": "R."
+      },
+      {
+        "family": "Altamura",
+        "given": "M."
+      },
+      {
+        "family": "Bellomo",
+        "given": "A."
+      },
+      {
+        "family": "Daniele",
+        "given": "A."
+      },
+      {
+        "family": "Solfrizzi",
+        "given": "V."
+      },
+      {
+        "family": "Panza",
+        "given": "F."
+      }
+    ],
+    "container-title": "Expert Opinion on Drug Discovery",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "515-526",
+    "DOI": "10.1080/17460441.2023.2200245",
+    "PMID": "37042028",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37042028/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "p021_R19",
+    "type": "article-journal",
+    "title": "Tau and Alzheimer's disease: Past, present and future",
+    "author": [
+      {
+        "family": "Iqbal",
+        "given": "K."
+      }
+    ],
+    "container-title": "Cytoskeleton (Hoboken)",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "116-121",
+    "DOI": "10.1002/cm.21822",
+    "PMID": "38126608",
+    "PMCID": "PMC10977900",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38126608/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "p021_R20",
+    "type": "article-journal",
+    "title": "Effects of a ciliary neurotrophic factor (CNTF) small-molecule peptide mimetic in an in vitro and in vivo model of CDKL5 deficiency disorder",
+    "author": [
+      {
+        "family": "Mottolese",
+        "given": "N."
+      },
+      {
+        "family": "Loi",
+        "given": "M."
+      },
+      {
+        "family": "Trazzi",
+        "given": "S."
+      },
+      {
+        "family": "Tassinari",
+        "given": "M."
+      },
+      {
+        "family": "Uguagliati",
+        "given": "B."
+      },
+      {
+        "family": "Candini",
+        "given": "G."
+      },
+      {
+        "family": "Iqbal",
+        "given": "K."
+      },
+      {
+        "family": "Medici",
+        "given": "G."
+      },
+      {
+        "family": "Ciani",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Neurodevelopmental Disorders",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "65",
+    "DOI": "10.1186/s11689-024-09583-4",
+    "PMID": "39592934",
+    "PMCID": "PMC11590213",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39592934/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "p021",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "p021_R22",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 56589645, Peptide 021",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/56589645",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "p021_R23",
+    "type": "dataset",
+    "title": "NCBI Reference Sequence NP_000605.1, ciliary neurotrophic factor, Homo sapiens",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "NCBI Protein",
+    "URL": "https://www.ncbi.nlm.nih.gov/protein/NP_000605.1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "p021_R24",
+    "type": "dataset",
+    "title": "Crystal structure of dimeric human ciliary neurotrophic factor determined by MAD phasing",
+    "author": [
+      {
+        "family": "McDonald",
+        "given": "N. Q."
+      },
+      {
+        "family": "Panayotatos",
+        "given": "N."
+      },
+      {
+        "family": "Hendrickson",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank entry 1CNT; primary citation EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "2689-2699",
+    "PMID": "7796798",
+    "URL": "https://www.rcsb.org/structure/1CNT",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "p021_R26",
+    "type": "document",
+    "title": "Retraction: Regional Comparison of the Neurogenic Effects of CNTF-Derived Peptides and Cerebrolysin in AβPP Transgenic Mice",
+    "author": [
+      {
+        "literal": "No authors listed"
+      }
+    ],
+    "container-title": "Journal of Alzheimer's Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "111",
+    "page": "1893",
+    "DOI": "10.1177/13872877261442048",
+    "PMID": "42015030",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42015030/",
+    "note": "Source type: other. Access: abstract-only.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "abstract-only",
+      "compound": "p021",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "p021_R27",
+    "type": "dataset",
+    "title": "Global Substance Registration System substance record: P-21 (UNII VV8CZC8PAS)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/VV8CZC8PAS",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "p021_R28",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 56599151, Ac-dggl-adamatanylglycine-NH2",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/56599151",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "p021_R29",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "p021_R30",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "p021_R31",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "p021_R32",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov study search",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "p021",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "p021_R33",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "p021",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "p021_R34",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, with the withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "p021",
+      "referenceId": "R34"
+    }
+  }
+]

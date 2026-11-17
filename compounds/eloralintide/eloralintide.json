@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "eloralintide_R01",
+    "type": "article-journal",
+    "title": "Eloralintide (LY3841136), a novel amylin receptor agonist for the treatment of obesity: From discovery to clinical proof of concept.",
+    "author": [
+      {
+        "family": "Briere",
+        "given": "D. A."
+      },
+      {
+        "family": "Qu",
+        "given": "H."
+      },
+      {
+        "family": "Lansu",
+        "given": "K."
+      },
+      {
+        "family": "He",
+        "given": "M. M."
+      },
+      {
+        "family": "Moyers",
+        "given": "J. S."
+      },
+      {
+        "family": "Coskun",
+        "given": "T."
+      },
+      {
+        "family": "Long",
+        "given": "A."
+      },
+      {
+        "family": "Allen",
+        "given": "D."
+      },
+      {
+        "family": "O'Farrell",
+        "given": "L."
+      },
+      {
+        "family": "Bowen",
+        "given": "B."
+      },
+      {
+        "family": "Pratt",
+        "given": "E."
+      },
+      {
+        "family": "Tidemann-Miller",
+        "given": "B."
+      },
+      {
+        "family": "Tham",
+        "given": "L. S."
+      },
+      {
+        "family": "Ibriga",
+        "given": "H."
+      },
+      {
+        "family": "Alsina-Fernandez",
+        "given": "J."
+      },
+      {
+        "family": "Mather",
+        "given": "K. J."
+      },
+      {
+        "family": "Haupt",
+        "given": "A."
+      },
+      {
+        "family": "Bhattachar",
+        "given": "S. N."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "102271",
+    "DOI": "10.1016/j.molmet.2025.102271",
+    "PMID": "41109426",
+    "PMCID": "PMC12640043",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41109426/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "eloralintide",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "eloralintide_R02",
+    "type": "article-journal",
+    "title": "Eloralintide, a selective, long-acting amylin receptor agonist for treatment of obesity: Phase 1 proof of concept.",
+    "author": [
+      {
+        "family": "Bhattachar",
+        "given": "S."
+      },
+      {
+        "family": "Tham",
+        "given": "L. S."
+      },
+      {
+        "family": "Tidemann-Miller",
+        "given": "B."
+      },
+      {
+        "family": "Ibriga",
+        "given": "H."
+      },
+      {
+        "family": "Qu",
+        "given": "H."
+      },
+      {
+        "family": "Briere",
+        "given": "D. A."
+      },
+      {
+        "family": "Haupt",
+        "given": "A."
+      },
+      {
+        "family": "Mather",
+        "given": "K. J."
+      },
+      {
+        "family": "Pratt",
+        "given": "E."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "2651-2660",
+    "DOI": "10.1111/dom.70439",
+    "PMID": "41559929",
+    "PMCID": "PMC12992164",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41559929/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "eloralintide_R03",
+    "type": "article-journal",
+    "title": "Eloralintide, a selective amylin receptor agonist for the treatment of obesity: a 48-week phase 2, multicentre, double-blind, randomised, placebo-controlled trial.",
+    "author": [
+      {
+        "family": "Billings",
+        "given": "L. K."
+      },
+      {
+        "family": "Hsia",
+        "given": "S."
+      },
+      {
+        "family": "Bays",
+        "given": "H."
+      },
+      {
+        "family": "Tidemann-Miller",
+        "given": "B."
+      },
+      {
+        "family": "O'Hagan",
+        "given": "J."
+      },
+      {
+        "family": "Tham",
+        "given": "L. S."
+      },
+      {
+        "family": "Butler",
+        "given": "A."
+      },
+      {
+        "family": "Kazda",
+        "given": "C."
+      },
+      {
+        "family": "Mather",
+        "given": "K. J."
+      },
+      {
+        "family": "Coskun",
+        "given": "T."
+      }
+    ],
+    "container-title": "The Lancet",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "406",
+    "page": "2631-2643",
+    "DOI": "10.1016/S0140-6736(25)02155-5",
+    "PMID": "41207310",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41207310/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "eloralintide_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 175663130, Eloralintide.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/175663130",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "eloralintide_R05",
+    "type": "dataset",
+    "title": "UniProtKB entry P10997, Islet amyloid polypeptide (Homo sapiens).",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P10997/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "eloralintide_R06",
+    "type": "article-journal",
+    "title": "AM833 Is a Novel Agonist of Calcitonin Family G Protein-Coupled Receptors: Pharmacological Comparison with Six Selective and Nonselective Agonists.",
+    "author": [
+      {
+        "family": "Fletcher",
+        "given": "M. M."
+      },
+      {
+        "family": "Keov",
+        "given": "P."
+      },
+      {
+        "family": "Truong",
+        "given": "T. T."
+      },
+      {
+        "family": "Mennen",
+        "given": "G."
+      },
+      {
+        "family": "Hick",
+        "given": "C. A."
+      },
+      {
+        "family": "Zhao",
+        "given": "P."
+      },
+      {
+        "family": "Furness",
+        "given": "S. G. B."
+      },
+      {
+        "family": "Kruse",
+        "given": "T."
+      },
+      {
+        "family": "Clausen",
+        "given": "T. R."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Journal of Pharmacology and Experimental Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "377",
+    "page": "417-440",
+    "DOI": "10.1124/jpet.121.000567",
+    "PMID": "33727283",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33727283/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "eloralintide_R07",
+    "type": "article-journal",
+    "title": "Structural and dynamic features of cagrilintide binding to calcitonin and amylin receptors.",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "J."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Johnson",
+        "given": "R. M."
+      },
+      {
+        "family": "Keov",
+        "given": "P."
+      },
+      {
+        "family": "Mariam",
+        "given": "Z."
+      },
+      {
+        "family": "Deganutti",
+        "given": "G."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "G."
+      },
+      {
+        "family": "Hick",
+        "given": "C. A."
+      },
+      {
+        "family": "Reedtz-Runge",
+        "given": "S."
+      },
+      {
+        "family": "Glendorf",
+        "given": "T."
+      },
+      {
+        "family": "Ballarin-Gonzalez",
+        "given": "B."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Bayly-Jones",
+        "given": "C."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "3389",
+    "DOI": "10.1038/s41467-025-58680-y",
+    "PMID": "40204768",
+    "PMCID": "PMC11982234",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40204768/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "eloralintide_R08",
+    "type": "article-journal",
+    "title": "Structural and mechanistic insights into dual activation of cagrilintide in amylin and calcitonin receptors.",
+    "author": [
+      {
+        "family": "Gu",
+        "given": "Y. M."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q. N."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "He",
+        "given": "Q."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Zhao",
+        "given": "L. H."
+      }
+    ],
+    "container-title": "Acta Pharmacologica Sinica",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "162-172",
+    "DOI": "10.1038/s41401-025-01635-2",
+    "PMID": "40847076",
+    "PMCID": "PMC12764919",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40847076/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "eloralintide_R09",
+    "type": "article-journal",
+    "title": "Cryo-EM Structure of the Human Amylin 1 Receptor in Complex with CGRP and Gs Protein.",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "J."
+      },
+      {
+        "family": "Belousoff",
+        "given": "M. J."
+      },
+      {
+        "family": "Danev",
+        "given": "R."
+      },
+      {
+        "family": "Christopoulos",
+        "given": "A."
+      },
+      {
+        "family": "Wootten",
+        "given": "D."
+      },
+      {
+        "family": "Sexton",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "63",
+    "page": "1089-1096",
+    "DOI": "10.1021/acs.biochem.4c00114",
+    "PMID": "38603770",
+    "PMCID": "PMC11080994",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38603770/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "eloralintide_R10",
+    "type": "article-journal",
+    "title": "Update on the pharmacology of calcitonin/CGRP family of peptides: IUPHAR Review 25.",
+    "author": [
+      {
+        "family": "Hay",
+        "given": "D. L."
+      },
+      {
+        "family": "Garelja",
+        "given": "M. L."
+      },
+      {
+        "family": "Poyner",
+        "given": "D. R."
+      },
+      {
+        "family": "Walker",
+        "given": "C. S."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "175",
+    "page": "3-17",
+    "DOI": "10.1111/bph.14075",
+    "PMID": "29059473",
+    "PMCID": "PMC5740251",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29059473/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "eloralintide_R11",
+    "type": "article-journal",
+    "title": "Cagrilintide lowers bodyweight through brain amylin receptors 1 and 3.",
+    "author": [
+      {
+        "family": "Carvas",
+        "given": "A. O."
+      },
+      {
+        "family": "Leuthardt",
+        "given": "A."
+      },
+      {
+        "family": "Kulka",
+        "given": "P."
+      },
+      {
+        "family": "Lommi",
+        "given": "G."
+      },
+      {
+        "family": "Hassan",
+        "given": "S."
+      },
+      {
+        "family": "Coester",
+        "given": "B."
+      },
+      {
+        "family": "Lundh",
+        "given": "S."
+      },
+      {
+        "family": "Pers",
+        "given": "T."
+      },
+      {
+        "family": "Secher",
+        "given": "A."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Lutz",
+        "given": "T. A."
+      },
+      {
+        "family": "Le Foll",
+        "given": "C."
+      }
+    ],
+    "container-title": "EBioMedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "118",
+    "page": "105836",
+    "DOI": "10.1016/j.ebiom.2025.105836",
+    "PMID": "40609154",
+    "PMCID": "PMC12270663",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40609154/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "eloralintide_R12",
+    "type": "article-journal",
+    "title": "Hypophagia induced by salmon calcitonin, but not by amylin, is partially driven by malaise and is mediated by CGRP neurons.",
+    "author": [
+      {
+        "family": "Boccia",
+        "given": "L."
+      },
+      {
+        "family": "Borner",
+        "given": "T."
+      },
+      {
+        "family": "Ghidewon",
+        "given": "M. Y."
+      },
+      {
+        "family": "Kulka",
+        "given": "P."
+      },
+      {
+        "family": "Piffaretti",
+        "given": "C."
+      },
+      {
+        "family": "Doebley",
+        "given": "S. A."
+      },
+      {
+        "family": "De Jonghe",
+        "given": "B. C."
+      },
+      {
+        "family": "Grill",
+        "given": "H. J."
+      },
+      {
+        "family": "Lutz",
+        "given": "T. A."
+      },
+      {
+        "family": "Le Foll",
+        "given": "C."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "101444",
+    "DOI": "10.1016/j.molmet.2022.101444",
+    "PMID": "35091058",
+    "PMCID": "PMC8873943",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35091058/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "eloralintide_R13",
+    "type": "article-journal",
+    "title": "Acute 3rd-ventricular amylin infusion potently reduces food intake but does not produce aversive consequences.",
+    "author": [
+      {
+        "family": "Rushing",
+        "given": "P. A."
+      },
+      {
+        "family": "Seeley",
+        "given": "R. J."
+      },
+      {
+        "family": "Air",
+        "given": "E. L."
+      },
+      {
+        "family": "Lutz",
+        "given": "T. A."
+      },
+      {
+        "family": "Woods",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "985-988",
+    "DOI": "10.1016/s0196-9781(02)00022-0",
+    "PMID": "12084531",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12084531/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "eloralintide_R14",
+    "type": "article-journal",
+    "title": "RAMP1 and RAMP3 Differentially Control Amylin's Effects on Food Intake, Glucose and Energy Balance in Male and Female Mice.",
+    "author": [
+      {
+        "family": "Coester",
+        "given": "B."
+      },
+      {
+        "family": "Pence",
+        "given": "S. W."
+      },
+      {
+        "family": "Arrigoni",
+        "given": "S."
+      },
+      {
+        "family": "Boyle",
+        "given": "C. N."
+      },
+      {
+        "family": "Le Foll",
+        "given": "C."
+      },
+      {
+        "family": "Lutz",
+        "given": "T. A."
+      }
+    ],
+    "container-title": "Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "447",
+    "page": "74-93",
+    "DOI": "10.1016/j.neuroscience.2019.11.036",
+    "PMID": "31881259",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31881259/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "eloralintide_R15",
+    "type": "article-journal",
+    "title": "Peptide conformation and supramolecular organization in amylin fibrils: constraints from solid-state NMR.",
+    "author": [
+      {
+        "family": "Luca",
+        "given": "S."
+      },
+      {
+        "family": "Yau",
+        "given": "W. M."
+      },
+      {
+        "family": "Leapman",
+        "given": "R."
+      },
+      {
+        "family": "Tycko",
+        "given": "R."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "13505-13522",
+    "DOI": "10.1021/bi701427q",
+    "PMID": "17979302",
+    "PMCID": "PMC2562526",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17979302/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "eloralintide_R16",
+    "type": "article-journal",
+    "title": "Mono and dual agonists of the amylin, calcitonin, and CGRP receptors and their potential in metabolic diseases.",
+    "author": [
+      {
+        "family": "Sonne",
+        "given": "N."
+      },
+      {
+        "family": "Karsdal",
+        "given": "M. A."
+      },
+      {
+        "family": "Henriksen",
+        "given": "K."
+      }
+    ],
+    "container-title": "Molecular Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "101109",
+    "DOI": "10.1016/j.molmet.2020.101109",
+    "PMID": "33166741",
+    "PMCID": "PMC8085567",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33166741/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "eloralintide_R17",
+    "type": "article-journal",
+    "title": "Once-weekly cagrilintide for weight management in people with overweight and obesity: a multicentre, randomised, double-blind, placebo-controlled and active-controlled, dose-finding phase 2 trial.",
+    "author": [
+      {
+        "family": "Lau",
+        "given": "D. C. W."
+      },
+      {
+        "family": "Erichsen",
+        "given": "L."
+      },
+      {
+        "family": "Francisco",
+        "given": "A. M."
+      },
+      {
+        "family": "Satylganova",
+        "given": "A."
+      },
+      {
+        "family": "le Roux",
+        "given": "C. W."
+      },
+      {
+        "family": "McGowan",
+        "given": "B."
+      },
+      {
+        "family": "Pedersen",
+        "given": "S. D."
+      },
+      {
+        "family": "Pietilainen",
+        "given": "K. H."
+      },
+      {
+        "family": "Rubino",
+        "given": "D."
+      },
+      {
+        "family": "Batterham",
+        "given": "R. L."
+      }
+    ],
+    "container-title": "The Lancet",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "398",
+    "page": "2160-2172",
+    "DOI": "10.1016/S0140-6736(21)01751-7",
+    "PMID": "34798060",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34798060/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "eloralintide_R18",
+    "type": "article-journal",
+    "title": "Long-acting amylin-related peptides as therapies for obesity and type 2 diabetes.",
+    "author": [
+      {
+        "family": "Bailey",
+        "given": "C. J."
+      },
+      {
+        "family": "Flatt",
+        "given": "P. R."
+      },
+      {
+        "family": "Conlon",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "196",
+    "page": "171480",
+    "DOI": "10.1016/j.peptides.2026.171480",
+    "PMID": "41747885",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41747885/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "eloralintide_R19",
+    "type": "article-journal",
+    "title": "Beyond GLP-1: Amylin-based pharmacotherapy and the search for better-tolerated weight-loss drugs.",
+    "author": [
+      {
+        "family": "Fischer",
+        "given": "S. L."
+      },
+      {
+        "family": "Borner",
+        "given": "T."
+      }
+    ],
+    "container-title": "Pharmacological Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "232",
+    "page": "108382",
+    "DOI": "10.1016/j.phrs.2026.108382",
+    "PMID": "42586227",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42586227/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "eloralintide_R20",
+    "type": "article-journal",
+    "title": "Amylin Analogs: The Next Major Class of Weight Loss Therapy: A Review of Experimental Data and Early-Phase Clinical Trials.",
+    "author": [
+      {
+        "family": "Alhazmi",
+        "given": "A."
+      },
+      {
+        "family": "le Roux",
+        "given": "C. W."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "28 Suppl 5",
+    "page": "42-50",
+    "DOI": "10.1111/dom.71074",
+    "PMID": "42452898",
+    "PMCID": "PMC13588232",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42452898/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "eloralintide_R21",
+    "type": "article-journal",
+    "title": "New Amylin-Based Agonists for the Treatment of Obesity and Type 2 Diabetes Mellitus.",
+    "author": [
+      {
+        "family": "Panou",
+        "given": "T."
+      },
+      {
+        "family": "Gouveri",
+        "given": "E."
+      },
+      {
+        "family": "Popovic",
+        "given": "D. S."
+      },
+      {
+        "family": "Papanas",
+        "given": "N."
+      }
+    ],
+    "container-title": "Diabetes Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1007/s13300-026-01921-0",
+    "PMID": "42803913",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42803913/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "eloralintide_R22",
+    "type": "article-journal",
+    "title": "Cardiometabolic Risk Reduction Through Selective Amylin Receptor Agonism: Emerging Cardiovascular Implications of Eloralintide.",
+    "author": [
+      {
+        "family": "Sigalov",
+        "given": "A."
+      },
+      {
+        "family": "Frishman",
+        "given": "W. H."
+      }
+    ],
+    "container-title": "Cardiology in Review",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1097/CRD.0000000000001468",
+    "PMID": "42745233",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42745233/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "eloralintide_R23",
+    "type": "article-journal",
+    "title": "Novel Amylin-Based Therapies for Weight Management in Adults With Overweight or Obesity Without Diabetes: A Network Meta-Analysis.",
+    "author": [
+      {
+        "family": "Kamrul-Hasan",
+        "given": "A. B. M."
+      },
+      {
+        "family": "Khalil",
+        "given": "I."
+      },
+      {
+        "family": "Mahajan",
+        "given": "K."
+      },
+      {
+        "family": "Dutta",
+        "given": "D."
+      },
+      {
+        "family": "Banerjee",
+        "given": "M."
+      },
+      {
+        "family": "Pappachan",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Endocrinology, Diabetes & Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "e70247",
+    "DOI": "10.1002/edm2.70247",
+    "PMID": "42175595",
+    "PMCID": "PMC13240113",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42175595/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "eloralintide_R24",
+    "type": "article-journal",
+    "title": "Obesity pharmacotherapy reimagined: The era of multi-receptor agonists and next-generation metabolic modulators, perspectives and controversies.",
+    "author": [
+      {
+        "family": "Lempesis",
+        "given": "I. G."
+      },
+      {
+        "family": "Dalamaga",
+        "given": "M."
+      }
+    ],
+    "container-title": "Metabolism Open",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "100463",
+    "DOI": "10.1016/j.metop.2026.100463",
+    "PMID": "41948476",
+    "PMCID": "PMC13051938",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41948476/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "eloralintide",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "eloralintide_R25",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for ELORALINTIDE (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:ELORALINTIDE",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "eloralintide_R26",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for eloralintide, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "eloralintide_R27",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for eloralintide (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=eloralintide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "eloralintide_R28",
+    "type": "dataset",
+    "title": "NCT07321886 (ENLIGHTEN-1): A study of eloralintide (LY3841136) in participants with obesity, or overweight without type 2 diabetes, Phase 3, recruiting",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT07321886",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "eloralintide_R29",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "eloralintide",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "eloralintide_R30",
+    "type": "dataset",
+    "title": "Global Substance Registration System record UNII 73G3354J8W, Eloralintide",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; National Center for Advancing Translational Sciences"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System (GSRS)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/73G3354J8W",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "eloralintide_R31",
+    "type": "dataset",
+    "title": "Registry search for eloralintide as an intervention (searched November 2026)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies?query.intr=eloralintide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "eloralintide",
+      "referenceId": "R31"
+    }
+  }
+]

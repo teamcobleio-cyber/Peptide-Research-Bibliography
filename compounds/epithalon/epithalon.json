@@ -1,0 +1,1830 @@
+[
+  {
+    "id": "epithalon_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 219042, Epitalon.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/219042",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "epithalon_R02",
+    "type": "dataset",
+    "title": "Substance record for EPITALON, UNII O65P17785G.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/O65P17785G",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "epithalon_R03",
+    "type": "dataset",
+    "title": "Epitalon, CHEBI:230091.",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:230091",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "epithalon_R04",
+    "type": "dataset",
+    "title": "alanyl-glutamyl-aspartyl-glycine, MeSH supplementary concept record C421253.",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "Medical Subject Headings",
+    "URL": "https://id.nlm.nih.gov/mesh/C421253",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "epithalon_R06",
+    "type": "article-journal",
+    "title": "Epithalon peptide induces telomerase activity and telomere elongation in human somatic cells.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Bondarev",
+        "given": "I. E."
+      },
+      {
+        "family": "Butyugov",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "135",
+    "page": "590-592",
+    "DOI": "10.1023/a:1025493705728",
+    "PMID": "12937682",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12937682/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "epithalon_R07",
+    "type": "article-journal",
+    "title": "Peptide promotes overcoming of the division limit in human somatic cell.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Bondarev",
+        "given": "I. E."
+      },
+      {
+        "family": "Butyugov",
+        "given": "A. A."
+      },
+      {
+        "family": "Smirnova",
+        "given": "T. D."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "137",
+    "page": "503-506",
+    "DOI": "10.1023/b:bebm.0000038164.49947.8c",
+    "PMID": "15455129",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15455129/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "epithalon_R08",
+    "type": "article-journal",
+    "title": "Effect of Peptide AEDG on Telomere Length and Mitotic Index of PHA-Stimulated Human Blood Lymphocytes.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Pendina",
+        "given": "A. A."
+      },
+      {
+        "family": "Efimova",
+        "given": "O. A."
+      },
+      {
+        "family": "Tikhonov",
+        "given": "A. V."
+      },
+      {
+        "family": "Koltsova",
+        "given": "A. S."
+      },
+      {
+        "family": "Krapivin",
+        "given": "M. I."
+      },
+      {
+        "family": "Petrovskaia-Kaminskaia",
+        "given": "A. V."
+      },
+      {
+        "family": "Petrova",
+        "given": "L. I."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Baranov",
+        "given": "V. S."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "168",
+    "page": "141-144",
+    "DOI": "10.1007/s10517-019-04664-0",
+    "PMID": "31761987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31761987/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "epithalon_R09",
+    "type": "article-journal",
+    "title": "AEDG Peptide (Epitalon) Stimulates Gene Expression and Protein Synthesis during Neurogenesis: Possible Epigenetic Mechanism.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Diomede",
+        "given": "F."
+      },
+      {
+        "family": "Mironova",
+        "given": "E."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Trubiani",
+        "given": "O."
+      },
+      {
+        "family": "Caputi",
+        "given": "S."
+      },
+      {
+        "family": "Sinjari",
+        "given": "B."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "609",
+    "DOI": "10.3390/molecules25030609",
+    "PMID": "32019204",
+    "PMCID": "PMC7037223",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32019204/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "epithalon_R10",
+    "type": "article-journal",
+    "title": "Molecular mechanism of interaction between oligopeptides and double-stranded DNA.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Solovyov",
+        "given": "A. Y."
+      },
+      {
+        "family": "Shataeva",
+        "given": "L. K."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "141",
+    "page": "457-461",
+    "DOI": "10.1007/s10517-006-0198-9",
+    "PMID": "17152370",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17152370/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "epithalon_R11",
+    "type": "article-journal",
+    "title": "Melting of DNA double strand after binding to geroprotective tetrapeptide.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Solovyov",
+        "given": "A. Y."
+      },
+      {
+        "family": "Shataeva",
+        "given": "L. K."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "146",
+    "page": "624-626",
+    "DOI": "10.1007/s10517-009-0342-4",
+    "PMID": "19526107",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19526107/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "epithalon_R12",
+    "type": "article-journal",
+    "title": "DNA double-helix binds regulatory peptides similarly to transcription factors.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Shataeva",
+        "given": "L."
+      },
+      {
+        "family": "Chernova",
+        "given": "A."
+      }
+    ],
+    "container-title": "Neuroendocrinology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "237-241",
+    "PMID": "15990728",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15990728/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "epithalon_R13",
+    "type": "article-journal",
+    "title": "Penetration of short fluorescence-labeled peptides into the nucleus in HeLa cells and in vitro specific interaction of the peptides with deoxyribooligonucleotides and DNA.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Kireev",
+        "given": "I. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "1210-1219",
+    "DOI": "10.1134/S0006297911110022",
+    "PMID": "22117547",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22117547/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "epithalon_R14",
+    "type": "article-journal",
+    "title": "Interaction of short peptides with FITC-labeled wheat histones and their complexes with deoxyribooligonucleotides.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Smirnova",
+        "given": "T. A."
+      },
+      {
+        "family": "Kolomijtseva",
+        "given": "G. Y."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "166-175",
+    "DOI": "10.1134/S0006297913020053",
+    "PMID": "23581987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23581987/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "epithalon_R15",
+    "type": "article-journal",
+    "title": "Short cell-penetrating peptides: a model of interactions with gene promoter sites.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Pronyaeva",
+        "given": "V. E."
+      },
+      {
+        "family": "Shataeva",
+        "given": "L. K."
+      },
+      {
+        "family": "Yakutseni",
+        "given": "P. P."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "154",
+    "page": "403-410",
+    "DOI": "10.1007/s10517-013-1961-3",
+    "PMID": "23484211",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23484211/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "epithalon_R16",
+    "type": "article-journal",
+    "title": "Identification of Peptide AEDG in the Polypeptide Complex of the Pineal Gland.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Kopylov",
+        "given": "A. T."
+      },
+      {
+        "family": "Vaskovsky",
+        "given": "B. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "164",
+    "page": "41-43",
+    "DOI": "10.1007/s10517-017-3922-8",
+    "PMID": "29124531",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29124531/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "epithalon_R17",
+    "type": "article-journal",
+    "title": "Feasibility of Transport of 26 Biologically Active Ultrashort Peptides via LAT and PEPT Family Transporters.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Rudskoy",
+        "given": "A. I."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "552",
+    "DOI": "10.3390/biom13030552",
+    "PMID": "36979488",
+    "PMCID": "PMC10046148",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36979488/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "epithalon_R18",
+    "type": "article-journal",
+    "title": "Effect of a synthetic pineal tetrapeptide (Ala-Glu-Asp-GLy) on melatonin secretion by the pineal gland of young and old rats.",
+    "author": [
+      {
+        "family": "Djeridane",
+        "given": "Y."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Anisimov",
+        "given": "V. N."
+      },
+      {
+        "family": "Touitou",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Journal of Endocrinological Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "211-215",
+    "DOI": "10.1007/BF03345159",
+    "PMID": "12809170",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12809170/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "epithalon_R19",
+    "type": "article-journal",
+    "title": "Molecular cellular mechanisms of peptide regulation of melatonin synthesis in pinealocyte culture.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kvetnoy",
+        "given": "I. M."
+      },
+      {
+        "family": "Kvetnaia",
+        "given": "T. V."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Korf",
+        "given": "H. W."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "153",
+    "page": "255-258",
+    "DOI": "10.1007/s10517-012-1689-5",
+    "PMID": "22816096",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22816096/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "epithalon_R20",
+    "type": "article-journal",
+    "title": "The Antioxidant Tetrapeptide Epitalon Enhances Delayed Wound Healing in an in Vitro Model of Diabetic Retinopathy.",
+    "author": [
+      {
+        "family": "Gatta",
+        "given": "M."
+      },
+      {
+        "family": "Dovizio",
+        "given": "M."
+      },
+      {
+        "family": "Milillo",
+        "given": "C."
+      },
+      {
+        "family": "Ruggieri",
+        "given": "A. G."
+      },
+      {
+        "family": "Sallese",
+        "given": "M."
+      },
+      {
+        "family": "Antonucci",
+        "given": "I."
+      },
+      {
+        "family": "Trofimov",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Bruno",
+        "given": "A."
+      },
+      {
+        "family": "Ballerini",
+        "given": "P."
+      }
+    ],
+    "container-title": "Stem Cell Reviews and Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "1822-1834",
+    "DOI": "10.1007/s12015-025-10911-x",
+    "PMID": "40493162",
+    "PMCID": "PMC12356729",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40493162/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "epithalon_R21",
+    "type": "article-journal",
+    "title": "Epitalon protects against post-ovulatory aging-related damage of mouse oocytes in vitro.",
+    "author": [
+      {
+        "family": "Yue",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "S. L."
+      },
+      {
+        "family": "Guo",
+        "given": "J. N."
+      },
+      {
+        "family": "Meng",
+        "given": "T. G."
+      },
+      {
+        "family": "Zhang",
+        "given": "X. R."
+      },
+      {
+        "family": "Li",
+        "given": "H. X."
+      },
+      {
+        "family": "Song",
+        "given": "C. Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Z. B."
+      },
+      {
+        "family": "Schatten",
+        "given": "H."
+      },
+      {
+        "family": "Sun",
+        "given": "Q. Y."
+      },
+      {
+        "family": "Guo",
+        "given": "X. P."
+      }
+    ],
+    "container-title": "Aging",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "3191-3202",
+    "DOI": "10.18632/aging.204007",
+    "PMID": "35413689",
+    "PMCID": "PMC9037278",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35413689/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "epithalon_R22",
+    "type": "article-journal",
+    "title": "Epitalon-activated telomerase enhance bovine oocyte maturation rate and post-thawed embryo development.",
+    "author": [
+      {
+        "family": "Ullah",
+        "given": "S."
+      },
+      {
+        "family": "Haider",
+        "given": "Z."
+      },
+      {
+        "family": "Perera",
+        "given": "C. D."
+      },
+      {
+        "family": "Lee",
+        "given": "S. H."
+      },
+      {
+        "family": "Idrees",
+        "given": "M."
+      },
+      {
+        "family": "Park",
+        "given": "S."
+      },
+      {
+        "family": "Kong",
+        "given": "I. K."
+      }
+    ],
+    "container-title": "Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "362",
+    "page": "123381",
+    "DOI": "10.1016/j.lfs.2025.123381",
+    "PMID": "39788414",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39788414/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "epithalon_R23",
+    "type": "article-journal",
+    "title": "The Influence of Short Peptides on Cell Senescence and Neuronal Differentiation.",
+    "author": [
+      {
+        "family": "Sakhenberg",
+        "given": "E."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Kraskovskaya",
+        "given": "N."
+      },
+      {
+        "family": "Krieger",
+        "given": "D."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V."
+      },
+      {
+        "family": "Medvedev",
+        "given": "D."
+      },
+      {
+        "family": "Krasichkov",
+        "given": "A."
+      },
+      {
+        "family": "Khotin",
+        "given": "M."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G."
+      }
+    ],
+    "container-title": "Current Issues in Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "739",
+    "DOI": "10.3390/cimb47090739",
+    "PMID": "41020860",
+    "PMCID": "PMC12468822",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41020860/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "epithalon_R24",
+    "type": "article-journal",
+    "title": "Short Peptides Protect Fibroblast-Derived Induced Neurons from Age-Related Changes.",
+    "author": [
+      {
+        "family": "Kraskovskaya",
+        "given": "N."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Sakhenberg",
+        "given": "E."
+      },
+      {
+        "family": "Krieger",
+        "given": "D."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V."
+      },
+      {
+        "family": "Medvedev",
+        "given": "D."
+      },
+      {
+        "family": "Krasichkov",
+        "given": "A."
+      },
+      {
+        "family": "Khotin",
+        "given": "M."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "11363",
+    "DOI": "10.3390/ijms252111363",
+    "PMID": "39518916",
+    "PMCID": "PMC11546785",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39518916/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "epithalon_R25",
+    "type": "article-journal",
+    "title": "Peptides Regulating Proliferative Activity and Inflammatory Pathways in the Monocyte/Macrophage THP-1 Cell Line.",
+    "author": [
+      {
+        "family": "Avolio",
+        "given": "F."
+      },
+      {
+        "family": "Martinotti",
+        "given": "S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Esposito",
+        "given": "J. E."
+      },
+      {
+        "family": "Giambuzzi",
+        "given": "G."
+      },
+      {
+        "family": "Marino",
+        "given": "A."
+      },
+      {
+        "family": "Mironova",
+        "given": "E."
+      },
+      {
+        "family": "Pulcini",
+        "given": "R."
+      },
+      {
+        "family": "Robuffo",
+        "given": "I."
+      },
+      {
+        "family": "Bologna",
+        "given": "G."
+      },
+      {
+        "family": "Simeone",
+        "given": "P."
+      },
+      {
+        "family": "Lanuti",
+        "given": "P."
+      },
+      {
+        "family": "Guarnieri",
+        "given": "S."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Procopio",
+        "given": "A. D."
+      },
+      {
+        "family": "Toniato",
+        "given": "E."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "3607",
+    "DOI": "10.3390/ijms23073607",
+    "PMID": "35408963",
+    "PMCID": "PMC8999041",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35408963/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "epithalon_R26",
+    "type": "article-journal",
+    "title": "Peptide Epitalon activates chromatin at the old age.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Lezhava",
+        "given": "T. A."
+      },
+      {
+        "family": "Monaselidze",
+        "given": "J. R."
+      },
+      {
+        "family": "Jokhadze",
+        "given": "T. A."
+      },
+      {
+        "family": "Dvalishvili",
+        "given": "N. A."
+      },
+      {
+        "family": "Bablishvili",
+        "given": "N. K."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S. V."
+      }
+    ],
+    "container-title": "Neuroendocrinology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "329-333",
+    "PMID": "14647006",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14647006/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "epithalon_R27",
+    "type": "article-journal",
+    "title": "Effect of epitalon on the lifespan increase in Drosophila melanogaster.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Izmaylov",
+        "given": "D. M."
+      },
+      {
+        "family": "Obukhova",
+        "given": "L. K."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      }
+    ],
+    "container-title": "Mechanisms of Ageing and Development",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "120",
+    "page": "141-149",
+    "DOI": "10.1016/s0047-6374(00)00217-7",
+    "PMID": "11087911",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11087911/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "epithalon_R28",
+    "type": "article-journal",
+    "title": "Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice.",
+    "author": [
+      {
+        "family": "Anisimov",
+        "given": "V. N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Zabezhinski",
+        "given": "M. A."
+      },
+      {
+        "family": "Alimova",
+        "given": "I. N."
+      },
+      {
+        "family": "Rosenfeld",
+        "given": "S. V."
+      },
+      {
+        "family": "Zavarzina",
+        "given": "N. Y."
+      },
+      {
+        "family": "Semenchenko",
+        "given": "A. V."
+      },
+      {
+        "family": "Yashin",
+        "given": "A. I."
+      }
+    ],
+    "container-title": "Biogerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "193-202",
+    "DOI": "10.1023/a:1025114230714",
+    "PMID": "14501183",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14501183/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "epithalon_R29",
+    "type": "article-journal",
+    "title": "Inhibitory effect of the peptide epitalon on the development of spontaneous mammary tumors in HER-2/neu transgenic mice.",
+    "author": [
+      {
+        "family": "Anisimov",
+        "given": "V. N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Provinciali",
+        "given": "M."
+      },
+      {
+        "family": "Alimova",
+        "given": "I. N."
+      },
+      {
+        "family": "Baturin",
+        "given": "D. A."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Zabezhinski",
+        "given": "M. A."
+      },
+      {
+        "family": "Imyanitov",
+        "given": "E. N."
+      },
+      {
+        "family": "Mancini",
+        "given": "R."
+      },
+      {
+        "family": "Franceschi",
+        "given": "C."
+      }
+    ],
+    "container-title": "International Journal of Cancer",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "7-10",
+    "DOI": "10.1002/ijc.10570",
+    "PMID": "12209581",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12209581/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "epithalon_R30",
+    "type": "article-journal",
+    "title": "Overview of Epitalon-Highly Bioactive Pineal Tetrapeptide with Promising Properties.",
+    "author": [
+      {
+        "family": "Araj",
+        "given": "S. K."
+      },
+      {
+        "family": "Brzezik",
+        "given": "J."
+      },
+      {
+        "family": "Madra-Gackowska",
+        "given": "K."
+      },
+      {
+        "family": "Szeleszczuk",
+        "given": "L."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "2691",
+    "DOI": "10.3390/ijms26062691",
+    "PMID": "40141333",
+    "PMCID": "PMC11943447",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40141333/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "epithalon",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "epithalon_R31",
+    "type": "article-journal",
+    "title": "Epitalon and Epithalamin: A Narrative Review of Mechanistic, Preclinical, and Clinical Evidence.",
+    "author": [
+      {
+        "family": "Jain",
+        "given": "A."
+      },
+      {
+        "family": "Gallacher",
+        "given": "D. M."
+      },
+      {
+        "family": "Issa",
+        "given": "M. A."
+      },
+      {
+        "family": "Deer",
+        "given": "T. R."
+      },
+      {
+        "family": "Yong",
+        "given": "R. J."
+      },
+      {
+        "family": "Diwan",
+        "given": "S."
+      },
+      {
+        "family": "Lee",
+        "given": "W."
+      },
+      {
+        "family": "Sayed",
+        "given": "D."
+      },
+      {
+        "family": "Amirdelfan",
+        "given": "K."
+      },
+      {
+        "family": "Robinson",
+        "given": "C. L."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "8922",
+    "DOI": "10.3390/ijms27198922",
+    "PMID": "42884164",
+    "PMCID": "PMC13664938",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42884164/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "epithalon_R32",
+    "type": "article-journal",
+    "title": "Antioxidant properties of geroprotective peptides of the pineal gland.",
+    "author": [
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Arutjunyan",
+        "given": "A. V."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Archives of Gerontology and Geriatrics",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "44 Suppl 1",
+    "page": "213-216",
+    "DOI": "10.1016/j.archger.2007.01.029",
+    "PMID": "17317455",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17317455/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "epithalon_R33",
+    "type": "article-journal",
+    "title": "Short Exogenous Peptides Regulate Expression of CLE, KNOX1, and GRF Family Genes in Nicotiana tabacum.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Dilovarova",
+        "given": "T. A."
+      },
+      {
+        "family": "Ashapkin",
+        "given": "V. V."
+      },
+      {
+        "family": "Martirosyan",
+        "given": "Y. T."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Kharchenko",
+        "given": "P. N."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "82",
+    "page": "521-528",
+    "DOI": "10.1134/S0006297917040149",
+    "PMID": "28371610",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28371610/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "epithalon_R34",
+    "type": "article-journal",
+    "title": "Identification of the small research tetra peptide Epitalon, assumed to be a potential treatment for cancer, old age and Retinitis Pigmentosa in two illegal pharmaceutical preparations.",
+    "author": [
+      {
+        "family": "Vanhee",
+        "given": "C."
+      },
+      {
+        "family": "Moens",
+        "given": "G."
+      },
+      {
+        "family": "Van Hoeck",
+        "given": "E."
+      },
+      {
+        "family": "Deconinck",
+        "given": "E."
+      },
+      {
+        "family": "De Beer",
+        "given": "J. O."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "259-264",
+    "DOI": "10.1002/dta.1771",
+    "PMID": "25535022",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25535022/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "epithalon_R35",
+    "type": "article-journal",
+    "title": "Pineal-regulating tetrapeptide epitalon improves eye retina condition in retinitis pigmentosa.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Razumovsky",
+        "given": "M."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Grigorian",
+        "given": "R."
+      },
+      {
+        "family": "Razumovskaya",
+        "given": "A."
+      }
+    ],
+    "container-title": "Neuroendocrinology Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "365-368",
+    "PMID": "12195242",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12195242/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "epithalon",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "epithalon_R36",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint, active-ingredient search for EPITALON and EPITHALON (searched November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:EPITALON",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "epithalon_R37",
+    "type": "dataset",
+    "title": "Medicines data: all centrally processed human and veterinary medicines (JSON report), searched for epitalon and epithalon, retrieved November 2026",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "epithalon_R38",
+    "type": "dataset",
+    "title": "Drug Product Database, active ingredient search for epitalon and epithalon (searched November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=epital",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "epithalon_R39",
+    "type": "dataset",
+    "title": "NCT07888595: registry record of an Early Phase 1 study whose multi-ingredient intervention lists epitalon among several peptides, enrolling by invitation",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT07888595",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "epithalon",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "epithalon_R40",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 of the bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "epithalon",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "epithalon_R41",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "epithalon",
+      "referenceId": "R41"
+    }
+  }
+]

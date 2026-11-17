@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "ara-290_R01",
+    "type": "dataset",
+    "title": "Cibinetide, compound summary CID 91810664",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/91810664",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "ara-290_R02",
+    "type": "report",
+    "title": "CIBINETIDE, substance record UNII 9W5677JKDA",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/9W5677JKDA",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "ara-290_R03",
+    "type": "dataset",
+    "title": "P01588, Erythropoietin, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P01588/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "ara-290_R04",
+    "type": "article-journal",
+    "title": "Nonerythropoietic, tissue-protective peptides derived from the tertiary structure of erythropoietin",
+    "author": [
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Patel",
+        "given": "N. S."
+      },
+      {
+        "family": "Villa",
+        "given": "P."
+      },
+      {
+        "family": "Brines",
+        "given": "C."
+      },
+      {
+        "family": "Mennini",
+        "given": "T."
+      },
+      {
+        "family": "De Paola",
+        "given": "M."
+      },
+      {
+        "family": "Erbayraktar",
+        "given": "Z."
+      },
+      {
+        "family": "Erbayraktar",
+        "given": "S."
+      },
+      {
+        "family": "Sepodes",
+        "given": "B."
+      },
+      {
+        "family": "Thiemermann",
+        "given": "C."
+      },
+      {
+        "family": "Ghezzi",
+        "given": "P."
+      },
+      {
+        "family": "Yamin",
+        "given": "M."
+      },
+      {
+        "family": "Hand",
+        "given": "C. C."
+      },
+      {
+        "family": "Xie",
+        "given": "Q. W."
+      },
+      {
+        "family": "Coleman",
+        "given": "T."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "105",
+    "page": "10925-10930",
+    "DOI": "10.1073/pnas.0805594105",
+    "PMID": "18676614",
+    "PMCID": "PMC2504825",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18676614/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "ara-290_R05",
+    "type": "article-journal",
+    "title": "Crystal structure of human erythropoietin complexed to its receptor at 1.9 angstroms",
+    "author": [
+      {
+        "family": "Syed",
+        "given": "R. S."
+      },
+      {
+        "family": "Reid",
+        "given": "S. W."
+      },
+      {
+        "family": "Li",
+        "given": "C."
+      },
+      {
+        "family": "Cheetham",
+        "given": "J. C."
+      },
+      {
+        "family": "Aoki",
+        "given": "K. H."
+      },
+      {
+        "family": "Liu",
+        "given": "B."
+      },
+      {
+        "family": "Zhan",
+        "given": "H."
+      },
+      {
+        "family": "Osslund",
+        "given": "T. D."
+      },
+      {
+        "family": "Chirino",
+        "given": "A. J."
+      },
+      {
+        "family": "Zhang",
+        "given": "J."
+      },
+      {
+        "family": "Finer-Moore",
+        "given": "J."
+      },
+      {
+        "family": "Elliott",
+        "given": "S."
+      },
+      {
+        "family": "Sitney",
+        "given": "K."
+      },
+      {
+        "family": "Katz",
+        "given": "B. A."
+      },
+      {
+        "family": "Matthews",
+        "given": "D. J."
+      },
+      {
+        "family": "Wendoloski",
+        "given": "J. J."
+      },
+      {
+        "family": "Egrie",
+        "given": "J."
+      },
+      {
+        "family": "Stroud",
+        "given": "R. M."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 1EER",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1EER/pdb",
+    "URL": "https://www.rcsb.org/structure/1EER",
+    "note": "Source type: structure-paper. Access: database-record.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "ara-290_R06",
+    "type": "article-journal",
+    "title": "Human erythropoietin, NMR minimized average structure",
+    "author": [
+      {
+        "family": "Cheetham",
+        "given": "J. C."
+      },
+      {
+        "family": "Smith",
+        "given": "D. M."
+      },
+      {
+        "family": "Aoki",
+        "given": "K. H."
+      },
+      {
+        "family": "Stevenson",
+        "given": "J. L."
+      },
+      {
+        "family": "Hoeffel",
+        "given": "T. J."
+      },
+      {
+        "family": "Syed",
+        "given": "R. S."
+      },
+      {
+        "family": "Egrie",
+        "given": "J."
+      },
+      {
+        "family": "Harvey",
+        "given": "T. S."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank, entry 1BUY",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1BUY/pdb",
+    "URL": "https://www.rcsb.org/structure/1BUY",
+    "note": "Source type: structure-paper. Access: database-record.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "ara-290_R07",
+    "type": "article-journal",
+    "title": "ARA290, a peptide derived from the tertiary structure of erythropoietin, produces long-term relief of neuropathic pain: an experimental study in rats and β-common receptor knockout mice",
+    "author": [
+      {
+        "family": "Swartjes",
+        "given": "M."
+      },
+      {
+        "family": "Morariu",
+        "given": "A."
+      },
+      {
+        "family": "Niesters",
+        "given": "M."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Aarts",
+        "given": "L."
+      },
+      {
+        "family": "Dahan",
+        "given": "A."
+      }
+    ],
+    "container-title": "Anesthesiology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "115",
+    "page": "1084-1092",
+    "DOI": "10.1097/ALN.0b013e31822fcefd",
+    "PMID": "21873879",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21873879/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "ara-290_R08",
+    "type": "article-journal",
+    "title": "Ketamine does not produce relief of neuropathic pain in mice lacking the β-common receptor (CD131)",
+    "author": [
+      {
+        "family": "Swartjes",
+        "given": "M."
+      },
+      {
+        "family": "Niesters",
+        "given": "M."
+      },
+      {
+        "family": "Heij",
+        "given": "L."
+      },
+      {
+        "family": "Dunne",
+        "given": "A."
+      },
+      {
+        "family": "Aarts",
+        "given": "L."
+      },
+      {
+        "family": "Hand",
+        "given": "C. C."
+      },
+      {
+        "family": "Kim",
+        "given": "H. S."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Dahan",
+        "given": "A."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "e71326",
+    "DOI": "10.1371/journal.pone.0071326",
+    "PMID": "23936499",
+    "PMCID": "PMC3731332",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23936499/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "ara-290_R09",
+    "type": "article-journal",
+    "title": "Modulation of cellular stress response via the erythropoietin/CD131 heteroreceptor complex in mouse mesenchymal-derived cells",
+    "author": [
+      {
+        "family": "Bohr",
+        "given": "S."
+      },
+      {
+        "family": "Patel",
+        "given": "S. J."
+      },
+      {
+        "family": "Vasko",
+        "given": "R."
+      },
+      {
+        "family": "Shen",
+        "given": "K."
+      },
+      {
+        "family": "Iracheta-Vellve",
+        "given": "A."
+      },
+      {
+        "family": "Lee",
+        "given": "J."
+      },
+      {
+        "family": "Bale",
+        "given": "S. S."
+      },
+      {
+        "family": "Chakraborty",
+        "given": "N."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Berthiaume",
+        "given": "F."
+      },
+      {
+        "family": "Yarmush",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Journal of Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "93",
+    "page": "199-210",
+    "DOI": "10.1007/s00109-014-1218-2",
+    "PMID": "25373867",
+    "PMCID": "PMC4482224",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25373867/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "ara-290_R10",
+    "type": "article-journal",
+    "title": "Cibinetide dampens innate immune cell functions thus ameliorating the course of experimental colitis",
+    "author": [
+      {
+        "family": "Nairz",
+        "given": "M."
+      },
+      {
+        "family": "Haschka",
+        "given": "D."
+      },
+      {
+        "family": "Dichtl",
+        "given": "S."
+      },
+      {
+        "family": "Sonnweber",
+        "given": "T."
+      },
+      {
+        "family": "Schroll",
+        "given": "A."
+      },
+      {
+        "family": "Asshoff",
+        "given": "M."
+      },
+      {
+        "family": "Mindur",
+        "given": "J. E."
+      },
+      {
+        "family": "Moser",
+        "given": "P. L."
+      },
+      {
+        "family": "Wolf",
+        "given": "D."
+      },
+      {
+        "family": "Swirski",
+        "given": "F. K."
+      },
+      {
+        "family": "Theurl",
+        "given": "I."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Weiss",
+        "given": "G."
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "13012",
+    "DOI": "10.1038/s41598-017-13046-3",
+    "PMID": "29026145",
+    "PMCID": "PMC5638901",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29026145/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "ara-290_R12",
+    "type": "article-journal",
+    "title": "Characterization of in vitro generated metabolites of selected peptides <2 kDa prohibited in sports",
+    "author": [
+      {
+        "family": "Thomas",
+        "given": "A."
+      },
+      {
+        "family": "Knoop",
+        "given": "A."
+      },
+      {
+        "family": "Schanzer",
+        "given": "W."
+      },
+      {
+        "family": "Thevis",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1799-1803",
+    "DOI": "10.1002/dta.2306",
+    "PMID": "28941172",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28941172/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "ara-290_R13",
+    "type": "article-journal",
+    "title": "The Non-Erythropoietic EPO Analogue Cibinetide Inhibits Osteoclastogenesis In Vitro and Increases Bone Mineral Density in Mice",
+    "author": [
+      {
+        "family": "Awida",
+        "given": "Z."
+      },
+      {
+        "family": "Bachar",
+        "given": "A."
+      },
+      {
+        "family": "Saed",
+        "given": "H."
+      },
+      {
+        "family": "Gorodov",
+        "given": "A."
+      },
+      {
+        "family": "Ben-Califa",
+        "given": "N."
+      },
+      {
+        "family": "Ibrahim",
+        "given": "M."
+      },
+      {
+        "family": "Kolomansky",
+        "given": "A."
+      },
+      {
+        "family": "Iden",
+        "given": "J. A."
+      },
+      {
+        "family": "Graniewitz Visacovsky",
+        "given": "L."
+      },
+      {
+        "family": "Liron",
+        "given": "T."
+      },
+      {
+        "family": "Hiram-Bab",
+        "given": "S."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Gabet",
+        "given": "Y."
+      },
+      {
+        "family": "Neumann",
+        "given": "D."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "55",
+    "DOI": "10.3390/ijms23010055",
+    "PMID": "35008482",
+    "PMCID": "PMC8744753",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35008482/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "ara-290_R14",
+    "type": "article-journal",
+    "title": "ARA 290 relieves pathophysiological pain by targeting TRPV1 channel: Integration between immune system and nociception",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "W."
+      },
+      {
+        "family": "Yu",
+        "given": "G."
+      },
+      {
+        "family": "Zhang",
+        "given": "M."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "73-79",
+    "DOI": "10.1016/j.peptides.2016.01.003",
+    "PMID": "26774587",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26774587/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "ara-290_R15",
+    "type": "article-journal",
+    "title": "A novel proteolysis-resistant cyclic helix B peptide ameliorates kidney ischemia reperfusion injury",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "C."
+      },
+      {
+        "family": "Xu",
+        "given": "Z."
+      },
+      {
+        "family": "Zhao",
+        "given": "Z."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Zhao",
+        "given": "T."
+      },
+      {
+        "family": "Peng",
+        "given": "D."
+      },
+      {
+        "family": "Xu",
+        "given": "M."
+      },
+      {
+        "family": "Rong",
+        "given": "R."
+      },
+      {
+        "family": "Long",
+        "given": "Y. Q."
+      },
+      {
+        "family": "Zhu",
+        "given": "T."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "1842",
+    "page": "2306-2317",
+    "DOI": "10.1016/j.bbadis.2014.09.001",
+    "PMID": "25220479",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25220479/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "ara-290_R16",
+    "type": "article-journal",
+    "title": "Functionalized Biopolymer Particles Enhance Performance of a Tissue-Protective Peptide under Proteolytic and Thermal Stress",
+    "author": [
+      {
+        "family": "Dooley",
+        "given": "K."
+      },
+      {
+        "family": "Devalliere",
+        "given": "J."
+      },
+      {
+        "family": "Uygun",
+        "given": "B. E."
+      },
+      {
+        "family": "Yarmush",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Biomacromolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "2073-2079",
+    "DOI": "10.1021/acs.biomac.6b00280",
+    "PMID": "27219509",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27219509/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "ara-290_R17",
+    "type": "article-journal",
+    "title": "Activation of the EPOR-β common receptor complex by cibinetide ameliorates impaired wound healing in mice with genetic diabetes",
+    "author": [
+      {
+        "family": "Bitto",
+        "given": "A."
+      },
+      {
+        "family": "Irrera",
+        "given": "N."
+      },
+      {
+        "family": "Pizzino",
+        "given": "G."
+      },
+      {
+        "family": "Pallio",
+        "given": "G."
+      },
+      {
+        "family": "Mannino",
+        "given": "F."
+      },
+      {
+        "family": "Vaccaro",
+        "given": "M."
+      },
+      {
+        "family": "Arcoraci",
+        "given": "V."
+      },
+      {
+        "family": "Aliquo",
+        "given": "F."
+      },
+      {
+        "family": "Minutoli",
+        "given": "L."
+      },
+      {
+        "family": "Colonna",
+        "given": "M. R."
+      },
+      {
+        "family": "Galeano",
+        "given": "M. R."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "De Ponte",
+        "given": "C."
+      },
+      {
+        "family": "Collino",
+        "given": "M."
+      },
+      {
+        "family": "Squadrito",
+        "given": "F."
+      },
+      {
+        "family": "Altavilla",
+        "given": "D."
+      }
+    ],
+    "container-title": "Biochimica et Biophysica Acta, Molecular Basis of Disease",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "1864",
+    "page": "632-639",
+    "DOI": "10.1016/j.bbadis.2017.12.006",
+    "PMID": "29223734",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29223734/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "ara-290_R18",
+    "type": "article-journal",
+    "title": "Flipping the molecular switch for innate protection and repair of tissues: Long-lasting effects of a non-erythropoietic small peptide engineered from erythropoietin",
+    "author": [
+      {
+        "family": "Collino",
+        "given": "M."
+      },
+      {
+        "family": "Thiemermann",
+        "given": "C."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      }
+    ],
+    "container-title": "Pharmacology and Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "32-40",
+    "DOI": "10.1016/j.pharmthera.2015.02.005",
+    "PMID": "25728128",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25728128/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "ara-290_R19",
+    "type": "article-journal",
+    "title": "The therapeutic potential of erythropoiesis-stimulating agents for tissue protection: a tale of two receptors",
+    "author": [
+      {
+        "family": "Brines",
+        "given": "M."
+      }
+    ],
+    "container-title": "Blood Purification",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "86-92",
+    "DOI": "10.1159/000245630",
+    "PMID": "20093809",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20093809/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "ara-290_R20",
+    "type": "article-journal",
+    "title": "From Erythropoietin to Its Peptide Derivatives: Smaller but Stronger",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "C."
+      },
+      {
+        "family": "Yang",
+        "given": "C."
+      },
+      {
+        "family": "Zhu",
+        "given": "T."
+      }
+    ],
+    "container-title": "Current Protein and Peptide Science",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "1191-1194",
+    "DOI": "10.2174/1389203717666160909130006",
+    "PMID": "27634443",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27634443/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "ara-290_R21",
+    "type": "article-journal",
+    "title": "Cardioprotection by a nonerythropoietic, tissue-protective peptide mimicking the 3D structure of erythropoietin",
+    "author": [
+      {
+        "family": "Ueba",
+        "given": "H."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Yamin",
+        "given": "M."
+      },
+      {
+        "family": "Umemoto",
+        "given": "T."
+      },
+      {
+        "family": "Ako",
+        "given": "J."
+      },
+      {
+        "family": "Momomura",
+        "given": "S."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Kawakami",
+        "given": "M."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "107",
+    "page": "14357-14362",
+    "DOI": "10.1073/pnas.1003019107",
+    "PMID": "20660739",
+    "PMCID": "PMC2922582",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20660739/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "ara-290_R22",
+    "type": "article-journal",
+    "title": "Low Oxygen Tension Primes Aortic Endothelial Cells to the Reparative Effect of Tissue-Protective Cytokines",
+    "author": [
+      {
+        "family": "Heikal",
+        "given": "L."
+      },
+      {
+        "family": "Ghezzi",
+        "given": "P."
+      },
+      {
+        "family": "Mengozzi",
+        "given": "M."
+      },
+      {
+        "family": "Ferns",
+        "given": "G."
+      }
+    ],
+    "container-title": "Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "709-716",
+    "DOI": "10.2119/molmed.2015.00162",
+    "PMID": "26349058",
+    "PMCID": "PMC4749498",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26349058/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "ara-290_R23",
+    "type": "article-journal",
+    "title": "Cibinetide Protects Isolated Human Islets in a Stressful Environment and Improves Engraftment in the Perspective of Intra Portal Islet Transplantation",
+    "author": [
+      {
+        "family": "Yao",
+        "given": "M."
+      },
+      {
+        "family": "Domogatskaya",
+        "given": "A."
+      },
+      {
+        "family": "Agren",
+        "given": "N."
+      },
+      {
+        "family": "Watanabe",
+        "given": "M."
+      },
+      {
+        "family": "Tokodai",
+        "given": "K."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Ericzon",
+        "given": "B. G."
+      },
+      {
+        "family": "Kumagai-Braesch",
+        "given": "M."
+      },
+      {
+        "family": "Lundgren",
+        "given": "T."
+      }
+    ],
+    "container-title": "Cell Transplantation",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "9636897211039739",
+    "DOI": "10.1177/09636897211039739",
+    "PMID": "34498509",
+    "PMCID": "PMC8436319",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34498509/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "ara-290_R24",
+    "type": "article-journal",
+    "title": "Erythropoietin-derived peptide ARA290 mediates brain tissue protection through the β-common receptor in mice with cerebral ischemic stroke",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "R. L."
+      },
+      {
+        "family": "Yang",
+        "given": "Z. H."
+      },
+      {
+        "family": "Huang",
+        "given": "Y. Y."
+      },
+      {
+        "family": "Hu",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Y. L."
+      },
+      {
+        "family": "Yan",
+        "given": "F."
+      },
+      {
+        "family": "Zheng",
+        "given": "Y. M."
+      },
+      {
+        "family": "Han",
+        "given": "Z. P."
+      },
+      {
+        "family": "Fan",
+        "given": "J. F."
+      },
+      {
+        "family": "Tao",
+        "given": "Z."
+      },
+      {
+        "family": "Zhao",
+        "given": "H. P."
+      },
+      {
+        "family": "Li",
+        "given": "S. J."
+      },
+      {
+        "family": "Luo",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "CNS Neuroscience and Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "e14676",
+    "DOI": "10.1111/cns.14676",
+    "PMID": "38488446",
+    "PMCID": "PMC10941562",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38488446/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "ara-290_R28",
+    "type": "document",
+    "title": "Retraction Note: Delayed administration of pyroglutamate helix B surface peptide (pHBSP), a novel nonerythropoietic analog of erythropoietin, attenuates acute kidney injury",
+    "author": [
+      {
+        "family": "Patel",
+        "given": "N. S. A."
+      },
+      {
+        "family": "Kerr-Peterson",
+        "given": "H. L."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Collino",
+        "given": "M."
+      },
+      {
+        "family": "Rogazzo",
+        "given": "M."
+      },
+      {
+        "family": "Fantozzi",
+        "given": "R."
+      },
+      {
+        "family": "Wood",
+        "given": "E. G."
+      },
+      {
+        "family": "Johnson",
+        "given": "F. L."
+      },
+      {
+        "family": "Yaqoob",
+        "given": "M. M."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Thiemermann",
+        "given": "C."
+      }
+    ],
+    "container-title": "Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "31",
+    "DOI": "10.1186/s10020-026-01439-y",
+    "PMID": "41749083",
+    "PMCID": "PMC12937552",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41749083/",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "ara-290",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "ara-290_R29",
+    "type": "article-journal",
+    "title": "Activation of proPHBSP, the zymogen of a plasma hyaluronan binding serine protease, by an intermolecular autocatalytic mechanism",
+    "author": [
+      {
+        "family": "Etscheid",
+        "given": "M."
+      },
+      {
+        "family": "Hunfeld",
+        "given": "A."
+      },
+      {
+        "family": "Konig",
+        "given": "H."
+      },
+      {
+        "family": "Seitz",
+        "given": "R."
+      },
+      {
+        "family": "Dodt",
+        "given": "J."
+      }
+    ],
+    "container-title": "Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "381",
+    "page": "1223-1231",
+    "DOI": "10.1515/BC.2000.150",
+    "PMID": "11209757",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11209757/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "ara-290_R30",
+    "type": "article-journal",
+    "title": "Safety and efficacy of ARA 290 in sarcoidosis patients with symptoms of small fiber neuropathy: a randomized, double-blind pilot study",
+    "author": [
+      {
+        "family": "Heij",
+        "given": "L."
+      },
+      {
+        "family": "Niesters",
+        "given": "M."
+      },
+      {
+        "family": "Swartjes",
+        "given": "M."
+      },
+      {
+        "family": "Hoitsma",
+        "given": "E."
+      },
+      {
+        "family": "Drent",
+        "given": "M."
+      },
+      {
+        "family": "Dunne",
+        "given": "A."
+      },
+      {
+        "family": "Grutters",
+        "given": "J. C."
+      },
+      {
+        "family": "Vogels",
+        "given": "O."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Dahan",
+        "given": "A."
+      }
+    ],
+    "container-title": "Molecular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "1430-1436",
+    "DOI": "10.2119/molmed.2012.00332",
+    "PMID": "23168581",
+    "PMCID": "PMC3563705",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23168581/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "ara-290_R31",
+    "type": "article-journal",
+    "title": "Cibinetide Improves Corneal Nerve Fiber Abundance in Patients With Sarcoidosis-Associated Small Nerve Fiber Loss and Neuropathic Pain",
+    "author": [
+      {
+        "family": "Culver",
+        "given": "D. A."
+      },
+      {
+        "family": "Dahan",
+        "given": "A."
+      },
+      {
+        "family": "Bajorunas",
+        "given": "D."
+      },
+      {
+        "family": "Jeziorska",
+        "given": "M."
+      },
+      {
+        "family": "van Velzen",
+        "given": "M."
+      },
+      {
+        "family": "Aarts",
+        "given": "L. P. H. J."
+      },
+      {
+        "family": "Tavee",
+        "given": "J."
+      },
+      {
+        "family": "Tannemaat",
+        "given": "M. R."
+      },
+      {
+        "family": "Dunne",
+        "given": "A. N."
+      },
+      {
+        "family": "Kirk",
+        "given": "R. I."
+      },
+      {
+        "family": "Petropoulos",
+        "given": "I. N."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Malik",
+        "given": "R. A."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      }
+    ],
+    "container-title": "Investigative Ophthalmology and Visual Science",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "58",
+    "page": "BIO52-BIO60",
+    "DOI": "10.1167/iovs.16-21291",
+    "PMID": "28475703",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28475703/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "ara-290_R32",
+    "type": "article-journal",
+    "title": "A Phase 2 Clinical Trial on the Use of Cibinetide for the Treatment of Diabetic Macular Edema",
+    "author": [
+      {
+        "family": "Lois",
+        "given": "N."
+      },
+      {
+        "family": "Gardner",
+        "given": "E."
+      },
+      {
+        "family": "McFarland",
+        "given": "M."
+      },
+      {
+        "family": "Armstrong",
+        "given": "D."
+      },
+      {
+        "family": "McNally",
+        "given": "C."
+      },
+      {
+        "family": "Lavery",
+        "given": "N. J."
+      },
+      {
+        "family": "Campbell",
+        "given": "C."
+      },
+      {
+        "family": "Kirk",
+        "given": "R. I."
+      },
+      {
+        "family": "Bajorunas",
+        "given": "D."
+      },
+      {
+        "family": "Dunne",
+        "given": "A."
+      },
+      {
+        "family": "Cerami",
+        "given": "A."
+      },
+      {
+        "family": "Brines",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Clinical Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "2225",
+    "DOI": "10.3390/jcm9072225",
+    "PMID": "32674280",
+    "PMCID": "PMC7408632",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32674280/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "ara-290",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "ara-290_R33",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "ara-290_R34",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "ara-290_R35",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "ara-290_R36",
+    "type": "dataset",
+    "title": "Study of Efficacy of ARA 290 on Corneal Nerve Fiber Density and Neuropathic Symptoms of Subjects With Sarcoidosis (NCT02039687)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT02039687",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "ara-290_R37",
+    "type": "dataset",
+    "title": "The Use of ARA290 for the Treatment of Diabetic Macular Oedema (NCT06626971)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT06626971",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "ara-290_R38",
+    "type": "dataset",
+    "title": "CHEBI:755565, cibinetide",
+    "author": [
+      {
+        "literal": "Chemical Entities of Biological Interest (ChEBI), EMBL-EBI"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:755565",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "ara-290_R39",
+    "type": "dataset",
+    "title": "KEGG DRUG entry D11218, cibinetide",
+    "author": [
+      {
+        "literal": "Kyoto Encyclopedia of Genes and Genomes"
+      }
+    ],
+    "container-title": "KEGG",
+    "URL": "https://www.kegg.jp/entry/D11218",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "ara-290_R40",
+    "type": "dataset",
+    "title": "MeSH supplementary concept record C576178, cibinetide",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "Medical Subject Headings",
+    "URL": "https://id.nlm.nih.gov/mesh/C576178.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "ara-290_R41",
+    "type": "dataset",
+    "title": "ChemSpider record 35013013, cibinetide",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.35013013.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "ara-290_R42",
+    "type": "dataset",
+    "title": "Cognitive and Neural Effects of ARA290 (NCT02070783)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT02070783",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "ara-290_R43",
+    "type": "dataset",
+    "title": "ARA290 in T2D (Effects of ARA 290, an Erythropoietin Analogue) in Prediabetes and Type 2 Diabetes (NCT01933529)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT01933529",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "ara-290",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "ara-290_R44",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (Category 2 list and the table of withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "ara-290",
+      "referenceId": "R44"
+    }
+  }
+]

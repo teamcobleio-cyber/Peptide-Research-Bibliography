@@ -1,0 +1,1593 @@
+[
+  {
+    "id": "citrulline_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9750, L-citrulline",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9750",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "citrulline_R02",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:16349, L-citrulline",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16349",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "citrulline_R03",
+    "type": "dataset",
+    "title": "Chemical component CIR (citrulline)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/CIR",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "citrulline_R04",
+    "type": "dataset",
+    "title": "Crystal structure of human argininosuccinate synthase in complex with aspartate and citrulline",
+    "author": [
+      {
+        "family": "Karlberg",
+        "given": "T."
+      },
+      {
+        "family": "Collins",
+        "given": "R."
+      },
+      {
+        "family": "van den Berg",
+        "given": "S."
+      },
+      {
+        "family": "Flores",
+        "given": "A."
+      },
+      {
+        "family": "Hammarström",
+        "given": "M."
+      },
+      {
+        "family": "Högbom",
+        "given": "M."
+      },
+      {
+        "family": "Holmberg Schiavone",
+        "given": "L."
+      },
+      {
+        "family": "Uppenberg",
+        "given": "J."
+      }
+    ],
+    "container-title": "Protein Data Bank entry 2NZ2",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/2NZ2",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "citrulline_R05",
+    "type": "article-journal",
+    "title": "Structure of human argininosuccinate synthetase.",
+    "author": [
+      {
+        "family": "Karlberg",
+        "given": "T."
+      },
+      {
+        "family": "Collins",
+        "given": "R."
+      },
+      {
+        "family": "van den Berg",
+        "given": "S."
+      },
+      {
+        "family": "Flores",
+        "given": "A."
+      },
+      {
+        "family": "Hammarström",
+        "given": "M."
+      },
+      {
+        "family": "Högbom",
+        "given": "M."
+      },
+      {
+        "family": "Holmberg Schiavone",
+        "given": "L."
+      },
+      {
+        "family": "Uppenberg",
+        "given": "J."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section D: Biological Crystallography",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "64",
+    "page": "279-286",
+    "DOI": "10.1107/S0907444907067455",
+    "PMID": "18323623",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18323623/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "citrulline_R06",
+    "type": "article-journal",
+    "title": "The 1.6 A crystal structure of E. coli argininosuccinate synthetase suggests a conformational change during catalysis.",
+    "author": [
+      {
+        "family": "Lemke",
+        "given": "C. T."
+      },
+      {
+        "family": "Howell",
+        "given": "P. L."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "1153-1164",
+    "DOI": "10.1016/s0969-2126(01)00683-9",
+    "PMID": "11738042",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11738042/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "citrulline_R07",
+    "type": "article-journal",
+    "title": "Substrate induced conformational changes in argininosuccinate synthetase.",
+    "author": [
+      {
+        "family": "Lemke",
+        "given": "C. T."
+      },
+      {
+        "family": "Howell",
+        "given": "P. L."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "277",
+    "page": "13074-13081",
+    "DOI": "10.1074/jbc.M112436200",
+    "PMID": "11809762",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11809762/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "citrulline_R08",
+    "type": "article-journal",
+    "title": "Structures of argininosuccinate synthetase in enzyme-ATP substrates and enzyme-AMP product forms: stereochemistry of the catalytic reaction.",
+    "author": [
+      {
+        "family": "Goto",
+        "given": "M."
+      },
+      {
+        "family": "Omi",
+        "given": "R."
+      },
+      {
+        "family": "Miyahara",
+        "given": "I."
+      },
+      {
+        "family": "Sugahara",
+        "given": "M."
+      },
+      {
+        "family": "Hirotsu",
+        "given": "K."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "22964-22971",
+    "DOI": "10.1074/jbc.M213198200",
+    "PMID": "12684518",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12684518/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "citrulline_R10",
+    "type": "article-journal",
+    "title": "Structure of the mammalian NOS regulator dimethylarginine dimethylaminohydrolase: A basis for the design of specific inhibitors.",
+    "author": [
+      {
+        "family": "Frey",
+        "given": "D."
+      },
+      {
+        "family": "Braun",
+        "given": "O."
+      },
+      {
+        "family": "Briand",
+        "given": "C."
+      },
+      {
+        "family": "Vasák",
+        "given": "M."
+      },
+      {
+        "family": "Grütter",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "901-911",
+    "DOI": "10.1016/j.str.2006.03.006",
+    "PMID": "16698551",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16698551/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "citrulline_R11",
+    "type": "article-journal",
+    "title": "Disruption of methylarginine metabolism impairs vascular homeostasis.",
+    "author": [
+      {
+        "family": "Leiper",
+        "given": "J."
+      },
+      {
+        "family": "Nandi",
+        "given": "M."
+      },
+      {
+        "family": "Torondel",
+        "given": "B."
+      },
+      {
+        "family": "Murray-Rust",
+        "given": "J."
+      },
+      {
+        "family": "Malaki",
+        "given": "M."
+      },
+      {
+        "family": "O'Hara",
+        "given": "B."
+      },
+      {
+        "family": "Rossiter",
+        "given": "S."
+      },
+      {
+        "family": "Anthony",
+        "given": "S."
+      },
+      {
+        "family": "Madhani",
+        "given": "M."
+      },
+      {
+        "family": "Selwood",
+        "given": "D."
+      },
+      {
+        "family": "Smith",
+        "given": "C."
+      },
+      {
+        "family": "Wojciak-Stothard",
+        "given": "B."
+      },
+      {
+        "family": "Rudiger",
+        "given": "A."
+      },
+      {
+        "family": "Stidwill",
+        "given": "R."
+      },
+      {
+        "family": "McDonald",
+        "given": "N. Q."
+      },
+      {
+        "family": "Vallance",
+        "given": "P."
+      }
+    ],
+    "container-title": "Nature Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "198-203",
+    "DOI": "10.1038/nm1543",
+    "PMID": "17273169",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17273169/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "citrulline_R12",
+    "type": "article-journal",
+    "title": "Crystal structures of arginine deiminase with covalent reaction intermediates; implications for catalytic mechanism.",
+    "author": [
+      {
+        "family": "Das",
+        "given": "K."
+      },
+      {
+        "family": "Butler",
+        "given": "G. H."
+      },
+      {
+        "family": "Kwiatkowski",
+        "given": "V."
+      },
+      {
+        "family": "Clark AD",
+        "given": "J. r."
+      },
+      {
+        "family": "Yadav",
+        "given": "P."
+      },
+      {
+        "family": "Arnold",
+        "given": "E."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "657-667",
+    "DOI": "10.1016/j.str.2004.02.017",
+    "PMID": "15062088",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15062088/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "citrulline_R13",
+    "type": "article-journal",
+    "title": "Structural insight into arginine degradation by arginine deiminase, an antibacterial and parasite drug target.",
+    "author": [
+      {
+        "family": "Galkin",
+        "given": "A."
+      },
+      {
+        "family": "Kulakova",
+        "given": "L."
+      },
+      {
+        "family": "Sarikaya",
+        "given": "E."
+      },
+      {
+        "family": "Lim",
+        "given": "K."
+      },
+      {
+        "family": "Howard",
+        "given": "A."
+      },
+      {
+        "family": "Herzberg",
+        "given": "O."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "14001-14008",
+    "DOI": "10.1074/jbc.M313410200",
+    "PMID": "14701825",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/14701825/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "citrulline_R14",
+    "type": "article-journal",
+    "title": "Crystal structures representing the Michaelis complex and the thiouronium reaction intermediate of Pseudomonas aeruginosa arginine deiminase.",
+    "author": [
+      {
+        "family": "Galkin",
+        "given": "A."
+      },
+      {
+        "family": "Lu",
+        "given": "X."
+      },
+      {
+        "family": "Dunaway-Mariano",
+        "given": "D."
+      },
+      {
+        "family": "Herzberg",
+        "given": "O."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "280",
+    "page": "34080-34087",
+    "DOI": "10.1074/jbc.M505471200",
+    "PMID": "16091358",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16091358/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "citrulline_R15",
+    "type": "article-journal",
+    "title": "Crystal structures of arginine kinase in complex with ADP, nitrate, and various phosphagen analogs.",
+    "author": [
+      {
+        "family": "Clark",
+        "given": "S. A."
+      },
+      {
+        "family": "Davulcu",
+        "given": "O."
+      },
+      {
+        "family": "Chapman",
+        "given": "M. S."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "427",
+    "page": "212-217",
+    "DOI": "10.1016/j.bbrc.2012.09.053",
+    "PMID": "22995310",
+    "PMCID": "PMC3480318",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480318/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "citrulline",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "citrulline_R16",
+    "type": "article-journal",
+    "title": "Structural basis of ligand discrimination by two related RNA aptamers resolved by NMR spectroscopy.",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Kochoyan",
+        "given": "M."
+      },
+      {
+        "family": "Burgstaller",
+        "given": "P."
+      },
+      {
+        "family": "Westhof",
+        "given": "E."
+      },
+      {
+        "family": "Famulok",
+        "given": "M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "272",
+    "page": "1343-1347",
+    "DOI": "10.1126/science.272.5266.1343",
+    "PMID": "8650546",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8650546/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "citrulline_R17",
+    "type": "article-journal",
+    "title": "Structural probing and damage selection of citrulline- and arginine-specific RNA aptamers identify base positions required for binding.",
+    "author": [
+      {
+        "family": "Burgstaller",
+        "given": "P."
+      },
+      {
+        "family": "Kochoyan",
+        "given": "M."
+      },
+      {
+        "family": "Famulok",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nucleic Acids Research",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "4769-4776",
+    "DOI": "10.1093/nar/23.23.4769",
+    "PMID": "8532517",
+    "PMCID": "PMC307463",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8532517/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "citrulline_R18",
+    "type": "article-journal",
+    "title": "RNA aptamers that bind L-arginine with sub-micromolar dissociation constants and high enantioselectivity.",
+    "author": [
+      {
+        "family": "Geiger",
+        "given": "A."
+      },
+      {
+        "family": "Burgstaller",
+        "given": "P."
+      },
+      {
+        "family": "von der Eltz",
+        "given": "H."
+      },
+      {
+        "family": "Roeder",
+        "given": "A."
+      },
+      {
+        "family": "Famulok",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nucleic Acids Research",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "1029-1036",
+    "DOI": "10.1093/nar/24.6.1029",
+    "PMID": "8604334",
+    "PMCID": "PMC145747",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8604334/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "citrulline_R19",
+    "type": "article-journal",
+    "title": "Isolation of nitric oxide synthetase, a calmodulin-requiring enzyme.",
+    "author": [
+      {
+        "family": "Bredt",
+        "given": "D. S."
+      },
+      {
+        "family": "Snyder",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "87",
+    "page": "682-685",
+    "DOI": "10.1073/pnas.87.2.682",
+    "PMID": "1689048",
+    "PMCID": "PMC53329",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1689048/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "citrulline_R20",
+    "type": "article-journal",
+    "title": "N omega-hydroxy-L-arginine is an intermediate in the biosynthesis of nitric oxide from L-arginine.",
+    "author": [
+      {
+        "family": "Stuehr",
+        "given": "D. J."
+      },
+      {
+        "family": "Kwon",
+        "given": "N. S."
+      },
+      {
+        "family": "Nathan",
+        "given": "C. F."
+      },
+      {
+        "family": "Griffith",
+        "given": "O. W."
+      },
+      {
+        "family": "Feldman",
+        "given": "P. L."
+      },
+      {
+        "family": "Wiseman",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "266",
+    "page": "6259-6263",
+    "PMID": "1706713",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1706713/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "citrulline_R21",
+    "type": "article-journal",
+    "title": "Vascular endothelial cells synthesize nitric oxide from L-arginine.",
+    "author": [
+      {
+        "family": "Palmer",
+        "given": "R. M."
+      },
+      {
+        "family": "Ashton",
+        "given": "D. S."
+      },
+      {
+        "family": "Moncada",
+        "given": "S."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "333",
+    "page": "664-666",
+    "DOI": "10.1038/333664a0",
+    "PMID": "3131684",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3131684/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "citrulline_R22",
+    "type": "article-journal",
+    "title": "Structure of nitric oxide synthase oxygenase dimer with pterin and substrate.",
+    "author": [
+      {
+        "family": "Crane",
+        "given": "B. R."
+      },
+      {
+        "family": "Arvai",
+        "given": "A. S."
+      },
+      {
+        "family": "Ghosh",
+        "given": "D. K."
+      },
+      {
+        "family": "Wu",
+        "given": "C."
+      },
+      {
+        "family": "Getzoff",
+        "given": "E. D."
+      },
+      {
+        "family": "Stuehr",
+        "given": "D. J."
+      },
+      {
+        "family": "Tainer",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "279",
+    "page": "2121-2126",
+    "DOI": "10.1126/science.279.5359.2121",
+    "PMID": "9516116",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9516116/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "citrulline_R23",
+    "type": "article-journal",
+    "title": "Human ornithine transcarbamylase: crystallographic insights into substrate recognition and conformational changes.",
+    "author": [
+      {
+        "family": "Shi",
+        "given": "D."
+      },
+      {
+        "family": "Morizono",
+        "given": "H."
+      },
+      {
+        "family": "Yu",
+        "given": "X."
+      },
+      {
+        "family": "Tong",
+        "given": "L."
+      },
+      {
+        "family": "Allewell",
+        "given": "N. M."
+      },
+      {
+        "family": "Tuchman",
+        "given": "M."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "354",
+    "page": "501-509",
+    "DOI": "10.1042/0264-6021:3540501",
+    "PMID": "11237854",
+    "PMCID": "PMC1221681",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11237854/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "citrulline_R24",
+    "type": "article-journal",
+    "title": "The mitochondrial ornithine transporter. Bacterial expression, reconstitution, functional characterization, and tissue distribution of two human isoforms.",
+    "author": [
+      {
+        "family": "Fiermonte",
+        "given": "G."
+      },
+      {
+        "family": "Dolce",
+        "given": "V."
+      },
+      {
+        "family": "David",
+        "given": "L."
+      },
+      {
+        "family": "Santorelli",
+        "given": "F. M."
+      },
+      {
+        "family": "Dionisi-Vici",
+        "given": "C."
+      },
+      {
+        "family": "Palmieri",
+        "given": "F."
+      },
+      {
+        "family": "Walker",
+        "given": "J. E."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "32778-32783",
+    "DOI": "10.1074/jbc.M302317200",
+    "PMID": "12807890",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12807890/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "citrulline_R25",
+    "type": "article-journal",
+    "title": "Source and fate of circulating citrulline.",
+    "author": [
+      {
+        "family": "Windmueller",
+        "given": "H. G."
+      },
+      {
+        "family": "Spaeth",
+        "given": "A. E."
+      }
+    ],
+    "container-title": "American Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "241",
+    "page": "E473-E480",
+    "DOI": "10.1152/ajpendo.1981.241.6.E473",
+    "PMID": "7325229",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7325229/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "citrulline_R26",
+    "type": "article-journal",
+    "title": "Citrulline, a novel compatible solute in drought-tolerant wild watermelon leaves, is an efficient hydroxyl radical scavenger.",
+    "author": [
+      {
+        "family": "Akashi",
+        "given": "K."
+      },
+      {
+        "family": "Miyake",
+        "given": "C."
+      },
+      {
+        "family": "Yokota",
+        "given": "A."
+      }
+    ],
+    "container-title": "FEBS Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "508",
+    "page": "438-442",
+    "DOI": "10.1016/s0014-5793(01)03123-4",
+    "PMID": "11728468",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11728468/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "citrulline_R27",
+    "type": "article-journal",
+    "title": "Determination of citrulline in watermelon rind.",
+    "author": [
+      {
+        "family": "Rimando",
+        "given": "A. M."
+      },
+      {
+        "family": "Perkins-Veazie",
+        "given": "P. M."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "1078",
+    "page": "196-200",
+    "DOI": "10.1016/j.chroma.2005.05.009",
+    "PMID": "16007998",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16007998/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "citrulline_R28",
+    "type": "article-journal",
+    "title": "Characterization of human wild-type and mutant argininosuccinate synthetase proteins expressed in bacterial cells.",
+    "author": [
+      {
+        "family": "Shaheen",
+        "given": "N."
+      },
+      {
+        "family": "Kobayashi",
+        "given": "K."
+      },
+      {
+        "family": "Terazono",
+        "given": "H."
+      },
+      {
+        "family": "Fukushige",
+        "given": "T."
+      },
+      {
+        "family": "Horiuchi",
+        "given": "M."
+      },
+      {
+        "family": "Saheki",
+        "given": "T."
+      }
+    ],
+    "container-title": "Enzyme & Protein",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "48",
+    "page": "251-264",
+    "DOI": "10.1159/000474998",
+    "PMID": "8792870",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8792870/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "citrulline_R29",
+    "type": "article-journal",
+    "title": "Almost all about citrulline in mammals.",
+    "author": [
+      {
+        "family": "Curis",
+        "given": "E."
+      },
+      {
+        "family": "Nicolis",
+        "given": "I."
+      },
+      {
+        "family": "Moinard",
+        "given": "C."
+      },
+      {
+        "family": "Osowska",
+        "given": "S."
+      },
+      {
+        "family": "Zerrouk",
+        "given": "N."
+      },
+      {
+        "family": "Bénazeth",
+        "given": "S."
+      },
+      {
+        "family": "Cynober",
+        "given": "L."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "177-205",
+    "DOI": "10.1007/s00726-005-0235-4",
+    "PMID": "16082501",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16082501/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "citrulline_R30",
+    "type": "article-journal",
+    "title": "Structural basis for Ca(2+)-induced activation of human PAD4.",
+    "author": [
+      {
+        "family": "Arita",
+        "given": "K."
+      },
+      {
+        "family": "Hashimoto",
+        "given": "H."
+      },
+      {
+        "family": "Shimizu",
+        "given": "T."
+      },
+      {
+        "family": "Nakashima",
+        "given": "K."
+      },
+      {
+        "family": "Yamada",
+        "given": "M."
+      },
+      {
+        "family": "Sato",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature Structural & Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "777-783",
+    "DOI": "10.1038/nsmb799",
+    "PMID": "15247907",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15247907/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "citrulline_R31",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "citrulline_R32",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "citrulline_R33",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "citrulline_R34",
+    "type": "report",
+    "title": "Natural Health Products Ingredients Database: L-Citrulline",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=1545&lang=eng",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "citrulline_R35",
+    "type": "report",
+    "title": "Questions and Answers on Dietary Supplements",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "citrulline",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "citrulline_R36",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "citrulline",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "citrulline_R37",
+    "type": "dataset",
+    "title": "KEGG COMPOUND C00327: L-Citrulline",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG",
+    "URL": "https://www.kegg.jp/entry/C00327",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "citrulline",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "citrulline_R38",
+    "type": "article-journal",
+    "title": "Citrulline is an essential constituent of antigenic determinants recognized by rheumatoid arthritis-specific autoantibodies.",
+    "author": [
+      {
+        "family": "Schellekens",
+        "given": "G. A."
+      },
+      {
+        "family": "de Jong",
+        "given": "B. A."
+      },
+      {
+        "family": "van den Hoogen",
+        "given": "F. H."
+      },
+      {
+        "family": "van de Putte",
+        "given": "L. B."
+      },
+      {
+        "family": "van Venrooij",
+        "given": "W. J."
+      }
+    ],
+    "container-title": "Journal of Clinical Investigation",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "273-81",
+    "DOI": "10.1172/JCI1316",
+    "PMID": "9421490",
+    "PMCID": "PMC508564",
+    "URL": "https://doi.org/10.1172/JCI1316",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "citrulline_R39",
+    "type": "article-journal",
+    "title": "Postabsorptive plasma citrulline concentration is a marker of absorptive enterocyte mass and intestinal failure in humans.",
+    "author": [
+      {
+        "family": "Crenn",
+        "given": "P."
+      },
+      {
+        "family": "Coudray-Lucas",
+        "given": "C."
+      },
+      {
+        "family": "Thuillier",
+        "given": "F."
+      },
+      {
+        "family": "Cynober",
+        "given": "L."
+      },
+      {
+        "family": "Messing",
+        "given": "B."
+      }
+    ],
+    "container-title": "Gastroenterology",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "119",
+    "page": "1496-505",
+    "DOI": "10.1053/gast.2000.20227",
+    "PMID": "11113071",
+    "URL": "https://doi.org/10.1053/gast.2000.20227",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "citrulline",
+      "referenceId": "R39"
+    }
+  }
+]

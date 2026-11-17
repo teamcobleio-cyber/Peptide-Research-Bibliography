@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "aa-water_pubchem-176",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 176, Acetic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "pubchem-176"
+    }
+  },
+  {
+    "id": "aa-water_pubchem-54670067",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 54670067, Ascorbic acid",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/54670067",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "pubchem-54670067"
+    }
+  },
+  {
+    "id": "aa-water_dailymed-acetic-irrigation",
+    "type": "report",
+    "title": "0.25% Acetic Acid Irrigation, USP in Plastic Pour Bottle",
+    "author": [
+      {
+        "literal": "Structured product label via U.S. National Library of Medicine DailyMed"
+      }
+    ],
+    "container-title": "DailyMed (set id 41bc12af-fac5-4ac1-b907-dcb3e35a054c)",
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41bc12af-fac5-4ac1-b907-dcb3e35a054c",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "dailymed-acetic-irrigation"
+    }
+  },
+  {
+    "id": "aa-water_patel-1990",
+    "type": "article-journal",
+    "title": "Chemical pathways of peptide degradation. II. Kinetics of deamidation of an asparaginyl residue in a model hexapeptide.",
+    "author": [
+      {
+        "family": "Patel",
+        "given": "K."
+      },
+      {
+        "family": "Borchardt",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Pharm Res",
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "703-11",
+    "DOI": "10.1023/a:1015807303766",
+    "PMID": "2395797",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2395797/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "patel-1990"
+    }
+  },
+  {
+    "id": "aa-water_geiger-1987",
+    "type": "article-journal",
+    "title": "Deamidation, isomerization, and racemization at asparaginyl and aspartyl residues in peptides. Succinimide-linked reactions that contribute to protein degradation.",
+    "author": [
+      {
+        "family": "Geiger",
+        "given": "T."
+      },
+      {
+        "family": "Clarke",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "262",
+    "page": "785-94",
+    "PMID": "3805008",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3805008/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "geiger-1987"
+    }
+  },
+  {
+    "id": "aa-water_oliyai-1993",
+    "type": "article-journal",
+    "title": "Chemical pathways of peptide degradation. IV. Pathways, kinetics, and mechanism of degradation of an aspartyl residue in a model hexapeptide.",
+    "author": [
+      {
+        "family": "Oliyai",
+        "given": "C."
+      },
+      {
+        "family": "Borchardt",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Pharm Res",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "95-102",
+    "DOI": "10.1023/a:1018981231468",
+    "PMID": "8430066",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8430066/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "oliyai-1993"
+    }
+  },
+  {
+    "id": "aa-water_oliyai-1994",
+    "type": "article-journal",
+    "title": "Chemical pathways of peptide degradation. VI. Effect of the primary sequence on the pathways of degradation of aspartyl residues in model hexapeptides.",
+    "author": [
+      {
+        "family": "Oliyai",
+        "given": "C."
+      },
+      {
+        "family": "Borchardt",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Pharm Res",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "751-8",
+    "DOI": "10.1023/a:1018944800691",
+    "PMID": "8058648",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8058648/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "oliyai-1994"
+    }
+  },
+  {
+    "id": "aa-water_manning-2010",
+    "type": "article-journal",
+    "title": "Stability of protein pharmaceuticals: an update.",
+    "author": [
+      {
+        "family": "Manning",
+        "given": "M. C."
+      },
+      {
+        "family": "Chou",
+        "given": "D. K."
+      },
+      {
+        "family": "Murphy",
+        "given": "B. M."
+      },
+      {
+        "family": "Payne",
+        "given": "R. W."
+      },
+      {
+        "family": "Katayama",
+        "given": "D. S."
+      }
+    ],
+    "container-title": "Pharm Res",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "544-75",
+    "DOI": "10.1007/s11095-009-0045-6",
+    "PMID": "20143256",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20143256/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "manning-2010"
+    }
+  },
+  {
+    "id": "aa-water_roux-2008",
+    "type": "article-journal",
+    "title": "Elimination and exchange of trifluoroacetate counter-ion from cationic peptides: a critical evaluation of different approaches.",
+    "author": [
+      {
+        "family": "Roux",
+        "given": "S."
+      },
+      {
+        "family": "Zékri",
+        "given": "E."
+      },
+      {
+        "family": "Rousseau",
+        "given": "B."
+      },
+      {
+        "family": "Paternostre",
+        "given": "M."
+      },
+      {
+        "family": "Cintrat",
+        "given": "J. C."
+      },
+      {
+        "family": "Fay",
+        "given": "N."
+      }
+    ],
+    "container-title": "J Pept Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "354-9",
+    "DOI": "10.1002/psc.951",
+    "PMID": "18035848",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18035848/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "roux-2008"
+    }
+  },
+  {
+    "id": "aa-water_andrushchenko-2007",
+    "type": "article-journal",
+    "title": "Optimization of the hydrochloric acid concentration used for trifluoroacetate removal from synthetic peptides.",
+    "author": [
+      {
+        "family": "Andrushchenko",
+        "given": "V. V."
+      },
+      {
+        "family": "Vogel",
+        "given": "H. J."
+      },
+      {
+        "family": "Prenner",
+        "given": "E. J."
+      }
+    ],
+    "container-title": "J Pept Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "37-43",
+    "DOI": "10.1002/psc.793",
+    "PMID": "17031869",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17031869/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "andrushchenko-2007"
+    }
+  },
+  {
+    "id": "aa-water_mrozik-2012",
+    "type": "article-journal",
+    "title": "Determination of counter-ions in synthetic peptides by ion chromatography, capillary isotachophoresis and capillary electrophoresis.",
+    "author": [
+      {
+        "family": "Mrozik",
+        "given": "W."
+      },
+      {
+        "family": "Markowska",
+        "given": "A."
+      },
+      {
+        "family": "Guzik",
+        "given": "L."
+      },
+      {
+        "family": "Kraska",
+        "given": "B."
+      },
+      {
+        "family": "Kamysz",
+        "given": "W."
+      }
+    ],
+    "container-title": "J Pept Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "192-8",
+    "DOI": "10.1002/psc.1436",
+    "PMID": "22252914",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22252914/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "mrozik-2012"
+    }
+  },
+  {
+    "id": "aa-water_sazelova-2006",
+    "type": "article-journal",
+    "title": "Determination of purity degree and counter-ion content in lecirelin by capillary zone electrophoresis and capillary isotachophoresis.",
+    "author": [
+      {
+        "family": "Sázelová",
+        "given": "P."
+      },
+      {
+        "family": "Kasicka",
+        "given": "V."
+      },
+      {
+        "family": "Solínová",
+        "given": "V."
+      },
+      {
+        "family": "Koval",
+        "given": "D."
+      }
+    ],
+    "container-title": "J Chromatogr B Analyt Technol Biomed Life Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "841",
+    "page": "145-51",
+    "DOI": "10.1016/j.jchromb.2006.04.006",
+    "PMID": "16687256",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16687256/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "sazelova-2006"
+    }
+  },
+  {
+    "id": "aa-water_sikora-2020",
+    "type": "article-journal",
+    "title": "The Role of Counter-Ions in Peptides-An Overview.",
+    "author": [
+      {
+        "family": "Sikora",
+        "given": "K."
+      },
+      {
+        "family": "Jaśkiewicz",
+        "given": "M."
+      },
+      {
+        "family": "Neubauer",
+        "given": "D."
+      },
+      {
+        "family": "Migoń",
+        "given": "D."
+      },
+      {
+        "family": "Kamysz",
+        "given": "W."
+      }
+    ],
+    "container-title": "Pharmaceuticals (Basel)",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "442",
+    "DOI": "10.3390/ph13120442",
+    "PMID": "33287352",
+    "PMCID": "PMC7761850",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7761850/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "sikora-2020"
+    }
+  },
+  {
+    "id": "aa-water_sikora-2018",
+    "type": "article-journal",
+    "title": "Counter-ion effect on antistaphylococcal activity and cytotoxicity of selected antimicrobial peptides.",
+    "author": [
+      {
+        "family": "Sikora",
+        "given": "K."
+      },
+      {
+        "family": "Jaśkiewicz",
+        "given": "M."
+      },
+      {
+        "family": "Neubauer",
+        "given": "D."
+      },
+      {
+        "family": "Bauer",
+        "given": "M."
+      },
+      {
+        "family": "Bartoszewska",
+        "given": "S."
+      },
+      {
+        "family": "Barańska-Rybak",
+        "given": "W."
+      },
+      {
+        "family": "Kamysz",
+        "given": "W."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "50",
+    "page": "609-619",
+    "DOI": "10.1007/s00726-017-2536-9",
+    "PMID": "29307075",
+    "PMCID": "PMC5917001",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5917001/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "sikora-2018"
+    }
+  },
+  {
+    "id": "aa-water_whittingham-2002",
+    "type": "article-journal",
+    "title": "Insulin at pH 2: structural analysis of the conditions promoting insulin fibre formation.",
+    "author": [
+      {
+        "family": "Whittingham",
+        "given": "J. L."
+      },
+      {
+        "family": "Scott",
+        "given": "D. J."
+      },
+      {
+        "family": "Chance",
+        "given": "K."
+      },
+      {
+        "family": "Wilson",
+        "given": "A."
+      },
+      {
+        "family": "Finch",
+        "given": "J."
+      },
+      {
+        "family": "Brange",
+        "given": "J."
+      },
+      {
+        "family": "Guy Dodson",
+        "given": "G."
+      }
+    ],
+    "container-title": "J Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "318",
+    "page": "479-90",
+    "DOI": "10.1016/S0022-2836(02)00021-9",
+    "PMID": "12051853",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12051853/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "whittingham-2002"
+    }
+  },
+  {
+    "id": "aa-water_nielsen-2001",
+    "type": "article-journal",
+    "title": "Studies of the structure of insulin fibrils by Fourier transform infrared (FTIR) spectroscopy and electron microscopy.",
+    "author": [
+      {
+        "family": "Nielsen",
+        "given": "L."
+      },
+      {
+        "family": "Frokjaer",
+        "given": "S."
+      },
+      {
+        "family": "Carpenter",
+        "given": "J. F."
+      },
+      {
+        "family": "Brange",
+        "given": "J."
+      }
+    ],
+    "container-title": "J Pharm Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "90",
+    "page": "29-37",
+    "DOI": "10.1002/1520-6017(200101)90:1<29::aid-jps4>3.0.co;2-4",
+    "PMID": "11064376",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11064376/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "nielsen-2001"
+    }
+  },
+  {
+    "id": "aa-water_pem-2023",
+    "type": "article-journal",
+    "title": "FTIR spectroscopy and molecular level insight of diluted aqueous solutions of acetic acid.",
+    "author": [
+      {
+        "family": "Pem",
+        "given": "B."
+      },
+      {
+        "family": "Brkljača",
+        "given": "Z."
+      },
+      {
+        "family": "Philippe",
+        "given": "A."
+      },
+      {
+        "family": "Schaumann",
+        "given": "G. E."
+      },
+      {
+        "family": "Vazdar",
+        "given": "M."
+      },
+      {
+        "family": "Bakarić",
+        "given": "D."
+      }
+    ],
+    "container-title": "Spectrochim Acta A Mol Biomol Spectrosc",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "302",
+    "page": "123135",
+    "DOI": "10.1016/j.saa.2023.123135",
+    "PMID": "37454436",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37454436/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "pem-2023"
+    }
+  },
+  {
+    "id": "aa-water_halstead-2015",
+    "type": "article-journal",
+    "title": "The Antibacterial Activity of Acetic Acid against Biofilm-Producing Pathogens of Relevance to Burns Patients.",
+    "author": [
+      {
+        "family": "Halstead",
+        "given": "F. D."
+      },
+      {
+        "family": "Rauf",
+        "given": "M."
+      },
+      {
+        "family": "Moiemen",
+        "given": "N. S."
+      },
+      {
+        "family": "Bamford",
+        "given": "A."
+      },
+      {
+        "family": "Wearn",
+        "given": "C. M."
+      },
+      {
+        "family": "Fraise",
+        "given": "A. P."
+      },
+      {
+        "family": "Lund",
+        "given": "P. A."
+      },
+      {
+        "family": "Oppenheim",
+        "given": "B. A."
+      },
+      {
+        "family": "Webber",
+        "given": "M. A."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "e0136190",
+    "DOI": "10.1371/journal.pone.0136190",
+    "PMID": "26352256",
+    "PMCID": "PMC4566994",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566994/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "halstead-2015"
+    }
+  },
+  {
+    "id": "aa-water_bjarnsholt-2015",
+    "type": "article-journal",
+    "title": "Antibiofilm Properties of Acetic Acid.",
+    "author": [
+      {
+        "family": "Bjarnsholt",
+        "given": "T."
+      },
+      {
+        "family": "Alhede",
+        "given": "M."
+      },
+      {
+        "literal": "Jensen PØ"
+      },
+      {
+        "family": "Nielsen",
+        "given": "A. K."
+      },
+      {
+        "family": "Johansen",
+        "given": "H. K."
+      },
+      {
+        "family": "Homøe",
+        "given": "P."
+      },
+      {
+        "family": "Høiby",
+        "given": "N."
+      },
+      {
+        "family": "Givskov",
+        "given": "M."
+      },
+      {
+        "family": "Kirketerp-Møller",
+        "given": "K."
+      }
+    ],
+    "container-title": "Adv Wound Care (New Rochelle)",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "4",
+    "page": "363-372",
+    "DOI": "10.1089/wound.2014.0554",
+    "PMID": "26155378",
+    "PMCID": "PMC4486441",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26155378/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "bjarnsholt-2015"
+    }
+  },
+  {
+    "id": "aa-water_ryssel-2009",
+    "type": "article-journal",
+    "title": "The antimicrobial effect of acetic acid--an alternative to common local antiseptics?",
+    "author": [
+      {
+        "family": "Ryssel",
+        "given": "H."
+      },
+      {
+        "family": "Kloeters",
+        "given": "O."
+      },
+      {
+        "family": "Germann",
+        "given": "G."
+      },
+      {
+        "family": "Schäfer",
+        "given": "T."
+      },
+      {
+        "family": "Wiedemann",
+        "given": "G."
+      },
+      {
+        "family": "Oehlbauer",
+        "given": "M."
+      }
+    ],
+    "container-title": "Burns",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "695-700",
+    "DOI": "10.1016/j.burns.2008.11.009",
+    "PMID": "19286325",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19286325/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "ryssel-2009"
+    }
+  },
+  {
+    "id": "aa-water_fraise-2013",
+    "type": "article-journal",
+    "title": "The antibacterial activity and stability of acetic acid.",
+    "author": [
+      {
+        "family": "Fraise",
+        "given": "A. P."
+      },
+      {
+        "family": "Wilkinson",
+        "given": "M. A."
+      },
+      {
+        "family": "Bradley",
+        "given": "C. R."
+      },
+      {
+        "family": "Oppenheim",
+        "given": "B."
+      },
+      {
+        "family": "Moiemen",
+        "given": "N."
+      }
+    ],
+    "container-title": "J Hosp Infect",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "84",
+    "page": "329-31",
+    "DOI": "10.1016/j.jhin.2013.05.001",
+    "PMID": "23747099",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23747099/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "fraise-2013"
+    }
+  },
+  {
+    "id": "aa-water_stratford-2013",
+    "type": "article-journal",
+    "title": "Weak-acid preservatives: pH and proton movements in the yeast Saccharomyces cerevisiae.",
+    "author": [
+      {
+        "family": "Stratford",
+        "given": "M."
+      },
+      {
+        "family": "Nebe-von-Caron",
+        "given": "G."
+      },
+      {
+        "family": "Steels",
+        "given": "H."
+      },
+      {
+        "family": "Novodvorska",
+        "given": "M."
+      },
+      {
+        "family": "Ueckert",
+        "given": "J."
+      },
+      {
+        "family": "Archer",
+        "given": "D. B."
+      }
+    ],
+    "container-title": "Int J Food Microbiol",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "161",
+    "page": "164-71",
+    "DOI": "10.1016/j.ijfoodmicro.2012.12.013",
+    "PMID": "23334094",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23334094/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "aa-water",
+      "referenceId": "stratford-2013"
+    }
+  },
+  {
+    "id": "aa-water_db-drugsfda",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "db-drugsfda"
+    }
+  },
+  {
+    "id": "aa-water_db-ema-medicines",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "db-ema-medicines"
+    }
+  },
+  {
+    "id": "aa-water_db-dpd",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "db-dpd"
+    }
+  },
+  {
+    "id": "aa-water_cfr-184-1005",
+    "type": "report",
+    "title": "21 CFR 184.1005: Acetic acid (substances generally recognized as safe)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Code of Federal Regulations, eCFR",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/current/title-21/section-184.1005",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "cfr-184-1005"
+    }
+  },
+  {
+    "id": "aa-water_chebi-15366",
+    "type": "dataset",
+    "title": "CHEBI:15366, acetic acid",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15366",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "chebi-15366"
+    }
+  },
+  {
+    "id": "aa-water_pubchem-962",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 962, Water",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "aa-water",
+      "referenceId": "pubchem-962"
+    }
+  },
+  {
+    "id": "aa-water_bachem-solubilization",
+    "type": "document",
+    "title": "How to dissolve a peptide? (technical FAQ)",
+    "author": [
+      {
+        "literal": "Bachem"
+      }
+    ],
+    "container-title": "Bachem",
+    "URL": "https://www.bachem.com/helpie_faq/how-to-dissolve-a-peptide/",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "bachem-solubilization"
+    }
+  },
+  {
+    "id": "aa-water_genscript-solubility",
+    "type": "document",
+    "title": "Peptide Solubility Guidelines",
+    "author": [
+      {
+        "literal": "GenScript"
+      }
+    ],
+    "container-title": "GenScript",
+    "URL": "https://www.genscript.com/gsfiles/techfiles/peptide_solubility_guidelines.pdf",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "genscript-solubility"
+    }
+  },
+  {
+    "id": "aa-water_dailymed-bwfi",
+    "type": "report",
+    "title": "[Reconstitution solution] injection, solution (structured product label, revised 08/2019)",
+    "author": [
+      {
+        "literal": "Hospira, Inc."
+      }
+    ],
+    "container-title": "DailyMed, U.S. National Library of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87d6e9dc-fe3b-4593-ac9a-d7493d1959c7",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "dailymed-bwfi"
+    }
+  },
+  {
+    "id": "aa-water_reg-wada-2026",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "reg-wada-2026"
+    }
+  },
+  {
+    "id": "aa-water_reg-fda-bulks",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (bulk substances nominated under sections 503A or 503B), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "aa-water",
+      "referenceId": "reg-fda-bulks"
+    }
+  }
+]

@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "hcg_R01",
+    "type": "dataset",
+    "title": "UniProtKB P01215 (GLHA_HUMAN): Glycoprotein hormones alpha chain, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/P01215/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "hcg_R02",
+    "type": "dataset",
+    "title": "UniProtKB P0DN86 (CGB3_HUMAN): Choriogonadotropin subunit beta 3, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt Knowledgebase",
+    "URL": "https://www.uniprot.org/uniprotkb/P0DN86/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "hcg_R03",
+    "type": "article-journal",
+    "title": "Crystal structure of human chorionic gonadotropin.",
+    "author": [
+      {
+        "family": "Lapthorn",
+        "given": "A. J."
+      },
+      {
+        "family": "Harris",
+        "given": "D. C."
+      },
+      {
+        "family": "Littlejohn",
+        "given": "A."
+      },
+      {
+        "family": "Lustbader",
+        "given": "J. W."
+      },
+      {
+        "family": "Canfield",
+        "given": "R. E."
+      },
+      {
+        "family": "Machin",
+        "given": "K. J."
+      },
+      {
+        "family": "Morgan",
+        "given": "F. J."
+      },
+      {
+        "family": "Isaacs",
+        "given": "N. W."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "369",
+    "page": "455-461",
+    "DOI": "10.1038/369455a0",
+    "PMID": "8202136",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8202136/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "hcg_R04",
+    "type": "article-journal",
+    "title": "Structure of human chorionic gonadotropin at 2.6 A resolution from MAD analysis of the selenomethionyl protein.",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "H."
+      },
+      {
+        "family": "Lustbader",
+        "given": "J. W."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Canfield",
+        "given": "R. E."
+      },
+      {
+        "family": "Hendrickson",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "2",
+    "page": "545-558",
+    "DOI": "10.1016/s0969-2126(00)00054-x",
+    "PMID": "7922031",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7922031/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "hcg_R05",
+    "type": "article-journal",
+    "title": "Structures of full-length glycoprotein hormone receptor signalling complexes.",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "J."
+      },
+      {
+        "family": "Xu",
+        "given": "P."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Croll",
+        "given": "T."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Shi",
+        "given": "J."
+      },
+      {
+        "family": "Luan",
+        "given": "X."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "You",
+        "given": "E."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "S."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "598",
+    "page": "688-692",
+    "DOI": "10.1038/s41586-021-03924-2",
+    "PMID": "34552239",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34552239/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "hcg_R06",
+    "type": "article-journal",
+    "title": "Crystal structure of a ternary complex between human chorionic gonadotropin (hCG) and two Fv fragments specific for the alpha and beta-subunits.",
+    "author": [
+      {
+        "family": "Tegoni",
+        "given": "M."
+      },
+      {
+        "family": "Spinelli",
+        "given": "S."
+      },
+      {
+        "family": "Verhoeyen",
+        "given": "M."
+      },
+      {
+        "family": "Davis",
+        "given": "P."
+      },
+      {
+        "family": "Cambillau",
+        "given": "C."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "289",
+    "page": "1375-1385",
+    "DOI": "10.1006/jmbi.1999.2845",
+    "PMID": "10373373",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10373373/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "hcg_R07",
+    "type": "article-journal",
+    "title": "Site specificity of the chorionic gonadotropin N-linked oligosaccharides in signal transduction.",
+    "author": [
+      {
+        "family": "Matzuk",
+        "given": "M. M."
+      },
+      {
+        "family": "Keene",
+        "given": "J. L."
+      },
+      {
+        "family": "Boime",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "264",
+    "page": "2409-2414",
+    "PMID": "2536708",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2536708/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "hcg_R08",
+    "type": "article-journal",
+    "title": "Site-specific processing of the N-linked oligosaccharides of the human chorionic gonadotropin alpha subunit.",
+    "author": [
+      {
+        "family": "Bielinska",
+        "given": "M."
+      },
+      {
+        "family": "Matzuk",
+        "given": "M. M."
+      },
+      {
+        "family": "Boime",
+        "given": "I."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "264",
+    "page": "17113-17118",
+    "PMID": "2477364",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2477364/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "hcg_R09",
+    "type": "article-journal",
+    "title": "Studies on the relevance of the glycan at Asn-52 of the alpha-subunit of human chorionic gonadotropin in the alphabeta dimer.",
+    "author": [
+      {
+        "family": "Erbel",
+        "given": "P. J."
+      },
+      {
+        "family": "Haseley",
+        "given": "S. R."
+      },
+      {
+        "family": "Kamerling",
+        "given": "J. P."
+      },
+      {
+        "family": "Vliegenthart",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "364",
+    "page": "485-495",
+    "DOI": "10.1042/BJ20011482",
+    "PMID": "12023892",
+    "PMCID": "PMC1222594",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12023892/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "hcg_R10",
+    "type": "article-journal",
+    "title": "Insights into the hyperglycosylation of human chorionic gonadotropin revealed by glycomics analysis.",
+    "author": [
+      {
+        "family": "Ibeto",
+        "given": "L."
+      },
+      {
+        "family": "Antonopoulos",
+        "given": "A."
+      },
+      {
+        "family": "Grassi",
+        "given": "P."
+      },
+      {
+        "family": "Pang",
+        "given": "P. C."
+      },
+      {
+        "family": "Panico",
+        "given": "M."
+      },
+      {
+        "family": "Bobdiwala",
+        "given": "S."
+      },
+      {
+        "family": "Al-Memar",
+        "given": "M."
+      },
+      {
+        "family": "Davis",
+        "given": "P."
+      },
+      {
+        "family": "Davis",
+        "given": "M."
+      },
+      {
+        "family": "Norman Taylor",
+        "given": "J."
+      },
+      {
+        "family": "Almeida",
+        "given": "P."
+      },
+      {
+        "family": "Johnson",
+        "given": "M. R."
+      },
+      {
+        "family": "Harvey",
+        "given": "R."
+      },
+      {
+        "family": "Bourne",
+        "given": "T."
+      },
+      {
+        "family": "Seckl",
+        "given": "M."
+      },
+      {
+        "family": "Clark",
+        "given": "G."
+      },
+      {
+        "family": "Haslam",
+        "given": "S. M."
+      },
+      {
+        "family": "Dell",
+        "given": "A."
+      }
+    ],
+    "container-title": "PLoS One",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "e0228507",
+    "DOI": "10.1371/journal.pone.0228507",
+    "PMID": "32045434",
+    "PMCID": "PMC7012436",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32045434/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "hcg_R11",
+    "type": "article-journal",
+    "title": "Recognition of N-glycoforms in human chorionic gonadotropin by monoclonal antibodies and their interaction motifs.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "D."
+      },
+      {
+        "family": "Zhang",
+        "given": "P."
+      },
+      {
+        "family": "Li",
+        "given": "F."
+      },
+      {
+        "family": "Chi",
+        "given": "L."
+      },
+      {
+        "family": "Zhu",
+        "given": "D."
+      },
+      {
+        "family": "Zhang",
+        "given": "Q."
+      },
+      {
+        "family": "Chi",
+        "given": "L."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "290",
+    "page": "22715-22723",
+    "DOI": "10.1074/jbc.M115.657072",
+    "PMID": "26240146",
+    "PMCID": "PMC4566243",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26240146/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "hcg_R12",
+    "type": "article-journal",
+    "title": "Human lutropin (hLH) and choriogonadotropin (CG) are assembled by different pathways: a model of hLH assembly.",
+    "author": [
+      {
+        "family": "Bernard",
+        "given": "M. P."
+      },
+      {
+        "family": "Lin",
+        "given": "W."
+      },
+      {
+        "family": "Kholodovych",
+        "given": "V."
+      },
+      {
+        "family": "Moyle",
+        "given": "W. R."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "289",
+    "page": "14360-14369",
+    "DOI": "10.1074/jbc.M113.535609",
+    "PMID": "24692561",
+    "PMCID": "PMC4022902",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24692561/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "hcg_R13",
+    "type": "article-journal",
+    "title": "The crystal structure of the β subunit of luteinizing hormone and a model for the intact hormone.",
+    "author": [
+      {
+        "family": "Larson",
+        "given": "S. B."
+      },
+      {
+        "family": "McPherson",
+        "given": "A."
+      }
+    ],
+    "container-title": "Current Research in Structural Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "1",
+    "page": "1-5",
+    "DOI": "10.1016/j.crstbi.2019.07.001",
+    "PMID": "34235462",
+    "PMCID": "PMC8244496",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34235462/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "hcg_R14",
+    "type": "article-journal",
+    "title": "Model of human chorionic gonadotropin and lutropin receptor interaction that explains signal transduction of the glycoprotein hormones.",
+    "author": [
+      {
+        "family": "Moyle",
+        "given": "W. R."
+      },
+      {
+        "family": "Campbell",
+        "given": "R. K."
+      },
+      {
+        "family": "Rao",
+        "given": "S. N."
+      },
+      {
+        "family": "Ayad",
+        "given": "N. G."
+      },
+      {
+        "family": "Bernard",
+        "given": "M. P."
+      },
+      {
+        "family": "Han",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "270",
+    "page": "20020-20031",
+    "DOI": "10.1074/jbc.270.34.20020",
+    "PMID": "7650020",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7650020/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "hcg_R15",
+    "type": "article-journal",
+    "title": "Thyrotropic action of human chorionic gonadotropin.",
+    "author": [
+      {
+        "family": "Yoshimura",
+        "given": "M."
+      },
+      {
+        "family": "Hershman",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Thyroid",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "425-434",
+    "DOI": "10.1089/thy.1995.5.425",
+    "PMID": "8563483",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8563483/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "hcg_R16",
+    "type": "article-journal",
+    "title": "Determination of the glycoforms of human chorionic gonadotropin beta-core fragment by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry.",
+    "author": [
+      {
+        "family": "Jacoby",
+        "given": "E. S."
+      },
+      {
+        "family": "Kicman",
+        "given": "A. T."
+      },
+      {
+        "family": "Laidler",
+        "given": "P."
+      },
+      {
+        "family": "Iles",
+        "given": "R. K."
+      }
+    ],
+    "container-title": "Clinical Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "46",
+    "page": "1796-1803",
+    "PMID": "11067815",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11067815/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "hcg_R17",
+    "type": "article-journal",
+    "title": "Structural characterisation of human recombinant glycohormones follitropin, lutropin and choriogonadotropin expressed in Chinese hamster ovary cells.",
+    "author": [
+      {
+        "family": "Amoresano",
+        "given": "A."
+      },
+      {
+        "family": "Siciliano",
+        "given": "R."
+      },
+      {
+        "family": "Orrù",
+        "given": "S."
+      },
+      {
+        "family": "Napoleoni",
+        "given": "R."
+      },
+      {
+        "family": "Altarocca",
+        "given": "V."
+      },
+      {
+        "family": "De Luca",
+        "given": "E."
+      },
+      {
+        "family": "Sirna",
+        "given": "A."
+      },
+      {
+        "family": "Pucci",
+        "given": "P."
+      }
+    ],
+    "container-title": "European Journal of Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "242",
+    "page": "608-618",
+    "DOI": "10.1111/j.1432-1033.1996.0608r.x",
+    "PMID": "9022688",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9022688/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "hcg_R19",
+    "type": "report",
+    "title": "WHO International Standard, 6th International Standard for Chorionic Gonadotrophin, human, NIBSC code 18/244: Instructions for use (Version 4.0, 20/10/2025)",
+    "author": [
+      {
+        "literal": "National Institute for Biological Standards and Control"
+      }
+    ],
+    "container-title": "NIBSC, Medicines and Healthcare products Regulatory Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://nibsc.org/documents/ifu/18-244.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "hcg_R20",
+    "type": "article-journal",
+    "title": "New discoveries on the biology and detection of human chorionic gonadotropin.",
+    "author": [
+      {
+        "family": "Cole",
+        "given": "L. A."
+      }
+    ],
+    "container-title": "Reproductive Biology and Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "8",
+    "DOI": "10.1186/1477-7827-7-8",
+    "PMID": "19171054",
+    "PMCID": "PMC2649930",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19171054/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "hcg_R21",
+    "type": "dataset",
+    "title": "RCSB PDB entry 1HCN: Structure of human chorionic gonadotropin at 2.6 angstroms resolution from MAD analysis of the selenomethionyl protein",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "H."
+      },
+      {
+        "family": "Lustbader",
+        "given": "J. W."
+      },
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Canfield",
+        "given": "R. E."
+      },
+      {
+        "family": "Hendrickson",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1HCN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "hcg_R22",
+    "type": "dataset",
+    "title": "RCSB PDB entry 1HRP: Crystal structure of human chorionic gonadotropin",
+    "author": [
+      {
+        "family": "Lapthorn",
+        "given": "A. J."
+      },
+      {
+        "family": "Harris",
+        "given": "D. C."
+      },
+      {
+        "family": "Littlejohn",
+        "given": "A."
+      },
+      {
+        "family": "Lustbader",
+        "given": "J. W."
+      },
+      {
+        "family": "Canfield",
+        "given": "R. E."
+      },
+      {
+        "family": "Machin",
+        "given": "K. J."
+      },
+      {
+        "family": "Morgan",
+        "given": "F. J."
+      },
+      {
+        "family": "Isaacs",
+        "given": "N. W."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1HRP",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "hcg_R23",
+    "type": "dataset",
+    "title": "RCSB PDB entry 7FII: luteinizing hormone/choriogonadotropin receptor-chorionic gonadotropin-Gs complex",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "J."
+      },
+      {
+        "family": "Xu",
+        "given": "P."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Croll",
+        "given": "T."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Shi",
+        "given": "J."
+      },
+      {
+        "family": "Luan",
+        "given": "X."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "You",
+        "given": "E."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "S."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7FII",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "hcg_R24",
+    "type": "dataset",
+    "title": "RCSB PDB entry 7FIH: luteinizing hormone/choriogonadotropin receptor(S277I)-chorionic gonadotropin-Gs-Org43553 complex",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "J."
+      },
+      {
+        "family": "Xu",
+        "given": "P."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Croll",
+        "given": "T."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Shi",
+        "given": "J."
+      },
+      {
+        "family": "Luan",
+        "given": "X."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "You",
+        "given": "E."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "S."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7FIH",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "hcg_R25",
+    "type": "dataset",
+    "title": "Substance record: CHORIONIC GONADOTROPIN, UNII 20ED16GHEB",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/20ED16GHEB",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "hcg_R26",
+    "type": "dataset",
+    "title": "Substance record: CHORIOGONADOTROPIN ALFA, UNII 6413W06WR3",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/6413W06WR3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "hcg_R27",
+    "type": "dataset",
+    "title": "PUG-REST compound name lookup for \"chorionic gonadotropin\", and the property record of the compound it returns (CID 1108)",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1108",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "hcg_R28",
+    "type": "dataset",
+    "title": "ChEBI entries CHEBI:749511 (choriogonadotropin alfa) and CHEBI:749576 (gonadotropin, chorionic)",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:749511",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "hcg_R29",
+    "type": "dataset",
+    "title": "RCSB PDB entry 7FIG: luteinizing hormone/choriogonadotropin receptor(S277I)-chorionic gonadotropin-Gs complex",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "J."
+      },
+      {
+        "family": "Xu",
+        "given": "P."
+      },
+      {
+        "family": "Cheng",
+        "given": "X."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Croll",
+        "given": "T."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Shi",
+        "given": "J."
+      },
+      {
+        "family": "Luan",
+        "given": "X."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "You",
+        "given": "E."
+      },
+      {
+        "family": "Liu",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "S."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7FIG",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "hcg_R30",
+    "type": "report",
+    "title": "Chorionic gonadotropin for injection, prescribing information (BLA 017067)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "DailyMed / openFDA drug label",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/label.json?search=openfda.application_number:BLA017067",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "hcg_R31",
+    "type": "report",
+    "title": "Ovitrelle (choriogonadotropin alfa): EPAR",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines/human/EPAR/ovitrelle",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "hcg_R32",
+    "type": "dataset",
+    "title": "Drug Product Database: products containing chorionic gonadotropin",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=chorionic%20gonadotropin",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "hcg",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "hcg_R33",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "hcg_R34",
+    "type": "article-journal",
+    "title": "hCG, the wonder of today's science",
+    "author": [
+      {
+        "family": "Cole",
+        "given": "L. A."
+      }
+    ],
+    "container-title": "Reproductive biology and endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "10",
+    "page": "24",
+    "DOI": "10.1186/1477-7827-10-24",
+    "PMID": "22455390",
+    "PMCID": "PMC3351023",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22455390/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "hcg_R36",
+    "type": "article-journal",
+    "title": "Design of a long-acting follitropin agonist by fusing the C-terminal sequence of the chorionic gonadotropin beta subunit to the follitropin beta subunit",
+    "author": [
+      {
+        "family": "Fares",
+        "given": "F. A."
+      },
+      {
+        "family": "Suganuma",
+        "given": "N."
+      },
+      {
+        "family": "Nishimori",
+        "given": "K."
+      },
+      {
+        "family": "LaPolt",
+        "given": "P. S."
+      },
+      {
+        "family": "Hsueh",
+        "given": "A. J."
+      },
+      {
+        "family": "Boime",
+        "given": "I."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "89",
+    "page": "4304-8",
+    "DOI": "10.1073/pnas.89.10.4304",
+    "PMID": "1374895",
+    "PMCID": "PMC49070",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1374895/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "hcg",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "hcg_R37",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act (updated May 14, 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "hcg_R38",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "hcg",
+      "referenceId": "R38"
+    }
+  }
+]

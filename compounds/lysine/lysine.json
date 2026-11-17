@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "lysine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 5962, L-Lysine (with CID 69568, L-lysine hydrochloride, and CID 57449, D-lysine)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/5962",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "lysine_R02",
+    "type": "dataset",
+    "title": "CHEBI:18019 L-lysine",
+    "author": [
+      {
+        "literal": "EMBL-EBI"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18019",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "lysine_R03",
+    "type": "dataset",
+    "title": "Chemical component LYS (LYSINE)",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB Chemical Component Dictionary",
+    "URL": "https://www.rcsb.org/ligand/LYS",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "lysine_R04",
+    "type": "dataset",
+    "title": "Crystal structure of the Thermotoga maritima lysine riboswitch bound to lysine (PDB 3DIL)",
+    "author": [
+      {
+        "family": "Serganov",
+        "given": "A."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Patel",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/3DIL",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "lysine_R05",
+    "type": "article-journal",
+    "title": "Structural insights into amino acid binding and gene control by a lysine riboswitch.",
+    "author": [
+      {
+        "family": "Serganov",
+        "given": "A."
+      },
+      {
+        "family": "Huang",
+        "given": "L."
+      },
+      {
+        "family": "Patel",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "455",
+    "page": "1263-1267",
+    "DOI": "10.1038/nature07326",
+    "PMID": "18784651",
+    "PMCID": "PMC3726722",
+    "URL": "https://doi.org/10.1038/nature07326",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "lysine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "lysine_R06",
+    "type": "article-journal",
+    "title": "An mRNA structure in bacteria that controls gene expression by binding lysine.",
+    "author": [
+      {
+        "family": "Sudarsan",
+        "given": "N."
+      },
+      {
+        "family": "Wickiser",
+        "given": "J. K."
+      },
+      {
+        "family": "Nakamura",
+        "given": "S."
+      },
+      {
+        "family": "Ebert",
+        "given": "M. S."
+      },
+      {
+        "family": "Breaker",
+        "given": "R. R."
+      }
+    ],
+    "container-title": "Genes & Development",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "2688-2697",
+    "DOI": "10.1101/gad.1140003",
+    "PMID": "14597663",
+    "PMCID": "PMC280618",
+    "URL": "https://doi.org/10.1101/gad.1140003",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "lysine_R07",
+    "type": "article-journal",
+    "title": "Crystal structure of the lysine riboswitch regulatory mRNA element.",
+    "author": [
+      {
+        "family": "Garst",
+        "given": "A. D."
+      },
+      {
+        "family": "Héroux",
+        "given": "A."
+      },
+      {
+        "family": "Rambo",
+        "given": "R. P."
+      },
+      {
+        "family": "Batey",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "283",
+    "page": "22347-22351",
+    "DOI": "10.1074/jbc.C800120200",
+    "PMID": "18593706",
+    "PMCID": "PMC2504901",
+    "URL": "https://doi.org/10.1074/jbc.C800120200",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "lysine_R08",
+    "type": "article-journal",
+    "title": "Antibacterial lysine analogs that target lysine riboswitches.",
+    "author": [
+      {
+        "family": "Blount",
+        "given": "K. F."
+      },
+      {
+        "family": "Wang",
+        "given": "J. X."
+      },
+      {
+        "family": "Lim",
+        "given": "J."
+      },
+      {
+        "family": "Sudarsan",
+        "given": "N."
+      },
+      {
+        "family": "Breaker",
+        "given": "R. R."
+      }
+    ],
+    "container-title": "Nature Chemical Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "44-49",
+    "DOI": "10.1038/nchembio842",
+    "PMID": "17143270",
+    "URL": "https://doi.org/10.1038/nchembio842",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "lysine_R09",
+    "type": "article-journal",
+    "title": "Insights into the regulatory landscape of the lysine riboswitch.",
+    "author": [
+      {
+        "family": "Garst",
+        "given": "A. D."
+      },
+      {
+        "family": "Porter",
+        "given": "E. B."
+      },
+      {
+        "family": "Batey",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Journal of Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "423",
+    "page": "17-33",
+    "DOI": "10.1016/j.jmb.2012.06.038",
+    "PMID": "22771573",
+    "PMCID": "PMC3444622",
+    "URL": "https://doi.org/10.1016/j.jmb.2012.06.038",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "lysine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "lysine_R10",
+    "type": "article-journal",
+    "title": "Crystal structure of the lysine-, arginine-, ornithine-binding protein (LAO) from Salmonella typhimurium at 2.7-A resolution.",
+    "author": [
+      {
+        "family": "Kang",
+        "given": "C. H."
+      },
+      {
+        "family": "Shin",
+        "given": "W. C."
+      },
+      {
+        "family": "Yamagata",
+        "given": "Y."
+      },
+      {
+        "family": "Gokcen",
+        "given": "S."
+      },
+      {
+        "family": "Ames",
+        "given": "G. F."
+      },
+      {
+        "family": "Kim",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "266",
+    "page": "23893-23899",
+    "PMID": "1748660",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1748660/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "lysine_R12",
+    "type": "article-journal",
+    "title": "Structural basis for multiple ligand specificity of the periplasmic lysine-, arginine-, ornithine-binding protein.",
+    "author": [
+      {
+        "family": "Oh",
+        "given": "B. H."
+      },
+      {
+        "family": "Ames",
+        "given": "G. F."
+      },
+      {
+        "family": "Kim",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "269",
+    "page": "26323-26330",
+    "PMID": "7929349",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7929349/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "lysine_R13",
+    "type": "article-journal",
+    "title": "The crystal structure of the lysyl-tRNA synthetase (LysU) from Escherichia coli.",
+    "author": [
+      {
+        "family": "Onesti",
+        "given": "S."
+      },
+      {
+        "family": "Miller",
+        "given": "A. D."
+      },
+      {
+        "family": "Brick",
+        "given": "P."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "163-176",
+    "DOI": "10.1016/s0969-2126(01)00147-2",
+    "PMID": "7735833",
+    "URL": "https://doi.org/10.1016/s0969-2126(01)00147-2",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "lysine_R14",
+    "type": "article-journal",
+    "title": "Active site of lysyl-tRNA synthetase: structural studies of the adenylation reaction.",
+    "author": [
+      {
+        "family": "Desogus",
+        "given": "G."
+      },
+      {
+        "family": "Todone",
+        "given": "F."
+      },
+      {
+        "family": "Brick",
+        "given": "P."
+      },
+      {
+        "family": "Onesti",
+        "given": "S."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "8418-8425",
+    "DOI": "10.1021/bi0006722",
+    "PMID": "10913247",
+    "URL": "https://doi.org/10.1021/bi0006722",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "lysine_R15",
+    "type": "article-journal",
+    "title": "Structural studies of lysyl-tRNA synthetase: conformational changes induced by substrate binding.",
+    "author": [
+      {
+        "family": "Onesti",
+        "given": "S."
+      },
+      {
+        "family": "Desogus",
+        "given": "G."
+      },
+      {
+        "family": "Brevet",
+        "given": "A."
+      },
+      {
+        "family": "Chen",
+        "given": "J."
+      },
+      {
+        "family": "Plateau",
+        "given": "P."
+      },
+      {
+        "family": "Blanquet",
+        "given": "S."
+      },
+      {
+        "family": "Brick",
+        "given": "P."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "12853-12861",
+    "DOI": "10.1021/bi001487r",
+    "PMID": "11041850",
+    "URL": "https://doi.org/10.1021/bi001487r",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "lysine_R16",
+    "type": "article-journal",
+    "title": "The x-ray crystal structure of lysine-2,3-aminomutase from Clostridium subterminale.",
+    "author": [
+      {
+        "family": "Lepore",
+        "given": "B. W."
+      },
+      {
+        "family": "Ruzicka",
+        "given": "F. J."
+      },
+      {
+        "family": "Frey",
+        "given": "P. A."
+      },
+      {
+        "family": "Ringe",
+        "given": "D."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "13819-13824",
+    "DOI": "10.1073/pnas.0505726102",
+    "PMID": "16166264",
+    "PMCID": "PMC1236562",
+    "URL": "https://doi.org/10.1073/pnas.0505726102",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "lysine_R17",
+    "type": "article-journal",
+    "title": "Linkage between the bacterial acid stress and stringent responses: the structure of the inducible lysine decarboxylase.",
+    "author": [
+      {
+        "family": "Kanjee",
+        "given": "U."
+      },
+      {
+        "family": "Gutsche",
+        "given": "I."
+      },
+      {
+        "family": "Alexopoulos",
+        "given": "E."
+      },
+      {
+        "family": "Zhao",
+        "given": "B."
+      },
+      {
+        "family": "El Bakkouri",
+        "given": "M."
+      },
+      {
+        "family": "Thibault",
+        "given": "G."
+      },
+      {
+        "family": "Liu",
+        "given": "K."
+      },
+      {
+        "family": "Ramachandran",
+        "given": "S."
+      },
+      {
+        "family": "Snider",
+        "given": "J."
+      },
+      {
+        "family": "Pai",
+        "given": "E. F."
+      },
+      {
+        "family": "Houry",
+        "given": "W. A."
+      }
+    ],
+    "container-title": "EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "931-944",
+    "DOI": "10.1038/emboj.2011.5",
+    "PMID": "21278708",
+    "PMCID": "PMC3049219",
+    "URL": "https://doi.org/10.1038/emboj.2011.5",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "lysine_R18",
+    "type": "article-journal",
+    "title": "Structures of R- and T-state Escherichia coli aspartokinase III. Mechanisms of the allosteric transition and inhibition by lysine.",
+    "author": [
+      {
+        "family": "Kotaka",
+        "given": "M."
+      },
+      {
+        "family": "Ren",
+        "given": "J."
+      },
+      {
+        "family": "Lockyer",
+        "given": "M."
+      },
+      {
+        "family": "Hawkins",
+        "given": "A. R."
+      },
+      {
+        "family": "Stammers",
+        "given": "D. K."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "281",
+    "page": "31544-31552",
+    "DOI": "10.1074/jbc.M605886200",
+    "PMID": "16905770",
+    "URL": "https://doi.org/10.1074/jbc.M605886200",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "lysine_R19",
+    "type": "article-journal",
+    "title": "Isothermal titration microcalorimetry reveals the cooperative and noncompetitive nature of inhibition of Sinorhizobium meliloti L5-30 dihydrodipicolinate synthase by (S)-lysine.",
+    "author": [
+      {
+        "family": "Phenix",
+        "given": "C. P."
+      },
+      {
+        "family": "Palmer",
+        "given": "D. R."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "7779-7781",
+    "DOI": "10.1021/bi800629n",
+    "PMID": "18605698",
+    "URL": "https://doi.org/10.1021/bi800629n",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "lysine_R20",
+    "type": "article-journal",
+    "title": "Disruption of quaternary structure in Escherichia coli dihydrodipicolinate synthase (DHDPS) generates a functional monomer that is no longer inhibited by lysine.",
+    "author": [
+      {
+        "family": "Muscroft-Taylor",
+        "given": "A. C."
+      },
+      {
+        "family": "Catchpole",
+        "given": "R. J."
+      },
+      {
+        "family": "Dobson",
+        "given": "R. C."
+      },
+      {
+        "family": "Pearce",
+        "given": "F. G."
+      },
+      {
+        "family": "Perugini",
+        "given": "M. A."
+      },
+      {
+        "family": "Gerrard",
+        "given": "J. A."
+      }
+    ],
+    "container-title": "Archives of Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "503",
+    "page": "202-206",
+    "DOI": "10.1016/j.abb.2010.08.009",
+    "PMID": "20709017",
+    "URL": "https://doi.org/10.1016/j.abb.2010.08.009",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "lysine_R21",
+    "type": "article-journal",
+    "title": "Tyrosine 110 plays a critical role in regulating the allosteric inhibition of Campylobacter jejuni dihydrodipicolinate synthase by lysine.",
+    "author": [
+      {
+        "family": "Conly",
+        "given": "C. J."
+      },
+      {
+        "family": "Skovpen",
+        "given": "Y. V."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Palmer",
+        "given": "D. R."
+      },
+      {
+        "family": "Sanders",
+        "given": "D. A."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "7396-7406",
+    "DOI": "10.1021/bi5012157",
+    "PMID": "25369463",
+    "URL": "https://doi.org/10.1021/bi5012157",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "lysine_R22",
+    "type": "article-journal",
+    "title": "Mechanism of substrate recognition and insight into feedback inhibition of homocitrate synthase from Thermus thermophilus.",
+    "author": [
+      {
+        "family": "Okada",
+        "given": "T."
+      },
+      {
+        "family": "Tomita",
+        "given": "T."
+      },
+      {
+        "family": "Wulandari",
+        "given": "A. P."
+      },
+      {
+        "family": "Kuzuyama",
+        "given": "T."
+      },
+      {
+        "family": "Nishiyama",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "4195-4205",
+    "DOI": "10.1074/jbc.M109.086330",
+    "PMID": "19996101",
+    "PMCID": "PMC2823558",
+    "URL": "https://doi.org/10.1074/jbc.M109.086330",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "lysine_R23",
+    "type": "article-journal",
+    "title": "Structural basis of specific lysine transport by Pseudomonas aeruginosa permease LysP.",
+    "author": [
+      {
+        "family": "Bicer",
+        "given": "D."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "R."
+      },
+      {
+        "family": "Moumbock",
+        "given": "A. F. A."
+      },
+      {
+        "family": "Sukumar",
+        "given": "P."
+      },
+      {
+        "family": "Suades",
+        "given": "A."
+      },
+      {
+        "family": "Cheruvara",
+        "given": "H."
+      },
+      {
+        "family": "Quigley",
+        "given": "A."
+      },
+      {
+        "family": "Drew",
+        "given": "D."
+      },
+      {
+        "family": "Pardon",
+        "given": "E."
+      },
+      {
+        "family": "Steyaert",
+        "given": "J."
+      },
+      {
+        "family": "Henderson",
+        "given": "P. J. F."
+      },
+      {
+        "family": "Caffrey",
+        "given": "M."
+      },
+      {
+        "family": "Griese",
+        "given": "J. J."
+      },
+      {
+        "family": "Nji",
+        "given": "E."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "17",
+    "page": "37",
+    "DOI": "10.1038/s41467-025-66618-7",
+    "PMID": "41345107",
+    "PMCID": "PMC12764776",
+    "URL": "https://doi.org/10.1038/s41467-025-66618-7",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "lysine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "lysine_R24",
+    "type": "article-journal",
+    "title": "A L-lysine transporter of high stereoselectivity of the amino acid-polyamine-organocation (APC) superfamily: production, functional characterization, and structure modeling.",
+    "author": [
+      {
+        "family": "Kaur",
+        "given": "J."
+      },
+      {
+        "family": "Olkhova",
+        "given": "E."
+      },
+      {
+        "family": "Malviya",
+        "given": "V. N."
+      },
+      {
+        "family": "Grell",
+        "given": "E."
+      },
+      {
+        "family": "Michel",
+        "given": "H."
+      }
+    ],
+    "container-title": "Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "289",
+    "page": "1377-1387",
+    "DOI": "10.1074/jbc.M113.510743",
+    "PMID": "24257746",
+    "PMCID": "PMC3894322",
+    "URL": "https://doi.org/10.1074/jbc.M113.510743",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "lysine_R25",
+    "type": "article-journal",
+    "title": "Structural insights into the human system y(+)L amino acid transporter complex.",
+    "author": [
+      {
+        "family": "Dai",
+        "given": "L."
+      },
+      {
+        "family": "Xu",
+        "given": "K."
+      },
+      {
+        "family": "Zhang",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Zeng",
+        "given": "Q."
+      },
+      {
+        "family": "Liang",
+        "given": "H."
+      },
+      {
+        "family": "Xu",
+        "given": "C."
+      },
+      {
+        "family": "Yang",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "Z."
+      },
+      {
+        "family": "Yan",
+        "given": "R."
+      }
+    ],
+    "container-title": "Structure",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "1224-1232.e5",
+    "DOI": "10.1016/j.str.2025.04.012",
+    "PMID": "40347950",
+    "URL": "https://doi.org/10.1016/j.str.2025.04.012",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "lysine_R26",
+    "type": "article-journal",
+    "title": "Characterization and structure of the human lysine-2-oxoglutarate reductase domain, a novel therapeutic target for treatment of glutaric aciduria type 1.",
+    "author": [
+      {
+        "family": "Leandro",
+        "given": "J."
+      },
+      {
+        "family": "Khamrui",
+        "given": "S."
+      },
+      {
+        "family": "Suebsuwong",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "P. J."
+      },
+      {
+        "family": "Secor",
+        "given": "C."
+      },
+      {
+        "family": "Dodatko",
+        "given": "T."
+      },
+      {
+        "family": "Yu",
+        "given": "C."
+      },
+      {
+        "family": "Sanchez",
+        "given": "R."
+      },
+      {
+        "family": "DeVita",
+        "given": "R. J."
+      },
+      {
+        "family": "Houten",
+        "given": "S. M."
+      },
+      {
+        "family": "Lazarus",
+        "given": "M. B."
+      }
+    ],
+    "container-title": "Open Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "220179",
+    "DOI": "10.1098/rsob.220179",
+    "PMID": "36128717",
+    "PMCID": "PMC9490328",
+    "URL": "https://doi.org/10.1098/rsob.220179",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "lysine_R27",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 69568, L-lysine monohydrochloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/69568",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "lysine_R28",
+    "type": "report",
+    "title": "21 CFR 172.320, Amino acids (Electronic Code of Federal Regulations, version of 1 October 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Electronic Code of Federal Regulations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-21.xml?part=172&section=172.320",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "lysine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "lysine_R29",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "lysine_R30",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"lysine\" (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=lysine",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lysine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "lysine_R31",
+    "type": "article-journal",
+    "title": "Review of Lysine Metabolism with a Focus on Humans.",
+    "author": [
+      {
+        "family": "Matthews",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "The Journal of Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "150",
+    "page": "2548S-2555S",
+    "DOI": "10.1093/jn/nxaa224",
+    "PMID": "33000162",
+    "URL": "https://doi.org/10.1093/jn/nxaa224",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "lysine_R32",
+    "type": "article-journal",
+    "title": "Characterization and structure of the human lysine-2-oxoglutarate reductase domain, a novel therapeutic target for treatment of glutaric aciduria type 1.",
+    "author": [
+      {
+        "family": "Leandro",
+        "given": "J."
+      },
+      {
+        "family": "Khamrui",
+        "given": "S."
+      },
+      {
+        "family": "Suebsuwong",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "P. J."
+      },
+      {
+        "family": "Secor",
+        "given": "C."
+      },
+      {
+        "family": "Dodatko",
+        "given": "T."
+      },
+      {
+        "family": "Yu",
+        "given": "C."
+      },
+      {
+        "family": "Sanchez",
+        "given": "R."
+      },
+      {
+        "family": "DeVita",
+        "given": "R. J."
+      },
+      {
+        "family": "Houten",
+        "given": "S. M."
+      },
+      {
+        "family": "Lazarus",
+        "given": "M. B."
+      }
+    ],
+    "container-title": "Open Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "220179",
+    "DOI": "10.1098/rsob.220179",
+    "PMID": "36128717",
+    "PMCID": "PMC9490328",
+    "URL": "https://doi.org/10.1098/rsob.220179",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "lysine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "lysine_R33",
+    "type": "article-journal",
+    "title": "The growing landscape of lysine acetylation links metabolism and cell signalling.",
+    "author": [
+      {
+        "family": "Choudhary",
+        "given": "C."
+      },
+      {
+        "family": "Weinert",
+        "given": "B. T."
+      },
+      {
+        "family": "Nishida",
+        "given": "Y."
+      },
+      {
+        "family": "Verdin",
+        "given": "E."
+      },
+      {
+        "family": "Mann",
+        "given": "M."
+      }
+    ],
+    "container-title": "Nature Reviews Molecular Cell Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "536-550",
+    "DOI": "10.1038/nrm3841",
+    "PMID": "25053359",
+    "URL": "https://doi.org/10.1038/nrm3841",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lysine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "lysine_R34",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "lysine",
+      "referenceId": "R34"
+    }
+  }
+]

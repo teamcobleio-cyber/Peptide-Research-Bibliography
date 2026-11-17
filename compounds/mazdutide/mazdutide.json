@@ -1,0 +1,1816 @@
+[
+  {
+    "id": "mazdutide_R01",
+    "type": "patent",
+    "title": "Glucagon and GLP-1 co-agonist compounds. United States patent US 9,938,335 B2.",
+    "author": [
+      {
+        "family": "Mezo",
+        "given": "A. R."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Valenzuela",
+        "given": "F. A."
+      },
+      {
+        "literal": "Qu H (inventors); Eli Lilly and Company (assignee)"
+      }
+    ],
+    "container-title": "United States Patent and Trademark Office",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/US9938335B2/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "mazdutide_R02",
+    "type": "dataset",
+    "title": "MAZDUTIDE: substance record, unique ingredient identifier MB76Z4IBZ5.",
+    "author": [
+      {
+        "literal": "FDA Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/f7c54d54-5dd2-4052-90a6-61e7c9842bab",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "mazdutide_R03",
+    "type": "dataset",
+    "title": "KEGG DRUG entry D12225: Mazdutide (USAN/INN).",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D12225",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "mazdutide_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 167312357, Mazdutide.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/167312357",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "mazdutide_R05",
+    "type": "dataset",
+    "title": "UniProtKB P01275 (GLUC_HUMAN): Pro-glucagon, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/P01275/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "mazdutide_R06",
+    "type": "dataset",
+    "title": "UniProtKB P26349 (EXE4_HELSU): Exendin-4, Heloderma suspectum.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.uniprot.org/uniprotkb/P26349/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "mazdutide_R07",
+    "type": "dataset",
+    "title": "ChEMBL molecule record CHEMBL5095358: MAZDUTIDE.",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL5095358/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "mazdutide_R08",
+    "type": "dataset",
+    "title": "RCSB PDB sequence and full-text searches for mazdutide, IBI362 and LY3305677.",
+    "author": [
+      {
+        "literal": "Research Collaboratory for Structural Bioinformatics"
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/search",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "mazdutide_R09",
+    "type": "article-journal",
+    "title": "IBI362 (LY3305677), a weekly-dose GLP-1 and glucagon receptor dual agonist, in Chinese adults with overweight or obesity: A randomised, placebo-controlled, multiple ascending dose phase 1b study.",
+    "author": [
+      {
+        "family": "Ji",
+        "given": "L."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "An",
+        "given": "P."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Liu",
+        "given": "M."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Feng",
+        "given": "L."
+      },
+      {
+        "family": "Song",
+        "given": "B."
+      },
+      {
+        "family": "Han-Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      }
+    ],
+    "container-title": "EClinicalMedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "101088",
+    "DOI": "10.1016/j.eclinm.2021.101088",
+    "PMID": "34430840",
+    "PMCID": "PMC8374649",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34430840/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "mazdutide_R10",
+    "type": "article-journal",
+    "title": "A phase 1b randomised controlled trial of a glucagon-like peptide-1 and glucagon receptor dual agonist IBI362 (LY3305677) in Chinese patients with type 2 diabetes.",
+    "author": [
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Pang",
+        "given": "S."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Yu",
+        "given": "T."
+      },
+      {
+        "family": "Liu",
+        "given": "M."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Feng",
+        "given": "L."
+      },
+      {
+        "family": "Song",
+        "given": "B."
+      },
+      {
+        "family": "Han-Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      },
+      {
+        "family": "Yang",
+        "given": "W."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "3613",
+    "DOI": "10.1038/s41467-022-31328-x",
+    "PMID": "35750681",
+    "PMCID": "PMC9232612",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35750681/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "mazdutide_R11",
+    "type": "article-journal",
+    "title": "Safety and efficacy of a GLP-1 and glucagon receptor dual agonist mazdutide (IBI362) 9 mg and 10 mg in Chinese adults with overweight or obesity: A randomised, placebo-controlled, multiple-ascending-dose phase 1b trial.",
+    "author": [
+      {
+        "family": "Ji",
+        "given": "L."
+      },
+      {
+        "family": "Gao",
+        "given": "L."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Yang",
+        "given": "J."
+      },
+      {
+        "family": "Yu",
+        "given": "L."
+      },
+      {
+        "family": "Wen",
+        "given": "J."
+      },
+      {
+        "family": "Cai",
+        "given": "C."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Feng",
+        "given": "L."
+      },
+      {
+        "family": "Song",
+        "given": "B."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      }
+    ],
+    "container-title": "EClinicalMedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "101691",
+    "DOI": "10.1016/j.eclinm.2022.101691",
+    "PMID": "36247927",
+    "PMCID": "PMC9561728",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36247927/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "mazdutide_R12",
+    "type": "article-journal",
+    "title": "Efficacy and Safety of Mazdutide in Chinese Patients With Type 2 Diabetes: A Randomized, Double-Blind, Placebo-Controlled Phase 2 Trial.",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "B."
+      },
+      {
+        "family": "Cheng",
+        "given": "Z."
+      },
+      {
+        "family": "Chen",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "D."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Ma",
+        "given": "G."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Gan",
+        "given": "S."
+      },
+      {
+        "family": "Sun",
+        "given": "J."
+      },
+      {
+        "family": "Jin",
+        "given": "P."
+      },
+      {
+        "family": "Yi",
+        "given": "J."
+      },
+      {
+        "family": "Shi",
+        "given": "B."
+      },
+      {
+        "family": "Ma",
+        "given": "J."
+      },
+      {
+        "family": "Ye",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "G."
+      },
+      {
+        "family": "Ji",
+        "given": "L."
+      },
+      {
+        "family": "Gu",
+        "given": "X."
+      },
+      {
+        "family": "Yu",
+        "given": "T."
+      },
+      {
+        "family": "An",
+        "given": "P."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      },
+      {
+        "family": "Yang",
+        "given": "W."
+      }
+    ],
+    "container-title": "Diabetes Care",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "160-168",
+    "DOI": "10.2337/dc23-1287",
+    "PMID": "37943529",
+    "PMCID": "PMC10733643",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37943529/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "mazdutide_R13",
+    "type": "article-journal",
+    "title": "A phase 2 randomised controlled trial of mazdutide in Chinese overweight adults or adults with obesity.",
+    "author": [
+      {
+        "family": "Ji",
+        "given": "L."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Cheng",
+        "given": "Z."
+      },
+      {
+        "family": "Qiu",
+        "given": "W."
+      },
+      {
+        "family": "Liao",
+        "given": "L."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Pang",
+        "given": "S."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Chen",
+        "given": "L."
+      },
+      {
+        "family": "Yang",
+        "given": "T."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Qu",
+        "given": "S."
+      },
+      {
+        "family": "Wen",
+        "given": "J."
+      },
+      {
+        "family": "Gu",
+        "given": "J."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Han-Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "8289",
+    "DOI": "10.1038/s41467-023-44067-4",
+    "PMID": "38092790",
+    "PMCID": "PMC10719339",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38092790/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "mazdutide_R14",
+    "type": "article-journal",
+    "title": "Mazdutide reduces body weight in adults with overweight or obesity: A high-dose Phase 1 trial.",
+    "author": [
+      {
+        "family": "Bhattachar",
+        "given": "S. N."
+      },
+      {
+        "family": "Tham",
+        "given": "L. S."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Chua",
+        "given": "L."
+      },
+      {
+        "family": "Ng",
+        "given": "S. X."
+      },
+      {
+        "family": "Tang",
+        "given": "Y."
+      },
+      {
+        "family": "Ibriga",
+        "given": "H."
+      },
+      {
+        "family": "Ni",
+        "given": "W."
+      },
+      {
+        "family": "Gurbuz",
+        "given": "S."
+      },
+      {
+        "family": "Mather",
+        "given": "K. J."
+      },
+      {
+        "family": "Thomas",
+        "given": "M. K."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "6460-6469",
+    "DOI": "10.1111/dom.70040",
+    "PMID": "40832785",
+    "PMCID": "PMC12515780",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40832785/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "mazdutide_R15",
+    "type": "article-journal",
+    "title": "Mazdutide Ameliorates Metabolic Dysfunction-Associated Steatotic Liver Disease by Modulating Endoplasmic Reticulum Stress, Improving Lipid Metabolism and Alleviating Inflammation.",
+    "author": [
+      {
+        "family": "Gan",
+        "given": "L."
+      },
+      {
+        "family": "Duan",
+        "given": "L."
+      },
+      {
+        "family": "Zheng",
+        "given": "X."
+      }
+    ],
+    "container-title": "Pharmaceuticals",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "371",
+    "DOI": "10.3390/ph19030371",
+    "PMID": "41901218",
+    "PMCID": "PMC13028924",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41901218/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "mazdutide_R16",
+    "type": "article-journal",
+    "title": "Mazdutide, a dual agonist targeting GLP-1R and GCGR, mitigates diabetes-associated cognitive dysfunction: mechanistic insights from multi-omics analysis.",
+    "author": [
+      {
+        "family": "Dong",
+        "given": "W."
+      },
+      {
+        "family": "Bai",
+        "given": "J."
+      },
+      {
+        "family": "Yuan",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      },
+      {
+        "family": "Yang",
+        "given": "M."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Zhao",
+        "given": "Z."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      }
+    ],
+    "container-title": "EBioMedicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "117",
+    "page": "105791",
+    "DOI": "10.1016/j.ebiom.2025.105791",
+    "PMID": "40479843",
+    "PMCID": "PMC12205698",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40479843/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "mazdutide_R17",
+    "type": "article-journal",
+    "title": "Multiparametric MRI Evaluation of Liver Fat and Iron after Glucagon-like Peptide-1 Receptor and Glucagon Receptor Dual-Agonist Treatment in a High-Fat Diet-induced Mouse Model.",
+    "author": [
+      {
+        "family": "Xia",
+        "given": "H."
+      },
+      {
+        "family": "Min",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Gao",
+        "given": "S."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Yan",
+        "given": "F."
+      },
+      {
+        "family": "Liu",
+        "given": "R."
+      },
+      {
+        "family": "Wang",
+        "given": "J."
+      },
+      {
+        "family": "Gu",
+        "given": "X."
+      },
+      {
+        "family": "Bo",
+        "given": "T."
+      }
+    ],
+    "container-title": "Radiology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "316",
+    "page": "e243780",
+    "DOI": "10.1148/radiol.243780",
+    "PMID": "40828048",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40828048/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "mazdutide_R18",
+    "type": "article-journal",
+    "title": "Development and validation of a multiplexed LC-HRMS method for nine GLP-1 receptor agonists and its pharmaceutical application.",
+    "author": [
+      {
+        "family": "Tong",
+        "given": "L. H."
+      },
+      {
+        "family": "Leung",
+        "given": "K. K."
+      },
+      {
+        "family": "Hung",
+        "given": "C. T."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1786",
+    "page": "467288",
+    "DOI": "10.1016/j.chroma.2026.467288",
+    "PMID": "42603384",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42603384/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "mazdutide_R19",
+    "type": "article-journal",
+    "title": "Mazdutide: First Approval.",
+    "author": [
+      {
+        "family": "Shirley",
+        "given": "M."
+      }
+    ],
+    "container-title": "Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "85",
+    "page": "1621-1627",
+    "DOI": "10.1007/s40265-025-02249-y",
+    "PMID": "41028652",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41028652/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "mazdutide_R20",
+    "type": "article-journal",
+    "title": "Patent landscape and therapeutic evolution of mazdutide: a dual GLP-1/Glucagon receptor agonist for obesity and type 2 diabetes.",
+    "author": [
+      {
+        "family": "Abdul Fasi",
+        "given": "M."
+      }
+    ],
+    "container-title": "Expert Opinion on Therapeutic Patents",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "459-469",
+    "DOI": "10.1080/13543776.2026.2645812",
+    "PMID": "41820018",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41820018/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "mazdutide_R21",
+    "type": "article-journal",
+    "title": "IUPHAR review: From foe to friend: Repurposing glucagon to treat obesity and type 2 diabetes.",
+    "author": [
+      {
+        "family": "Elmendorf",
+        "given": "A. J."
+      },
+      {
+        "family": "Yousefian",
+        "given": "M."
+      },
+      {
+        "family": "Kim",
+        "given": "I. M."
+      },
+      {
+        "family": "Hardaway",
+        "given": "J. A."
+      },
+      {
+        "family": "Habegger",
+        "given": "K."
+      },
+      {
+        "family": "Flak",
+        "given": "J. N."
+      }
+    ],
+    "container-title": "Pharmacological Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "223",
+    "page": "108077",
+    "DOI": "10.1016/j.phrs.2025.108077",
+    "PMID": "41478576",
+    "PMCID": "PMC12910462",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41478576/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "mazdutide_R22",
+    "type": "article-journal",
+    "title": "Shared mechanistic pathways of glucagon signalling: Unlocking its potential for treating obesity, metabolic dysfunction-associated steatotic liver disease, and other cardio-kidney-metabolic conditions.",
+    "author": [
+      {
+        "family": "Neff",
+        "given": "G. W."
+      }
+    ],
+    "container-title": "Diabetes, Obesity and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "6869-6883",
+    "DOI": "10.1111/dom.70148",
+    "PMID": "41025406",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41025406/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "mazdutide_R23",
+    "type": "article-journal",
+    "title": "Cardiovascular Effects of Glucagon Receptor Signaling Alone and Combined With Glucagon-Like Peptide-1 Receptor Signaling in Multiagonists: A Narrative Review With a Translational Focus.",
+    "author": [
+      {
+        "family": "Kushner",
+        "given": "P. R."
+      },
+      {
+        "family": "Michos",
+        "given": "E. D."
+      }
+    ],
+    "container-title": "Journal of the American Heart Association",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "e049727",
+    "DOI": "10.1161/JAHA.126.049727",
+    "PMID": "42535526",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42535526/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "mazdutide_R24",
+    "type": "article-journal",
+    "title": "Once-Weekly Mazdutide in Chinese Adults with Obesity or Overweight.",
+    "author": [
+      {
+        "family": "Ji",
+        "given": "L."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Bi",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Tian",
+        "given": "J."
+      },
+      {
+        "family": "Liu",
+        "given": "D."
+      },
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Qiu",
+        "given": "W."
+      },
+      {
+        "family": "Huang",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "L."
+      },
+      {
+        "family": "Zhong",
+        "given": "S."
+      },
+      {
+        "family": "Han",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Lian",
+        "given": "Q."
+      },
+      {
+        "family": "Yang",
+        "given": "P."
+      },
+      {
+        "family": "Lv",
+        "given": "L."
+      },
+      {
+        "family": "Gu",
+        "given": "J."
+      },
+      {
+        "family": "Liu",
+        "given": "Z."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Pei",
+        "given": "L."
+      },
+      {
+        "literal": "Qian L; GLORY-1 Investigators"
+      }
+    ],
+    "container-title": "New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "392",
+    "page": "2215-2225",
+    "DOI": "10.1056/NEJMoa2411528",
+    "PMID": "40421736",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40421736/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "mazdutide_R25",
+    "type": "article-journal",
+    "title": "Mazdutide versus [GLP-1 DG] in Chinese adults with type 2 diabetes.",
+    "author": [
+      {
+        "family": "Guo",
+        "given": "L."
+      },
+      {
+        "family": "Zhang",
+        "given": "B."
+      },
+      {
+        "family": "Xue",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Cai",
+        "given": "H."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Jin",
+        "given": "P."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Cheng",
+        "given": "Z."
+      },
+      {
+        "family": "Zhang",
+        "given": "S."
+      },
+      {
+        "family": "Geng",
+        "given": "J."
+      },
+      {
+        "family": "Guo",
+        "given": "Y."
+      },
+      {
+        "family": "Hu",
+        "given": "H."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Du",
+        "given": "H."
+      },
+      {
+        "family": "Han-Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Xue",
+        "given": "F."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      },
+      {
+        "literal": "Yang W; DREAMS-2 investigators"
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "652",
+    "page": "181-188",
+    "DOI": "10.1038/s41586-025-10031-z",
+    "PMID": "41407860",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41407860/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "mazdutide_R26",
+    "type": "article-journal",
+    "title": "Mazdutide versus placebo in Chinese adults with type 2 diabetes.",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "D."
+      },
+      {
+        "family": "Zhao",
+        "given": "J."
+      },
+      {
+        "family": "Cai",
+        "given": "H."
+      },
+      {
+        "family": "Chu",
+        "given": "X."
+      },
+      {
+        "family": "Xiu",
+        "given": "S."
+      },
+      {
+        "family": "Song",
+        "given": "C."
+      },
+      {
+        "family": "Cheng",
+        "given": "Z."
+      },
+      {
+        "family": "Cao",
+        "given": "H."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Shi",
+        "given": "B."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "M."
+      },
+      {
+        "family": "Feng",
+        "given": "B."
+      },
+      {
+        "family": "Xue",
+        "given": "F."
+      },
+      {
+        "family": "Deng",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Li",
+        "given": "Y."
+      },
+      {
+        "family": "Ma",
+        "given": "Q."
+      },
+      {
+        "family": "Qian",
+        "given": "L."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "652",
+    "page": "174-180",
+    "DOI": "10.1038/s41586-025-10026-w",
+    "PMID": "41407859",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41407859/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "mazdutide_R27",
+    "type": "article-journal",
+    "title": "Efficacy and safety of mazdutide in adults with obesity or overweight: a US-based, multicentre, phase 2, randomised, placebo-controlled clinical trial.",
+    "author": [
+      {
+        "family": "Hsia",
+        "given": "S. H."
+      },
+      {
+        "family": "Bays",
+        "given": "H. E."
+      },
+      {
+        "family": "Billings",
+        "given": "L. K."
+      },
+      {
+        "family": "Weideman",
+        "given": "A. M. K."
+      },
+      {
+        "family": "Mather",
+        "given": "K. J."
+      },
+      {
+        "family": "Coskun",
+        "given": "T."
+      },
+      {
+        "family": "Haupt",
+        "given": "A."
+      },
+      {
+        "family": "Thomas",
+        "given": "M. K."
+      },
+      {
+        "family": "Tham",
+        "given": "L. S."
+      },
+      {
+        "family": "Calderon",
+        "given": "B."
+      },
+      {
+        "family": "Ni",
+        "given": "W."
+      },
+      {
+        "family": "De Araujo",
+        "given": "O. F. G."
+      }
+    ],
+    "container-title": "The Lancet Diabetes & Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "879-893",
+    "DOI": "10.1016/S2213-8587(26)00160-9",
+    "PMID": "42628555",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/42628555/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "mazdutide",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "mazdutide_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"mazdutide\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22mazdutide%22+openfda.generic_name:%22mazdutide%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "mazdutide_R29",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "mazdutide_R30",
+    "type": "dataset",
+    "title": "Drug Product Database active-ingredient query for \"mazdutide\", no matching product returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=mazdutide",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "mazdutide_R31",
+    "type": "dataset",
+    "title": "A Randomized, Double-blind, Placebo-controlled Phase III Study Evaluating the Efficacy and Safety of IBI362 in Chinese Participants With Obesity or Overweight (GLORY-1) (NCT05607680)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (U.S. National Library of Medicine)"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT05607680",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "mazdutide_R32",
+    "type": "dataset",
+    "title": "Efficacy and Safety of IBI362 Versus [GLP-1 DG] as add-on to Metformin and/or SGLT2 Inhibitor or TZD in Subjects With Type 2 Diabetes (DREAMS-2) (NCT05606913)",
+    "author": [
+      {
+        "literal": "ClinicalTrials.gov (U.S. National Library of Medicine)"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/study/NCT05606913",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "mazdutide_R33",
+    "type": "dataset",
+    "title": "ChemSpider record 129341158: Mazdutide.",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.129341158.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "mazdutide",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "mazdutide_R34",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "mazdutide_R35",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, and the table of nominations withdrawn by their nominators), content current as of 04/22/2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "mazdutide_R36",
+    "type": "document",
+    "title": "Mazdutide, catalogue item 40971: product description, formal name, molecular formula and formula weight.",
+    "author": [
+      {
+        "literal": "Cayman Chemical"
+      }
+    ],
+    "container-title": "Cayman Chemical",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.caymanchem.com/product/40971/mazdutide",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "mazdutide",
+      "referenceId": "R36"
+    }
+  }
+]

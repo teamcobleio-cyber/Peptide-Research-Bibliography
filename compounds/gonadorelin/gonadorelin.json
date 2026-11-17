@@ -1,0 +1,1775 @@
+[
+  {
+    "id": "gonadorelin_R01",
+    "type": "article-journal",
+    "title": "Cryo-EM structures of GnRHR: Foundations for next-generation therapeutics.",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "S."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "Hu",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Duan",
+        "given": "J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "122",
+    "page": "e2500112122",
+    "DOI": "10.1073/pnas.2500112122",
+    "PMID": "40523184",
+    "PMCID": "PMC12207466",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40523184/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "gonadorelin_R02",
+    "type": "article-journal",
+    "title": "Structure of the human gonadotropin-releasing hormone receptor GnRH1R reveals an unusual ligand binding mode.",
+    "author": [
+      {
+        "family": "Yan",
+        "given": "W."
+      },
+      {
+        "family": "Cheng",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "W."
+      },
+      {
+        "family": "Wu",
+        "given": "C."
+      },
+      {
+        "family": "Yang",
+        "given": "X."
+      },
+      {
+        "family": "Du",
+        "given": "X."
+      },
+      {
+        "family": "Ma",
+        "given": "L."
+      },
+      {
+        "family": "Qi",
+        "given": "S."
+      },
+      {
+        "family": "Wei",
+        "given": "Y."
+      },
+      {
+        "family": "Lu",
+        "given": "Z."
+      },
+      {
+        "family": "Yang",
+        "given": "S."
+      },
+      {
+        "family": "Shao",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "5287",
+    "DOI": "10.1038/s41467-020-19109-w",
+    "PMID": "33082324",
+    "PMCID": "PMC7576152",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33082324/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "gonadorelin_R03",
+    "type": "article-journal",
+    "title": "Primary structure of the ovine hypothalamic luteinizing hormone-releasing factor (LRF) (LH-hypothalamus-LRF-gas chromatography-mass spectrometry-decapeptide-Edman degradation).",
+    "author": [
+      {
+        "family": "Burgus",
+        "given": "R."
+      },
+      {
+        "family": "Butcher",
+        "given": "M."
+      },
+      {
+        "family": "Amoss",
+        "given": "M."
+      },
+      {
+        "family": "Ling",
+        "given": "N."
+      },
+      {
+        "family": "Monahan",
+        "given": "M."
+      },
+      {
+        "family": "Rivier",
+        "given": "J."
+      },
+      {
+        "family": "Fellows",
+        "given": "R."
+      },
+      {
+        "family": "Blackwell",
+        "given": "R."
+      },
+      {
+        "family": "Vale",
+        "given": "W."
+      },
+      {
+        "family": "Guillemin",
+        "given": "R."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "volume": "69",
+    "page": "278-282",
+    "DOI": "10.1073/pnas.69.1.278",
+    "PMID": "4550508",
+    "PMCID": "PMC427591",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4550508/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "gonadorelin_R04",
+    "type": "article-journal",
+    "title": "Structure of the porcine LH- and FSH-releasing hormone. I. The proposed amino acid sequence.",
+    "author": [
+      {
+        "family": "Matsuo",
+        "given": "H."
+      },
+      {
+        "family": "Baba",
+        "given": "Y."
+      },
+      {
+        "family": "Nair",
+        "given": "R. M."
+      },
+      {
+        "family": "Arimura",
+        "given": "A."
+      },
+      {
+        "family": "Schally",
+        "given": "A. V."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "volume": "43",
+    "page": "1334-1339",
+    "DOI": "10.1016/s0006-291x(71)80019-0",
+    "PMID": "4936338",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4936338/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "gonadorelin_R05",
+    "type": "article-journal",
+    "title": "Studies on the properties of hypothalamic luteinizing hormone-releasing hormone.",
+    "author": [
+      {
+        "family": "Baba",
+        "given": "Y."
+      },
+      {
+        "family": "Arimura",
+        "given": "A."
+      },
+      {
+        "family": "Schally",
+        "given": "A. V."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "volume": "246",
+    "page": "7581-7585",
+    "PMID": "4944314",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4944314/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "gonadorelin_R06",
+    "type": "article-journal",
+    "title": "Hypothalamic follicle-stimulating hormone (FSH) and luteinizing hormone (LH)-regulating hormone: structure, physiology, and clinical studies.",
+    "author": [
+      {
+        "family": "Schally",
+        "given": "A. V."
+      },
+      {
+        "family": "Kastin",
+        "given": "A. J."
+      },
+      {
+        "family": "Arimura",
+        "given": "A."
+      }
+    ],
+    "container-title": "Fertility and Sterility",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "703-721",
+    "PMID": "4941683",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4941683/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "gonadorelin_R07",
+    "type": "article-journal",
+    "title": "Characterization of cDNA for precursor of human luteinizing hormone releasing hormone.",
+    "author": [
+      {
+        "family": "Seeburg",
+        "given": "P. H."
+      },
+      {
+        "family": "Adelman",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "volume": "311",
+    "page": "666-668",
+    "DOI": "10.1038/311666a0",
+    "PMID": "6090951",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6090951/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "gonadorelin_R08",
+    "type": "article-journal",
+    "title": "Cloning and functional expression of a mouse gonadotropin-releasing hormone receptor.",
+    "author": [
+      {
+        "family": "Tsutsumi",
+        "given": "M."
+      },
+      {
+        "family": "Zhou",
+        "given": "W."
+      },
+      {
+        "family": "Millar",
+        "given": "R. P."
+      },
+      {
+        "family": "Mellon",
+        "given": "P. L."
+      },
+      {
+        "family": "Roberts",
+        "given": "J. L."
+      },
+      {
+        "family": "Flanagan",
+        "given": "C. A."
+      },
+      {
+        "family": "Dong",
+        "given": "K."
+      },
+      {
+        "family": "Gillo",
+        "given": "B."
+      },
+      {
+        "family": "Sealfon",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "1163-1169",
+    "DOI": "10.1210/mend.6.7.1324422",
+    "PMID": "1324422",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1324422/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "gonadorelin_R09",
+    "type": "article-journal",
+    "title": "Cloning, sequencing, and expression of human gonadotropin releasing hormone (GnRH) receptor.",
+    "author": [
+      {
+        "family": "Kakar",
+        "given": "S. S."
+      },
+      {
+        "family": "Musgrove",
+        "given": "L. C."
+      },
+      {
+        "family": "Devor",
+        "given": "D. C."
+      },
+      {
+        "family": "Sellers",
+        "given": "J. C."
+      },
+      {
+        "family": "Neill",
+        "given": "J. D."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "189",
+    "page": "289-295",
+    "DOI": "10.1016/0006-291x(92)91556-6",
+    "PMID": "1333190",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1333190/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "gonadorelin_R10",
+    "type": "article-journal",
+    "title": "A locus of the gonadotropin-releasing hormone receptor that differentiates agonist and antagonist binding sites.",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "W."
+      },
+      {
+        "family": "Rodic",
+        "given": "V."
+      },
+      {
+        "family": "Kitanovic",
+        "given": "S."
+      },
+      {
+        "family": "Flanagan",
+        "given": "C. A."
+      },
+      {
+        "family": "Chi",
+        "given": "L."
+      },
+      {
+        "family": "Weinstein",
+        "given": "H."
+      },
+      {
+        "family": "Maayani",
+        "given": "S."
+      },
+      {
+        "family": "Millar",
+        "given": "R. P."
+      },
+      {
+        "family": "Sealfon",
+        "given": "S. C."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "270",
+    "page": "18853-18857",
+    "DOI": "10.1074/jbc.270.32.18853",
+    "PMID": "7642539",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7642539/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "gonadorelin_R11",
+    "type": "article-journal",
+    "title": "A chicken gonadotropin-releasing hormone receptor that confers agonist activity to mammalian antagonists. Identification of D-Lys(6) in the ligand and extracellular loop two of the receptor as determinants.",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "Y. M."
+      },
+      {
+        "family": "Flanagan",
+        "given": "C. A."
+      },
+      {
+        "family": "Illing",
+        "given": "N."
+      },
+      {
+        "family": "Ott",
+        "given": "T. R."
+      },
+      {
+        "family": "Sellar",
+        "given": "R."
+      },
+      {
+        "family": "Fromme",
+        "given": "B. J."
+      },
+      {
+        "family": "Hapgood",
+        "given": "J."
+      },
+      {
+        "family": "Sharp",
+        "given": "P."
+      },
+      {
+        "family": "Sealfon",
+        "given": "S. C."
+      },
+      {
+        "family": "Millar",
+        "given": "R. P."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "276",
+    "page": "7754-7761",
+    "DOI": "10.1074/jbc.M009020200",
+    "PMID": "11112780",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11112780/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "gonadorelin_R12",
+    "type": "article-journal",
+    "title": "Functional characterization and kinetic studies of an ancestral lamprey GnRH-III selective type II GnRH receptor from the sea lamprey, Petromyzon marinus.",
+    "author": [
+      {
+        "family": "Silver",
+        "given": "M. R."
+      },
+      {
+        "family": "Sower",
+        "given": "S. A."
+      }
+    ],
+    "container-title": "Journal of Molecular Endocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "601-610",
+    "DOI": "10.1677/jme.1.02005",
+    "PMID": "16720727",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16720727/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "gonadorelin_R14",
+    "type": "article-journal",
+    "title": "A study of a highly specific pyroglutamyl aminopeptidase type-II from the membrane fraction of bovine brain.",
+    "author": [
+      {
+        "family": "Gallagher",
+        "given": "S. P."
+      },
+      {
+        "family": "O'Connor",
+        "given": "B."
+      }
+    ],
+    "container-title": "The International Journal of Biochemistry and Cell Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "115-133",
+    "DOI": "10.1016/s1357-2725(97)00074-5",
+    "PMID": "9597758",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9597758/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "gonadorelin_R15",
+    "type": "article-journal",
+    "title": "Structural elucidation of Leuprolide and its analogues in solution: insight into their bioactive conformation.",
+    "author": [
+      {
+        "family": "Laimou",
+        "given": "D. K."
+      },
+      {
+        "family": "Katsara",
+        "given": "M."
+      },
+      {
+        "family": "Matsoukas",
+        "given": "M. T."
+      },
+      {
+        "family": "Apostolopoulos",
+        "given": "V."
+      },
+      {
+        "family": "Troganis",
+        "given": "A. N."
+      },
+      {
+        "family": "Tselios",
+        "given": "T. V."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "1147-1160",
+    "DOI": "10.1007/s00726-010-0549-8",
+    "PMID": "20354741",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20354741/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "gonadorelin_R16",
+    "type": "article-journal",
+    "title": "Gonadotropin-releasing hormone receptors.",
+    "author": [
+      {
+        "family": "Millar",
+        "given": "R. P."
+      },
+      {
+        "family": "Lu",
+        "given": "Z. L."
+      },
+      {
+        "family": "Pawson",
+        "given": "A. J."
+      },
+      {
+        "family": "Flanagan",
+        "given": "C. A."
+      },
+      {
+        "family": "Morgan",
+        "given": "K."
+      },
+      {
+        "family": "Maudsley",
+        "given": "S. R."
+      }
+    ],
+    "container-title": "Endocrine Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "235-275",
+    "DOI": "10.1210/er.2003-0002",
+    "PMID": "15082521",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15082521/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "gonadorelin_R17",
+    "type": "article-journal",
+    "title": "Conformational analysis of the molecule luteinizing hormone-releasing hormone. 3. Analogue inhibitors and antagonists.",
+    "author": [
+      {
+        "family": "Momany",
+        "given": "F. A."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "63-68",
+    "DOI": "10.1021/jm00199a011",
+    "PMID": "338904",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/338904/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "gonadorelin_R18",
+    "type": "article-journal",
+    "title": "Conformational energy analysis of the molecule, luteinizing hormone-releasing hormone. I. Native decapeptide.",
+    "author": [
+      {
+        "family": "Momany",
+        "given": "F. A."
+      }
+    ],
+    "container-title": "Journal of the American Chemical Society",
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "volume": "98",
+    "page": "2990-2996",
+    "DOI": "10.1021/ja00426a052",
+    "PMID": "770555",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/770555/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "gonadorelin_R19",
+    "type": "dataset",
+    "title": "NMR Conformational Analysis of LHRH and its analogues (PDB entry 1YY1, deposited structure of gonadotropin releasing hormone)",
+    "author": [
+      {
+        "family": "Spyroulias",
+        "given": "G. A."
+      },
+      {
+        "family": "Zompra",
+        "given": "A."
+      },
+      {
+        "family": "Magafa",
+        "given": "V."
+      },
+      {
+        "family": "Cordopatis",
+        "given": "P."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1yy1/pdb",
+    "URL": "https://www.rcsb.org/structure/1YY1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "gonadorelin_R20",
+    "type": "dataset",
+    "title": "NMR Conformational Analysis of LHRH and its analogues (PDB entry 1YY2, deposited structure of leuprolide)",
+    "author": [
+      {
+        "family": "Spyroulias",
+        "given": "G. A."
+      },
+      {
+        "family": "Zompra",
+        "given": "A."
+      },
+      {
+        "family": "Magafa",
+        "given": "V."
+      },
+      {
+        "family": "Cordopatis",
+        "given": "P."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb1yy2/pdb",
+    "URL": "https://www.rcsb.org/structure/1YY2",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "gonadorelin_R21",
+    "type": "dataset",
+    "title": "cryo-EM structure of pig GnRHR bound with mammal GnRH (PDB entry 9U4W)",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "S."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "Hu",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Duan",
+        "given": "J."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9u4w/pdb",
+    "URL": "https://www.rcsb.org/structure/9U4W",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "gonadorelin_R22",
+    "type": "dataset",
+    "title": "cryo-EM structure of Xenopus laevis GnRHR bound with mammal GnRH (PDB entry 9U4Y)",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "S."
+      },
+      {
+        "family": "He",
+        "given": "X."
+      },
+      {
+        "family": "Liu",
+        "given": "H."
+      },
+      {
+        "family": "Hu",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      },
+      {
+        "family": "Duan",
+        "given": "J."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb9u4y/pdb",
+    "URL": "https://www.rcsb.org/structure/9U4Y",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "gonadorelin_R23",
+    "type": "dataset",
+    "title": "Gonadotropin-releasing hormone agonist (PDB entry 4D5M, deposited structure of triptorelin)",
+    "author": [
+      {
+        "family": "Valery",
+        "given": "C."
+      },
+      {
+        "family": "Deville-Foillard",
+        "given": "S."
+      },
+      {
+        "family": "Lefebvre",
+        "given": "C."
+      },
+      {
+        "family": "Taberner",
+        "given": "N."
+      },
+      {
+        "family": "Legrand",
+        "given": "P."
+      },
+      {
+        "family": "Meneau",
+        "given": "F."
+      },
+      {
+        "family": "Meriadec",
+        "given": "C."
+      },
+      {
+        "family": "Delvaux",
+        "given": "C."
+      },
+      {
+        "family": "Bizien",
+        "given": "T."
+      },
+      {
+        "family": "Kasotakis",
+        "given": "E."
+      },
+      {
+        "family": "Lopez-Iglesias",
+        "given": "C."
+      },
+      {
+        "family": "Gall",
+        "given": "A."
+      },
+      {
+        "family": "Bressanelli",
+        "given": "S."
+      },
+      {
+        "family": "Le Du",
+        "given": "M. H."
+      },
+      {
+        "family": "Paternostre",
+        "given": "M."
+      },
+      {
+        "family": "Artzner",
+        "given": "F."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb4d5m/pdb",
+    "URL": "https://www.rcsb.org/structure/4D5M",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "gonadorelin_R24",
+    "type": "dataset",
+    "title": "Crystal structure of the protein 1 (PDB entry 7BR3, antagonist-bound human GnRH1R)",
+    "author": [
+      {
+        "family": "Yan",
+        "given": "W."
+      },
+      {
+        "family": "Cheng",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "W."
+      },
+      {
+        "family": "Wu",
+        "given": "C."
+      },
+      {
+        "family": "Yang",
+        "given": "X."
+      },
+      {
+        "family": "Du",
+        "given": "X."
+      },
+      {
+        "family": "Ma",
+        "given": "L."
+      },
+      {
+        "family": "Qi",
+        "given": "S."
+      },
+      {
+        "family": "Wei",
+        "given": "Y."
+      },
+      {
+        "family": "Lu",
+        "given": "Z."
+      },
+      {
+        "family": "Yang",
+        "given": "S."
+      },
+      {
+        "family": "Shao",
+        "given": "Z."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.2210/pdb7br3/pdb",
+    "URL": "https://www.rcsb.org/structure/7BR3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "gonadorelin_R25",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 638793, Gonadorelin",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/638793",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "gonadorelin_R26",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 11980076, Gonadorelin acetate",
+    "author": [
+      {
+        "literal": "PubChem, National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/11980076",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "gonadorelin_R27",
+    "type": "dataset",
+    "title": "CHEBI:5520, gonadorelin",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:5520",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "gonadorelin_R28",
+    "type": "report",
+    "title": "GONADORELIN, UNII 9O7312W37G, substance record",
+    "author": [
+      {
+        "literal": "Global Substance Registration System, US Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/9O7312W37G",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "gonadorelin_R29",
+    "type": "dataset",
+    "title": "UniProtKB P01148, Progonadoliberin-1, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P01148/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "gonadorelin_R30",
+    "type": "dataset",
+    "title": "UniProtKB P30968, Gonadotropin-releasing hormone receptor, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://www.uniprot.org/uniprotkb/P30968/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "gonadorelin_R31",
+    "type": "dataset",
+    "title": "Drugs@FDA: application overview, NDA 018123 (gonadorelin hydrochloride)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018123",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "gonadorelin_R32",
+    "type": "dataset",
+    "title": "Drugs@FDA: application overview, NDA 019687 (gonadorelin acetate)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019687",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "gonadorelin_R33",
+    "type": "dataset",
+    "title": "A Phase 3 study of gonadorelin acetate in primary amenorrhea with hypogonadotropic hypogonadism (NCT01976728)",
+    "author": [
+      {
+        "literal": "Ferring Pharmaceuticals"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/api/v2/studies/NCT01976728",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "gonadorelin_R34",
+    "type": "dataset",
+    "title": "Medicines output: medicines report (JSON), all EPARs for human and veterinary medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "gonadorelin_R35",
+    "type": "dataset",
+    "title": "Drug Product Database API, active ingredient search: GONADORELIN",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=GONADORELIN",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "gonadorelin_R36",
+    "type": "report",
+    "title": "Product monograph: [gonadorelin acetate product] (gonadorelin acetate for injection), date of revision May 17, 2016",
+    "author": [
+      {
+        "literal": "Ferring Inc."
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database, product monograph",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://pdf.hres.ca/dpd_pm/00035011.PDF",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "gonadorelin_R37",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "gonadorelin_R38",
+    "type": "report",
+    "title": "Gonadorelin acetate (Gonadorelini acetas), monograph 01/2008:0827 corrected 7.0",
+    "author": [
+      {
+        "literal": "European Directorate for the Quality of Medicines and HealthCare"
+      }
+    ],
+    "container-title": "European Pharmacopoeia 7.0",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "page": "2119-2120",
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/EP7/DATA/0827E.PDF",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "gonadorelin_R39",
+    "type": "report",
+    "title": "Gonadorelin Acetate, official monograph",
+    "author": [
+      {
+        "literal": "United States Pharmacopeial Convention"
+      }
+    ],
+    "container-title": "USP 35-NF 30",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "URL": "https://www.drugfuture.com/Pharmacopoeia/USP35/data/v35300/usp35nf30s0_m35780.html",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "gonadorelin_R40",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 638793, Gonadorelin: Biological Half-Life",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/638793#section=Biological-Half-Life",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "gonadorelin_R41",
+    "type": "report",
+    "title": "ATC structure and principles, with the ATC/DDD index entries for H01CA01 and V04CM01",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.whocc.no/atc/structure_and_principles/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "gonadorelin_R42",
+    "type": "article-journal",
+    "title": "Hypophysial responses to continuous and intermittent delivery of hypopthalamic gonadotropin-releasing hormone",
+    "author": [
+      {
+        "family": "Belchetz",
+        "given": "P. E."
+      },
+      {
+        "family": "Plant",
+        "given": "T. M."
+      },
+      {
+        "family": "Nakai",
+        "given": "Y."
+      },
+      {
+        "family": "Keogh",
+        "given": "E. J."
+      },
+      {
+        "family": "Knobil",
+        "given": "E."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "volume": "202",
+    "page": "631-3",
+    "DOI": "10.1126/science.100883",
+    "PMID": "100883",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/100883/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "gonadorelin_R43",
+    "type": "article-journal",
+    "title": "Metabolic clearance and plasma half-disappearance time of D-TRP6 and exogenous luteinizing hormone-releasing hormone",
+    "author": [
+      {
+        "family": "Barron",
+        "given": "J. L."
+      },
+      {
+        "family": "Millar",
+        "given": "R. P."
+      },
+      {
+        "family": "Searle",
+        "given": "D."
+      }
+    ],
+    "container-title": "The Journal of clinical endocrinology and metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "1169-73",
+    "DOI": "10.1210/jcem-54-6-1169",
+    "PMID": "6210706",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6210706/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "gonadorelin_R44",
+    "type": "article-journal",
+    "title": "Agonist-induced internalization and downregulation of gonadotropin-releasing hormone receptors",
+    "author": [
+      {
+        "family": "Finch",
+        "given": "A. R."
+      },
+      {
+        "family": "Caunt",
+        "given": "C. J."
+      },
+      {
+        "family": "Armstrong",
+        "given": "S. P."
+      },
+      {
+        "family": "McArdle",
+        "given": "C. A."
+      }
+    ],
+    "container-title": "American journal of physiology. Cell physiology",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "297",
+    "page": "C591-600",
+    "DOI": "10.1152/ajpcell.00166.2009",
+    "PMID": "19587220",
+    "PMCID": "PMC2740399",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19587220/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "gonadorelin",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "gonadorelin_R45",
+    "type": "report",
+    "title": "Bulk Drug Substances Nominated for Use in Compounding Under Section 503A of the Federal Food, Drug, and Cosmetic Act (updated May 14, 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/media/94155/download",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "gonadorelin_R46",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "gonadorelin",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "gonadorelin_R47",
+    "type": "dataset",
+    "title": "KEGG DRUG entries D08027 (Gonadorelin, INN), D00988 (Gonadorelin hydrochloride, USP), D03267 (Gonadorelin diacetate, JP19) and D04361 (Gonadorelin acetate, USP). Read 7 November 2026.",
+    "author": [
+      {
+        "literal": "Kanehisa Laboratories"
+      }
+    ],
+    "container-title": "KEGG DRUG",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.kegg.jp/entry/D08027",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "gonadorelin",
+      "referenceId": "R47"
+    }
+  }
+]

@@ -1,0 +1,1665 @@
+[
+  {
+    "id": "pt-141_R01",
+    "type": "article-journal",
+    "title": "Structural insights into ligand recognition and activation of the melanocortin-4 receptor",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "L. N."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Shen",
+        "given": "Q."
+      },
+      {
+        "family": "Feng",
+        "given": "W."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Xie",
+        "given": "S."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Qin",
+        "given": "J."
+      },
+      {
+        "family": "Sun",
+        "given": "J. P."
+      },
+      {
+        "family": "Scharf",
+        "given": "D. H."
+      },
+      {
+        "family": "Hou",
+        "given": "T."
+      },
+      {
+        "family": "Zhou",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1163-1175",
+    "DOI": "10.1038/s41422-021-00552-3",
+    "PMID": "34433901",
+    "PMCID": "PMC8563965",
+    "URL": "https://doi.org/10.1038/s41422-021-00552-3",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "pt-141_R02",
+    "type": "dataset",
+    "title": "Entry 7F55: Cryo-EM structure of bremelanotide-MC4R-Gs_Nb35 complex (entry record, polymer entity 6 and deposited coordinates)",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "H."
+      },
+      {
+        "family": "Chen",
+        "given": "L. N."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Mao",
+        "given": "C."
+      },
+      {
+        "family": "Shen",
+        "given": "Q."
+      },
+      {
+        "family": "Feng",
+        "given": "W."
+      },
+      {
+        "family": "Shen",
+        "given": "D. D."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Xie",
+        "given": "S."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Qin",
+        "given": "J."
+      },
+      {
+        "family": "Sun",
+        "given": "J. P."
+      },
+      {
+        "family": "Scharf",
+        "given": "D. H."
+      },
+      {
+        "family": "Hou",
+        "given": "T."
+      },
+      {
+        "family": "Zhou",
+        "given": "T."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7F55",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "pt-141_R03",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 9941379, Bremelanotide",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9941379",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "pt-141_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 92432, Melanotan II",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/92432",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "pt-141_R05",
+    "type": "article-journal",
+    "title": "Development of Novel Melanocortin Receptor Agonists Based on the Cyclic Peptide Framework of Sunflower Trypsin Inhibitor-1",
+    "author": [
+      {
+        "family": "Durek",
+        "given": "T."
+      },
+      {
+        "family": "Cromm",
+        "given": "P. M."
+      },
+      {
+        "family": "White",
+        "given": "A. M."
+      },
+      {
+        "family": "Schroeder",
+        "given": "C. I."
+      },
+      {
+        "family": "Kaas",
+        "given": "Q."
+      },
+      {
+        "family": "Weidmann",
+        "given": "J."
+      },
+      {
+        "family": "Ahmad Fuaad",
+        "given": "A."
+      },
+      {
+        "family": "Cheneval",
+        "given": "O."
+      },
+      {
+        "family": "Harvey",
+        "given": "P. J."
+      },
+      {
+        "family": "Daly",
+        "given": "N. L."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Dellsen",
+        "given": "A."
+      },
+      {
+        "family": "Osterlund",
+        "given": "T."
+      },
+      {
+        "family": "Larsson",
+        "given": "N."
+      },
+      {
+        "family": "Knerr",
+        "given": "L."
+      },
+      {
+        "family": "Bauer",
+        "given": "U."
+      },
+      {
+        "family": "Kessler",
+        "given": "H."
+      },
+      {
+        "family": "Cai",
+        "given": "M."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      },
+      {
+        "family": "Plowright",
+        "given": "A. T."
+      },
+      {
+        "family": "Craik",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "3674-3684",
+    "DOI": "10.1021/acs.jmedchem.8b00170",
+    "PMID": "29605997",
+    "PMCID": "PMC5999400",
+    "URL": "https://doi.org/10.1021/acs.jmedchem.8b00170",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "pt-141",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "pt-141_R06",
+    "type": "article-journal",
+    "title": "Identification and in vivo and in vitro characterization of long acting and melanocortin 4 receptor (MC4-R) selective alpha-melanocyte-stimulating hormone (alpha-MSH) analogues",
+    "author": [
+      {
+        "family": "Conde-Frieboes",
+        "given": "K."
+      },
+      {
+        "family": "Thogersen",
+        "given": "H."
+      },
+      {
+        "family": "Lau",
+        "given": "J. F."
+      },
+      {
+        "family": "Sensfuss",
+        "given": "U."
+      },
+      {
+        "family": "Hansen",
+        "given": "T. K."
+      },
+      {
+        "family": "Christensen",
+        "given": "L."
+      },
+      {
+        "family": "Spetzler",
+        "given": "J."
+      },
+      {
+        "family": "Olsen",
+        "given": "H. B."
+      },
+      {
+        "family": "Nilsson",
+        "given": "C."
+      },
+      {
+        "family": "Raun",
+        "given": "K."
+      },
+      {
+        "family": "Dahl",
+        "given": "K."
+      },
+      {
+        "family": "Hansen",
+        "given": "B. S."
+      },
+      {
+        "family": "Wulff",
+        "given": "B. S."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "1969-1977",
+    "DOI": "10.1021/jm201489a",
+    "PMID": "22335602",
+    "URL": "https://doi.org/10.1021/jm201489a",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "pt-141_R07",
+    "type": "dataset",
+    "title": "Compound record and curated bioactivity table for CHEMBL2070241, bremelanotide",
+    "author": [
+      {
+        "literal": "European Molecular Biology Laboratory, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEMBL",
+    "URL": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2070241/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "pt-141_R08",
+    "type": "article-journal",
+    "title": "Melanocortin 1 Receptor Agonists Based on a Bivalent, Bicyclic Peptide Framework",
+    "author": [
+      {
+        "family": "Durek",
+        "given": "T."
+      },
+      {
+        "family": "Kaas",
+        "given": "Q."
+      },
+      {
+        "family": "White",
+        "given": "A. M."
+      },
+      {
+        "family": "Weidmann",
+        "given": "J."
+      },
+      {
+        "family": "Fuaad",
+        "given": "A. A."
+      },
+      {
+        "family": "Cheneval",
+        "given": "O."
+      },
+      {
+        "family": "Schroeder",
+        "given": "C. I."
+      },
+      {
+        "family": "de Veer",
+        "given": "S. J."
+      },
+      {
+        "family": "Dellsen",
+        "given": "A."
+      },
+      {
+        "family": "Osterlund",
+        "given": "T."
+      },
+      {
+        "family": "Larsson",
+        "given": "N."
+      },
+      {
+        "family": "Knerr",
+        "given": "L."
+      },
+      {
+        "family": "Bauer",
+        "given": "U."
+      },
+      {
+        "family": "Plowright",
+        "given": "A. T."
+      },
+      {
+        "family": "Craik",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "64",
+    "page": "9906-9915",
+    "DOI": "10.1021/acs.jmedchem.1c00095",
+    "PMID": "34197114",
+    "URL": "https://doi.org/10.1021/acs.jmedchem.1c00095",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "pt-141_R09",
+    "type": "article-journal",
+    "title": "Late-Stage Functionalization with Cysteine Staples Generates Potent and Selective Melanocortin Receptor-1 Agonists",
+    "author": [
+      {
+        "family": "White",
+        "given": "A. M."
+      },
+      {
+        "family": "Dellsen",
+        "given": "A."
+      },
+      {
+        "family": "Larsson",
+        "given": "N."
+      },
+      {
+        "family": "Kaas",
+        "given": "Q."
+      },
+      {
+        "family": "Jansen",
+        "given": "F."
+      },
+      {
+        "family": "Plowright",
+        "given": "A. T."
+      },
+      {
+        "family": "Knerr",
+        "given": "L."
+      },
+      {
+        "family": "Durek",
+        "given": "T."
+      },
+      {
+        "family": "Craik",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "65",
+    "page": "12956-12969",
+    "DOI": "10.1021/acs.jmedchem.2c00793",
+    "PMID": "36167503",
+    "URL": "https://doi.org/10.1021/acs.jmedchem.2c00793",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "pt-141_R10",
+    "type": "article-journal",
+    "title": "Determination of the melanocortin-4 receptor structure identifies Ca2+ as a cofactor for ligand binding",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "J."
+      },
+      {
+        "family": "Gimenez",
+        "given": "L. E."
+      },
+      {
+        "family": "Hernandez",
+        "given": "C. C."
+      },
+      {
+        "family": "Wu",
+        "given": "Y."
+      },
+      {
+        "family": "Wein",
+        "given": "A. H."
+      },
+      {
+        "family": "Han",
+        "given": "G. W."
+      },
+      {
+        "family": "McClary",
+        "given": "K."
+      },
+      {
+        "family": "Mittal",
+        "given": "S. R."
+      },
+      {
+        "family": "Burdsall",
+        "given": "K."
+      },
+      {
+        "family": "Stauch",
+        "given": "B."
+      },
+      {
+        "family": "Wu",
+        "given": "L."
+      },
+      {
+        "family": "Stevens",
+        "given": "S. N."
+      },
+      {
+        "family": "Peisley",
+        "given": "A."
+      },
+      {
+        "family": "Williams",
+        "given": "S. Y."
+      },
+      {
+        "family": "Chen",
+        "given": "V."
+      },
+      {
+        "family": "Millhauser",
+        "given": "G. L."
+      },
+      {
+        "family": "Zhao",
+        "given": "S."
+      },
+      {
+        "family": "Cone",
+        "given": "R. D."
+      },
+      {
+        "family": "Stevens",
+        "given": "R. C."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "368",
+    "page": "428-433",
+    "DOI": "10.1126/science.aaz8995",
+    "PMID": "32327598",
+    "PMCID": "PMC7567314",
+    "URL": "https://doi.org/10.1126/science.aaz8995",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "pt-141_R11",
+    "type": "article-journal",
+    "title": "Structures of active melanocortin-4 receptor-Gs-protein complexes with NDP-alpha-MSH and setmelanotide",
+    "author": [
+      {
+        "family": "Heyder",
+        "given": "N. A."
+      },
+      {
+        "family": "Kleinau",
+        "given": "G."
+      },
+      {
+        "family": "Speck",
+        "given": "D."
+      },
+      {
+        "family": "Schmidt",
+        "given": "A."
+      },
+      {
+        "family": "Zschunke",
+        "given": "S."
+      },
+      {
+        "family": "Szczepek",
+        "given": "M."
+      },
+      {
+        "family": "Bauer",
+        "given": "B."
+      },
+      {
+        "family": "Koch",
+        "given": "A."
+      },
+      {
+        "family": "Gallandi",
+        "given": "M."
+      },
+      {
+        "family": "Kwiatkowski",
+        "given": "D."
+      },
+      {
+        "family": "Burger",
+        "given": "J."
+      },
+      {
+        "family": "Mielke",
+        "given": "T."
+      },
+      {
+        "family": "Beck-Sickinger",
+        "given": "A. G."
+      },
+      {
+        "family": "Hildebrand",
+        "given": "P. W."
+      },
+      {
+        "family": "Spahn",
+        "given": "C. M. T."
+      },
+      {
+        "family": "Hilger",
+        "given": "D."
+      },
+      {
+        "family": "Schacherl",
+        "given": "M."
+      },
+      {
+        "family": "Biebermann",
+        "given": "H."
+      },
+      {
+        "family": "Hilal",
+        "given": "T."
+      },
+      {
+        "family": "Kuhnen",
+        "given": "P."
+      },
+      {
+        "family": "Kobilka",
+        "given": "B. K."
+      },
+      {
+        "family": "Scheerer",
+        "given": "P."
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1176-1189",
+    "DOI": "10.1038/s41422-021-00569-8",
+    "PMID": "34561620",
+    "PMCID": "PMC8563958",
+    "URL": "https://doi.org/10.1038/s41422-021-00569-8",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "pt-141",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "pt-141_R12",
+    "type": "article-journal",
+    "title": "Structure reveals the activation mechanism of the MC4 receptor to initiate satiation signaling",
+    "author": [
+      {
+        "family": "Israeli",
+        "given": "H."
+      },
+      {
+        "family": "Degtjarik",
+        "given": "O."
+      },
+      {
+        "family": "Fierro",
+        "given": "F."
+      },
+      {
+        "family": "Chunilal",
+        "given": "V."
+      },
+      {
+        "family": "Gill",
+        "given": "A. K."
+      },
+      {
+        "family": "Roth",
+        "given": "N. J."
+      },
+      {
+        "family": "Botta",
+        "given": "J."
+      },
+      {
+        "family": "Prabahar",
+        "given": "V."
+      },
+      {
+        "family": "Peleg",
+        "given": "Y."
+      },
+      {
+        "family": "Chan",
+        "given": "L. F."
+      },
+      {
+        "family": "Ben-Zvi",
+        "given": "D."
+      },
+      {
+        "family": "McCormick",
+        "given": "P. J."
+      },
+      {
+        "family": "Niv",
+        "given": "M. Y."
+      },
+      {
+        "family": "Shalev-Benami",
+        "given": "M."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "372",
+    "page": "808-814",
+    "DOI": "10.1126/science.abf7958",
+    "PMID": "33858992",
+    "URL": "https://doi.org/10.1126/science.abf7958",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "pt-141_R13",
+    "type": "article-journal",
+    "title": "Structural mechanism of calcium-mediated hormone recognition and Gbeta interaction by the human melanocortin-1 receptor",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "S."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Dai",
+        "given": "A."
+      },
+      {
+        "family": "Yin",
+        "given": "W."
+      },
+      {
+        "family": "Guo",
+        "given": "J."
+      },
+      {
+        "family": "Yang",
+        "given": "D."
+      },
+      {
+        "family": "Zhou",
+        "given": "F."
+      },
+      {
+        "family": "Jiang",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "M. W."
+      },
+      {
+        "family": "Xu",
+        "given": "H. E."
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "1061-1071",
+    "DOI": "10.1038/s41422-021-00557-y",
+    "PMID": "34453129",
+    "PMCID": "PMC8486761",
+    "URL": "https://doi.org/10.1038/s41422-021-00557-y",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "pt-141_R14",
+    "type": "article-journal",
+    "title": "Potent and prolonged acting cyclic lactam analogues of alpha-melanotropin: design based on molecular dynamics",
+    "author": [
+      {
+        "family": "Al-Obeidi",
+        "given": "F."
+      },
+      {
+        "family": "Castrucci",
+        "given": "A. M."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "2555-2561",
+    "DOI": "10.1021/jm00132a010",
+    "PMID": "2555512",
+    "URL": "https://doi.org/10.1021/jm00132a010",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "pt-141_R15",
+    "type": "article-journal",
+    "title": "4-Norleucine, 7-D-phenylalanine-alpha-melanocyte-stimulating hormone: a highly potent alpha-melanotropin with ultralong biological activity",
+    "author": [
+      {
+        "family": "Sawyer",
+        "given": "T. K."
+      },
+      {
+        "family": "Sanfilippo",
+        "given": "P. J."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      },
+      {
+        "family": "Engel",
+        "given": "M. H."
+      },
+      {
+        "family": "Heward",
+        "given": "C. B."
+      },
+      {
+        "family": "Burnett",
+        "given": "J. B."
+      },
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "5754-5758",
+    "DOI": "10.1073/pnas.77.10.5754",
+    "PMID": "6777774",
+    "PMCID": "PMC350149",
+    "URL": "https://doi.org/10.1073/pnas.77.10.5754",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "pt-141_R16",
+    "type": "article-journal",
+    "title": "The cloning of a family of genes that encode the melanocortin receptors",
+    "author": [
+      {
+        "family": "Mountjoy",
+        "given": "K. G."
+      },
+      {
+        "family": "Robbins",
+        "given": "L. S."
+      },
+      {
+        "family": "Mortrud",
+        "given": "M. T."
+      },
+      {
+        "family": "Cone",
+        "given": "R. D."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "volume": "257",
+    "page": "1248-1251",
+    "DOI": "10.1126/science.1325670",
+    "PMID": "1325670",
+    "URL": "https://doi.org/10.1126/science.1325670",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "pt-141_R17",
+    "type": "article-journal",
+    "title": "PT-141: a melanocortin agonist for the treatment of sexual dysfunction",
+    "author": [
+      {
+        "family": "Molinoff",
+        "given": "P. B."
+      },
+      {
+        "family": "Shadiack",
+        "given": "A. M."
+      },
+      {
+        "family": "Earle",
+        "given": "D."
+      },
+      {
+        "family": "Diamond",
+        "given": "L. E."
+      },
+      {
+        "family": "Quon",
+        "given": "C. Y."
+      }
+    ],
+    "container-title": "Annals of the New York Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "994",
+    "page": "96-102",
+    "DOI": "10.1111/j.1749-6632.2003.tb03167.x",
+    "PMID": "12851303",
+    "URL": "https://doi.org/10.1111/j.1749-6632.2003.tb03167.x",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "pt-141_R18",
+    "type": "article-journal",
+    "title": "Melanocortin peptide therapeutics: historical milestones, clinical studies and commercialization",
+    "author": [
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      },
+      {
+        "family": "Dorr",
+        "given": "R. T."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "921-930",
+    "DOI": "10.1016/j.peptides.2005.01.029",
+    "PMID": "16412534",
+    "URL": "https://doi.org/10.1016/j.peptides.2005.01.029",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "pt-141_R19",
+    "type": "article-journal",
+    "title": "Discovery that a melanocortin regulates sexual functions in male and female humans",
+    "author": [
+      {
+        "family": "Hadley",
+        "given": "M. E."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "1687-1689",
+    "DOI": "10.1016/j.peptides.2005.01.023",
+    "PMID": "15996790",
+    "URL": "https://doi.org/10.1016/j.peptides.2005.01.023",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "pt-141_R20",
+    "type": "article-journal",
+    "title": "Bremelanotide: First Approval",
+    "author": [
+      {
+        "family": "Dhillon",
+        "given": "S."
+      },
+      {
+        "family": "Keam",
+        "given": "S. J."
+      }
+    ],
+    "container-title": "Drugs",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "79",
+    "page": "1599-1606",
+    "DOI": "10.1007/s40265-019-01187-w",
+    "PMID": "31429064",
+    "URL": "https://doi.org/10.1007/s40265-019-01187-w",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "pt-141_R21",
+    "type": "article-journal",
+    "title": "LC-HRMS characterization of the skin pigmentation and sexual enhancers melanotan II and bremelanotide sold on the black market of performance and image enhancing drugs",
+    "author": [
+      {
+        "family": "Mestria",
+        "given": "S."
+      },
+      {
+        "family": "Odoardi",
+        "given": "S."
+      },
+      {
+        "family": "Frison",
+        "given": "G."
+      },
+      {
+        "family": "Strano Rossi",
+        "given": "S."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "876-882",
+    "DOI": "10.1002/dta.2986",
+    "PMID": "33245851",
+    "URL": "https://doi.org/10.1002/dta.2986",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "pt-141_R22",
+    "type": "article-journal",
+    "title": "Comprehensive characterization of bremelanotide acetate and its degradants by LC-HRMS/MS and predicting epimerization through computational modelling",
+    "author": [
+      {
+        "family": "Yuvaraaj",
+        "given": "V. K."
+      },
+      {
+        "family": "Sharma",
+        "given": "N."
+      }
+    ],
+    "container-title": "Analytical Methods",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "6968-6982",
+    "DOI": "10.1039/d6ay01098a",
+    "PMID": "42485063",
+    "URL": "https://doi.org/10.1039/d6ay01098a",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "pt-141_R23",
+    "type": "article-journal",
+    "title": "Ultra-sensitive quantification of the therapeutic cyclic peptide bremelanotide utilizing UHPLC-MS/MS for evaluation of its oral plasma pharmacokinetics",
+    "author": [
+      {
+        "family": "Sauter",
+        "given": "M."
+      },
+      {
+        "family": "Uhl",
+        "given": "P."
+      },
+      {
+        "family": "Burhenne",
+        "given": "J."
+      },
+      {
+        "family": "Haefeli",
+        "given": "W. E."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "186",
+    "page": "113276",
+    "DOI": "10.1016/j.jpba.2020.113276",
+    "PMID": "32353679",
+    "URL": "https://doi.org/10.1016/j.jpba.2020.113276",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "pt-141_R24",
+    "type": "article-journal",
+    "title": "Selective facilitation of sexual solicitation in the female rat by a melanocortin receptor agonist",
+    "author": [
+      {
+        "family": "Pfaus",
+        "given": "J. G."
+      },
+      {
+        "family": "Shadiack",
+        "given": "A."
+      },
+      {
+        "family": "Van Soest",
+        "given": "T."
+      },
+      {
+        "family": "Tse",
+        "given": "M."
+      },
+      {
+        "family": "Molinoff",
+        "given": "P."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "10201-10204",
+    "DOI": "10.1073/pnas.0400491101",
+    "PMID": "15226502",
+    "PMCID": "PMC454387",
+    "URL": "https://doi.org/10.1073/pnas.0400491101",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "pt-141_R25",
+    "type": "article-journal",
+    "title": "Goldilocks-Inspired Design of Mid-Size Macrocycles for Selective Targeting of Human Melanocortin Receptors",
+    "author": [
+      {
+        "family": "Merlino",
+        "given": "F."
+      },
+      {
+        "family": "Jia",
+        "given": "L."
+      },
+      {
+        "family": "Boccino",
+        "given": "I."
+      },
+      {
+        "family": "Carotenuto",
+        "given": "A."
+      },
+      {
+        "family": "Tammaro",
+        "given": "F."
+      },
+      {
+        "family": "Santoro",
+        "given": "F."
+      },
+      {
+        "family": "Thompson",
+        "given": "P. E."
+      },
+      {
+        "family": "Grieco",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Medicinal Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "69",
+    "page": "18800-18812",
+    "DOI": "10.1021/acs.jmedchem.6c01074",
+    "PMID": "42340853",
+    "PMCID": "PMC13492293",
+    "URL": "https://doi.org/10.1021/acs.jmedchem.6c01074",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "pt-141_R26",
+    "type": "article-journal",
+    "title": "Melanotan II injection resulting in systemic toxicity and rhabdomyolysis",
+    "author": [
+      {
+        "family": "Nelson",
+        "given": "M. E."
+      },
+      {
+        "family": "Bryant",
+        "given": "S. M."
+      },
+      {
+        "family": "Aks",
+        "given": "S. E."
+      }
+    ],
+    "container-title": "Clinical Toxicology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "50",
+    "page": "1169-1173",
+    "DOI": "10.3109/15563650.2012.740637",
+    "PMID": "23121206",
+    "URL": "https://doi.org/10.3109/15563650.2012.740637",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "pt-141",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "pt-141_R27",
+    "type": "dataset",
+    "title": "Drugs@FDA: application NDA 210557 (bremelanotide acetate)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210557",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "pt-141_R28",
+    "type": "report",
+    "title": "Prescribing information for bremelanotide under NDA 210557 (DailyMed set id f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pt-141",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "pt-141_R29",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "pt-141_R30",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "pt-141_R31",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "pt-141",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "pt-141_R32",
+    "type": "dataset",
+    "title": "Bremelanotide, KEGG DRUG entry D06569",
+    "author": [
+      {
+        "literal": "Kyoto Encyclopedia of Genes and Genomes"
+      }
+    ],
+    "container-title": "KEGG, Kanehisa Laboratories",
+    "URL": "https://www.kegg.jp/entry/D06569",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "pt-141",
+      "referenceId": "R32"
+    }
+  }
+]

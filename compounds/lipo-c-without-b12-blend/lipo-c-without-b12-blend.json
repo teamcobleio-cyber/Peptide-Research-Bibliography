@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "lipo-c-without-b12-blend_R01",
+    "type": "report",
+    "title": "Drug enforcement reports for compounded products named Lipo-C (recall numbers D-172-2014 and D-0269-2017), via the openFDA drug enforcement endpoint",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA, Drug Enforcement Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:%22Lipo-C%22",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R02",
+    "type": "report",
+    "title": "Drug enforcement reports for compounded products combining methionine, choline, L-carnitine or dexpanthenol (including recall numbers D-1257-2019, D-0477-2025, D-1213-2022 and D-0467-2019), via the openFDA drug enforcement endpoint",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA, Drug Enforcement Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:carnitine+AND+product_description:choline&limit=50",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R03",
+    "type": "article-journal",
+    "title": "A brief history of choline.",
+    "author": [
+      {
+        "family": "Zeisel",
+        "given": "S. H."
+      }
+    ],
+    "container-title": "Annals of Nutrition and Metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "254-258",
+    "DOI": "10.1159/000343120",
+    "PMID": "23183298",
+    "PMCID": "PMC4422379",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23183298/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R04",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6137, L-Methionine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6137",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R05",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 876, DL-Methionine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/876",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R06",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 6209, Choline Chloride",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6209",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R07",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 305, Choline",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/305",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R08",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 10917, (-)-Carnitine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10917",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R09",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 288, DL-Carnitine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/288",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R10",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 131204, Dexpanthenol",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/131204",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R11",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 4678, DL-Panthenol",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/4678",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R12",
+    "type": "article-journal",
+    "title": "Development and Validation of A Fast, Simple And Specific Stability Indicating RP-HPLC Method for Determination of Dexpanthenol in Eye Gel Formulation.",
+    "author": [
+      {
+        "family": "Mahboubi",
+        "given": "A."
+      },
+      {
+        "family": "Gholamreza Alviri",
+        "given": "M."
+      },
+      {
+        "family": "Afshar",
+        "given": "M."
+      },
+      {
+        "family": "Farhangi",
+        "given": "M."
+      }
+    ],
+    "container-title": "Iranian Journal of Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "670-676",
+    "DOI": "10.22037/ijpr.2019.1100681",
+    "PMID": "31531050",
+    "PMCID": "PMC6706706",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31531050/",
+    "note": "Source type: methods. Access: full-text.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "full-text",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R13",
+    "type": "article-journal",
+    "title": "Content and stability of B complex vitamins in commercial cosmetic products.",
+    "author": [
+      {
+        "literal": "Temova Rakuša Ž"
+      },
+      {
+        "family": "Šenk",
+        "given": "A."
+      },
+      {
+        "family": "Roškar",
+        "given": "R."
+      }
+    ],
+    "container-title": "Journal of Cosmetic Dermatology",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "628-636",
+    "DOI": "10.1111/jocd.15321",
+    "PMID": "35997631",
+    "PMCID": "PMC10087468",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35997631/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R14",
+    "type": "article-journal",
+    "title": "Simultaneous determination of some water-soluble vitamins and preservatives in multivitamin syrup by validated stability-indicating high-performance liquid chromatography method.",
+    "author": [
+      {
+        "family": "Vidović",
+        "given": "S."
+      },
+      {
+        "family": "Stojanović",
+        "given": "B."
+      },
+      {
+        "family": "Veljković",
+        "given": "J."
+      },
+      {
+        "family": "Prazić-Arsić",
+        "given": "L."
+      },
+      {
+        "family": "Roglić",
+        "given": "G."
+      },
+      {
+        "family": "Manojlović",
+        "given": "D."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "1202",
+    "page": "155-162",
+    "DOI": "10.1016/j.chroma.2008.06.039",
+    "PMID": "18644604",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18644604/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R15",
+    "type": "article-journal",
+    "title": "Enantiomeric separation of panthenol by Capillary Electrophoresis. Analysis of commercial formulations and toxicity evaluation on non-target organisms.",
+    "author": [
+      {
+        "family": "Jiménez-Jiménez",
+        "given": "S."
+      },
+      {
+        "family": "Amariei",
+        "given": "G."
+      },
+      {
+        "family": "Boltes",
+        "given": "K."
+      },
+      {
+        "literal": "García MÁ"
+      },
+      {
+        "family": "Marina",
+        "given": "M. L."
+      }
+    ],
+    "container-title": "Journal of Chromatography A",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "1639",
+    "page": "461919",
+    "DOI": "10.1016/j.chroma.2021.461919",
+    "PMID": "33535114",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33535114/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R16",
+    "type": "article-journal",
+    "title": "Determination of panthenol enantiomers in cosmetic preparations using an achiral-chiral-coupled column HPLC system.",
+    "author": [
+      {
+        "family": "Hroboňová",
+        "given": "K."
+      },
+      {
+        "family": "Lomenova",
+        "given": "A."
+      }
+    ],
+    "container-title": "Chirality",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "191-199",
+    "DOI": "10.1002/chir.23152",
+    "PMID": "31788853",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31788853/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R17",
+    "type": "article-journal",
+    "title": "Development and validation of a supercritical fluid chromatography method for the direct determination of enantiomeric purity of provitamin B5 in cosmetic formulations with mass spectrometric detection.",
+    "author": [
+      {
+        "family": "Khater",
+        "given": "S."
+      },
+      {
+        "family": "West",
+        "given": "C."
+      }
+    ],
+    "container-title": "Journal of Pharmaceutical and Biomedical Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "102",
+    "page": "321-325",
+    "DOI": "10.1016/j.jpba.2014.09.036",
+    "PMID": "25459930",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25459930/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R18",
+    "type": "article-journal",
+    "title": "Combination of liquid- and solid-phase extraction followed by achiral and chiral high-performance liquid chromatography as an efficient and sensitive method for determination of panthenol in personal care products.",
+    "author": [
+      {
+        "family": "Špačková",
+        "given": "A."
+      },
+      {
+        "family": "Šimková",
+        "given": "B."
+      },
+      {
+        "family": "Hroboňová",
+        "given": "K."
+      }
+    ],
+    "container-title": "International Journal of Cosmetic Science",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "665-675",
+    "DOI": "10.1111/ics.13058",
+    "PMID": "40079086",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40079086/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R19",
+    "type": "article-journal",
+    "title": "Quantifying methionine sulfoxide in therapeutic protein formulation excipients as sensitive oxidation marker.",
+    "author": [
+      {
+        "family": "Fevre",
+        "given": "A."
+      },
+      {
+        "family": "Kiessig",
+        "given": "S."
+      },
+      {
+        "family": "Bonnington",
+        "given": "L."
+      },
+      {
+        "family": "Olaf Stracke",
+        "given": "J."
+      },
+      {
+        "family": "Bulau",
+        "given": "P."
+      }
+    ],
+    "container-title": "Journal of Chromatography B",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "1189",
+    "page": "123092",
+    "DOI": "10.1016/j.jchromb.2021.123092",
+    "PMID": "35026663",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35026663/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R20",
+    "type": "article-journal",
+    "title": "Pharmaceutical Excipients Enhance Iron-Dependent Photo-Degradation in Pharmaceutical Buffers by near UV and Visible Light: Tyrosine Modification by Reactions of the Antioxidant Methionine in Citrate Buffer.",
+    "author": [
+      {
+        "family": "Subelzu",
+        "given": "N."
+      },
+      {
+        "family": "Schöneich",
+        "given": "C."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "915-930",
+    "DOI": "10.1007/s11095-021-03042-8",
+    "PMID": "33881737",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33881737/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R21",
+    "type": "article-journal",
+    "title": "Mitigation of Oxidation in Therapeutic Antibody Formulations: a Biochemical Efficacy and Safety Evaluation of N-Acetyl-Tryptophan and L-Methionine.",
+    "author": [
+      {
+        "family": "Dion",
+        "given": "M. Z."
+      },
+      {
+        "family": "Leiske",
+        "given": "D."
+      },
+      {
+        "family": "Sharma",
+        "given": "V. K."
+      },
+      {
+        "family": "Zuch de Zafra",
+        "given": "C. L."
+      },
+      {
+        "family": "Salisbury",
+        "given": "C. M."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "222",
+    "DOI": "10.1007/s11095-018-2467-5",
+    "PMID": "30280329",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30280329/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R22",
+    "type": "article-journal",
+    "title": "[Optimum preparation of levocarnitine chloride solution in the hospital pharmacy].",
+    "author": [
+      {
+        "family": "Tanaka",
+        "given": "H."
+      },
+      {
+        "family": "Asakura",
+        "given": "M."
+      },
+      {
+        "family": "Doi",
+        "given": "C."
+      },
+      {
+        "family": "Fukuoka",
+        "given": "N."
+      },
+      {
+        "family": "Tamai",
+        "given": "E."
+      },
+      {
+        "family": "Miyata",
+        "given": "S."
+      },
+      {
+        "family": "Matsushita",
+        "given": "O."
+      },
+      {
+        "family": "Okabe",
+        "given": "A."
+      },
+      {
+        "family": "Negayama",
+        "given": "K."
+      },
+      {
+        "family": "Houchi",
+        "given": "H."
+      }
+    ],
+    "container-title": "Yakugaku Zasshi",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "126",
+    "page": "805-809",
+    "DOI": "10.1248/yakushi.126.805",
+    "PMID": "16946594",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16946594/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R23",
+    "type": "article-journal",
+    "title": "Simultaneous determination of semi-essential nutrients taurine, l-carnitine and choline in infant formulas and adult/pediatric nutritional formulas by hydrophilic interaction liquid chromatography-electrospray ionization-tandem mass spectrometry.",
+    "author": [
+      {
+        "family": "Bustamante-Rangel",
+        "given": "M."
+      },
+      {
+        "family": "Rodríguez-Gonzalo",
+        "given": "E."
+      },
+      {
+        "family": "Pérez-Pavón",
+        "given": "J. L."
+      }
+    ],
+    "container-title": "Journal of the Science of Food and Agriculture",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "8553-8560",
+    "DOI": "10.1002/jsfa.13682",
+    "PMID": "39392653",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39392653/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R24",
+    "type": "article-journal",
+    "title": "Determination of Free and Total Carnitine and Choline in Infant Formulas and Adult Nutritional Products by UPLC/MS/MS: Single-Laboratory Validation, First Action 2014.04.",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "W."
+      },
+      {
+        "family": "Thompson",
+        "given": "J. J."
+      },
+      {
+        "family": "Jacobs",
+        "given": "W. A."
+      },
+      {
+        "family": "Salvati",
+        "given": "L. M."
+      }
+    ],
+    "container-title": "Journal of AOAC International",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "98",
+    "page": "1395-1406",
+    "DOI": "10.5740/jaoacint.15102",
+    "PMID": "26110467",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26110467/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R25",
+    "type": "article-journal",
+    "title": "Do carnitine and extra trace elements change stability of paediatric parenteral nutrition admixtures?",
+    "author": [
+      {
+        "family": "Forchielli",
+        "given": "M. L."
+      },
+      {
+        "family": "Bonoli",
+        "given": "A."
+      },
+      {
+        "family": "Stancari",
+        "given": "A."
+      },
+      {
+        "family": "Bruno",
+        "given": "L. L."
+      },
+      {
+        "family": "Piro",
+        "given": "F."
+      },
+      {
+        "family": "Piazza",
+        "given": "G."
+      },
+      {
+        "family": "Albertini",
+        "given": "C."
+      },
+      {
+        "family": "Pession",
+        "given": "A."
+      },
+      {
+        "family": "Puggioli",
+        "given": "C."
+      },
+      {
+        "family": "Bersani",
+        "given": "G."
+      }
+    ],
+    "container-title": "Clinical Nutrition",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "38",
+    "page": "2369-2374",
+    "DOI": "10.1016/j.clnu.2018.10.016",
+    "PMID": "30442387",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30442387/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R26",
+    "type": "report",
+    "title": "Drug enforcement reports for compounded products named Lipotropic (including recall numbers D-181-2014 and D-0270-2017), via the openFDA drug enforcement endpoint",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=product_description:lipotropic&limit=25",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R27",
+    "type": "report",
+    "title": "Drug enforcement reports D-172-2014 (Lipo C, within a firm-wide Class II recall prompted by reports of skin abscesses linked to another compounded product), D-1832-2015 (subpotent: trace methylcobalamin) and D-0477-2025 (lack of assurance of sterility), via the openFDA drug enforcement endpoint",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA drug enforcement reports",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/enforcement.json?search=recall_number:(%22D-172-2014%22+%22D-1832-2015%22+%22D-0477-2025%22)&limit=10",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R28",
+    "type": "dataset",
+    "title": "Drugs@FDA (openFDA drugsfda endpoint): active ingredient search for levocarnitine, 15 applications, every product single-ingredient levocarnitine; no product combining levocarnitine with methionine",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LEVOCARNITINE%22&limit=20",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R29",
+    "type": "dataset",
+    "title": "Drug Product Database: active ingredient search for carnitine, six products, every one single-ingredient levocarnitine",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=CARNITINE",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R30",
+    "type": "dataset",
+    "title": "Medicines output: European public assessment reports for human and veterinary medicines (full list, JSON report)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R31",
+    "type": "report",
+    "title": "Compounding and the FDA: Questions and Answers",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R32",
+    "type": "article-journal",
+    "title": "Choline and the dietary production of fatty livers",
+    "author": [
+      {
+        "family": "Best",
+        "given": "C. H."
+      },
+      {
+        "family": "Channon",
+        "given": "H. J."
+      },
+      {
+        "family": "Ridout",
+        "given": "J. H."
+      }
+    ],
+    "container-title": "Journal of Physiology",
+    "issued": {
+      "date-parts": [
+        [
+          1934
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "409-421",
+    "DOI": "10.1113/jphysiol.1934.sp003144",
+    "PMID": "16994552",
+    "PMCID": "PMC1394147",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16994552/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R33",
+    "type": "article-journal",
+    "title": "The action of choline and other substances in the prevention and cure of fatty livers",
+    "author": [
+      {
+        "family": "Best",
+        "given": "C. H."
+      },
+      {
+        "family": "Channon",
+        "given": "H. J."
+      }
+    ],
+    "container-title": "Biochemical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1935
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "2651-2658",
+    "DOI": "10.1042/bj0292651",
+    "PMID": "16745949",
+    "PMCID": "PMC1266810",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16745949/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R34",
+    "type": "article-journal",
+    "title": "S-adenosylmethionine in liver health, injury, and cancer",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "S. C."
+      },
+      {
+        "family": "Mato",
+        "given": "J. M."
+      }
+    ],
+    "container-title": "Physiological Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "1515-1542",
+    "DOI": "10.1152/physrev.00047.2011",
+    "PMID": "23073625",
+    "PMCID": "PMC3698976",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23073625/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "lipo-c-without-b12-blend_R35",
+    "type": "article-journal",
+    "title": "Phosphatidylcholine and choline homeostasis",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Z."
+      },
+      {
+        "family": "Vance",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Journal of Lipid Research",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "49",
+    "page": "1187-1194",
+    "DOI": "10.1194/jlr.R700019-JLR200",
+    "PMID": "18204095",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18204095/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "lipo-c-without-b12-blend",
+      "referenceId": "R35"
+    }
+  }
+]

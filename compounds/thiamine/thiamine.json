@@ -1,0 +1,1963 @@
+[
+  {
+    "id": "thiamine_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 1130, Thiamine",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/1130",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "thiamine_R02",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 6202 (thiamine hydrochloride), CID 6042 (thiamine chloride), CID 10762 (thiamine mononitrate) and CID 5431 (thiamine pyrophosphate)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/6202",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "thiamine_R03",
+    "type": "dataset",
+    "title": "ChEBI CHEBI:18385, thiamine(1+)",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute (ChEBI)"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18385",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "thiamine_R04",
+    "type": "dataset",
+    "title": "RCSB chemical component VIB and the 22 PDB entries containing it",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/ligand/VIB",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "thiamine_R05",
+    "type": "dataset",
+    "title": "PDB 1IG3: Mouse Thiamin Pyrophosphokinase Complexed with Thiamin",
+    "author": [
+      {
+        "family": "Timm",
+        "given": "D. E."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Baker",
+        "given": "L. J."
+      },
+      {
+        "family": "Harris",
+        "given": "R. A."
+      }
+    ],
+    "container-title": "RCSB PDB",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1IG3",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "thiamine_R06",
+    "type": "dataset",
+    "title": "UniProtKB Q9R0M5, Thiamine pyrophosphokinase 1 (Tpk1), Mus musculus",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://rest.uniprot.org/uniprotkb/Q9R0M5.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "thiamine_R07",
+    "type": "article-journal",
+    "title": "Crystal structure of thiamin pyrophosphokinase.",
+    "author": [
+      {
+        "family": "Timm",
+        "given": "D. E."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Baker",
+        "given": "L. J."
+      },
+      {
+        "family": "Harris",
+        "given": "R. A."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "310",
+    "page": "195-204",
+    "DOI": "10.1006/jmbi.2001.4727",
+    "PMID": "11419946",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11419946/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "thiamine_R08",
+    "type": "article-journal",
+    "title": "The crystal structure of yeast thiamin pyrophosphokinase.",
+    "author": [
+      {
+        "family": "Baker",
+        "given": "L. J."
+      },
+      {
+        "family": "Dorocke",
+        "given": "J. A."
+      },
+      {
+        "family": "Harris",
+        "given": "R. A."
+      },
+      {
+        "family": "Timm",
+        "given": "D. E."
+      }
+    ],
+    "container-title": "Structure (London, England : 1993)",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "539-46",
+    "DOI": "10.1016/s0969-2126(01)00615-3",
+    "PMID": "11435118",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11435118/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "thiamine_R09",
+    "type": "article-journal",
+    "title": "The structural basis of modularity in ECF-type ABC transporters.",
+    "author": [
+      {
+        "family": "Erkens",
+        "given": "G. B."
+      },
+      {
+        "family": "Berntsson",
+        "given": "R. P."
+      },
+      {
+        "family": "Fulyani",
+        "given": "F."
+      },
+      {
+        "family": "Majsnerowska",
+        "given": "M."
+      },
+      {
+        "family": "Vujičić-Žagar",
+        "given": "A."
+      },
+      {
+        "family": "Ter Beek",
+        "given": "J."
+      },
+      {
+        "family": "Poolman",
+        "given": "B."
+      },
+      {
+        "family": "Slotboom",
+        "given": "D. J."
+      }
+    ],
+    "container-title": "Nature structural & molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "755-60",
+    "DOI": "10.1038/nsmb.2073",
+    "PMID": "21706007",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21706007/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "thiamine_R10",
+    "type": "article-journal",
+    "title": "Structure of a Clostridium botulinum C143S thiaminase I/thiamin complex reveals active site architecture.",
+    "author": [
+      {
+        "family": "Sikowitz",
+        "given": "M. D."
+      },
+      {
+        "family": "Shome",
+        "given": "B."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Begley",
+        "given": "T. P."
+      },
+      {
+        "family": "Ealick",
+        "given": "S. E."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "52",
+    "page": "7830-9",
+    "DOI": "10.1021/bi400841g",
+    "PMID": "24079939",
+    "PMCID": "PMC3883099",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24079939/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "thiamine_R11",
+    "type": "article-journal",
+    "title": "The structure and ligand binding properties of the B. subtilis YkoF gene product, a member of a novel family of thiamin/HMP-binding proteins.",
+    "author": [
+      {
+        "family": "Devedjiev",
+        "given": "Y."
+      },
+      {
+        "family": "Surendranath",
+        "given": "Y."
+      },
+      {
+        "family": "Derewenda",
+        "given": "U."
+      },
+      {
+        "family": "Gabrys",
+        "given": "A."
+      },
+      {
+        "family": "Cooper",
+        "given": "D. R."
+      },
+      {
+        "family": "Zhang",
+        "given": "R. G."
+      },
+      {
+        "family": "Lezondra",
+        "given": "L."
+      },
+      {
+        "family": "Joachimiak",
+        "given": "A."
+      },
+      {
+        "family": "Derewenda",
+        "given": "Z. S."
+      }
+    ],
+    "container-title": "Journal of molecular biology",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "343",
+    "page": "395-406",
+    "DOI": "10.1016/j.jmb.2004.08.037",
+    "PMID": "15451668",
+    "PMCID": "PMC2792028",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15451668/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "thiamine_R12",
+    "type": "article-journal",
+    "title": "The prion protein binds thiamine.",
+    "author": [
+      {
+        "family": "Perez-Pineiro",
+        "given": "R."
+      },
+      {
+        "family": "Bjorndahl",
+        "given": "T. C."
+      },
+      {
+        "family": "Berjanskii",
+        "given": "M. V."
+      },
+      {
+        "family": "Hau",
+        "given": "D."
+      },
+      {
+        "family": "Li",
+        "given": "L."
+      },
+      {
+        "family": "Huang",
+        "given": "A."
+      },
+      {
+        "family": "Lee",
+        "given": "R."
+      },
+      {
+        "family": "Gibbs",
+        "given": "E."
+      },
+      {
+        "family": "Ladner",
+        "given": "C."
+      },
+      {
+        "family": "Dong",
+        "given": "Y. W."
+      },
+      {
+        "family": "Abera",
+        "given": "A."
+      },
+      {
+        "family": "Cashman",
+        "given": "N. R."
+      },
+      {
+        "family": "Wishart",
+        "given": "D. S."
+      }
+    ],
+    "container-title": "The FEBS journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "278",
+    "page": "4002-14",
+    "DOI": "10.1111/j.1742-4658.2011.08304.x",
+    "PMID": "21848803",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21848803/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "thiamine_R13",
+    "type": "article-journal",
+    "title": "Validating fragment-based drug discovery for biological RNAs: lead fragments bind and remodel the TPP riboswitch specifically.",
+    "author": [
+      {
+        "family": "Warner",
+        "given": "K. D."
+      },
+      {
+        "family": "Homan",
+        "given": "P."
+      },
+      {
+        "family": "Weeks",
+        "given": "K. M."
+      },
+      {
+        "family": "Smith",
+        "given": "A. G."
+      },
+      {
+        "family": "Abell",
+        "given": "C."
+      },
+      {
+        "family": "Ferré-D'Amaré",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "Chemistry & biology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "591-5",
+    "DOI": "10.1016/j.chembiol.2014.03.007",
+    "PMID": "24768306",
+    "PMCID": "PMC4057041",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24768306/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "thiamine_R14",
+    "type": "article-journal",
+    "title": "The gene mutated in thiamine-responsive anaemia with diabetes and deafness (TRMA) encodes a functional thiamine transporter.",
+    "author": [
+      {
+        "family": "Fleming",
+        "given": "J. C."
+      },
+      {
+        "family": "Tartaglini",
+        "given": "E."
+      },
+      {
+        "family": "Steinkamp",
+        "given": "M. P."
+      },
+      {
+        "family": "Schorderet",
+        "given": "D. F."
+      },
+      {
+        "family": "Cohen",
+        "given": "N."
+      },
+      {
+        "family": "Neufeld",
+        "given": "E. J."
+      }
+    ],
+    "container-title": "Nature genetics",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "305-8",
+    "DOI": "10.1038/10379",
+    "PMID": "10391222",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10391222/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "thiamine_R15",
+    "type": "article-journal",
+    "title": "Mutations in SLC19A2 cause thiamine-responsive megaloblastic anaemia associated with diabetes mellitus and deafness.",
+    "author": [
+      {
+        "family": "Labay",
+        "given": "V."
+      },
+      {
+        "family": "Raz",
+        "given": "T."
+      },
+      {
+        "family": "Baron",
+        "given": "D."
+      },
+      {
+        "family": "Mandel",
+        "given": "H."
+      },
+      {
+        "family": "Williams",
+        "given": "H."
+      },
+      {
+        "family": "Barrett",
+        "given": "T."
+      },
+      {
+        "family": "Szargel",
+        "given": "R."
+      },
+      {
+        "family": "McDonald",
+        "given": "L."
+      },
+      {
+        "family": "Shalata",
+        "given": "A."
+      },
+      {
+        "family": "Nosaka",
+        "given": "K."
+      },
+      {
+        "family": "Gregory",
+        "given": "S."
+      },
+      {
+        "family": "Cohen",
+        "given": "N."
+      }
+    ],
+    "container-title": "Nature genetics",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "300-4",
+    "DOI": "10.1038/10372",
+    "PMID": "10391221",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10391221/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "thiamine_R16",
+    "type": "article-journal",
+    "title": "SLC19A3 encodes a second thiamine transporter ThTr2.",
+    "author": [
+      {
+        "family": "Rajgopal",
+        "given": "A."
+      },
+      {
+        "family": "Edmondnson",
+        "given": "A."
+      },
+      {
+        "family": "Goldman",
+        "given": "I. D."
+      },
+      {
+        "family": "Zhao",
+        "given": "R."
+      }
+    ],
+    "container-title": "Biochimica et biophysica acta",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "1537",
+    "page": "175-8",
+    "DOI": "10.1016/s0925-4439(01)00073-4",
+    "PMID": "11731220",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11731220/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "thiamine_R17",
+    "type": "article-journal",
+    "title": "OCT1 is a high-capacity thiamine transporter that regulates hepatic steatosis and is a target of metformin.",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "L."
+      },
+      {
+        "family": "Shu",
+        "given": "Y."
+      },
+      {
+        "family": "Liang",
+        "given": "X."
+      },
+      {
+        "family": "Chen",
+        "given": "E. C."
+      },
+      {
+        "family": "Yee",
+        "given": "S. W."
+      },
+      {
+        "family": "Zur",
+        "given": "A. A."
+      },
+      {
+        "family": "Li",
+        "given": "S."
+      },
+      {
+        "family": "Xu",
+        "given": "L."
+      },
+      {
+        "family": "Keshari",
+        "given": "K. R."
+      },
+      {
+        "family": "Lin",
+        "given": "M. J."
+      },
+      {
+        "family": "Chien",
+        "given": "H. C."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Morrissey",
+        "given": "K. M."
+      },
+      {
+        "family": "Liu",
+        "given": "J."
+      },
+      {
+        "family": "Ostrem",
+        "given": "J."
+      },
+      {
+        "family": "Younger",
+        "given": "N. S."
+      },
+      {
+        "family": "Kurhanewicz",
+        "given": "J."
+      },
+      {
+        "family": "Shokat",
+        "given": "K. M."
+      },
+      {
+        "family": "Ashrafi",
+        "given": "K."
+      },
+      {
+        "family": "Giacomini",
+        "given": "K. M."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "111",
+    "page": "9983-8",
+    "DOI": "10.1073/pnas.1314939111",
+    "PMID": "24961373",
+    "PMCID": "PMC4103324",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24961373/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "thiamine_R18",
+    "type": "article-journal",
+    "title": "Chemical stability and reaction kinetics of two thiamine salts (thiamine mononitrate and thiamine chloride hydrochloride) in solution.",
+    "author": [
+      {
+        "family": "Voelker",
+        "given": "A. L."
+      },
+      {
+        "family": "Miller",
+        "given": "J."
+      },
+      {
+        "family": "Running",
+        "given": "C. A."
+      },
+      {
+        "family": "Taylor",
+        "given": "L. S."
+      },
+      {
+        "family": "Mauer",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "Food research international (Ottawa, Ont.)",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "112",
+    "page": "443-456",
+    "DOI": "10.1016/j.foodres.2018.06.056",
+    "PMID": "30131156",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30131156/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "thiamine_R19",
+    "type": "article-journal",
+    "title": "Effect of pH and concentration on the chemical stability and reaction kinetics of thiamine mononitrate and thiamine chloride hydrochloride in solution.",
+    "author": [
+      {
+        "family": "Voelker",
+        "given": "A. L."
+      },
+      {
+        "family": "Taylor",
+        "given": "L. S."
+      },
+      {
+        "family": "Mauer",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "BMC chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "47",
+    "DOI": "10.1186/s13065-021-00773-y",
+    "PMID": "34384471",
+    "PMCID": "PMC8362232",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34384471/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "thiamine_R21",
+    "type": "article-journal",
+    "title": "How thiamine diphosphate is activated in enzymes.",
+    "author": [
+      {
+        "family": "Kern",
+        "given": "D."
+      },
+      {
+        "family": "Kern",
+        "given": "G."
+      },
+      {
+        "family": "Neef",
+        "given": "H."
+      },
+      {
+        "family": "Tittmann",
+        "given": "K."
+      },
+      {
+        "family": "Killenberg-Jabs",
+        "given": "M."
+      },
+      {
+        "family": "Wikner",
+        "given": "C."
+      },
+      {
+        "family": "Schneider",
+        "given": "G."
+      },
+      {
+        "family": "Hübner",
+        "given": "G."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "275",
+    "page": "67-70",
+    "DOI": "10.1126/science.275.5296.67",
+    "PMID": "8974393",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8974393/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "thiamine_R22",
+    "type": "article-journal",
+    "title": "The structural and biochemical foundations of thiamin biosynthesis.",
+    "author": [
+      {
+        "family": "Jurgenson",
+        "given": "C. T."
+      },
+      {
+        "family": "Begley",
+        "given": "T. P."
+      },
+      {
+        "family": "Ealick",
+        "given": "S. E."
+      }
+    ],
+    "container-title": "Annual review of biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "569-603",
+    "DOI": "10.1146/annurev.biochem.78.072407.102340",
+    "PMID": "19348578",
+    "PMCID": "PMC6078420",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19348578/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "thiamine",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "thiamine_R23",
+    "type": "article-journal",
+    "title": "Kinetic control of thiamin diphosphate activation in enzymes studied by proton-nitrogen correlated NMR spectroscopy.",
+    "author": [
+      {
+        "family": "Tittmann",
+        "given": "K."
+      },
+      {
+        "family": "Neef",
+        "given": "H."
+      },
+      {
+        "family": "Golbik",
+        "given": "R."
+      },
+      {
+        "family": "Hübner",
+        "given": "G."
+      },
+      {
+        "family": "Kern",
+        "given": "D."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "44",
+    "page": "8697-700",
+    "DOI": "10.1021/bi050522x",
+    "PMID": "15952776",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15952776/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "thiamine_R24",
+    "type": "article-journal",
+    "title": "Thiamine pyrophosphate hydrochloride: stereochemical aspects from an x-ray diffraction study.",
+    "author": [
+      {
+        "family": "Pletcher",
+        "given": "J."
+      },
+      {
+        "family": "Sax",
+        "given": "M."
+      }
+    ],
+    "container-title": "Science (New York, N.Y.)",
+    "issued": {
+      "date-parts": [
+        [
+          1966
+        ]
+      ]
+    },
+    "volume": "154",
+    "page": "1331-3",
+    "DOI": "10.1126/science.154.3754.1331",
+    "PMID": "4288678",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4288678/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "thiamine_R25",
+    "type": "article-journal",
+    "title": "Thiamine triphosphate: a ubiquitous molecule in search of a physiological role.",
+    "author": [
+      {
+        "family": "Bettendorff",
+        "given": "L."
+      },
+      {
+        "family": "Lakaye",
+        "given": "B."
+      },
+      {
+        "family": "Kohn",
+        "given": "G."
+      },
+      {
+        "family": "Wins",
+        "given": "P."
+      }
+    ],
+    "container-title": "Metabolic brain disease",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "1069-82",
+    "DOI": "10.1007/s11011-014-9509-4",
+    "PMID": "24590690",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24590690/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "thiamine_R26",
+    "type": "article-journal",
+    "title": "Determination of thiamine and thiamine phosphates in excitable tissues as thiochrome derivatives by reversed-phase high-performance liquid chromatography on octadecyl silica.",
+    "author": [
+      {
+        "family": "Bontemps",
+        "given": "J."
+      },
+      {
+        "family": "Philippe",
+        "given": "P."
+      },
+      {
+        "family": "Bettendorff",
+        "given": "L."
+      },
+      {
+        "family": "Lombet",
+        "given": "J."
+      },
+      {
+        "family": "Dandrifosse",
+        "given": "G."
+      },
+      {
+        "family": "Schoffeniels",
+        "given": "E."
+      },
+      {
+        "family": "Crommen",
+        "given": "J."
+      }
+    ],
+    "container-title": "Journal of chromatography",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "volume": "307",
+    "page": "283-94",
+    "DOI": "10.1016/s0378-4347(00)84100-6",
+    "PMID": "6736177",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6736177/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "thiamine_R27",
+    "type": "article-journal",
+    "title": "Structural basis of thiamine transport and drug recognition by SLC19A3.",
+    "author": [
+      {
+        "family": "Gabriel",
+        "given": "F."
+      },
+      {
+        "family": "Spriestersbach",
+        "given": "L."
+      },
+      {
+        "family": "Fuhrmann",
+        "given": "A."
+      },
+      {
+        "family": "Jungnickel",
+        "given": "K. E. J."
+      },
+      {
+        "family": "Mostafavi",
+        "given": "S."
+      },
+      {
+        "family": "Pardon",
+        "given": "E."
+      },
+      {
+        "family": "Steyaert",
+        "given": "J."
+      },
+      {
+        "family": "Löw",
+        "given": "C."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "8542",
+    "DOI": "10.1038/s41467-024-52872-8",
+    "PMID": "39358356",
+    "PMCID": "PMC11447181",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39358356/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "thiamine",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "thiamine_R28",
+    "type": "article-journal",
+    "title": "Substrate transport and drug interaction of human thiamine transporters SLC19A2/A3.",
+    "author": [
+      {
+        "family": "Li",
+        "given": "P."
+      },
+      {
+        "family": "Zhu",
+        "given": "Z."
+      },
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Yang",
+        "given": "C."
+      },
+      {
+        "family": "Zhu",
+        "given": "Y."
+      },
+      {
+        "family": "Zhou",
+        "given": "Z."
+      },
+      {
+        "family": "Chao",
+        "given": "Y."
+      },
+      {
+        "family": "Long",
+        "given": "Y."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "S."
+      },
+      {
+        "family": "Zhang",
+        "given": "L."
+      },
+      {
+        "family": "Gao",
+        "given": "P."
+      },
+      {
+        "family": "Qu",
+        "given": "Q."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "10924",
+    "DOI": "10.1038/s41467-024-55359-8",
+    "PMID": "39738067",
+    "PMCID": "PMC11686366",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39738067/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "thiamine",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "thiamine_R29",
+    "type": "article-journal",
+    "title": "Structural basis of promiscuous substrate transport by Organic Cation Transporter 1.",
+    "author": [
+      {
+        "family": "Zeng",
+        "given": "Y. C."
+      },
+      {
+        "family": "Sobti",
+        "given": "M."
+      },
+      {
+        "family": "Quinn",
+        "given": "A."
+      },
+      {
+        "family": "Smith",
+        "given": "N. J."
+      },
+      {
+        "family": "Brown",
+        "given": "S. H. J."
+      },
+      {
+        "family": "Vandenberg",
+        "given": "J. I."
+      },
+      {
+        "family": "Ryan",
+        "given": "R. M."
+      },
+      {
+        "family": "O'Mara",
+        "given": "M. L."
+      },
+      {
+        "family": "Stewart",
+        "given": "A. G."
+      }
+    ],
+    "container-title": "Nature communications",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "6374",
+    "DOI": "10.1038/s41467-023-42086-9",
+    "PMID": "37821493",
+    "PMCID": "PMC10567722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37821493/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "thiamine",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "thiamine_R30",
+    "type": "article-journal",
+    "title": "Thiazolium C(2)-proton exchange: structure-reactivity correlations and the pKa of thiamin C(2)-H revisited.",
+    "author": [
+      {
+        "family": "Washabaugh",
+        "given": "M. W."
+      },
+      {
+        "family": "Jencks",
+        "given": "W. P."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "5044-53",
+    "DOI": "10.1021/bi00414a015",
+    "PMID": "2844248",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2844248/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "thiamine_R31",
+    "type": "article-journal",
+    "title": "The 1',4'-iminopyrimidine tautomer of thiamin diphosphate is poised for catalysis in asymmetric active centers on enzymes.",
+    "author": [
+      {
+        "family": "Nemeria",
+        "given": "N."
+      },
+      {
+        "family": "Chakraborty",
+        "given": "S."
+      },
+      {
+        "family": "Baykal",
+        "given": "A."
+      },
+      {
+        "family": "Korotchkina",
+        "given": "L. G."
+      },
+      {
+        "family": "Patel",
+        "given": "M. S."
+      },
+      {
+        "family": "Jordan",
+        "given": "F."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "104",
+    "page": "78-82",
+    "DOI": "10.1073/pnas.0609973104",
+    "PMID": "17182735",
+    "PMCID": "PMC1765481",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17182735/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "thiamine_R32",
+    "type": "dataset",
+    "title": "Global Substance Registration System records 4ABT0J945J (thiamine ion), X66NSO3N35 (thiamine) and M572600E5P (thiamine hydrochloride)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances(4ABT0J945J)",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "thiamine_R33",
+    "type": "report",
+    "title": "21 CFR 184.1875, Thiamine hydrochloride",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Code of Federal Regulations, Title 21 (Legal Information Institute copy)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.law.cornell.edu/cfr/text/21/184.1875",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "thiamine",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "thiamine_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA: ANDA 080556, thiamine hydrochloride",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=080556",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "thiamine_R35",
+    "type": "report",
+    "title": "Thiamine hydrochloride prescribing information, ANDA 080556 (DailyMed set id af3f9344-f743-4bad-b319-53b96e13fee2)",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af3f9344-f743-4bad-b319-53b96e13fee2",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "thiamine",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "thiamine_R36",
+    "type": "dataset",
+    "title": "Drug Product Database: DIN 00816078, Vitamin B1 (thiamine hydrochloride)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=10063",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "thiamine_R37",
+    "type": "dataset",
+    "title": "Medicines data report (all EPAR medicines for human and veterinary use), searched for thiamine, cobalamin, cobamamide and taurine",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "EMA medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "thiamine_R38",
+    "type": "article-journal",
+    "title": "The discovery of thiamin.",
+    "author": [
+      {
+        "family": "Carpenter",
+        "given": "K. J."
+      }
+    ],
+    "container-title": "Annals of nutrition & metabolism",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "219-23",
+    "DOI": "10.1159/000343109",
+    "PMID": "23183292",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23183292/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "thiamine_R39",
+    "type": "dataset",
+    "title": "HSDB record 220, Vitamin B1, as served by PubChem",
+    "author": [
+      {
+        "literal": "Hazardous Substances Data Bank (HSDB), National Library of Medicine"
+      }
+    ],
+    "container-title": "Hazardous Substances Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/source/hsdb/220",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "thiamine_R40",
+    "type": "article-journal",
+    "title": "Erythrocyte transketolase activity, markers of cardiac dysfunction and the diagnosis of infantile beriberi.",
+    "author": [
+      {
+        "family": "Soukaloun",
+        "given": "D."
+      },
+      {
+        "family": "Lee",
+        "given": "S. J."
+      },
+      {
+        "family": "Chamberlain",
+        "given": "K."
+      },
+      {
+        "family": "Taylor",
+        "given": "A. M."
+      },
+      {
+        "family": "Mayxay",
+        "given": "M."
+      },
+      {
+        "family": "Sisouk",
+        "given": "K."
+      },
+      {
+        "family": "Soumphonphakdy",
+        "given": "B."
+      },
+      {
+        "family": "Latsavong",
+        "given": "K."
+      },
+      {
+        "family": "Akkhavong",
+        "given": "K."
+      },
+      {
+        "family": "Phommachanh",
+        "given": "D."
+      },
+      {
+        "family": "Sengmeuang",
+        "given": "V."
+      },
+      {
+        "family": "Luangxay",
+        "given": "K."
+      },
+      {
+        "family": "McDonagh",
+        "given": "T."
+      },
+      {
+        "family": "White",
+        "given": "N. J."
+      },
+      {
+        "family": "Newton",
+        "given": "P. N."
+      }
+    ],
+    "container-title": "PLoS neglected tropical diseases",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "5",
+    "page": "e971",
+    "DOI": "10.1371/journal.pntd.0000971",
+    "PMID": "21364976",
+    "PMCID": "PMC3043003",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21364976/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "thiamine_R41",
+    "type": "article-journal",
+    "title": "Structure, mechanism and catalytic duality of thiamine-dependent enzymes.",
+    "author": [
+      {
+        "family": "Frank",
+        "given": "R. A."
+      },
+      {
+        "family": "Leeper",
+        "given": "F. J."
+      },
+      {
+        "family": "Luisi",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Cellular and molecular life sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "64",
+    "page": "892-905",
+    "DOI": "10.1007/s00018-007-6423-5",
+    "PMID": "17429582",
+    "PMCID": "PMC11136255",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17429582/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "thiamine_R42",
+    "type": "dataset",
+    "title": "PubChem Compound Summaries for CID 10802 (pyrithiamine hydrobromide), CID 73341 (amprolium) and CID 3032771 (benfotiamine)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/10802",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "thiamine",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "thiamine_R43",
+    "type": "article-journal",
+    "title": "Brain endothelial dysfunction following pyrithiamine induced thiamine deficiency in the rat.",
+    "author": [
+      {
+        "family": "Sarkar",
+        "given": "S."
+      },
+      {
+        "family": "Liachenko",
+        "given": "S."
+      },
+      {
+        "family": "Paule",
+        "given": "M. G."
+      },
+      {
+        "family": "Bowyer",
+        "given": "J."
+      },
+      {
+        "family": "Hanig",
+        "given": "J. P."
+      }
+    ],
+    "container-title": "Neurotoxicology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "57",
+    "page": "298-309",
+    "DOI": "10.1016/j.neuro.2016.10.014",
+    "PMID": "27984051",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27984051/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "thiamine_R44",
+    "type": "article-journal",
+    "title": "Variability and Heritability of Thiamine Pharmacokinetics With Focus on OCT1 Effects on Membrane Transport and Pharmacokinetics in Humans.",
+    "author": [
+      {
+        "family": "Jensen",
+        "given": "O."
+      },
+      {
+        "family": "Matthaei",
+        "given": "J."
+      },
+      {
+        "family": "Blome",
+        "given": "F."
+      },
+      {
+        "family": "Schwab",
+        "given": "M."
+      },
+      {
+        "family": "Tzvetkov",
+        "given": "M. V."
+      },
+      {
+        "family": "Brockmoller",
+        "given": "J."
+      }
+    ],
+    "container-title": "Clinical Pharmacology and Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "107",
+    "page": "628-638",
+    "DOI": "10.1002/cpt.1666",
+    "PMID": "31593619",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31593619/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "thiamine",
+      "referenceId": "R44"
+    }
+  }
+]

@@ -1,0 +1,3010 @@
+[
+  {
+    "id": "semax_R01",
+    "type": "dataset",
+    "title": "Semax, compound summary CID 9811102",
+    "author": [
+      {
+        "literal": "PubChem"
+      }
+    ],
+    "container-title": "PubChem, National Center for Biotechnology Information",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/9811102",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "semax_R02",
+    "type": "report",
+    "title": "ACTH (4-7), PRO-GLY-PRO-, substance record UNII I5FAL2585H",
+    "author": [
+      {
+        "literal": "US Food and Drug Administration, Global Substance Registration System"
+      }
+    ],
+    "container-title": "FDA GSRS",
+    "URL": "https://gsrs.ncats.nih.gov/ginas/app/beta/substances/I5FAL2585H",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "semax_R03",
+    "type": "dataset",
+    "title": "P01189, Pro-opiomelanocortin, Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProtKB",
+    "URL": "https://rest.uniprot.org/uniprotkb/P01189.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "semax_R04",
+    "type": "article-journal",
+    "title": "[Hormonal activity of the ACTH(4-10) analog--a prolonged-action stimulant of learning]",
+    "author": [
+      {
+        "family": "Ponomareva-Stepnaia",
+        "given": "M. A."
+      },
+      {
+        "family": "Porunkevich",
+        "given": "E. A."
+      },
+      {
+        "family": "Skuin'sh",
+        "given": "A. A."
+      },
+      {
+        "family": "Nezavibat'ko",
+        "given": "V. N."
+      },
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      }
+    ],
+    "container-title": "Biulleten' Eksperimental'noi Biologii i Meditsiny",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "267-268",
+    "PMID": "3006824",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3006824/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "semax_R05",
+    "type": "article-journal",
+    "title": "[A nootropic adrenocorticotropin analog 4-10-semax (l5 years experience in its design and study)]",
+    "author": [
+      {
+        "family": "Asmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Nezavibat'ko",
+        "given": "V. N."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Kamenskiĭ",
+        "given": "A. A."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Ponomareva-Stepnaia",
+        "given": "M. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Kaplan",
+        "given": "A. I. a."
+      },
+      {
+        "family": "Koshelev",
+        "given": "V. B."
+      },
+      {
+        "family": "Riasina",
+        "given": "T. V."
+      }
+    ],
+    "container-title": "Zhurnal Vysshei Nervnoi Deiatel'nosti Imeni I P Pavlova",
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "420-430",
+    "PMID": "9173745",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/9173745/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "semax_R06",
+    "type": "article-journal",
+    "title": "Natural and hybrid (\"chimeric\") stable regulatory glyproline peptides",
+    "author": [
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Samonina",
+        "given": "G. E."
+      },
+      {
+        "family": "Lyapina",
+        "given": "L. A."
+      },
+      {
+        "family": "Kamenskii",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Pathophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "179-185",
+    "DOI": "10.1016/j.pathophys.2004.10.001",
+    "PMID": "15837162",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15837162/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "semax_R07",
+    "type": "article-journal",
+    "title": "N-terminal degradation of ACTH(4-10) and its synthetic analog semax by the rat blood enzymes",
+    "author": [
+      {
+        "family": "Potaman",
+        "given": "V. N."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. Y."
+      },
+      {
+        "family": "Kamensky",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitzkaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Nezavibatko",
+        "given": "V. N."
+      }
+    ],
+    "container-title": "Biochemical and Biophysical Research Communications",
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "volume": "176",
+    "page": "741-746",
+    "DOI": "10.1016/s0006-291x(05)80247-5",
+    "PMID": "1851003",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1851003/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "semax_R08",
+    "type": "article-journal",
+    "title": "Degradation of ACTH/MSH(4-10) and its synthetic analog semax by rat serum enzymes: an inhibitor study",
+    "author": [
+      {
+        "family": "Potaman",
+        "given": "V. N."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. Y."
+      },
+      {
+        "family": "Kamensky",
+        "given": "A. A."
+      },
+      {
+        "family": "Nezavibatko",
+        "given": "V. N."
+      }
+    ],
+    "container-title": "Peptides",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "491-495",
+    "DOI": "10.1016/0196-9781(93)90137-6",
+    "PMID": "8392718",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8392718/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "semax_R09",
+    "type": "article-journal",
+    "title": "[The binding of Semax, ACTH 4-10 heptapeptide, to plasma membranes of the rat forebrain basal nuclei and its biodegradation]",
+    "author": [
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "I. u. A."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "241-246",
+    "DOI": "10.1023/b:rubi.0000030127.46845.f0",
+    "PMID": "15344653",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15344653/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "semax_R10",
+    "type": "article-journal",
+    "title": "Semax, an analogue of adrenocorticotropin (4-10), binds specifically and increases levels of brain-derived neurotrophic factor protein in rat basal forebrain",
+    "author": [
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Karpenko",
+        "given": "E. A."
+      },
+      {
+        "family": "Seredenina",
+        "given": "T. S."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Kamensky",
+        "given": "A. A."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Engele",
+        "given": "J."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Journal of Neurochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "97 Suppl 1",
+    "page": "82-86",
+    "DOI": "10.1111/j.1471-4159.2006.03658.x",
+    "PMID": "16635254",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16635254/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "semax_R11",
+    "type": "article-journal",
+    "title": "Degradation of the ACTH(4-10) analog Semax in the presence of rat basal forebrain cell cultures and plasma membranes",
+    "author": [
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Dadayan",
+        "given": "A. K."
+      },
+      {
+        "family": "Dorokhova",
+        "given": "E. M."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. Y."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Amino Acids",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "403-408",
+    "DOI": "10.1007/s00726-006-0328-8",
+    "PMID": "16773243",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16773243/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "semax_R12",
+    "type": "article-journal",
+    "title": "[Kinetics of Semax penetration into the brain and blood of rats after its intranasal administration]",
+    "author": [
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "Nagaev",
+        "given": "I. I. u."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Kamenskiĭ",
+        "given": "A. A."
+      },
+      {
+        "family": "Levitskaia",
+        "given": "N. G."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "V. P."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "64-70",
+    "DOI": "10.1134/s1068162006010055",
+    "PMID": "16523722",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16523722/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "semax_R13",
+    "type": "article-journal",
+    "title": "[Proteolysis of semax analogues with different N-terminal amino acids by aminopeptidases]",
+    "author": [
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "V'iunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Nagaev",
+        "given": "I. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "37",
+    "page": "475-482",
+    "DOI": "10.1134/s1068162011040133",
+    "PMID": "22096989",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22096989/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "semax_R14",
+    "type": "article-journal",
+    "title": "[Proteolysis of simple glyprolines by leucine aminopeptidase and enzymes from nasal slime, brain membranes, and rat blood]",
+    "author": [
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "V'iunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Nagaev",
+        "given": "I. I. u."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "39",
+    "page": "320-325",
+    "DOI": "10.1134/s1068162013030151",
+    "PMID": "24397030",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24397030/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "semax_R15",
+    "type": "article-journal",
+    "title": "[Semax and selank inhibit the enkephalin-degrading enzymes from human serum]",
+    "author": [
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. I. u."
+      },
+      {
+        "family": "Gabaeva",
+        "given": "M. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Zozulia",
+        "given": "A. A."
+      }
+    ],
+    "container-title": "Bioorganicheskaia Khimiia",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "180-183",
+    "DOI": "10.1023/a:1011373002885",
+    "PMID": "11443939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11443939/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "semax_R16",
+    "type": "article-journal",
+    "title": "Semax, an ACTH4-10 peptide analog with high affinity for copper(II) ion and protective ability against metal induced cell toxicity",
+    "author": [
+      {
+        "family": "Tabbì",
+        "given": "G."
+      },
+      {
+        "family": "Magrì",
+        "given": "A."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "A."
+      },
+      {
+        "family": "Lanza",
+        "given": "V."
+      },
+      {
+        "family": "Pappalardo",
+        "given": "G."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Nicoletti",
+        "given": "V. G."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      },
+      {
+        "family": "Rizzarelli",
+        "given": "E."
+      }
+    ],
+    "container-title": "Journal of Inorganic Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "142",
+    "page": "39-46",
+    "DOI": "10.1016/j.jinorgbio.2014.09.008",
+    "PMID": "25310602",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25310602/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "semax_R17",
+    "type": "article-journal",
+    "title": "Influence of the N-terminus acetylation of Semax, a synthetic analog of ACTH(4-10), on copper(II) and zinc(II) coordination and biological properties",
+    "author": [
+      {
+        "family": "Magrì",
+        "given": "A."
+      },
+      {
+        "family": "Tabbì",
+        "given": "G."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "A."
+      },
+      {
+        "family": "Pappalardo",
+        "given": "G."
+      },
+      {
+        "family": "Satriano",
+        "given": "C."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Nicoletti",
+        "given": "V. G."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      }
+    ],
+    "container-title": "Journal of Inorganic Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "164",
+    "page": "59-69",
+    "DOI": "10.1016/j.jinorgbio.2016.08.013",
+    "PMID": "27586814",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27586814/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "semax_R18",
+    "type": "article-journal",
+    "title": "Semax, a Synthetic Regulatory Peptide, Affects Copper-Induced Abeta Aggregation and Amyloid Formation in Artificial Membrane Models",
+    "author": [
+      {
+        "family": "Sciacca",
+        "given": "M. F. M."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "M. L."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      }
+    ],
+    "container-title": "ACS Chemical Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "486-496",
+    "DOI": "10.1021/acschemneuro.1c00707",
+    "PMID": "35080861",
+    "PMCID": "PMC8855339",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8855339/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "semax",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "semax_R19",
+    "type": "article-journal",
+    "title": "Semax, a Copper Chelator Peptide, Decreases the Cu(II)-Catalyzed ROS Production and Cytotoxicity of aβ by Metal Ion Stripping and Redox Silencing",
+    "author": [
+      {
+        "family": "Tomasello",
+        "given": "M. F."
+      },
+      {
+        "family": "Di Rosa",
+        "given": "M. C."
+      },
+      {
+        "family": "Naletova",
+        "given": "I."
+      },
+      {
+        "family": "Sciacca",
+        "given": "M. F. M."
+      },
+      {
+        "family": "Giuffrida",
+        "given": "A."
+      },
+      {
+        "family": "Maccarrone",
+        "given": "G."
+      },
+      {
+        "family": "Attanasio",
+        "given": "F."
+      }
+    ],
+    "container-title": "Bioinorganic Chemistry and Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "2025",
+    "page": "4226220",
+    "DOI": "10.1155/bca/4226220",
+    "PMID": "40496623",
+    "PMCID": "PMC12151629",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12151629/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "semax",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "semax_R20",
+    "type": "article-journal",
+    "title": "Synacton and individual activity of synthetic and natural corticotropins",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Journal of Molecular Recognition",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "30",
+    "DOI": "10.1002/jmr.2597",
+    "PMID": "27921334",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27921334/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "semax_R21",
+    "type": "article-journal",
+    "title": "Characteristic features of specific binding of pentapeptide HFPGP labeled at the C-terminal proline residue to rat forebrain plasma membranes",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "V. P."
+      },
+      {
+        "family": "Bobrov",
+        "given": "M. Y."
+      },
+      {
+        "family": "Bezuglov",
+        "given": "V. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Doklady Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "456",
+    "page": "101-103",
+    "DOI": "10.1134/S1607672914030077",
+    "PMID": "24993966",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24993966/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "semax_R22",
+    "type": "article-journal",
+    "title": "C-terminal Pro-Gly-Pro tripeptide in contrast to full-length neuropeptide semax exhibits no neuroprotective effect in experimental cerebral ischemia",
+    "author": [
+      {
+        "family": "Fadyukova",
+        "given": "O. E."
+      },
+      {
+        "family": "Kadi",
+        "given": "A."
+      },
+      {
+        "family": "Bai",
+        "given": "O."
+      },
+      {
+        "family": "Andzhusheva",
+        "given": "G. M."
+      },
+      {
+        "family": "Koshelev",
+        "given": "V. B."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "139",
+    "page": "421-423",
+    "DOI": "10.1007/s10517-005-0311-5",
+    "PMID": "16027870",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16027870/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "semax_R23",
+    "type": "article-journal",
+    "title": "[Effect of modification of the N-terminal region of molecule on the expression of neotropic effect of semax analogues]",
+    "author": [
+      {
+        "family": "Glazova",
+        "given": "N. I. u."
+      },
+      {
+        "family": "Sebentsova",
+        "given": "E. A."
+      },
+      {
+        "family": "Levitskaia",
+        "given": "N. G."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Kamenskiĭ",
+        "given": "A. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Izvestiia Akademii Nauk, Seriia Biologicheskaia",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "page": "460-466",
+    "PMID": "16212268",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16212268/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "semax_R24",
+    "type": "article-journal",
+    "title": "[Study of the relationship between analgesic activity and structure of synthetic melanocortin analogs]",
+    "author": [
+      {
+        "family": "Ivanova",
+        "given": "D. M."
+      },
+      {
+        "family": "Vilenskiĭ",
+        "given": "D. A."
+      },
+      {
+        "family": "Levitskaia",
+        "given": "N. G."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. I. u."
+      },
+      {
+        "family": "Kamenskiĭ",
+        "given": "A. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Izvestiia Akademii Nauk, Seriia Biologicheskaia",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "page": "204-210",
+    "PMID": "16634438",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16634438/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "semax_R25",
+    "type": "article-journal",
+    "title": "Rapid induction of neurotrophin mRNAs in rat glial cell cultures by Semax, an adrenocorticotropic hormone analog",
+    "author": [
+      {
+        "family": "Shadrina",
+        "given": "M. I."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Neuroscience Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "308",
+    "page": "115-118",
+    "DOI": "10.1016/s0304-3940(01)01994-2",
+    "PMID": "11457573",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11457573/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "semax_R26",
+    "type": "article-journal",
+    "title": "Semax, an analog of ACTH(4-10) with cognitive effects, regulates BDNF and trkB expression in the rat hippocampus",
+    "author": [
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Karpenko",
+        "given": "E. A."
+      },
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Seredenina",
+        "given": "T. S."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Rozyczka",
+        "given": "J."
+      },
+      {
+        "family": "Dubynina",
+        "given": "E. V."
+      },
+      {
+        "family": "Novosadova",
+        "given": "E. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Alfeeva",
+        "given": "L. Y."
+      },
+      {
+        "family": "Kamensky",
+        "given": "A. A."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Engele",
+        "given": "J."
+      }
+    ],
+    "container-title": "Brain Research",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "1117",
+    "page": "54-60",
+    "DOI": "10.1016/j.brainres.2006.07.108",
+    "PMID": "16996037",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16996037/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "semax_R27",
+    "type": "article-journal",
+    "title": "Neurotrophin gene expression in rat brain under the action of Semax, an analogue of ACTH 4-10",
+    "author": [
+      {
+        "family": "Agapova",
+        "given": "T. Y."
+      },
+      {
+        "family": "Agniullin",
+        "given": "Y. V."
+      },
+      {
+        "family": "Shadrina",
+        "given": "M. I."
+      },
+      {
+        "family": "Shram",
+        "given": "S. I."
+      },
+      {
+        "family": "Slominsky",
+        "given": "P. A."
+      },
+      {
+        "family": "Lymborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Neuroscience Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "417",
+    "page": "201-205",
+    "DOI": "10.1016/j.neulet.2007.02.042",
+    "PMID": "17353092",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17353092/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "semax_R28",
+    "type": "article-journal",
+    "title": "Semax and Pro-Gly-Pro activate the transcription of neurotrophins and their receptor genes after cerebral ischemia",
+    "author": [
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Povarova",
+        "given": "O. V."
+      },
+      {
+        "family": "Skvortsova",
+        "given": "V. I."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Cellular and Molecular Neurobiology",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "71-79",
+    "DOI": "10.1007/s10571-009-9432-0",
+    "PMID": "19633950",
+    "PMCID": "PMC11498467",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19633950/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "semax_R29",
+    "type": "article-journal",
+    "title": "The peptide semax affects the expression of genes related to the immune and vascular systems in rat brain focal ischemia: genome-wide transcriptional analysis",
+    "author": [
+      {
+        "family": "Medvedeva",
+        "given": "E. V."
+      },
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Povarova",
+        "given": "O. V."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Skvortsova",
+        "given": "V. I."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "BMC Genomics",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "228",
+    "DOI": "10.1186/1471-2164-15-228",
+    "PMID": "24661604",
+    "PMCID": "PMC3987924",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24661604/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "semax_R30",
+    "type": "article-journal",
+    "title": "Novel Insights into the Protective Properties of ACTH((4-7))PGP (Semax) Peptide at the Transcriptome Level Following Cerebral Ischaemia-Reperfusion in Rats",
+    "author": [
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Yuzhakov",
+        "given": "V. V."
+      },
+      {
+        "family": "Sevan'kaeva",
+        "given": "L. E."
+      },
+      {
+        "family": "Sudarkina",
+        "given": "O. Y."
+      },
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Genes",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "page": "681",
+    "DOI": "10.3390/genes11060681",
+    "PMID": "32580520",
+    "PMCID": "PMC7350263",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32580520/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "semax_R31",
+    "type": "article-journal",
+    "title": "[The Peptide Drug ACTH(4-7)PGP (Semax) Suppresses mRNA Transcripts Encoding Proinflammatory Mediators Induced by Reversible Ischemia of the Rat Brain]",
+    "author": [
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      },
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Yuzhakov",
+        "given": "V. V."
+      },
+      {
+        "family": "Sevan'kaeva",
+        "given": "L. E."
+      },
+      {
+        "family": "Valieva",
+        "given": "L. V."
+      },
+      {
+        "family": "Sudarkina",
+        "given": "O. Y."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      }
+    ],
+    "container-title": "Molekuliarnaia Biologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "402-411",
+    "DOI": "10.31857/S0026898421010043",
+    "PMID": "34097675",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34097675/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "semax_R32",
+    "type": "article-journal",
+    "title": "Brain Protein Expression Profile Confirms the Protective Effect of the ACTH((4-7))PGP Peptide (Semax) in a Rat Model of Cerebral Ischemia-Reperfusion",
+    "author": [
+      {
+        "family": "Sudarkina",
+        "given": "O. Y."
+      },
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Yuzhakov",
+        "given": "V. V."
+      },
+      {
+        "family": "Sevan'kaeva",
+        "given": "L. E."
+      },
+      {
+        "family": "Valieva",
+        "given": "L. V."
+      },
+      {
+        "family": "Remizova",
+        "given": "J. A."
+      },
+      {
+        "family": "Dmitrieva",
+        "given": "V. G."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "22",
+    "page": "6179",
+    "DOI": "10.3390/ijms22126179",
+    "PMID": "34201112",
+    "PMCID": "PMC8226508",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34201112/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "semax_R33",
+    "type": "article-journal",
+    "title": "Synthetic Adrenocorticotropic Peptides Modulate the Expression Pattern of Immune Genes in Rat Brain following the Early Post-Stroke Period",
+    "author": [
+      {
+        "family": "Filippenkov",
+        "given": "I. B."
+      },
+      {
+        "family": "Remizova",
+        "given": "J. A."
+      },
+      {
+        "family": "Stavchansky",
+        "given": "V. V."
+      },
+      {
+        "family": "Denisova",
+        "given": "A. E."
+      },
+      {
+        "family": "Gubsky",
+        "given": "L. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      }
+    ],
+    "container-title": "Genes",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "1382",
+    "DOI": "10.3390/genes14071382",
+    "PMID": "37510287",
+    "PMCID": "PMC10379992",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37510287/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "semax_R34",
+    "type": "article-journal",
+    "title": "Modulation of GABA- and Glycine-Activated Ionic Currents with Semax in Isolated Cerebral Neurons",
+    "author": [
+      {
+        "family": "Sharonova",
+        "given": "I. N."
+      },
+      {
+        "family": "Bukanova",
+        "given": "Y. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Skrebitskii",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "164",
+    "page": "612-616",
+    "DOI": "10.1007/s10517-018-4043-8",
+    "PMID": "29577196",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29577196/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "semax_R35",
+    "type": "article-journal",
+    "title": "Synthetic corticotropins and the GABA-receptor system: Direct and delayed effects",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "Glazova",
+        "given": "N. Y."
+      },
+      {
+        "family": "Sebentsova",
+        "given": "E. A."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Chemical Biology & Drug Design",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "101",
+    "page": "1393-1405",
+    "DOI": "10.1111/cbdd.14221",
+    "PMID": "36828803",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36828803/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "semax_R36",
+    "type": "article-journal",
+    "title": "An integrated approach to study the molecular aspects of regulatory peptides biological mechanism",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "K. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Journal of Labelled Compounds and Radiopharmaceuticals",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "62",
+    "page": "812-822",
+    "DOI": "10.1002/jlcr.3785",
+    "PMID": "31325343",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31325343/",
+    "note": "Source type: methods. Access: abstract-only.",
+    "custom": {
+      "sourceType": "methods",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "semax_R37",
+    "type": "article-journal",
+    "title": "The Effect of Peptide Semax, an ACTH(4-10) Analogue, on Intracellular Calcium Dynamics in Rat Brain Neurons",
+    "author": [
+      {
+        "family": "Kolbaev",
+        "given": "S. N."
+      },
+      {
+        "family": "Sharonova",
+        "given": "I. N."
+      },
+      {
+        "family": "Skrebitsky",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "179",
+    "page": "416-420",
+    "DOI": "10.1007/s10517-025-06501-z",
+    "PMID": "41171324",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41171324/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "semax_R38",
+    "type": "article-journal",
+    "title": "Effects of semax and its Pro-Gly-Pro fragment on calcium homeostasis of neurons and their survival under conditions of glutamate toxicity",
+    "author": [
+      {
+        "family": "Storozhevykh",
+        "given": "T. P."
+      },
+      {
+        "family": "Tukhbatova",
+        "given": "G. R."
+      },
+      {
+        "family": "Senilova",
+        "given": "Y. E."
+      },
+      {
+        "family": "Pinelis",
+        "given": "V. G."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Myasoyedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "143",
+    "page": "601-604",
+    "DOI": "10.1007/s10517-007-0192-x",
+    "PMID": "18239779",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18239779/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "semax_R39",
+    "type": "article-journal",
+    "title": "[Effect of peptide Semax on synaptic activity and short-term plasticity of glutamatergic synapses of co-cultured dorsal root ganglion and dorsal horn neurons]",
+    "author": [
+      {
+        "family": "Shypshyna",
+        "given": "M. S."
+      },
+      {
+        "family": "Veselovsky",
+        "given": "N. S."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Shram",
+        "given": "S. I."
+      },
+      {
+        "family": "Fedulova",
+        "given": "S. A."
+      }
+    ],
+    "container-title": "Fiziolohichnyi Zhurnal",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "61",
+    "page": "48-55",
+    "DOI": "10.15407/fz61.04.048",
+    "PMID": "26552305",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26552305/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "semax_R40",
+    "type": "article-journal",
+    "title": "Effects of behaviorally active ACTH (4-10) analogue - Semax on rat basal forebrain cholinergic neurons",
+    "author": [
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Leacher",
+        "given": "L."
+      },
+      {
+        "family": "Black",
+        "given": "I. B."
+      },
+      {
+        "family": "Dreyfus",
+        "given": "C. F."
+      }
+    ],
+    "container-title": "Restorative Neurology and Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "35-43",
+    "PMID": "18431004",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18431004/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "semax_R41",
+    "type": "article-journal",
+    "title": "Effect of Semax peptide on survival of cultured rat pheochromocytoma cells during oxidative stress",
+    "author": [
+      {
+        "family": "Safarova",
+        "given": "E. R."
+      },
+      {
+        "family": "Shram",
+        "given": "S. I."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "135",
+    "page": "268-271",
+    "DOI": "10.1023/a:1024141232307",
+    "PMID": "12802399",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/12802399/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "semax_R42",
+    "type": "article-journal",
+    "title": "Novel synthetic analogue of ACTH 4-10 (Semax) but not glycine prevents the enhanced nitric oxide generation in cerebral cortex of rats with incomplete global ischemia",
+    "author": [
+      {
+        "family": "Bashkatova",
+        "given": "V. G."
+      },
+      {
+        "family": "Koshelev",
+        "given": "V. B."
+      },
+      {
+        "family": "Fadyukova",
+        "given": "O. E."
+      },
+      {
+        "family": "Alexeev",
+        "given": "A. A."
+      },
+      {
+        "family": "Vanin",
+        "given": "A. F."
+      },
+      {
+        "family": "Rayevsky",
+        "given": "K. S."
+      },
+      {
+        "family": "Ashmarin",
+        "given": "I. P."
+      },
+      {
+        "family": "Armstrong",
+        "given": "D. M."
+      }
+    ],
+    "container-title": "Brain Research",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "894",
+    "page": "145-149",
+    "DOI": "10.1016/s0006-8993(00)03324-2",
+    "PMID": "11245825",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11245825/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "semax_R43",
+    "type": "article-journal",
+    "title": "Semax, an ACTH(4-10) analogue with nootropic properties, activates dopaminergic and serotoninergic brain systems in rodents",
+    "author": [
+      {
+        "family": "Eremin",
+        "given": "K. O."
+      },
+      {
+        "family": "Kudrin",
+        "given": "V. S."
+      },
+      {
+        "family": "Saransaari",
+        "given": "P."
+      },
+      {
+        "family": "Oja",
+        "given": "S. S."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Rayevsky",
+        "given": "K. S."
+      }
+    ],
+    "container-title": "Neurochemical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "30",
+    "page": "1493-1500",
+    "DOI": "10.1007/s11064-005-8826-8",
+    "PMID": "16362768",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16362768/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "semax_R44",
+    "type": "article-journal",
+    "title": "Antidepressant-like and antistress effects of the ACTH(4-10) synthetic analogs Semax and Melanotan II on male rats in a model of chronic unpredictable stress",
+    "author": [
+      {
+        "family": "Inozemtseva",
+        "given": "L. S."
+      },
+      {
+        "family": "Yatsenko",
+        "given": "K. A."
+      },
+      {
+        "family": "Glazova",
+        "given": "N. Y."
+      },
+      {
+        "family": "Kamensky",
+        "given": "A. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Levitskaya",
+        "given": "N. G."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Dolotov",
+        "given": "O. V."
+      }
+    ],
+    "container-title": "European Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "984",
+    "page": "177068",
+    "DOI": "10.1016/j.ejphar.2024.177068",
+    "PMID": "39442746",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39442746/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "semax_R45",
+    "type": "article-journal",
+    "title": "Semax peptide targets the μ opioid receptor gene Oprm1 to promote deubiquitination and functional recovery after spinal cord injury in female mice",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "R."
+      },
+      {
+        "family": "Chen",
+        "given": "Y."
+      },
+      {
+        "family": "Huang",
+        "given": "H."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      },
+      {
+        "family": "Lv",
+        "given": "J."
+      },
+      {
+        "family": "Jiang",
+        "given": "L."
+      },
+      {
+        "family": "Jiang",
+        "given": "H."
+      },
+      {
+        "family": "Wu",
+        "given": "C."
+      },
+      {
+        "family": "Chen",
+        "given": "W."
+      },
+      {
+        "family": "Xu",
+        "given": "H."
+      },
+      {
+        "family": "Zhu",
+        "given": "Z."
+      },
+      {
+        "family": "Cai",
+        "given": "H."
+      },
+      {
+        "family": "Xiao",
+        "given": "J."
+      },
+      {
+        "family": "Yin",
+        "given": "L."
+      },
+      {
+        "family": "Ni",
+        "given": "W."
+      }
+    ],
+    "container-title": "British Journal of Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "182",
+    "page": "5489-5516",
+    "DOI": "10.1111/bph.70122",
+    "PMID": "40692165",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40692165/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "semax_R46",
+    "type": "article-journal",
+    "title": "Studying the Toxic Effects of Some Biologically Active Peptides on the Model of Mouse Embryonic Stem Cells",
+    "author": [
+      {
+        "family": "Kobylyanskii",
+        "given": "A. G."
+      },
+      {
+        "family": "Zolotarev",
+        "given": "Y. A."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Grivennikov",
+        "given": "I. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "163",
+    "page": "731-736",
+    "DOI": "10.1007/s10517-017-3891-y",
+    "PMID": "29063333",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29063333/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "semax_R47",
+    "type": "article-journal",
+    "title": "[Antiaggregation activity of arachidonic acid conjugates with neurotropic peptides proglyprol and semax]",
+    "author": [
+      {
+        "family": "Bezuglov",
+        "given": "V. V."
+      },
+      {
+        "family": "Gretskaia",
+        "given": "N. M."
+      },
+      {
+        "family": "Vasil'eva",
+        "given": "T. M."
+      },
+      {
+        "family": "Petrukhina",
+        "given": "G. N."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Miasoedov",
+        "given": "N. F."
+      },
+      {
+        "family": "Makarov",
+        "given": "V. A."
+      }
+    ],
+    "container-title": "Eksperimental'naia i Klinicheskaia Farmakologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "77",
+    "page": "30-32",
+    "PMID": "25102733",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25102733/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R47"
+    }
+  },
+  {
+    "id": "semax_R48",
+    "type": "article-journal",
+    "title": "The occurrence of putative cognitive enhancing research peptides in seized pharmaceutical preparations: An incentive for controlling agencies to prepare for future encounters of the kind",
+    "author": [
+      {
+        "family": "Vanhee",
+        "given": "C."
+      },
+      {
+        "family": "Francotte",
+        "given": "A."
+      },
+      {
+        "family": "Janvier",
+        "given": "S."
+      },
+      {
+        "family": "Deconinck",
+        "given": "E."
+      }
+    ],
+    "container-title": "Drug Testing and Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "371-381",
+    "DOI": "10.1002/dta.2717",
+    "PMID": "31667971",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31667971/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R48"
+    }
+  },
+  {
+    "id": "semax_R49",
+    "type": "article-journal",
+    "title": "Functional Connectomic Approach to Studying Selank and Semax Effects",
+    "author": [
+      {
+        "family": "Panikratova",
+        "given": "Y. R."
+      },
+      {
+        "family": "Lebedeva",
+        "given": "I. S."
+      },
+      {
+        "family": "Sokolov",
+        "given": "O. Y."
+      },
+      {
+        "family": "Rumshiskaya",
+        "given": "A. D."
+      },
+      {
+        "family": "Kupriyanov",
+        "given": "D. A."
+      },
+      {
+        "family": "Kost",
+        "given": "N. V."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Doklady Biological Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "490",
+    "page": "9-11",
+    "DOI": "10.1134/S001249662001007X",
+    "PMID": "32342318",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32342318/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R49"
+    }
+  },
+  {
+    "id": "semax_R50",
+    "type": "article-journal",
+    "title": "[Possible role of transthyretin in the biological mechanism of the regulatory peptide neuroprotection]",
+    "author": [
+      {
+        "family": "Vyunova",
+        "given": "T. V."
+      },
+      {
+        "family": "Medvedeva",
+        "given": "E. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Dergunova",
+        "given": "L. V."
+      },
+      {
+        "family": "Limborska",
+        "given": "S. A."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Molekuliarnaia Genetika, Mikrobiologiia i Virusologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "104-109",
+    "PMID": "30383932",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30383932/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R50"
+    }
+  },
+  {
+    "id": "semax_R51",
+    "type": "article-journal",
+    "title": "The action of the peptide drug Semax on the currents of AMPA receptors of rat cerebellar Purkinje cells",
+    "author": [
+      {
+        "family": "Grigoriev",
+        "given": "V. V."
+      },
+      {
+        "family": "Andreeva",
+        "given": "L. A."
+      },
+      {
+        "family": "Zamoyski",
+        "given": "V. L."
+      },
+      {
+        "family": "Shevchenko",
+        "given": "V. P."
+      },
+      {
+        "family": "Bachurin",
+        "given": "S. O."
+      },
+      {
+        "family": "Myasoedov",
+        "given": "N. F."
+      }
+    ],
+    "container-title": "Doklady Biochemistry and Biophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "460",
+    "page": "47-48",
+    "DOI": "10.1134/S1607672915010135",
+    "PMID": "25772990",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25772990/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "semax",
+      "referenceId": "R51"
+    }
+  },
+  {
+    "id": "semax_R52",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (content current as of 22 April 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration, Human Drug Compounding",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "semax",
+      "referenceId": "R52"
+    }
+  },
+  {
+    "id": "semax_R53",
+    "type": "dataset",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R53"
+    }
+  },
+  {
+    "id": "semax_R54",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R54"
+    }
+  },
+  {
+    "id": "semax_R55",
+    "type": "dataset",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R55"
+    }
+  },
+  {
+    "id": "semax_R56",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "semax",
+      "referenceId": "R56"
+    }
+  },
+  {
+    "id": "semax_R57",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search by intervention: Semax",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?intr=Semax",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R57"
+    }
+  },
+  {
+    "id": "semax_R58",
+    "type": "article-journal",
+    "title": "Development of Peptide Biopharmaceuticals in Russia.",
+    "author": [
+      {
+        "family": "Deigin",
+        "given": "V. I."
+      },
+      {
+        "family": "Poluektova",
+        "given": "E. A."
+      },
+      {
+        "family": "Beniashvili",
+        "given": "A. G."
+      },
+      {
+        "family": "Kozin",
+        "given": "S. A."
+      },
+      {
+        "family": "Poluektov",
+        "given": "Y. M."
+      }
+    ],
+    "container-title": "Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "14(4)",
+    "page": "716",
+    "DOI": "10.3390/pharmaceutics14040716",
+    "PMID": "35456550",
+    "PMCID": "PMC9030433",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9030433/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "semax",
+      "referenceId": "R58"
+    }
+  },
+  {
+    "id": "semax_R59",
+    "type": "dataset",
+    "title": "ChemSpider record 108969",
+    "author": [
+      {
+        "literal": "Royal Society of Chemistry"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.chemspider.com/Chemical-Structure.108969.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R59"
+    }
+  },
+  {
+    "id": "semax_R60",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 122178",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/122178",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R60"
+    }
+  },
+  {
+    "id": "semax_R61",
+    "type": "dataset",
+    "title": "ATC/DDD Index: group N06BX, other psychostimulants and nootropics",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=N06BX",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "semax",
+      "referenceId": "R61"
+    }
+  }
+]

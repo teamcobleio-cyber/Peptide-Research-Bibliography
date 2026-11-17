@@ -1,0 +1,1393 @@
+[
+  {
+    "id": "cartalax_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 87815447, Alanyl-glutamyl-aspartic acid.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/87815447",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "cartalax_R02",
+    "type": "dataset",
+    "title": "Ala-Glu-Asp, CHEBI:158137.",
+    "author": [
+      {
+        "literal": "ChEBI, European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:158137",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "cartalax_R03",
+    "type": "patent",
+    "title": "Peptide normalizing metabolism in osseous and cartilage tissue, pharmaceutical composition based thereon, and method of use.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Grigoriev",
+        "given": "E. I."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Russian patent RU2299741C1 (applicant Sia Peptides; PCT WO2007139433A1)",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/RU2299741C1/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "cartalax_R04",
+    "type": "article-journal",
+    "title": "Short Peptides Regulate Gene Expression.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "162",
+    "page": "288-292",
+    "DOI": "10.1007/s10517-016-3596-7",
+    "PMID": "27909961",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27909961/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "cartalax_R05",
+    "type": "article-journal",
+    "title": "Feasibility of Transport of 26 Biologically Active Ultrashort Peptides via LAT and PEPT Family Transporters.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Rudskoy",
+        "given": "A. I."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "552",
+    "DOI": "10.3390/biom13030552",
+    "PMID": "36979488",
+    "PMCID": "PMC10046148",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10046148/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "cartalax_R06",
+    "type": "article-journal",
+    "title": "Transport of Biologically Active Ultrashort Peptides Using POT and LAT Carriers.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Kozhevnikova",
+        "given": "E."
+      },
+      {
+        "family": "Dyatlova",
+        "given": "A."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "7733",
+    "DOI": "10.3390/ijms23147733",
+    "PMID": "35887081",
+    "PMCID": "PMC9323678",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9323678/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "cartalax_R07",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Chondrogenic Stem Cell Differentiation.",
+    "author": [
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Myakisheva",
+        "given": "S."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "8415",
+    "DOI": "10.3390/ijms24098415",
+    "PMID": "37176122",
+    "PMCID": "PMC10179481",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10179481/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "cartalax_R08",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Gene Expression: A Systematic Review.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Ilina",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7053",
+    "DOI": "10.3390/molecules26227053",
+    "PMID": "34834147",
+    "PMCID": "PMC8619776",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8619776/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "cartalax_R09",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Cell Differentiation.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      }
+    ],
+    "container-title": "Stem Cell Reviews and Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "118-125",
+    "DOI": "10.1007/s12015-019-09938-8",
+    "PMID": "31808038",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31808038/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "cartalax_R10",
+    "type": "article-journal",
+    "title": "Chondrocytes secretory phenotype associated with aging: role in the pathogenesis of osteoarthritis and prospects for peptide bioregulation.",
+    "author": [
+      {
+        "family": "Myakisheva",
+        "given": "S. N."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kozhevnikova",
+        "given": "E. O."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "313-323",
+    "PMID": "37782637",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37782637/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "cartalax_R11",
+    "type": "article-journal",
+    "title": "Peptides prevent the forming of secretory phenotype of chondrocytes associated with the aging.",
+    "author": [
+      {
+        "family": "Myakisheva",
+        "given": "S. N."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kozhevnikova",
+        "given": "E. O."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "234-238",
+    "PMID": "37356100",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37356100/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "cartalax_R12",
+    "type": "article-journal",
+    "title": "The influence of peptides on the chondrogenic differentiation of human mesenchymal stem cells during replicative aging.",
+    "author": [
+      {
+        "family": "Myakisheva",
+        "given": "S. N."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A. S."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "36",
+    "page": "383-390",
+    "PMID": "37782646",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37782646/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "cartalax_R13",
+    "type": "article-journal",
+    "title": "Gene expression in human mesenchymal stem cell aging cultures: modulation by short peptides.",
+    "author": [
+      {
+        "family": "Ashapkin",
+        "given": "V."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Shilovsky",
+        "given": "G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Vanuyshin",
+        "given": "B."
+      }
+    ],
+    "container-title": "Molecular Biology Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "4323-4329",
+    "DOI": "10.1007/s11033-020-05506-3",
+    "PMID": "32399807",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32399807/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "cartalax_R14",
+    "type": "article-journal",
+    "title": "Effect of short peptides on neuronal differentiation of stem cells.",
+    "author": [
+      {
+        "family": "Caputi",
+        "given": "S."
+      },
+      {
+        "family": "Trubiani",
+        "given": "O."
+      },
+      {
+        "family": "Sinjari",
+        "given": "B."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Diomede",
+        "given": "F."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      }
+    ],
+    "container-title": "International Journal of Immunopathology and Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "2058738419828613",
+    "DOI": "10.1177/2058738419828613",
+    "PMID": "30791821",
+    "PMCID": "PMC6376556",
+    "URL": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6376556/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "cartalax_R15",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Skin Fibroblast Functions during Their Aging In Vitro.",
+    "author": [
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Drobintseva",
+        "given": "A. O."
+      },
+      {
+        "family": "Orlova",
+        "given": "O. A."
+      },
+      {
+        "family": "Kuznetsova",
+        "given": "E. P."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Kvetnoy",
+        "given": "I. M."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "161",
+    "page": "175-178",
+    "DOI": "10.1007/s10517-016-3370-x",
+    "PMID": "27259496",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27259496/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "cartalax_R16",
+    "type": "article-journal",
+    "title": "Comparison of the Effects of KE and AED Peptides on Functional Activity of Human Skin Fibroblasts during Their Replicative Aging.",
+    "author": [
+      {
+        "family": "Fridman",
+        "given": "N. V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kozhevnikova",
+        "given": "E. O."
+      },
+      {
+        "family": "Gutop",
+        "given": "E. O."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "170",
+    "page": "154-157",
+    "DOI": "10.1007/s10517-020-05022-1",
+    "PMID": "33231794",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33231794/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "cartalax_R17",
+    "type": "article-journal",
+    "title": "Tripeptides slow down aging process in renal cell culture.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Tarnovskaia",
+        "given": "S. I."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Poliakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Durnova",
+        "given": "A. O."
+      },
+      {
+        "family": "Nichik",
+        "given": "T. E."
+      },
+      {
+        "family": "Kvetnoi",
+        "given": "I. M."
+      },
+      {
+        "family": "D'iakonov",
+        "given": "M. M."
+      },
+      {
+        "family": "Iakutseni",
+        "given": "P. P."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "651-656",
+    "PMID": "25946838",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25946838/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "cartalax_R18",
+    "type": "article-journal",
+    "title": "Peptides regulate expression of signaling molecules in kidney cell cultures during in vitro aging.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Durnova",
+        "given": "A. O."
+      },
+      {
+        "family": "Nichik",
+        "given": "T. E."
+      },
+      {
+        "family": "Kvetnoi",
+        "given": "I. M."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "157",
+    "page": "261-264",
+    "DOI": "10.1007/s10517-014-2540-y",
+    "PMID": "24958378",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24958378/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "cartalax_R19",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Cells Renewal Processes in Kidney Tissue Cultures from Young and Old Animals.",
+    "author": [
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Nichik",
+        "given": "T. E."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "A. P."
+      },
+      {
+        "family": "Dudkov",
+        "given": "A. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "159",
+    "page": "124-127",
+    "DOI": "10.1007/s10517-015-2906-9",
+    "PMID": "26033601",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26033601/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "cartalax_R20",
+    "type": "article-journal",
+    "title": "The influence of peptides on the morphofunctional state of old rats kidneys.",
+    "author": [
+      {
+        "family": "Zamorskii",
+        "given": "I. I."
+      },
+      {
+        "family": "Shchudrova",
+        "given": "T. S."
+      },
+      {
+        "family": "Zeleniuk",
+        "given": "V. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Nichik",
+        "given": "T. E."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "31",
+    "page": "498-504",
+    "PMID": "30607912",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30607912/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "cartalax_R21",
+    "type": "article-journal",
+    "title": "Peptides Restore Functional State of the Kidneys During Cisplatin-Induced Acute Renal Failure.",
+    "author": [
+      {
+        "family": "Zamorskii",
+        "given": "I. I."
+      },
+      {
+        "family": "Shchudrova",
+        "given": "T. S."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Nichik",
+        "given": "T. E."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "159",
+    "page": "736-739",
+    "DOI": "10.1007/s10517-015-3062-y",
+    "PMID": "26515176",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26515176/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "cartalax_R22",
+    "type": "article-journal",
+    "title": "Peptidergic regulation of thymocyte differentiation, proliferation, and apoptosis during aging of the thymus.",
+    "author": [
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Trofimov",
+        "given": "A. V."
+      },
+      {
+        "family": "Kvetnoy",
+        "given": "I. M."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "151",
+    "page": "239-242",
+    "DOI": "10.1007/s10517-011-1298-8",
+    "PMID": "22238759",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22238759/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "cartalax_R23",
+    "type": "article-journal",
+    "title": "Effect of peptide regulators on the structural and functional status of bone tissue in ageing rats.",
+    "author": [
+      {
+        "family": "Povorozniuk",
+        "given": "V. V."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Makogonchuk",
+        "given": "A. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Kreslov",
+        "given": "E. A."
+      },
+      {
+        "family": "Gopkalova",
+        "given": "I. V."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "134-137",
+    "PMID": "18306703",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18306703/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "cartalax_R24",
+    "type": "article-journal",
+    "title": "Optimization of reparative osteogenesis jaws on aging (preclinical studies).",
+    "author": [
+      {
+        "family": "Slugina",
+        "given": "A. S."
+      },
+      {
+        "family": "Iordanishvili",
+        "given": "A. K."
+      },
+      {
+        "family": "Serikov",
+        "given": "A. A."
+      },
+      {
+        "family": "Samsonov",
+        "given": "V. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "128-133",
+    "PMID": "28423258",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28423258/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "cartalax",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "cartalax_R25",
+    "type": "article-journal",
+    "title": "Идентификация коротких пептидов в составе полипептидных комплексов, выделенных из органов животных [Identification of short peptides as part of polypeptide complexes isolated from animal organs].",
+    "author": [
+      {
+        "family": "Zhurkovich",
+        "given": "I. K."
+      },
+      {
+        "family": "Kovrov",
+        "given": "N. G."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Uspekhi Sovremennoi Biologii (in Russian)",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "140",
+    "page": "140-148",
+    "DOI": "10.31857/S004213242002012X",
+    "URL": "https://sciencejournals.ru/view-article/?j=uspbio&y=2020&v=140&n=2&a=UspBio2002012Zhurkovich",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "cartalax_R26",
+    "type": "report",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "cartalax_R27",
+    "type": "report",
+    "title": "Medicines",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "cartalax_R28",
+    "type": "report",
+    "title": "Drug Product Database online query",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/search/",
+    "note": "Source type: regulatory-document. Access: database-record.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "cartalax_R29",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for \"cartalax\"",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=cartalax",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "cartalax_R30",
+    "type": "report",
+    "title": "The 2026 Prohibited List: International Standard",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "cartalax_R31",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "cartalax",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "cartalax_R32",
+    "type": "dataset",
+    "title": "ChemSpider record 16568512: ala-glu-asp",
+    "author": [
+      {
+        "literal": "ChemSpider (Royal Society of Chemistry)"
+      }
+    ],
+    "container-title": "ChemSpider",
+    "URL": "https://www.chemspider.com/Chemical-Structure.16568512.html",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "cartalax_R33",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 7010502, Lysylglutamic acid.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/7010502",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "cartalax_R34",
+    "type": "dataset",
+    "title": "UniProtKB P12107, Collagen alpha-1(XI) chain, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt",
+    "URL": "https://www.uniprot.org/uniprotkb/P12107/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "cartalax_R35",
+    "type": "dataset",
+    "title": "UniProtKB P13942, Collagen alpha-2(XI) chain, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt",
+    "URL": "https://www.uniprot.org/uniprotkb/P13942/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "cartalax_R36",
+    "type": "dataset",
+    "title": "UniProtKB P02458, Collagen alpha-1(II) chain, Homo sapiens.",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "container-title": "UniProt",
+    "URL": "https://www.uniprot.org/uniprotkb/P02458/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "cartalax",
+      "referenceId": "R36"
+    }
+  }
+]

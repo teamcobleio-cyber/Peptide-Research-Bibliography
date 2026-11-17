@@ -1,0 +1,1662 @@
+[
+  {
+    "id": "melatonin_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 896, Melatonin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/896",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melatonin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "melatonin_R02",
+    "type": "dataset",
+    "title": "Chemical component ML1 (N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide) and entry 2QWX, Crystal Structure of Quinone Reductase II",
+    "author": [
+      {
+        "family": "RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "container-title": "RCSB Protein Data Bank",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/2QWX",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melatonin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "melatonin_R03",
+    "type": "article-journal",
+    "title": "Cloning and characterization of a mammalian melatonin receptor that mediates reproductive and circadian responses.",
+    "author": [
+      {
+        "family": "Reppert",
+        "given": "S. M."
+      },
+      {
+        "family": "Weaver",
+        "given": "D. R."
+      },
+      {
+        "family": "Ebisawa",
+        "given": "T."
+      }
+    ],
+    "container-title": "Neuron",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "1177-85",
+    "DOI": "10.1016/0896-6273(94)90055-8",
+    "PMID": "7946354",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7946354/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "melatonin_R04",
+    "type": "article-journal",
+    "title": "Expression cloning of a high-affinity melatonin receptor from Xenopus dermal melanophores.",
+    "author": [
+      {
+        "family": "Ebisawa",
+        "given": "T."
+      },
+      {
+        "family": "Karne",
+        "given": "S."
+      },
+      {
+        "family": "Lerner",
+        "given": "M. R."
+      },
+      {
+        "family": "Reppert",
+        "given": "S. M."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "volume": "91",
+    "page": "6133-7",
+    "DOI": "10.1073/pnas.91.13.6133",
+    "PMID": "7517042",
+    "PMCID": "PMC44152",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7517042/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "melatonin_R05",
+    "type": "article-journal",
+    "title": "Molecular characterization of a second melatonin receptor expressed in human retina and brain: the Mel1b melatonin receptor.",
+    "author": [
+      {
+        "family": "Reppert",
+        "given": "S. M."
+      },
+      {
+        "family": "Godson",
+        "given": "C."
+      },
+      {
+        "family": "Mahle",
+        "given": "C. D."
+      },
+      {
+        "family": "Weaver",
+        "given": "D. R."
+      },
+      {
+        "family": "Slaugenhaupt",
+        "given": "S. A."
+      },
+      {
+        "family": "Gusella",
+        "given": "J. F."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "92",
+    "page": "8734-8",
+    "DOI": "10.1073/pnas.92.19.8734",
+    "PMID": "7568007",
+    "PMCID": "PMC41041",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7568007/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "melatonin_R06",
+    "type": "article-journal",
+    "title": "International Union of Basic and Clinical Pharmacology. LXXV. Nomenclature, classification, and pharmacology of G protein-coupled melatonin receptors.",
+    "author": [
+      {
+        "family": "Dubocovich",
+        "given": "M. L."
+      },
+      {
+        "family": "Delagrange",
+        "given": "P."
+      },
+      {
+        "family": "Krause",
+        "given": "D. N."
+      },
+      {
+        "family": "Sugden",
+        "given": "D."
+      },
+      {
+        "family": "Cardinali",
+        "given": "D. P."
+      },
+      {
+        "family": "Olcese",
+        "given": "J."
+      }
+    ],
+    "container-title": "Pharmacol Rev",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "62",
+    "page": "343-80",
+    "DOI": "10.1124/pr.110.002832",
+    "PMID": "20605968",
+    "PMCID": "PMC2964901",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/20605968/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "melatonin_R08",
+    "type": "article-journal",
+    "title": "XFEL structures of the human MT(2) melatonin receptor reveal the basis of subtype selectivity.",
+    "author": [
+      {
+        "family": "Johansson",
+        "given": "L. C."
+      },
+      {
+        "family": "Stauch",
+        "given": "B."
+      },
+      {
+        "family": "McCorvy",
+        "given": "J. D."
+      },
+      {
+        "family": "Han",
+        "given": "G. W."
+      },
+      {
+        "family": "Patel",
+        "given": "N."
+      },
+      {
+        "family": "Huang",
+        "given": "X. P."
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "569",
+    "page": "289-292",
+    "DOI": "10.1038/s41586-019-1144-0",
+    "PMID": "31019305",
+    "PMCID": "PMC6589158",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31019305/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "melatonin_R09",
+    "type": "article-journal",
+    "title": "Cryo-EM structure of the human MT(1)-G(i) signaling complex.",
+    "author": [
+      {
+        "family": "Okamoto",
+        "given": "H. H."
+      },
+      {
+        "family": "Miyauchi",
+        "given": "H."
+      },
+      {
+        "family": "Inoue",
+        "given": "A."
+      },
+      {
+        "family": "Raimondi",
+        "given": "F."
+      },
+      {
+        "family": "Tsujimoto",
+        "given": "H."
+      },
+      {
+        "family": "Kusakizako",
+        "given": "T."
+      }
+    ],
+    "container-title": "Nat Struct Mol Biol",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "694-701",
+    "DOI": "10.1038/s41594-021-00634-1",
+    "PMID": "34354246",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34354246/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "melatonin_R10",
+    "type": "article-journal",
+    "title": "Identification of the melatonin-binding site MT3 as the quinone reductase 2.",
+    "author": [
+      {
+        "family": "Nosjean",
+        "given": "O."
+      },
+      {
+        "family": "Ferro",
+        "given": "M."
+      },
+      {
+        "family": "Coge",
+        "given": "F."
+      },
+      {
+        "family": "Beauverger",
+        "given": "P."
+      },
+      {
+        "family": "Henlin",
+        "given": "J. M."
+      },
+      {
+        "family": "Lefoulon",
+        "given": "F."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "275",
+    "page": "31311-7",
+    "DOI": "10.1074/jbc.M005141200",
+    "PMID": "10913150",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10913150/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "melatonin_R11",
+    "type": "article-journal",
+    "title": "Kinetic, thermodynamic and X-ray structural insights into the interaction of melatonin and analogues with quinone reductase 2.",
+    "author": [
+      {
+        "family": "Calamini",
+        "given": "B."
+      },
+      {
+        "family": "Santarsiero",
+        "given": "B. D."
+      },
+      {
+        "family": "Boutin",
+        "given": "J. A."
+      },
+      {
+        "family": "Mesecar",
+        "given": "A. D."
+      }
+    ],
+    "container-title": "Biochem J",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "413",
+    "page": "81-91",
+    "DOI": "10.1042/BJ20071373",
+    "PMID": "18254726",
+    "PMCID": "PMC3265362",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18254726/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "melatonin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "melatonin_R12",
+    "type": "article-journal",
+    "title": "Crystal structure and functional mapping of human ASMT, the last enzyme of the melatonin synthesis pathway.",
+    "author": [
+      {
+        "family": "Botros",
+        "given": "H. G."
+      },
+      {
+        "family": "Legrand",
+        "given": "P."
+      },
+      {
+        "family": "Pagan",
+        "given": "C."
+      },
+      {
+        "family": "Bondet",
+        "given": "V."
+      },
+      {
+        "family": "Weber",
+        "given": "P."
+      },
+      {
+        "family": "Ben-Abdallah",
+        "given": "M."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "46-57",
+    "DOI": "10.1111/j.1600-079X.2012.01020.x",
+    "PMID": "22775292",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22775292/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "melatonin_R13",
+    "type": "article-journal",
+    "title": "Melatonin biosynthesis: the structure of serotonin N-acetyltransferase at 2.5 A resolution suggests a catalytic mechanism.",
+    "author": [
+      {
+        "family": "Hickman",
+        "given": "A. B."
+      },
+      {
+        "family": "Klein",
+        "given": "D. C."
+      },
+      {
+        "family": "Dyda",
+        "given": "F."
+      }
+    ],
+    "container-title": "Mol Cell",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "23-32",
+    "DOI": "10.1016/s1097-2765(00)80171-9",
+    "PMID": "10024876",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10024876/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "melatonin_R14",
+    "type": "article-journal",
+    "title": "The structural basis of ordered substrate binding by serotonin N-acetyltransferase: enzyme complex at 1.8 A resolution with a bisubstrate analog.",
+    "author": [
+      {
+        "family": "Hickman",
+        "given": "A. B."
+      },
+      {
+        "family": "Namboodiri",
+        "given": "M. A."
+      },
+      {
+        "family": "Klein",
+        "given": "D. C."
+      },
+      {
+        "family": "Dyda",
+        "given": "F."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "97",
+    "page": "361-9",
+    "DOI": "10.1016/s0092-8674(00)80745-x",
+    "PMID": "10319816",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/10319816/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "melatonin_R19",
+    "type": "article-journal",
+    "title": "Melatonin, hydroxyl radical-mediated oxidative damage, and aging: a hypothesis.",
+    "author": [
+      {
+        "family": "Poeggeler",
+        "given": "B."
+      },
+      {
+        "family": "Reiter",
+        "given": "R. J."
+      },
+      {
+        "family": "Tan",
+        "given": "D. X."
+      },
+      {
+        "family": "Chen",
+        "given": "L. D."
+      },
+      {
+        "family": "Manchester",
+        "given": "L. C."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "151-68",
+    "DOI": "10.1111/j.1600-079x.1993.tb00498.x",
+    "PMID": "8102180",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8102180/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "melatonin_R20",
+    "type": "article-journal",
+    "title": "Melatonin in edible plants identified by radioimmunoassay and by high performance liquid chromatography-mass spectrometry.",
+    "author": [
+      {
+        "family": "Dubbels",
+        "given": "R."
+      },
+      {
+        "family": "Reiter",
+        "given": "R. J."
+      },
+      {
+        "family": "Klenke",
+        "given": "E."
+      },
+      {
+        "family": "Goebel",
+        "given": "A."
+      },
+      {
+        "family": "Schnakenberg",
+        "given": "E."
+      },
+      {
+        "family": "Ehlers",
+        "given": "C."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "18",
+    "page": "28-31",
+    "DOI": "10.1111/j.1600-079x.1995.tb00136.x",
+    "PMID": "7776176",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7776176/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "melatonin_R21",
+    "type": "article-journal",
+    "title": "Identification of melatonin in plants and its effects on plasma melatonin levels and binding to melatonin receptors in vertebrates.",
+    "author": [
+      {
+        "family": "Hattori",
+        "given": "A."
+      },
+      {
+        "family": "Migitaka",
+        "given": "H."
+      },
+      {
+        "family": "Iigo",
+        "given": "M."
+      },
+      {
+        "family": "Itoh",
+        "given": "M."
+      },
+      {
+        "family": "Yamamoto",
+        "given": "K."
+      },
+      {
+        "family": "Ohtani-Kaneko",
+        "given": "R."
+      }
+    ],
+    "container-title": "Biochem Mol Biol Int",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "35",
+    "page": "627-34",
+    "PMID": "7773197",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7773197/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "melatonin_R22",
+    "type": "article-journal",
+    "title": "Structural characterization of melatonin as an inhibitor of the Wnt deacylase Notum.",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Y."
+      },
+      {
+        "family": "Ren",
+        "given": "J."
+      },
+      {
+        "family": "Hillier",
+        "given": "J."
+      },
+      {
+        "family": "Jones",
+        "given": "M."
+      },
+      {
+        "family": "Lu",
+        "given": "W."
+      },
+      {
+        "family": "Jones",
+        "given": "E. Y."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "68",
+    "page": "e12630",
+    "DOI": "10.1111/jpi.12630",
+    "PMID": "31876313",
+    "PMCID": "PMC7027535",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31876313/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "melatonin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "melatonin_R23",
+    "type": "article-journal",
+    "title": "Crystal Structure of Hyp-1, a Hypericum perforatum PR-10 Protein, in Complex with Melatonin.",
+    "author": [
+      {
+        "family": "Sliwiak",
+        "given": "J."
+      },
+      {
+        "family": "Dauter",
+        "given": "Z."
+      },
+      {
+        "family": "Jaskolski",
+        "given": "M."
+      }
+    ],
+    "container-title": "Front Plant Sci",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "668",
+    "DOI": "10.3389/fpls.2016.00668",
+    "PMID": "27242869",
+    "PMCID": "PMC4870859",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27242869/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "melatonin_R24",
+    "type": "article-journal",
+    "title": "PR-10 proteins as potential mediators of melatonin-cytokinin cross-talk in plants: crystallographic studies of LlPR-10.2B isoform from yellow lupine.",
+    "author": [
+      {
+        "family": "Sliwiak",
+        "given": "J."
+      },
+      {
+        "family": "Sikorski",
+        "given": "M."
+      },
+      {
+        "family": "Jaskolski",
+        "given": "M."
+      }
+    ],
+    "container-title": "FEBS J",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "285",
+    "page": "1907-1922",
+    "DOI": "10.1111/febs.14455",
+    "PMID": "29630775",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29630775/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "melatonin_R26",
+    "type": "article-journal",
+    "title": "Metabolism of melatonin by human cytochromes p450.",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "X."
+      },
+      {
+        "family": "Idle",
+        "given": "J. R."
+      },
+      {
+        "family": "Krausz",
+        "given": "K. W."
+      },
+      {
+        "family": "Gonzalez",
+        "given": "F. J."
+      }
+    ],
+    "container-title": "Drug Metab Dispos",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "489-94",
+    "DOI": "10.1124/dmd.104.002410",
+    "PMID": "15616152",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15616152/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "melatonin_R27",
+    "type": "article-journal",
+    "title": "The orphan GPR50 receptor specifically inhibits MT1 melatonin receptor function through heterodimerization.",
+    "author": [
+      {
+        "family": "Levoye",
+        "given": "A."
+      },
+      {
+        "family": "Dam",
+        "given": "J."
+      },
+      {
+        "family": "Ayoub",
+        "given": "M. A."
+      },
+      {
+        "family": "Guillaume",
+        "given": "J. L."
+      },
+      {
+        "family": "Couturier",
+        "given": "C."
+      },
+      {
+        "family": "Delagrange",
+        "given": "P."
+      }
+    ],
+    "container-title": "EMBO J",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "3012-23",
+    "DOI": "10.1038/sj.emboj.7601193",
+    "PMID": "16778767",
+    "PMCID": "PMC1500982",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16778767/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "melatonin_R28",
+    "type": "article-journal",
+    "title": "Dual role of mitochondria in producing melatonin and driving GPCR signaling to block cytochrome c release.",
+    "author": [
+      {
+        "family": "Suofu",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "W."
+      },
+      {
+        "family": "Jean-Alphonse",
+        "given": "F. G."
+      },
+      {
+        "family": "Jia",
+        "given": "J."
+      },
+      {
+        "family": "Khattar",
+        "given": "N. K."
+      },
+      {
+        "family": "Li",
+        "given": "J."
+      }
+    ],
+    "container-title": "Proc Natl Acad Sci U S A",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "114",
+    "page": "E7997-E8006",
+    "DOI": "10.1073/pnas.1705768114",
+    "PMID": "28874589",
+    "PMCID": "PMC5617277",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28874589/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "melatonin_R29",
+    "type": "article-journal",
+    "title": "Structural basis of the ligand binding and signaling mechanism of melatonin receptors.",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Q."
+      },
+      {
+        "family": "Lu",
+        "given": "Q."
+      },
+      {
+        "family": "Guo",
+        "given": "Q."
+      },
+      {
+        "family": "Teng",
+        "given": "M."
+      },
+      {
+        "family": "Gong",
+        "given": "Q."
+      },
+      {
+        "family": "Li",
+        "given": "X."
+      }
+    ],
+    "container-title": "Nat Commun",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "454",
+    "DOI": "10.1038/s41467-022-28111-3",
+    "PMID": "35075127",
+    "PMCID": "PMC8786939",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35075127/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "melatonin_R30",
+    "type": "article-journal",
+    "title": "Enzymatic O-methylation of N-acetylserotonin to melatonin.",
+    "author": [
+      {
+        "family": "Axelrod",
+        "given": "J."
+      },
+      {
+        "family": "Weissbach",
+        "given": "H."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1960
+        ]
+      ]
+    },
+    "volume": "131",
+    "page": "1312",
+    "DOI": "10.1126/science.131.3409.1312",
+    "PMID": "13795316",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/13795316/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "melatonin_R31",
+    "type": "article-journal",
+    "title": "Melatonin as a natural ally against oxidative stress: a physicochemical examination.",
+    "author": [
+      {
+        "family": "Galano",
+        "given": "A."
+      },
+      {
+        "family": "Tan",
+        "given": "D. X."
+      },
+      {
+        "family": "Reiter",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "51",
+    "page": "1-16",
+    "DOI": "10.1111/j.1600-079X.2011.00916.x",
+    "PMID": "21752095",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21752095/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "melatonin_R32",
+    "type": "article-journal",
+    "title": "Pineal serotonin N-acetyltransferase: expression cloning and molecular analysis.",
+    "author": [
+      {
+        "family": "Coon",
+        "given": "S. L."
+      },
+      {
+        "family": "Roseboom",
+        "given": "P. H."
+      },
+      {
+        "family": "Baler",
+        "given": "R."
+      },
+      {
+        "family": "Weller",
+        "given": "J. L."
+      },
+      {
+        "family": "Namboodiri",
+        "given": "M. A."
+      },
+      {
+        "family": "Koonin",
+        "given": "E. V."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "270",
+    "page": "1681-3",
+    "DOI": "10.1126/science.270.5242.1681",
+    "PMID": "7502081",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7502081/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "melatonin_R34",
+    "type": "article-journal",
+    "title": "Crystal structure of the 14-3-3zeta:serotonin N-acetyltransferase complex. a role for scaffolding in enzyme regulation.",
+    "author": [
+      {
+        "family": "Obsil",
+        "given": "T."
+      },
+      {
+        "family": "Ghirlando",
+        "given": "R."
+      },
+      {
+        "family": "Klein",
+        "given": "D. C."
+      },
+      {
+        "family": "Ganguly",
+        "given": "S."
+      },
+      {
+        "family": "Dyda",
+        "given": "F."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "105",
+    "page": "257-67",
+    "DOI": "10.1016/s0092-8674(01)00316-6",
+    "PMID": "11336675",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11336675/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "melatonin_R35",
+    "type": "article-journal",
+    "title": "N1-acetyl-N2-formyl-5-methoxykynuramine, a biogenic amine and melatonin metabolite, functions as a potent antioxidant.",
+    "author": [
+      {
+        "family": "Tan",
+        "given": "D. X."
+      },
+      {
+        "family": "Manchester",
+        "given": "L. C."
+      },
+      {
+        "family": "Burkhardt",
+        "given": "S."
+      },
+      {
+        "family": "Sainz",
+        "given": "R. M."
+      },
+      {
+        "family": "Mayo",
+        "given": "J. C."
+      },
+      {
+        "family": "Kohen",
+        "given": "R."
+      }
+    ],
+    "container-title": "FASEB J",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "15",
+    "page": "2294-6",
+    "DOI": "10.1096/fj.01-0309fje",
+    "PMID": "11511530",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11511530/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "melatonin_R36",
+    "type": "article-journal",
+    "title": "Molecular cloning of rice serotonin N-acetyltransferase, the penultimate gene in plant melatonin biosynthesis.",
+    "author": [
+      {
+        "family": "Kang",
+        "given": "K."
+      },
+      {
+        "family": "Lee",
+        "given": "K."
+      },
+      {
+        "family": "Park",
+        "given": "S."
+      },
+      {
+        "family": "Byeon",
+        "given": "Y."
+      },
+      {
+        "family": "Back",
+        "given": "K."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "55",
+    "page": "7-13",
+    "DOI": "10.1111/jpi.12011",
+    "PMID": "22998587",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22998587/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "melatonin_R37",
+    "type": "article-journal",
+    "title": "Kynuramines, metabolites of melatonin and other indoles: the resurrection of an almost forgotten class of biogenic amines.",
+    "author": [
+      {
+        "family": "Hardeland",
+        "given": "R."
+      },
+      {
+        "family": "Tan",
+        "given": "D. X."
+      },
+      {
+        "family": "Reiter",
+        "given": "R. J."
+      }
+    ],
+    "container-title": "J Pineal Res",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "109-126",
+    "DOI": "10.1111/j.1600-079X.2009.00701.x",
+    "PMID": "19573038",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19573038/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "melatonin_R38",
+    "type": "article-journal",
+    "title": "Characterization of the various functional pathways elicited by synthetic agonists or antagonists at the melatonin MT(1) and MT(2) receptors.",
+    "author": [
+      {
+        "family": "Legros",
+        "given": "C."
+      },
+      {
+        "family": "Dupré",
+        "given": "C."
+      },
+      {
+        "family": "Brasseur",
+        "given": "C."
+      },
+      {
+        "family": "Bonnaud",
+        "given": "A."
+      },
+      {
+        "family": "Bruno",
+        "given": "O."
+      },
+      {
+        "family": "Valour",
+        "given": "D."
+      }
+    ],
+    "container-title": "Pharmacol Res Perspect",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "8",
+    "page": "e00539",
+    "DOI": "10.1002/prp2.539",
+    "PMID": "31893123",
+    "PMCID": "PMC6935685",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31893123/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "melatonin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "melatonin_R40",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:16796, melatonin",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "Chemical Entities of Biological Interest (ChEBI)",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16796",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melatonin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "melatonin_R41",
+    "type": "dataset",
+    "title": "Medicines output: medicines, the agency's JSON data report of centrally evaluated human and veterinary medicines (queried November 2026)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melatonin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "melatonin_R42",
+    "type": "dataset",
+    "title": "Drug Product Database product information, drug code 106382 (melatonin, 1 mg; current status Marketed from 16 July 2026; schedule Prescription)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=106382",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melatonin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "melatonin_R43",
+    "type": "dataset",
+    "title": "Drugs@FDA data via the openFDA drugsfda endpoint: active-ingredient and generic-name query for \"melatonin\", no matching application returned (queried November 2026)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22melatonin%22+openfda.generic_name:%22melatonin%22",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "melatonin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "melatonin_R44",
+    "type": "article-journal",
+    "title": "Clinical pharmacokinetics of melatonin: a systematic review.",
+    "author": [
+      {
+        "family": "Harpsoe",
+        "given": "N. G."
+      },
+      {
+        "family": "Andersen",
+        "given": "L. P."
+      },
+      {
+        "family": "Gogenur",
+        "given": "I."
+      },
+      {
+        "family": "Rosenberg",
+        "given": "J."
+      }
+    ],
+    "container-title": "European Journal of Clinical Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "71",
+    "page": "901-909",
+    "DOI": "10.1007/s00228-015-1873-4",
+    "PMID": "26008214",
+    "URL": "https://doi.org/10.1007/s00228-015-1873-4",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "melatonin_R45",
+    "type": "article-journal",
+    "title": "Pharmacology and physiology of melatonin in the reduction of oxidative stress in vivo.",
+    "author": [
+      {
+        "family": "Reiter",
+        "given": "R. J."
+      },
+      {
+        "family": "Tan",
+        "given": "D. X."
+      },
+      {
+        "family": "Qi",
+        "given": "W."
+      },
+      {
+        "family": "Manchester",
+        "given": "L. C."
+      },
+      {
+        "family": "Karbownik",
+        "given": "M."
+      },
+      {
+        "family": "Calvo",
+        "given": "J. R."
+      }
+    ],
+    "container-title": "Biological Signals and Receptors",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "160-171",
+    "DOI": "10.1159/000014636",
+    "PMID": "10899701",
+    "URL": "https://doi.org/10.1159/000014636",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "melatonin",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "melatonin_R46",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026.",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melatonin",
+      "referenceId": "R46"
+    }
+  },
+  {
+    "id": "melatonin_R47",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, and the table of nominations withdrawn by their nominators), content current as of 04/22/2026.",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "melatonin",
+      "referenceId": "R47"
+    }
+  }
+]

@@ -1,0 +1,1839 @@
+[
+  {
+    "id": "vesugen_R01",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 87571363, Lysyl-glutamyl-aspartic acid.",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information"
+      }
+    ],
+    "container-title": "PubChem",
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/87571363",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "vesugen_R02",
+    "type": "dataset",
+    "title": "Lys-Glu-Asp, CHEBI:159909.",
+    "author": [
+      {
+        "literal": "ChEBI curation team"
+      }
+    ],
+    "container-title": "ChEBI (Chemical Entities of Biological Interest), EMBL-EBI",
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:159909",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "vesugen_R03",
+    "type": "dataset",
+    "title": "Searches of the Protein Data Bank for the Lys-Glu-Asp tripeptide, and the PubChem 3D conformer check for CID 87571363.",
+    "author": [
+      {
+        "literal": "RCSB Protein Data Bank; PubChem"
+      }
+    ],
+    "container-title": "RCSB PDB search and data APIs; PubChem PUG REST",
+    "URL": "https://search.rcsb.org/",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "vesugen_R04",
+    "type": "article-journal",
+    "title": "Peptide KED: Molecular-Genetic Aspects of Neurogenesis Regulation in Alzheimer's Disease.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Umnov",
+        "given": "R. S."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "171",
+    "page": "190-193",
+    "DOI": "10.1007/s10517-021-05192-6",
+    "PMID": "34173097",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34173097/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "vesugen_R07",
+    "type": "article-journal",
+    "title": "Short Peptides Protect Fibroblast-Derived Induced Neurons from Age-Related Changes.",
+    "author": [
+      {
+        "family": "Kraskovskaya",
+        "given": "N."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Sakhenberg",
+        "given": "E."
+      },
+      {
+        "family": "Krieger",
+        "given": "D."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V."
+      },
+      {
+        "family": "Medvedev",
+        "given": "D."
+      },
+      {
+        "family": "Krasichkov",
+        "given": "A."
+      },
+      {
+        "family": "Khotin",
+        "given": "M."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "11363",
+    "DOI": "10.3390/ijms252111363",
+    "PMID": "39518916",
+    "PMCID": "PMC11546785",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/39518916/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "vesugen",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "vesugen_R08",
+    "type": "article-journal",
+    "title": "Gene expression in human mesenchymal stem cell aging cultures: modulation by short peptides.",
+    "author": [
+      {
+        "family": "Ashapkin",
+        "given": "V."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Shilovsky",
+        "given": "G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Vanuyshin",
+        "given": "B."
+      }
+    ],
+    "container-title": "Molecular Biology Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "47",
+    "page": "4323-4329",
+    "DOI": "10.1007/s11033-020-05506-3",
+    "PMID": "32399807",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32399807/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "vesugen_R09",
+    "type": "article-journal",
+    "title": "Effect of short peptides on neuronal differentiation of stem cells.",
+    "author": [
+      {
+        "family": "Caputi",
+        "given": "S."
+      },
+      {
+        "family": "Trubiani",
+        "given": "O."
+      },
+      {
+        "family": "Sinjari",
+        "given": "B."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Diomede",
+        "given": "F."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      }
+    ],
+    "container-title": "International Journal of Immunopathology and Pharmacology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "2058738419828613",
+    "DOI": "10.1177/2058738419828613",
+    "PMID": "30791821",
+    "PMCID": "PMC6376556",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/30791821/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "vesugen_R10",
+    "type": "article-journal",
+    "title": "Short Peptides Protect Oral Stem Cells from Ageing.",
+    "author": [
+      {
+        "family": "Sinjari",
+        "given": "B."
+      },
+      {
+        "family": "Diomede",
+        "given": "F."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Mironova",
+        "given": "E."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      },
+      {
+        "family": "Trubiani",
+        "given": "O."
+      },
+      {
+        "family": "Caputi",
+        "given": "S."
+      }
+    ],
+    "container-title": "Stem Cell Reviews and Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "159-166",
+    "DOI": "10.1007/s12015-019-09921-3",
+    "PMID": "31677028",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31677028/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "vesugen_R11",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Skin Fibroblast Functions during Their Aging In Vitro.",
+    "author": [
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Drobintseva",
+        "given": "A. O."
+      },
+      {
+        "family": "Orlova",
+        "given": "O. A."
+      },
+      {
+        "family": "Kuznetsova",
+        "given": "E. P."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Kvetnoy",
+        "given": "I. M."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "161",
+    "page": "175-178",
+    "DOI": "10.1007/s10517-016-3370-x",
+    "PMID": "27259496",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27259496/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "vesugen_R12",
+    "type": "article-journal",
+    "title": "[Molecular aspects of vasoprotective peptide KED activity during atherosclerosis and restenosis].",
+    "author": [
+      {
+        "family": "Kozlov",
+        "given": "K. L."
+      },
+      {
+        "family": "Bolotov",
+        "given": "I. I."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Drobintseva",
+        "given": "A. O."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Dyakonov",
+        "given": "M. M."
+      },
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "646-650",
+    "PMID": "28539025",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28539025/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "vesugen_R13",
+    "type": "article-journal",
+    "title": "Molecular aspects of anti-atherosclerotic effects of short peptides.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Evlashkina",
+        "given": "E. V."
+      },
+      {
+        "family": "Durnova",
+        "given": "A. O."
+      },
+      {
+        "family": "Kozlov",
+        "given": "K. L."
+      },
+      {
+        "family": "Gutop",
+        "given": "O. E."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "158",
+    "page": "159-163",
+    "DOI": "10.1007/s10517-014-2713-8",
+    "PMID": "25408528",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25408528/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "vesugen_R14",
+    "type": "article-journal",
+    "title": "[Epigenetic aspects of peptidergic regulation of vascular endothelial cell proliferation during aging].",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Tarnovskaia",
+        "given": "S. I."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Guton",
+        "given": "E. O."
+      },
+      {
+        "family": "Elashkina",
+        "given": "E. V."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "108-114",
+    "PMID": "25051766",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25051766/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "vesugen_R15",
+    "type": "article-journal",
+    "title": "Short peptides stimulate serotonin expression in cells of brain cortex.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Umnov",
+        "given": "R. S."
+      },
+      {
+        "family": "Elashkina",
+        "given": "E. V."
+      },
+      {
+        "family": "Durnova",
+        "given": "A. O."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "157",
+    "page": "77-80",
+    "DOI": "10.1007/s10517-014-2496-y",
+    "PMID": "24909721",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24909721/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "vesugen_R16",
+    "type": "article-journal",
+    "title": "Effect of tripeptide Lys-Glu-Asp on physiological activity of neuroimmunoendocrine system cells.",
+    "author": [
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Lopatina",
+        "given": "N. G."
+      },
+      {
+        "family": "Kamishev",
+        "given": "N. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Koncevaya",
+        "given": "E. A."
+      },
+      {
+        "family": "Dudkov",
+        "given": "A. V."
+      },
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Titkov",
+        "given": "Y. S."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "153",
+    "page": "569-572",
+    "DOI": "10.1007/s10517-012-1768-7",
+    "PMID": "22977872",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22977872/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "vesugen_R17",
+    "type": "article-journal",
+    "title": "Peptides tissue-specifically stimulate cell differentiation during their aging.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Polyakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Kheifets",
+        "given": "O. V."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Kvetnoy",
+        "given": "I. M."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "153",
+    "page": "148-151",
+    "DOI": "10.1007/s10517-012-1664-1",
+    "PMID": "22808515",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22808515/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "vesugen_R18",
+    "type": "article-journal",
+    "title": "Effect of bioregulatory tripeptides on the culture of skin cells from young and old rats.",
+    "author": [
+      {
+        "family": "Voicekhovskaya",
+        "given": "M. A."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Kontsevaya",
+        "given": "E. A."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "152",
+    "page": "357-359",
+    "DOI": "10.1007/s10517-012-1527-9",
+    "PMID": "22803085",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22803085/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "vesugen_R19",
+    "type": "article-journal",
+    "title": "Effect of short peptides on expression of signaling molecules in organotypic pineal cell culture.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Dudkov",
+        "given": "A. V."
+      },
+      {
+        "family": "Koncevaya",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "152",
+    "page": "138-141",
+    "DOI": "10.1007/s10517-011-1473-y",
+    "PMID": "22803060",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22803060/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "vesugen_R20",
+    "type": "article-journal",
+    "title": "Peptidegic stimulation of differentiation of pineal immune cells.",
+    "author": [
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Katanugina",
+        "given": "A. S."
+      },
+      {
+        "family": "Koncevaya",
+        "given": "E. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "152",
+    "page": "124-127",
+    "DOI": "10.1007/s10517-011-1470-1",
+    "PMID": "22803057",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22803057/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R20"
+    }
+  },
+  {
+    "id": "vesugen_R21",
+    "type": "article-journal",
+    "title": "[Changes of thymocyte differentiation, proliferation and apoptosis induced by syntetic peptides].",
+    "author": [
+      {
+        "family": "Iarilin",
+        "given": "A. A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Poliakova",
+        "given": "V. O."
+      },
+      {
+        "family": "Lin'kova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kvetnoi",
+        "given": "I. M."
+      }
+    ],
+    "container-title": "Morfologiia",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "140",
+    "page": "23-26",
+    "PMID": "22171428",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22171428/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "vesugen_R22",
+    "type": "article-journal",
+    "title": "Protective effect of tripeptide in the presence of cyclophosphamide on the growth of cultured lymphoid tissue from rats of different age.",
+    "author": [
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Lesnyak",
+        "given": "V. V."
+      },
+      {
+        "family": "Oganezova",
+        "given": "E. V."
+      },
+      {
+        "family": "Rizhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Bulletin of Experimental Biology and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "145",
+    "page": "748-750",
+    "DOI": "10.1007/s10517-008-0189-0",
+    "PMID": "19110568",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19110568/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "vesugen_R23",
+    "type": "article-journal",
+    "title": "[Peptidergic regulation of the pancreas function in the experimental model of rats with accelerated aging].",
+    "author": [
+      {
+        "family": "Ryzhak",
+        "given": "A. P."
+      },
+      {
+        "family": "Kvetnoi",
+        "given": "I. M."
+      },
+      {
+        "family": "Emanuel",
+        "given": "V. L."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "240-245",
+    "PMID": "18942368",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18942368/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "vesugen_R24",
+    "type": "article-journal",
+    "title": "[Biological activity of regulatory peptides in model experiments in vitro].",
+    "author": [
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Arutiunian",
+        "given": "A. V."
+      },
+      {
+        "family": "Stvolinskii",
+        "given": "S. L."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "68-73",
+    "PMID": "18546826",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18546826/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "vesugen_R25",
+    "type": "article-journal",
+    "title": "[Investigation of antihypoxic properties of short peptides].",
+    "author": [
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "21",
+    "page": "61-67",
+    "PMID": "18546825",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18546825/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "vesugen_R26",
+    "type": "article-journal",
+    "title": "Feasibility of Transport of 26 Biologically Active Ultrashort Peptides via LAT and PEPT Family Transporters.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Rudskoy",
+        "given": "A. I."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M. G."
+      }
+    ],
+    "container-title": "Biomolecules",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "552",
+    "DOI": "10.3390/biom13030552",
+    "PMID": "36979488",
+    "PMCID": "PMC10046148",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36979488/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "vesugen_R27",
+    "type": "article-journal",
+    "title": "Penetration of short fluorescence-labeled peptides into the nucleus in HeLa cells and in vitro specific interaction of the peptides with deoxyribooligonucleotides and DNA.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Kireev",
+        "given": "I. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "76",
+    "page": "1210-1219",
+    "DOI": "10.1134/S0006297911110022",
+    "PMID": "22117547",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22117547/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "vesugen_R28",
+    "type": "article-journal",
+    "title": "Interaction of short peptides with FITC-labeled wheat histones and their complexes with deoxyribooligonucleotides.",
+    "author": [
+      {
+        "family": "Fedoreyeva",
+        "given": "L. I."
+      },
+      {
+        "family": "Smirnova",
+        "given": "T. A."
+      },
+      {
+        "family": "Kolomijtseva",
+        "given": "G. Y."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Vanyushin",
+        "given": "B. F."
+      }
+    ],
+    "container-title": "Biochemistry (Moscow)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "78",
+    "page": "166-175",
+    "DOI": "10.1134/S0006297913020053",
+    "PMID": "23581987",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23581987/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "vesugen_R29",
+    "type": "article-journal",
+    "title": "Senescence-Associated Secretory Phenotype of Cardiovascular System Cells and Inflammaging: Perspectives of Peptide Regulation.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Dyatlova",
+        "given": "A."
+      },
+      {
+        "family": "Kantemirova",
+        "given": "R."
+      },
+      {
+        "family": "Kozlov",
+        "given": "K."
+      }
+    ],
+    "container-title": "Cells",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "page": "106",
+    "DOI": "10.3390/cells12010106",
+    "PMID": "36611900",
+    "PMCID": "PMC9818427",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36611900/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "vesugen_R30",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Cell Differentiation.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A."
+      },
+      {
+        "family": "Trofimova",
+        "given": "S."
+      }
+    ],
+    "container-title": "Stem Cell Reviews and Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "16",
+    "page": "118-125",
+    "DOI": "10.1007/s12015-019-09938-8",
+    "PMID": "31808038",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31808038/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "vesugen_R31",
+    "type": "article-journal",
+    "title": "Peptide Regulation of Gene Expression: A Systematic Review.",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Mironova",
+        "given": "E. S."
+      },
+      {
+        "family": "Ilina",
+        "given": "A. R."
+      }
+    ],
+    "container-title": "Molecules",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "7053",
+    "DOI": "10.3390/molecules26227053",
+    "PMID": "34834147",
+    "PMCID": "PMC8619776",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34834147/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "vesugen_R32",
+    "type": "article-journal",
+    "title": "Neuroepigenetic Mechanisms of Action of Ultrashort Peptides in Alzheimer's Disease.",
+    "author": [
+      {
+        "family": "Ilina",
+        "given": "A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N."
+      },
+      {
+        "family": "Petukhov",
+        "given": "M."
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "23",
+    "page": "4259",
+    "DOI": "10.3390/ijms23084259",
+    "PMID": "35457077",
+    "PMCID": "PMC9032300",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35457077/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "vesugen_R33",
+    "type": "article-journal",
+    "title": "[Short peptides: regulation of skin function during aging.].",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Diatlova",
+        "given": "A. S."
+      },
+      {
+        "family": "Gutop",
+        "given": "E. O."
+      },
+      {
+        "family": "Orlova",
+        "given": "O. A."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "33",
+    "page": "46-54",
+    "PMID": "32362083",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32362083/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "vesugen_R34",
+    "type": "article-journal",
+    "title": "[Epigenetic regulation of adaptogenesis by pathology and aging.].",
+    "author": [
+      {
+        "family": "Rubinskii",
+        "given": "A. V."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Chalisova",
+        "given": "N. I."
+      },
+      {
+        "family": "Noskin",
+        "given": "L. A."
+      },
+      {
+        "family": "Marchenko",
+        "given": "V. N."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "34",
+    "page": "10-17",
+    "PMID": "33993656",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33993656/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "vesugen_R35",
+    "type": "article-journal",
+    "title": "[Adhesion molecule JAM-A, its function and mechanism of epigenetic regulation].",
+    "author": [
+      {
+        "family": "Kuznik",
+        "given": "B. I."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      },
+      {
+        "family": "Tarnovskaya",
+        "given": "S. I."
+      },
+      {
+        "family": "Linkova",
+        "given": "N. S."
+      },
+      {
+        "family": "Kozina",
+        "given": "L. S."
+      },
+      {
+        "family": "Dyakonov",
+        "given": "M. M."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "656-668",
+    "PMID": "28509452",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28509452/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "vesugen_R36",
+    "type": "article-journal",
+    "title": "[Prospects for use of short peptides in pharmacotherapeutic correction of Alzheimer's disease.].",
+    "author": [
+      {
+        "family": "Ilina",
+        "given": "A. R."
+      },
+      {
+        "family": "Popovich",
+        "given": "I. G."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "37",
+    "page": "10-20",
+    "PMID": "38944767",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38944767/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "vesugen_R37",
+    "type": "article-journal",
+    "title": "[EFFECT OF SYNTHETIC PEPTIDES ON AGING OF PATIENTS WITH CHRONIC POLYMORBIDITY AND ORGANIC BRAIN SYNDROME OF THE CENTRAL NERVOUS SYSTEM IN REMISSION].",
+    "author": [
+      {
+        "family": "Meshchaninov",
+        "given": "V. N."
+      },
+      {
+        "family": "Tkachenko",
+        "given": "E. L."
+      },
+      {
+        "family": "Zharkov",
+        "given": "S. V."
+      },
+      {
+        "family": "Gavrilov",
+        "given": "I. V."
+      },
+      {
+        "family": "Katyreva",
+        "given": "I. u. E."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "28",
+    "page": "62-67",
+    "PMID": "26390612",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/26390612/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "vesugen_R38",
+    "type": "article-journal",
+    "title": "[The efficacy of peptide bioregulators of vessels in lower limbs chronic arterial insufficiency treatment in old and elderly people].",
+    "author": [
+      {
+        "family": "Kitachev",
+        "given": "K. V."
+      },
+      {
+        "family": "Sazonov",
+        "given": "A. B."
+      },
+      {
+        "family": "Kozlov",
+        "given": "K. L."
+      },
+      {
+        "family": "Petrov",
+        "given": "K. I. u."
+      },
+      {
+        "family": "Sliusarev",
+        "given": "A. S."
+      },
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "27",
+    "page": "156-159",
+    "PMID": "25051774",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/25051774/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "vesugen_R39",
+    "type": "article-journal",
+    "title": "[The peptide correction of neurotic disorders among professional truck-drivers].",
+    "author": [
+      {
+        "family": "Bashkireva",
+        "given": "A. S."
+      },
+      {
+        "family": "Artamonova",
+        "given": "V. G."
+      }
+    ],
+    "container-title": "Advances in Gerontology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "25",
+    "page": "718-728",
+    "PMID": "23734521",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23734521/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "vesugen",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "vesugen_R40",
+    "type": "patent",
+    "title": "Peptide, pharmaceutical composition, and a method of treating microcirculation disorders. US Patent 7,851,449 B2",
+    "author": [
+      {
+        "family": "Khavinson",
+        "given": "V. K. h."
+      },
+      {
+        "family": "Grigoriev",
+        "given": "E. I."
+      },
+      {
+        "family": "Malinin",
+        "given": "V. V."
+      },
+      {
+        "family": "Ryzhak",
+        "given": "G. A."
+      }
+    ],
+    "container-title": "Google Patents",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://patents.google.com/patent/US7851449B2/en",
+    "note": "Source type: patent. Access: full-text.",
+    "custom": {
+      "sourceType": "patent",
+      "accessLevel": "full-text",
+      "compound": "vesugen",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "vesugen_R41",
+    "type": "dataset",
+    "title": "Drugs@FDA data, openFDA drugsfda endpoint: active-ingredient search for vesugen (no matches)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "openFDA",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:vesugen",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "vesugen_R42",
+    "type": "dataset",
+    "title": "Medicines for human use: full EPAR data report (JSON), 2,754 records, retrieved 2026-11-02",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "vesugen_R43",
+    "type": "dataset",
+    "title": "Drug Product Database API: active-ingredient search for vesugen (no records)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json&ingredientname=vesugen",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "vesugen_R44",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "vesugen",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "vesugen_R45",
+    "type": "dataset",
+    "title": "ClinicalTrials.gov search results for \"vesugen\" and for \"Lys-Glu-Asp\"",
+    "author": [
+      {
+        "literal": "U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "ClinicalTrials.gov",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://clinicaltrials.gov/search?term=vesugen",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "vesugen",
+      "referenceId": "R45"
+    }
+  }
+]

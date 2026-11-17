@@ -1,0 +1,1775 @@
+[
+  {
+    "id": "oxytocin_R01",
+    "type": "article-journal",
+    "title": "The oxytocin signaling complex reveals a molecular switch for cation dependence.",
+    "author": [
+      {
+        "family": "Meyerowitz",
+        "given": "J. G."
+      },
+      {
+        "family": "Robertson",
+        "given": "M. J."
+      },
+      {
+        "family": "Barros-Álvarez",
+        "given": "X."
+      },
+      {
+        "family": "Panova",
+        "given": "O."
+      },
+      {
+        "family": "Nwokonko",
+        "given": "R. M."
+      },
+      {
+        "family": "Gao",
+        "given": "Y."
+      },
+      {
+        "family": "Skiniotis",
+        "given": "G."
+      }
+    ],
+    "container-title": "Nature Structural & Molecular Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "29",
+    "page": "274-281",
+    "DOI": "10.1038/s41594-022-00728-4",
+    "PMID": "35241813",
+    "PMCID": "PMC12101619",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35241813/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R01"
+    }
+  },
+  {
+    "id": "oxytocin_R02",
+    "type": "article-journal",
+    "title": "Structural basis for the activation and ligand recognition of the human oxytocin receptor.",
+    "author": [
+      {
+        "family": "Waltenspühl",
+        "given": "Y."
+      },
+      {
+        "family": "Ehrenmann",
+        "given": "J."
+      },
+      {
+        "family": "Vacca",
+        "given": "S."
+      },
+      {
+        "family": "Thom",
+        "given": "C."
+      },
+      {
+        "family": "Medalia",
+        "given": "O."
+      },
+      {
+        "family": "Plückthun",
+        "given": "A."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "4153",
+    "DOI": "10.1038/s41467-022-31325-0",
+    "PMID": "35851571",
+    "PMCID": "PMC9293896",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35851571/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R02"
+    }
+  },
+  {
+    "id": "oxytocin_R03",
+    "type": "article-journal",
+    "title": "Crystal structure of the human oxytocin receptor.",
+    "author": [
+      {
+        "family": "Waltenspühl",
+        "given": "Y."
+      },
+      {
+        "family": "Schöppe",
+        "given": "J."
+      },
+      {
+        "family": "Ehrenmann",
+        "given": "J."
+      },
+      {
+        "family": "Kummer",
+        "given": "L."
+      },
+      {
+        "family": "Plückthun",
+        "given": "A."
+      }
+    ],
+    "container-title": "Science Advances",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "6",
+    "page": "eabb5419",
+    "DOI": "10.1126/sciadv.abb5419",
+    "PMID": "32832646",
+    "PMCID": "PMC7439316",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/32832646/",
+    "note": "Source type: structure-paper. Access: full-text.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R03"
+    }
+  },
+  {
+    "id": "oxytocin_R04",
+    "type": "article-journal",
+    "title": "Crystal structure of the neurophysin-oxytocin complex.",
+    "author": [
+      {
+        "family": "Rose",
+        "given": "J. P."
+      },
+      {
+        "family": "Wu",
+        "given": "C. K."
+      },
+      {
+        "family": "Hsiao",
+        "given": "C. D."
+      },
+      {
+        "family": "Breslow",
+        "given": "E."
+      },
+      {
+        "family": "Wang",
+        "given": "B. C."
+      }
+    ],
+    "container-title": "Nature Structural Biology",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "3",
+    "page": "163-9",
+    "DOI": "10.1038/nsb0296-163",
+    "PMID": "8564543",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8564543/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R04"
+    }
+  },
+  {
+    "id": "oxytocin_R05",
+    "type": "article-journal",
+    "title": "Crystal structure analysis of deamino-oxytocin: conformational flexibility and receptor binding.",
+    "author": [
+      {
+        "family": "Wood",
+        "given": "S. P."
+      },
+      {
+        "family": "Tickle",
+        "given": "I. J."
+      },
+      {
+        "family": "Treharne",
+        "given": "A. M."
+      },
+      {
+        "family": "Pitts",
+        "given": "J. E."
+      },
+      {
+        "family": "Mascarenhas",
+        "given": "Y."
+      },
+      {
+        "family": "Li",
+        "given": "J. Y."
+      },
+      {
+        "family": "Husain",
+        "given": "J."
+      },
+      {
+        "family": "Cooper",
+        "given": "S."
+      },
+      {
+        "family": "Blundell",
+        "given": "T. L."
+      },
+      {
+        "family": "Hruby",
+        "given": "V. J."
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "232",
+    "page": "633-6",
+    "DOI": "10.1126/science.3008332",
+    "PMID": "3008332",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3008332/",
+    "note": "Source type: structure-paper. Access: abstract-only.",
+    "custom": {
+      "sourceType": "structure-paper",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R05"
+    }
+  },
+  {
+    "id": "oxytocin_R06",
+    "type": "article-journal",
+    "title": "Determining the structure and binding mechanism of oxytocin-Cu(2+) complex using paramagnetic relaxation enhancement NMR analysis.",
+    "author": [
+      {
+        "family": "Alshanski",
+        "given": "I."
+      },
+      {
+        "family": "Shalev",
+        "given": "D. E."
+      },
+      {
+        "family": "Yitzchaik",
+        "given": "S."
+      },
+      {
+        "family": "Hurevich",
+        "given": "M."
+      }
+    ],
+    "container-title": "Journal of Biological Inorganic Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "809-815",
+    "DOI": "10.1007/s00775-021-01897-1",
+    "PMID": "34459989",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/34459989/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R06"
+    }
+  },
+  {
+    "id": "oxytocin_R07",
+    "type": "article-journal",
+    "title": "Oxytocic plant cyclotides as templates for peptide G protein-coupled receptor ligand design.",
+    "author": [
+      {
+        "family": "Koehbach",
+        "given": "J."
+      },
+      {
+        "family": "O'Brien",
+        "given": "M."
+      },
+      {
+        "family": "Muttenthaler",
+        "given": "M."
+      },
+      {
+        "family": "Miazzo",
+        "given": "M."
+      },
+      {
+        "family": "Akcan",
+        "given": "M."
+      },
+      {
+        "family": "Elliott",
+        "given": "A. G."
+      },
+      {
+        "family": "Daly",
+        "given": "N. L."
+      },
+      {
+        "family": "Harvey",
+        "given": "P. J."
+      },
+      {
+        "family": "Arrowsmith",
+        "given": "S."
+      },
+      {
+        "family": "Gunasekera",
+        "given": "S."
+      },
+      {
+        "family": "Smith",
+        "given": "T. J."
+      },
+      {
+        "family": "Wray",
+        "given": "S."
+      },
+      {
+        "family": "Göransson",
+        "given": "U."
+      },
+      {
+        "family": "Dawson",
+        "given": "P. E."
+      },
+      {
+        "family": "Craik",
+        "given": "D. J."
+      },
+      {
+        "family": "Freissmuth",
+        "given": "M."
+      },
+      {
+        "family": "Gruber",
+        "given": "C. W."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "110",
+    "page": "21183-8",
+    "DOI": "10.1073/pnas.1311183110",
+    "PMID": "24248349",
+    "PMCID": "PMC3876230",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/24248349/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R07"
+    }
+  },
+  {
+    "id": "oxytocin_R08",
+    "type": "article-journal",
+    "title": "Towards heat-stable oxytocin formulations: analysis of degradation kinetics and identification of degradation products.",
+    "author": [
+      {
+        "family": "Hawe",
+        "given": "A."
+      },
+      {
+        "family": "Poole",
+        "given": "R."
+      },
+      {
+        "family": "Romeijn",
+        "given": "S."
+      },
+      {
+        "family": "Kasper",
+        "given": "P."
+      },
+      {
+        "family": "van der Heijden",
+        "given": "R."
+      },
+      {
+        "family": "Jiskoot",
+        "given": "W."
+      }
+    ],
+    "container-title": "Pharmaceutical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "1679-88",
+    "DOI": "10.1007/s11095-009-9878-2",
+    "PMID": "19343484",
+    "PMCID": "PMC2689356",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19343484/",
+    "note": "Source type: primary-study. Access: full-text.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R08"
+    }
+  },
+  {
+    "id": "oxytocin_R09",
+    "type": "article-journal",
+    "title": "A new strategy to stabilize oxytocin in aqueous solutions: I. The effects of divalent metal ions and citrate buffer.",
+    "author": [
+      {
+        "family": "Avanti",
+        "given": "C."
+      },
+      {
+        "family": "Amorij",
+        "given": "J. P."
+      },
+      {
+        "family": "Setyaningsih",
+        "given": "D."
+      },
+      {
+        "family": "Hawe",
+        "given": "A."
+      },
+      {
+        "family": "Jiskoot",
+        "given": "W."
+      },
+      {
+        "family": "Visser",
+        "given": "J."
+      },
+      {
+        "family": "Kedrov",
+        "given": "A."
+      },
+      {
+        "family": "Driessen",
+        "given": "A. J."
+      },
+      {
+        "family": "Hinrichs",
+        "given": "W. L."
+      },
+      {
+        "family": "Frijlink",
+        "given": "H. W."
+      }
+    ],
+    "container-title": "The AAPS Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "13",
+    "page": "284-90",
+    "DOI": "10.1208/s12248-011-9268-7",
+    "PMID": "21448747",
+    "PMCID": "PMC3085697",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21448747/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R09"
+    }
+  },
+  {
+    "id": "oxytocin_R10",
+    "type": "article-journal",
+    "title": "A new strategy to stabilize oxytocin in aqueous solutions: II. Suppression of cysteine-mediated intermolecular reactions by a combination of divalent metal ions and citrate.",
+    "author": [
+      {
+        "family": "Avanti",
+        "given": "C."
+      },
+      {
+        "family": "Permentier",
+        "given": "H. P."
+      },
+      {
+        "family": "Dam",
+        "given": "A. v."
+      },
+      {
+        "family": "Poole",
+        "given": "R."
+      },
+      {
+        "family": "Jiskoot",
+        "given": "W."
+      },
+      {
+        "family": "Frijlink",
+        "given": "H. W."
+      },
+      {
+        "family": "Hinrichs",
+        "given": "W. L."
+      }
+    ],
+    "container-title": "Molecular Pharmaceutics",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "9",
+    "page": "554-62",
+    "DOI": "10.1021/mp200622z",
+    "PMID": "22257021",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22257021/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R10"
+    }
+  },
+  {
+    "id": "oxytocin_R11",
+    "type": "article-journal",
+    "title": "Interactions of the hormone oxytocin with divalent metal ions.",
+    "author": [
+      {
+        "family": "Wyttenbach",
+        "given": "T."
+      },
+      {
+        "family": "Liu",
+        "given": "D."
+      },
+      {
+        "family": "Bowers",
+        "given": "M. T."
+      }
+    ],
+    "container-title": "Journal of the American Chemical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "130",
+    "page": "5993-6000",
+    "DOI": "10.1021/ja8002342",
+    "PMID": "18393501",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/18393501/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R11"
+    }
+  },
+  {
+    "id": "oxytocin_R12",
+    "type": "article-journal",
+    "title": "Oxytocin-receptor binding: why divalent metals are essential.",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "D."
+      },
+      {
+        "family": "Seuthe",
+        "given": "A. B."
+      },
+      {
+        "family": "Ehrler",
+        "given": "O. T."
+      },
+      {
+        "family": "Zhang",
+        "given": "X."
+      },
+      {
+        "family": "Wyttenbach",
+        "given": "T."
+      },
+      {
+        "family": "Hsu",
+        "given": "J. F."
+      },
+      {
+        "family": "Bowers",
+        "given": "M. T."
+      }
+    ],
+    "container-title": "Journal of the American Chemical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "127",
+    "page": "2024-5",
+    "DOI": "10.1021/ja046042v",
+    "PMID": "15713062",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15713062/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R12"
+    }
+  },
+  {
+    "id": "oxytocin_R13",
+    "type": "article-journal",
+    "title": "Functional selective oxytocin-derived agonists discriminate between individual G protein family subtypes.",
+    "author": [
+      {
+        "family": "Busnelli",
+        "given": "M."
+      },
+      {
+        "family": "Saulière",
+        "given": "A."
+      },
+      {
+        "family": "Manning",
+        "given": "M."
+      },
+      {
+        "family": "Bouvier",
+        "given": "M."
+      },
+      {
+        "family": "Galés",
+        "given": "C."
+      },
+      {
+        "family": "Chini",
+        "given": "B."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "287",
+    "page": "3617-29",
+    "DOI": "10.1074/jbc.M111.277178",
+    "PMID": "22069312",
+    "PMCID": "PMC3281696",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22069312/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R13"
+    }
+  },
+  {
+    "id": "oxytocin_R14",
+    "type": "article-journal",
+    "title": "Oxytocin and vasopressin agonists and antagonists as research tools and potential therapeutics.",
+    "author": [
+      {
+        "family": "Manning",
+        "given": "M."
+      },
+      {
+        "family": "Misicka",
+        "given": "A."
+      },
+      {
+        "family": "Olma",
+        "given": "A."
+      },
+      {
+        "family": "Bankowski",
+        "given": "K."
+      },
+      {
+        "family": "Stoev",
+        "given": "S."
+      },
+      {
+        "family": "Chini",
+        "given": "B."
+      },
+      {
+        "family": "Durroux",
+        "given": "T."
+      },
+      {
+        "family": "Mouillac",
+        "given": "B."
+      },
+      {
+        "family": "Corbani",
+        "given": "M."
+      },
+      {
+        "family": "Guillon",
+        "given": "G."
+      }
+    ],
+    "container-title": "Journal of Neuroendocrinology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "24",
+    "page": "609-28",
+    "DOI": "10.1111/j.1365-2826.2012.02303.x",
+    "PMID": "22375852",
+    "PMCID": "PMC3490377",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/22375852/",
+    "note": "Source type: review. Access: full-text.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R14"
+    }
+  },
+  {
+    "id": "oxytocin_R15",
+    "type": "article-journal",
+    "title": "Structure and comparison of the oxytocin and vasopressin genes from rat.",
+    "author": [
+      {
+        "family": "Ivell",
+        "given": "R."
+      },
+      {
+        "family": "Richter",
+        "given": "D."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issued": {
+      "date-parts": [
+        [
+          1984
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "2006-10",
+    "DOI": "10.1073/pnas.81.7.2006",
+    "PMID": "6326097",
+    "PMCID": "PMC345425",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/6326097/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R15"
+    }
+  },
+  {
+    "id": "oxytocin_R16",
+    "type": "article-journal",
+    "title": "The oxytocin receptor system: structure, function, and regulation.",
+    "author": [
+      {
+        "family": "Gimpl",
+        "given": "G."
+      },
+      {
+        "family": "Fahrenholz",
+        "given": "F."
+      }
+    ],
+    "container-title": "Physiological Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "81",
+    "page": "629-83",
+    "DOI": "10.1152/physrev.2001.81.2.629",
+    "PMID": "11274341",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/11274341/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R16"
+    }
+  },
+  {
+    "id": "oxytocin_R17",
+    "type": "article-journal",
+    "title": "Separate agonist and peptide antagonist binding sites of the oxytocin receptor defined by their transfer into the V2 vasopressin receptor.",
+    "author": [
+      {
+        "family": "Postina",
+        "given": "R."
+      },
+      {
+        "family": "Kojro",
+        "given": "E."
+      },
+      {
+        "family": "Fahrenholz",
+        "given": "F."
+      }
+    ],
+    "container-title": "The Journal of Biological Chemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "volume": "271",
+    "page": "31593-601",
+    "DOI": "10.1074/jbc.271.49.31593",
+    "PMID": "8940177",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/8940177/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R17"
+    }
+  },
+  {
+    "id": "oxytocin_R18",
+    "type": "article-journal",
+    "title": "Tyr115 is the key residue for determining agonist selectivity in the V1a vasopressin receptor.",
+    "author": [
+      {
+        "family": "Chini",
+        "given": "B."
+      },
+      {
+        "family": "Mouillac",
+        "given": "B."
+      },
+      {
+        "family": "Ala",
+        "given": "Y."
+      },
+      {
+        "family": "Balestre",
+        "given": "M. N."
+      },
+      {
+        "family": "Trumpp-Kallmeyer",
+        "given": "S."
+      },
+      {
+        "family": "Hoflack",
+        "given": "J."
+      },
+      {
+        "family": "Elands",
+        "given": "J."
+      },
+      {
+        "family": "Hibert",
+        "given": "M."
+      },
+      {
+        "family": "Manning",
+        "given": "M."
+      },
+      {
+        "family": "Jard",
+        "given": "S."
+      }
+    ],
+    "container-title": "The EMBO Journal",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "volume": "14",
+    "page": "2176-82",
+    "DOI": "10.1002/j.1460-2075.1995.tb07211.x",
+    "PMID": "7774575",
+    "PMCID": "PMC398323",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/7774575/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R18"
+    }
+  },
+  {
+    "id": "oxytocin_R19",
+    "type": "article-journal",
+    "title": "Binding of oxytocin and 8-arginine-vasopressin to neurophysin studied by 15N NMR using magnetization transfer and indirect detection via protons.",
+    "author": [
+      {
+        "family": "Live",
+        "given": "D. H."
+      },
+      {
+        "family": "Cowburn",
+        "given": "D."
+      },
+      {
+        "family": "Breslow",
+        "given": "E."
+      }
+    ],
+    "container-title": "Biochemistry",
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "volume": "26",
+    "page": "6415-22",
+    "DOI": "10.1021/bi00394a018",
+    "PMID": "3427016",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/3427016/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R19"
+    }
+  },
+  {
+    "id": "oxytocin_R21",
+    "type": "article-journal",
+    "title": "Insights into the molecular evolution of oxytocin receptor ligand binding.",
+    "author": [
+      {
+        "family": "Koehbach",
+        "given": "J."
+      },
+      {
+        "family": "Stockner",
+        "given": "T."
+      },
+      {
+        "family": "Bergmayr",
+        "given": "C."
+      },
+      {
+        "family": "Muttenthaler",
+        "given": "M."
+      },
+      {
+        "family": "Gruber",
+        "given": "C. W."
+      }
+    ],
+    "container-title": "Biochemical Society Transactions",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "41",
+    "page": "197-204",
+    "DOI": "10.1042/BST20120256",
+    "PMID": "23356283",
+    "PMCID": "PMC3634130",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23356283/",
+    "note": "Source type: review. Access: abstract-only.",
+    "custom": {
+      "sourceType": "review",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R21"
+    }
+  },
+  {
+    "id": "oxytocin_R22",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 439302, Oxytocin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information (PubChem)"
+      }
+    ],
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/439302",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R22"
+    }
+  },
+  {
+    "id": "oxytocin_R23",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 12004215, Oxytocin acetate",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information (PubChem)"
+      }
+    ],
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/12004215",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R23"
+    }
+  },
+  {
+    "id": "oxytocin_R24",
+    "type": "dataset",
+    "title": "UniProtKB P01178, Oxytocin-neurophysin 1 (OXT), Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "URL": "https://www.uniprot.org/uniprotkb/P01178/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R24"
+    }
+  },
+  {
+    "id": "oxytocin_R25",
+    "type": "dataset",
+    "title": "PDB 7OFG: Oxytocin NMR solution structure",
+    "author": [
+      {
+        "family": "Shalev",
+        "given": "D. E."
+      },
+      {
+        "family": "Alshanski",
+        "given": "I."
+      },
+      {
+        "family": "Yitzchaik",
+        "given": "S."
+      },
+      {
+        "family": "Hurevich M (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7OFG",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R25"
+    }
+  },
+  {
+    "id": "oxytocin_R26",
+    "type": "dataset",
+    "title": "PDB 7RYC: Oxytocin receptor (OTR) bound to oxytocin in complex with a heterotrimeric Gq protein",
+    "author": [
+      {
+        "family": "Meyerowitz",
+        "given": "J. G."
+      },
+      {
+        "family": "Robertson",
+        "given": "M. J."
+      },
+      {
+        "family": "Skiniotis G (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7RYC",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R26"
+    }
+  },
+  {
+    "id": "oxytocin_R27",
+    "type": "dataset",
+    "title": "PDB 7QVM: Human Oxytocin receptor (OTR) oxytocin Gq chimera (mGoqi) complex",
+    "author": [
+      {
+        "family": "Waltenspuhl",
+        "given": "Y."
+      },
+      {
+        "family": "Ehrenmann",
+        "given": "J."
+      },
+      {
+        "family": "Vacca",
+        "given": "S."
+      },
+      {
+        "family": "Thom",
+        "given": "C."
+      },
+      {
+        "family": "Medalia",
+        "given": "O."
+      },
+      {
+        "family": "et al. (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/7QVM",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R27"
+    }
+  },
+  {
+    "id": "oxytocin_R28",
+    "type": "dataset",
+    "title": "PDB 1NPO: Bovine neurophysin II complex with oxytocin",
+    "author": [
+      {
+        "family": "Rose",
+        "given": "J. P."
+      },
+      {
+        "family": "Wang BC (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1NPO",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R28"
+    }
+  },
+  {
+    "id": "oxytocin_R29",
+    "type": "dataset",
+    "title": "PDB 2MGO: NMR solution structure of oxytocin",
+    "author": [
+      {
+        "family": "Harvey",
+        "given": "P. J."
+      },
+      {
+        "family": "Craik DJ (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/2MGO",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R29"
+    }
+  },
+  {
+    "id": "oxytocin_R30",
+    "type": "dataset",
+    "title": "PDB 1XY1 and 1XY2: Crystal structure analysis of deamino-oxytocin",
+    "author": [
+      {
+        "family": "Husain",
+        "given": "J."
+      },
+      {
+        "family": "Blundell",
+        "given": "T. L."
+      },
+      {
+        "family": "Wood",
+        "given": "S. P."
+      },
+      {
+        "family": "Tickle",
+        "given": "I. J."
+      },
+      {
+        "family": "Cooper",
+        "given": "S."
+      },
+      {
+        "family": "Pitts JE (depositors); RCSB Protein Data",
+        "given": "B. a. n. k."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "URL": "https://www.rcsb.org/structure/1XY1",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R30"
+    }
+  },
+  {
+    "id": "oxytocin_R31",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 644077, Argipressin (arginine vasopressin)",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information (PubChem)"
+      }
+    ],
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/644077",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R31"
+    }
+  },
+  {
+    "id": "oxytocin_R32",
+    "type": "dataset",
+    "title": "PubChem Compound Summary for CID 16681432, Carbetocin",
+    "author": [
+      {
+        "literal": "National Center for Biotechnology Information (PubChem)"
+      }
+    ],
+    "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/16681432",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R32"
+    }
+  },
+  {
+    "id": "oxytocin_R33",
+    "type": "dataset",
+    "title": "UniProtKB P30559, Oxytocin receptor (OXTR), Homo sapiens",
+    "author": [
+      {
+        "literal": "UniProt Consortium"
+      }
+    ],
+    "URL": "https://www.uniprot.org/uniprotkb/P30559/entry",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R33"
+    }
+  },
+  {
+    "id": "oxytocin_R34",
+    "type": "dataset",
+    "title": "Drugs@FDA: application NDA 018261 (oxytocin)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "Drugs@FDA database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018261",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R34"
+    }
+  },
+  {
+    "id": "oxytocin_R35",
+    "type": "report",
+    "title": "Prescribing information for oxytocin under NDA 018261 (DailyMed set id 6d4b2c25-2e5d-49b5-93bc-2ae8a20916d1)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration; U.S. National Library of Medicine"
+      }
+    ],
+    "container-title": "DailyMed",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d4b2c25-2e5d-49b5-93bc-2ae8a20916d1",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R35"
+    }
+  },
+  {
+    "id": "oxytocin_R36",
+    "type": "dataset",
+    "title": "Drug Product Database: oxytocin, DIN 00497398 (status: marketed)",
+    "author": [
+      {
+        "literal": "Health Canada"
+      }
+    ],
+    "container-title": "Health Canada Drug Product Database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=4293",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R36"
+    }
+  },
+  {
+    "id": "oxytocin_R37",
+    "type": "dataset",
+    "title": "Medicines: search for human medicines (centrally authorised medicines)",
+    "author": [
+      {
+        "literal": "European Medicines Agency"
+      }
+    ],
+    "container-title": "European Medicines Agency medicines database",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ema.europa.eu/en/medicines",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R37"
+    }
+  },
+  {
+    "id": "oxytocin_R38",
+    "type": "report",
+    "title": "World Anti-Doping Code International Standard: Prohibited List 2026",
+    "author": [
+      {
+        "literal": "World Anti-Doping Agency"
+      }
+    ],
+    "container-title": "World Anti-Doping Agency",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R38"
+    }
+  },
+  {
+    "id": "oxytocin_R39",
+    "type": "report",
+    "title": "The Japanese Pharmacopoeia, Eighteenth Edition: Official Monographs, Oxytocin (pp. 1465-1466)",
+    "author": [
+      {
+        "literal": "Ministry of Health, Labour and Welfare, Japan"
+      }
+    ],
+    "container-title": "Japanese Pharmacopoeia",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18th edition",
+    "page": "1465-1466",
+    "URL": "https://jpdb.nihs.go.jp/kyokuhou/files/000904449.pdf",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R39"
+    }
+  },
+  {
+    "id": "oxytocin_R40",
+    "type": "dataset",
+    "title": "Global Substance Registration System: OXYTOCIN, UNII 1JQS135EYN (full substance record with cross-codes)",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "FDA Global Substance Registration System",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://gsrs.ncats.nih.gov/api/v1/substances(1JQS135EYN)?view=full",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R40"
+    }
+  },
+  {
+    "id": "oxytocin_R41",
+    "type": "dataset",
+    "title": "ChEBI entry CHEBI:7872, oxytocin",
+    "author": [
+      {
+        "literal": "European Bioinformatics Institute"
+      }
+    ],
+    "container-title": "ChEBI",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:7872",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R41"
+    }
+  },
+  {
+    "id": "oxytocin_R42",
+    "type": "dataset",
+    "title": "ATC/DDD Index 2026: groups H01BB (oxytocin and analogues) and G02AC (ergot alkaloids and oxytocin incl. analogues, in combination)",
+    "author": [
+      {
+        "literal": "WHO Collaborating Centre for Drug Statistics Methodology"
+      }
+    ],
+    "container-title": "WHO Collaborating Centre for Drug Statistics Methodology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://atcddd.fhi.no/atc_ddd_index/?code=H01BB&showdescription=no",
+    "note": "Source type: database-record. Access: database-record.",
+    "custom": {
+      "sourceType": "database-record",
+      "accessLevel": "database-record",
+      "compound": "oxytocin",
+      "referenceId": "R42"
+    }
+  },
+  {
+    "id": "oxytocin_R43",
+    "type": "document",
+    "title": "The Nobel Prize in Chemistry 1955: Vincent du Vigneaud, official prize record and motivation",
+    "author": [
+      {
+        "literal": "The Nobel Foundation"
+      }
+    ],
+    "container-title": "Nobel Prize API",
+    "issued": {
+      "date-parts": [
+        [
+          1955
+        ]
+      ]
+    },
+    "URL": "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=1955&nobelPrizeCategory=che",
+    "note": "Source type: other. Access: full-text.",
+    "custom": {
+      "sourceType": "other",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R43"
+    }
+  },
+  {
+    "id": "oxytocin_R44",
+    "type": "article-journal",
+    "title": "The sequence of amino acids in oxytocin, with a proposal for the structure of oxytocin.",
+    "author": [
+      {
+        "family": "du Vigneaud",
+        "given": "V."
+      },
+      {
+        "family": "Ressler",
+        "given": "C."
+      },
+      {
+        "family": "Trippett",
+        "given": "S."
+      }
+    ],
+    "container-title": "J Biol Chem",
+    "issued": {
+      "date-parts": [
+        [
+          1953
+        ]
+      ]
+    },
+    "volume": "205",
+    "page": "949-57",
+    "PMID": "13129273",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/13129273/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R44"
+    }
+  },
+  {
+    "id": "oxytocin_R45",
+    "type": "article-journal",
+    "title": "A novel form of oxytocin in New World monkeys.",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "A. G."
+      },
+      {
+        "family": "Cool",
+        "given": "D. R."
+      },
+      {
+        "family": "Grunwald WC",
+        "given": "J. r."
+      },
+      {
+        "family": "Neal",
+        "given": "D. E."
+      },
+      {
+        "family": "Buckmaster",
+        "given": "C. L."
+      },
+      {
+        "family": "Cheng",
+        "given": "M. Y."
+      }
+    ],
+    "container-title": "Biol Lett",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "7",
+    "page": "584-7",
+    "DOI": "10.1098/rsbl.2011.0107",
+    "PMID": "21411453",
+    "PMCID": "PMC3130245",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/21411453/",
+    "note": "Source type: primary-study. Access: abstract-only.",
+    "custom": {
+      "sourceType": "primary-study",
+      "accessLevel": "abstract-only",
+      "compound": "oxytocin",
+      "referenceId": "R45"
+    }
+  },
+  {
+    "id": "oxytocin_R46",
+    "type": "report",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (category 2 of the substances nominated under sections 503A or 503B, with the withdrawn nominations), content current as of 04/22/2026",
+    "author": [
+      {
+        "literal": "U.S. Food and Drug Administration"
+      }
+    ],
+    "container-title": "U.S. Food and Drug Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "note": "Source type: regulatory-document. Access: full-text.",
+    "custom": {
+      "sourceType": "regulatory-document",
+      "accessLevel": "full-text",
+      "compound": "oxytocin",
+      "referenceId": "R46"
+    }
+  }
+]
